@@ -1,0 +1,52 @@
+{
+  "id": "M016",
+  "key": "implant_card",
+  "title": "M.scio implant card completion instructions",
+  "family": "implant_card_instructions",
+  "url": "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Sensortechnologie/Mscio_1123/IC-IFC_M.scio_DE_EN_FR_ES_PT_IT_NL_V02_WEB.pdf",
+  "sha256": "ae1b837a7c2d282855c041cbf6ebce727cc5da3f3b1b2abb9ba42ef49306d99e",
+  "source_pages": 1,
+  "selected_pages": [
+    1
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/ae1b837a7c2d2828",
+  "outcome": "extracted_no_detected_issues",
+  "summary": {
+    "pages_total": 1,
+    "pages_processed": 1,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 71,
+    "sections": 2,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 6,
+    "warnings": 0,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.286,
+    "chunks": 64,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 9,
+    "READING_ORDER_REPAIRED": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 6
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.295,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

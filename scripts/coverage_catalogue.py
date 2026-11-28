@@ -1,0 +1,695 @@
+"""Document an open-ended failure catalogue with honest, per-pattern evidence."""
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+# status, representative source key, challenge, current handling or boundary
+CASES = {
+    "Input and representation": [
+        (
+            "source_observed",
+            "darco",
+            "Born-digital PDF",
+            "Native evidence and structured layout parsing.",
+        ),
+        (
+            "spot_checked",
+            "powerpro2_doc",
+            "Image-only scanned PDF",
+            "Rendered OCR; selected identifier checked against source.",
+        ),
+        (
+            "source_observed",
+            "iso_certificate",
+            "Native text over a large decorative background",
+            "Independent OCR disagreement; extra OCR text remains a known problem.",
+        ),
+        (
+            "source_observed",
+            "protocol_predict",
+            "Document mixing visible content and black bands",
+            "Dark-band review hint; no inference of blacked-out content.",
+        ),
+        (
+            "source_observed",
+            "licence_fee",
+            "XFA placeholder page",
+            "Embedded XML recovery, explicitly partial.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Encrypted PDF with a correct password",
+            "Password path implemented; no public password fixture used.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Encrypted PDF with missing or wrong password",
+            "Explicit password-required error; not public-corpus tested.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Corrupt xref or truncated object stream",
+            "Reader errors and repaired-file warning; no damaged public source benchmark.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Damaged but reader-repairable PDF",
+            "Repair status reported; cannot certify recovered objects.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Embedded PDF portfolio or attachments",
+            "Attachment count reported; no recursive parsing.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Optional content layers",
+            "Layer existence reported; visibility-dependent content needs review.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Tagged PDF logical structure conflicts with visible layout",
+            "Not a validated tag-tree fidelity implementation.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Native DOCX headings and tables",
+            "Docling adapter implemented; this corpus contains only public PDFs.",
+        ),
+        ("not_validated", "", "Legacy binary DOC", "LibreOffice required; not executed here."),
+        (
+            "unit_only",
+            "",
+            "Empty or unsupported upload",
+            "HTTP input validation checked without generating a PDF.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Malformed or excessive table dimensions",
+            "Allocation bound and original-cell retention checked with model objects.",
+        ),
+    ],
+    "Page layout and reading order": [
+        (
+            "source_observed",
+            "protocol_predict",
+            "Single-column narrative",
+            "Page-local layout with document-wide section state.",
+        ),
+        (
+            "spot_checked",
+            "cryo_ifu",
+            "Two-column text with tables and figures",
+            "Selected left-before-right ordering checked on page 4.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Three or more interleaved text columns",
+            "Recursive gutter logic exists; no independent public gold check.",
+        ),
+        (
+            "source_observed",
+            "mdcg_work",
+            "Landscape tabular pages",
+            "Displayed page geometry retained.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Mixed page sizes in one file",
+            "Each page carries its own size; no separate gold case.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Rotated native pages",
+            "Rotation mapping implemented; no public gold case in this run.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Rotated scanned text",
+            "OCR routing; independent quality may flag failure; no public gold case.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Skewed or warped scans",
+            "No certified deskew or dewarping implementation.",
+        ),
+        (
+            "not_validated",
+            "",
+            "CropBox differs from MediaBox",
+            "Reader display geometry used; no public gold coordinate test.",
+        ),
+        (
+            "source_observed",
+            "cryo_ifu",
+            "Figure inserted into a text column",
+            "Retained source crop; chart semantics remain unverified.",
+        ),
+        (
+            "source_observed",
+            "philips_config",
+            "Full-width table among text",
+            "Spanning bands preserved while ordering column regions.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Sidebar or floating callout overlaps body",
+            "Geometric ordering can be ambiguous; no certified relation graph.",
+        ),
+        (
+            "source_observed",
+            "cryo_ifu",
+            "Vertical marginal text or printer marks",
+            "Retained source; may be excluded as furniture imperfectly.",
+        ),
+        (
+            "source_observed",
+            "iso_certificate",
+            "Background graphics resemble characters",
+            "Known extra-text defect; source review required.",
+        ),
+        (
+            "source_observed",
+            "darco",
+            "Large blank gaps",
+            "Blank space does not itself create a section.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Overlapping text layers or exact duplicate glyphs",
+            "Not exhaustively deduplicated; underlying page evidence retained.",
+        ),
+    ],
+    "Headings and document scope": [
+        (
+            "spot_checked",
+            "lisa_sscp",
+            "Numbered section and subsection paths",
+            "Selected table inherits the 1.3 heading scope.",
+        ),
+        (
+            "source_observed",
+            "ssed_restylane",
+            "Roman-numbered sections",
+            "Parser levels and outline hints; complete hierarchy not gold-scored.",
+        ),
+        (
+            "source_observed",
+            "darco",
+            "Unnumbered styled headings",
+            "Model heading classification and hierarchy stage enabled.",
+        ),
+        (
+            "spot_checked",
+            "protocol_predict",
+            "Section continuing across parser batches",
+            "Subsection 1.4 on physical pages 8 and 9 checked.",
+        ),
+        (
+            "source_observed",
+            "lisa_sscp",
+            "Section continues over several physical pages",
+            "Global state persists until another heading; arbitrary parentage still unverified.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Forty-page uninterrupted section state",
+            "State logic tested using model objects, not generated PDFs.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Excluded pages may contain missing headings",
+            "Context reset at unprocessed gaps; no invented parent continuity.",
+        ),
+        (
+            "spot_checked",
+            "darco",
+            "Table of contents mistaken for header rows",
+            "Contents entries retained after role repair.",
+        ),
+        (
+            "source_observed",
+            "philips_config",
+            "Running header resembles a section title",
+            "Repeated margin text and parser furniture labels suppressed.",
+        ),
+        (
+            "spot_checked",
+            "protocol_predict",
+            "Visible heading partially lost to OCR",
+            "The specific Annual-progress heading was recovered through rendered OCR routing and source checked.",
+        ),
+        (
+            "unresolved",
+            "pmcf_evaluation",
+            "Section label inside a form grid",
+            "Preserved cell plus warning; nested scope not automatically reconstructed.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Two independent numbering schemes restart",
+            "No certified semantic disambiguation across appendices.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Heading implied by meaning without typographic cues",
+            "No general semantic heading oracle.",
+        ),
+        (
+            "not_validated",
+            "",
+            "PDF bookmark points to the wrong visible heading",
+            "Exact-title outline hints only; bad bookmarks can still mislead.",
+        ),
+        (
+            "source_observed",
+            "lisa_sscp",
+            "Heading depth skips a level",
+            "A warning exposes missing parent levels; no fabricated heading title.",
+        ),
+        (
+            "spot_checked",
+            "lisa_sscp",
+            "Paragraph continues across page break",
+            "Pages 7 and 8 linked without replacing original blocks.",
+        ),
+    ],
+    "Tables and relationships": [
+        (
+            "unresolved",
+            "darco",
+            "Cover title mistaken for a small one-column table",
+            "Title/table ambiguity is flagged; the source cells are retained rather than silently deleted.",
+        ),
+        (
+            "spot_checked",
+            "advanta",
+            "Simple component/value table",
+            "Selected decimal values and total checked.",
+        ),
+        (
+            "spot_checked",
+            "ssed_restylane",
+            "Nested grouped column headers",
+            "Selected mean/SD cells and header associations checked.",
+        ),
+        (
+            "spot_checked",
+            "philips_config",
+            "Merged cells spanning multiple columns",
+            "Drawn-grid agreement repairs selected profile settings.",
+        ),
+        (
+            "source_observed",
+            "philips_config",
+            "Row-spanning header cells",
+            "Native vector-grid spans retained where dimensions and text agree.",
+        ),
+        (
+            "spot_checked",
+            "lisa_sscp",
+            "Repeated headers across adjacent pages",
+            "A specific UDI continuation assembled with per-cell source pages.",
+        ),
+        (
+            "unresolved",
+            "mdcg_work",
+            "Continuation without repeated headers",
+            "Aligned fragments flagged; automatic merge withheld.",
+        ),
+        (
+            "unresolved",
+            "knee_prices",
+            "Very dense multi-page fourteen-column schedule",
+            "Layout and vector grid disagree; affected chunks blocked for Q/A.",
+        ),
+        (
+            "unresolved",
+            "advanta",
+            "Watermark prevents table structure detection",
+            "Table 5 omission flagged even though text coverage is high.",
+        ),
+        (
+            "unresolved",
+            "darco",
+            "Multiple options or subrows flattened in one cell",
+            "Short/long alternatives flagged; pair mapping remains unverified.",
+        ),
+        (
+            "source_observed",
+            "pmcf_evaluation",
+            "Blank form grid with no recovered cells",
+            "Source region retained as a finding, not an empty logical data table.",
+        ),
+        (
+            "source_observed",
+            "canada_doc",
+            "Header-only form awaiting user values",
+            "No values invented for blank fields.",
+        ),
+        (
+            "source_observed",
+            "lisa_sscp",
+            "Key/value grid misclassified as column headers",
+            "Generic model header roles can be wrong; complete form semantics unverified.",
+        ),
+        (
+            "source_observed",
+            "ssed_molecular",
+            "Long identifiers wrapped over several lines",
+            "Raw strings and cell evidence retained; full identifier precision not scored.",
+        ),
+        (
+            "source_observed",
+            "cryo_ifu",
+            "More than one table on a page",
+            "Separate fragment identities and source boxes.",
+        ),
+        (
+            "source_observed",
+            "cryo_ifu",
+            "Table embedded within a figure or diagram",
+            "Source crop retained; model may use figure caption for the table region.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Horizontal panels with repeated row keys",
+            "Key-based assembly implemented; no public source gold case.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Row split across a page boundary",
+            "Blank-key ambiguity flags review; general row stitching not implemented.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Nested table inside a table cell",
+            "Not a certified nested-table representation.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Continuation after an intervening full-page image",
+            "Explicit continued marker required; not public gold-tested.",
+        ),
+        (
+            "not_validated",
+            "",
+            "A second table reuses the same caption number",
+            "Caption, scope and gap checks reduce joins; no universal guarantee.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Borderless table indistinguishable from columns of prose",
+            "Learned table detection; vector fallback cannot establish its grid.",
+        ),
+        (
+            "source_observed",
+            "mdcg_work",
+            "Internal group heading spans an entire table",
+            "Preserved as source cells; row role may remain ambiguous.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Table changes schema halfway through continuation",
+            "Schema conflict finding withholds merge.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Invalid spans and overlapping grid positions",
+            "Error findings retain original cells; model-object tests.",
+        ),
+    ],
+    "Text, values and OCR": [
+        (
+            "spot_checked",
+            "advanta",
+            "Decimal values with units in a header",
+            "Selected values and microlitre header retained.",
+        ),
+        (
+            "spot_checked",
+            "ssed_restylane",
+            "Trailing zero and mean/SD pairs",
+            "Selected exact source strings checked.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Negative signs versus typographic minus",
+            "Explicit numeric parser and source strings; no float coercion.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Missing dash versus numeric zero",
+            "Missing remains distinct from zero.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Locale-ambiguous numbers",
+            "Ambiguous commas/decimals rejected by numeric conversion.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Inequalities, ranges and unit-bearing strings",
+            "Raw strings retained; simple numeric coercion rejects them.",
+        ),
+        (
+            "source_observed",
+            "knee_prices",
+            "Spaces inside a printed number",
+            "Raw evidence retained; strict conversion refuses ambiguous spacing.",
+        ),
+        (
+            "source_observed",
+            "lisa_sscp",
+            "Percentage, comparator and confidence range in one cell",
+            "Text retained; no certified semantic decomposition.",
+        ),
+        (
+            "source_observed",
+            "cryo_ifu",
+            "Degree symbols and symbol labels",
+            "Original text and source crop retained.",
+        ),
+        (
+            "source_observed",
+            "ssed_molecular",
+            "Scientific gene and variant identifiers",
+            "Selected columns checked, complete transcription not established.",
+        ),
+        (
+            "source_observed",
+            "implant_card",
+            "Multiple languages in one document",
+            "Raw text retained without translation; language hints are heuristic.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Non-English scans without language packs",
+            "English OCR cannot certify them; install appropriate packs.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Tiny, blurred or severely compressed print",
+            "Quality diagnostics may flag it; no comprehensive public gold corpus.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Handwritten values or signature transcription",
+            "Source crop only; handwriting and identity are unverified.",
+        ),
+        (
+            "source_observed",
+            "powerpro2_doc",
+            "Handwritten signature on an otherwise typed form",
+            "Retained visually, never treated as verified identity or transcription.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Correct alphabet but wrong native character mapping",
+            "Can evade bad-character tests; rendered comparison is imperfect.",
+        ),
+    ],
+    "Evidence and operational limits": [
+        (
+            "spot_checked",
+            "lisa_sscp",
+            "Cell still points to page 5 after merging",
+            "Explicit original source-page assertion and browser inspection.",
+        ),
+        (
+            "source_observed",
+            "protocol_predict",
+            "Printed pagination differs from physical page count",
+            "Citations use physical pages; printed numbers are source text.",
+        ),
+        (
+            "source_observed",
+            "advanta",
+            "Document is marked revoked or outdated",
+            "Source text preserved; corpus membership is not a clinical-use endorsement.",
+        ),
+        (
+            "source_observed",
+            "iso_certificate",
+            "Document version and certificate dates",
+            "Source hashes prevent silent replacement; selected dates checked.",
+        ),
+        (
+            "source_observed",
+            "licence_fee",
+            "Conditional XFA visibility and computed fields",
+            "Explicit partial mode; calculations and hidden branches not executed.",
+        ),
+        (
+            "source_observed",
+            "licence_fee",
+            "XFA contains base64 images and scripts",
+            "Only text-bearing fields and dataset leaves read; image/script execution excluded.",
+        ),
+        (
+            "not_validated",
+            "",
+            "AcroForm checkboxes with off or hidden states",
+            "Widget values exposed where supplied; all state semantics not gold-tested.",
+        ),
+        (
+            "not_validated",
+            "",
+            "PDF annotations affect interpretation",
+            "Annotation content preserved; no complete editorial relationship graph.",
+        ),
+        (
+            "source_observed",
+            "cryo_ifu",
+            "Chart or isotherm values embedded in graphics",
+            "Crop and labels retained; scientific meaning not extracted as certified data.",
+        ),
+        (
+            "not_validated",
+            "",
+            "Equation, chemical structure or reaction diagram",
+            "No certified formula or chemical-semantic extraction.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Document-wide source digest integrity",
+            "Every downloaded public PDF checked against its recorded SHA-256.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Upload, source preview and portable exports",
+            "API exercised with an actual public PDF.",
+        ),
+        (
+            "unit_only",
+            "",
+            "Reviewer status survives reload and export",
+            "Persistence checked through the API and browser.",
+        ),
+        (
+            "source_observed",
+            "advanta",
+            "High token recall hides a structural failure",
+            "Documented counterexample: complete-looking text without Table 5 structure.",
+        ),
+        (
+            "not_validated",
+            "",
+            "A thousand pages of full learned OCR/layout extraction",
+            "Bounded batches are implemented; this scale is not claimed as tested.",
+        ),
+        (
+            "not_validated",
+            "",
+            "All private templates and every future corner-case combination",
+            "Public proxies cannot establish this coverage or universal accuracy.",
+        ),
+    ],
+}
+
+
+def main():
+    manifest = json.loads((ROOT / "results/medtech/sources.json").read_text())
+    sources = {s["key"]: s for s in manifest if s["key"] != "discovered"}
+    rows = []
+    for group, cases in CASES.items():
+        for status, key, challenge, handling in cases:
+            source = sources.get(key)
+            rows.append(
+                {
+                    "id": f"C{len(rows) + 1:03}",
+                    "group": group,
+                    "status": status,
+                    "challenge": challenge,
+                    "handling": handling,
+                    "source_id": source["id"] if source else None,
+                    "source_url": source["url"] if source else None,
+                }
+            )
+    (ROOT / "results/medtech/coverage.json").write_text(json.dumps(rows, indent=2))
+    lines = [
+        "# Corner-case catalogue",
+        "",
+        "This is a broad failure catalogue, not an exhaustive proof. A public document containing a pattern does not establish correct extraction of that pattern. 'Spot checked' covers only the selected assertions in manual_checks.json. 'Unit only' uses model objects or API rules, never generated PDF fixtures. Untested combinations remain untested.",
+        "",
+    ]
+    for group in CASES:
+        lines.extend(
+            [
+                "## " + group,
+                "",
+                "| ID | Challenge | Evidence state | Handling or boundary |",
+                "| --- | --- | --- | --- |",
+            ]
+        )
+        for row in rows:
+            if row["group"] == group:
+                state = row["status"].replace("_", " ") + (
+                    "; " + row["source_id"] if row["source_id"] else ""
+                )
+                lines.append(f"| {row['id']} | {row['challenge']} | {state} | {row['handling']} |")
+        lines.append("")
+    (ROOT / "CORNER_CASES.md").write_text("\n".join(lines))
+    print(len(rows), "catalogued patterns; unvalidated cases remain explicit")
+
+
+if __name__ == "__main__":
+    main()

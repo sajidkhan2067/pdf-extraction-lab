@@ -1,0 +1,505 @@
+{
+  "source_id": "M082",
+  "url": "https://www.fda.gov/media/169314/download?attachment",
+  "sha256": "4c3aa8f2ec271fd17d6c7df5667ab3777a55d5374ed713a4801daf890630fa59",
+  "source_pages": 7,
+  "ocr_enabled": false,
+  "states": {
+    "not_detected": 1,
+    "observed": 6
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 1",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": "2",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 2 (printed 2)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "2",
+          "raw_text": "Page 2 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+          "scheme": "decimal",
+          "value": 2,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 2,
+            "bbox": [
+              72.0,
+              38.001380920410156,
+              355.7799987792969,
+              50.001380920410156
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "header",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "2",
+            "raw_text": "Page 2 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                72.0,
+                38.001380920410156,
+                355.7799987792969,
+                50.001380920410156
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 3,
+      "physical_index": 2,
+      "pdf_label": null,
+      "printed_label": "3",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 3 (printed 3)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "3",
+          "raw_text": "Page 3 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+          "scheme": "decimal",
+          "value": 3,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 3,
+            "bbox": [
+              72.0,
+              38.001380920410156,
+              355.7799987792969,
+              50.001380920410156
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "header",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "3",
+            "raw_text": "Page 3 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+            "scheme": "decimal",
+            "value": 3,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 3,
+              "bbox": [
+                72.0,
+                38.001380920410156,
+                355.7799987792969,
+                50.001380920410156
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 4,
+      "physical_index": 3,
+      "pdf_label": null,
+      "printed_label": "4",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 4 (printed 4)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "4",
+          "raw_text": "Page 4 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+          "scheme": "decimal",
+          "value": 4,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 4,
+            "bbox": [
+              72.0,
+              38.001380920410156,
+              355.7799987792969,
+              50.001380920410156
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "header",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "4",
+            "raw_text": "Page 4 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+            "scheme": "decimal",
+            "value": 4,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 4,
+              "bbox": [
+                72.0,
+                38.001380920410156,
+                355.7799987792969,
+                50.001380920410156
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 5,
+      "physical_index": 4,
+      "pdf_label": null,
+      "printed_label": "5",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 5 (printed 5)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "5",
+          "raw_text": "Page 5 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+          "scheme": "decimal",
+          "value": 5,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 5,
+            "bbox": [
+              72.0,
+              38.001380920410156,
+              355.7799987792969,
+              50.001380920410156
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "header",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "5",
+            "raw_text": "Page 5 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+            "scheme": "decimal",
+            "value": 5,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 5,
+              "bbox": [
+                72.0,
+                38.001380920410156,
+                355.7799987792969,
+                50.001380920410156
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 6,
+      "physical_index": 5,
+      "pdf_label": null,
+      "printed_label": "6",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 6 (printed 6)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "6",
+          "raw_text": "Page 6 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+          "scheme": "decimal",
+          "value": 6,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 6,
+            "bbox": [
+              72.0,
+              38.001380920410156,
+              355.7799987792969,
+              50.001380920410156
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "header",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "6",
+            "raw_text": "Page 6 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+            "scheme": "decimal",
+            "value": 6,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 6,
+              "bbox": [
+                72.0,
+                38.001380920410156,
+                355.7799987792969,
+                50.001380920410156
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": "7",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 7 (printed 7)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "7",
+          "raw_text": "Page 7 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+          "scheme": "decimal",
+          "value": 7,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 7,
+            "bbox": [
+              72.0,
+              38.001380920410156,
+              355.7799987792969,
+              50.001380920410156
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "header",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "7",
+            "raw_text": "Page 7 – Marjorie Bon Homme, Ph.D., Acutis Diagnostics ",
+            "scheme": "decimal",
+            "value": 7,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 7,
+              "bbox": [
+                72.0,
+                38.001380920410156,
+                355.7799987792969,
+                50.001380920410156
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [
+    {
+      "scheme": "decimal",
+      "prefix": "",
+      "physical_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "first_label": "2",
+      "last_label": "7",
+      "review_state": "unverified"
+    }
+  ],
+  "findings": []
+}

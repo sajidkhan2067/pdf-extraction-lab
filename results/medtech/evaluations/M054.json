@@ -1,0 +1,62 @@
+{
+  "id": "M054",
+  "key": "discovered",
+  "title": "Application Form for Revised Investigational Testing Authorization (ITA)",
+  "family": "investigational_authorization_form",
+  "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/Revision-to-ITA-form_fillable-eng-Nov07.pdf",
+  "sha256": "a28e4c78ace31795e8920fdf7dd339f87c56fe0b02080c2152d417ea1a0c88d5",
+  "source_pages": 8,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/a28e4c78ace31795",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 8,
+    "pages_processed": 8,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 262,
+    "sections": 13,
+    "table_fragments": 3,
+    "logical_tables": 3,
+    "images": 2,
+    "warnings": 2,
+    "errors": 3,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.644,
+    "chunks": 328,
+    "chunks_blocked_for_qa": 251,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 84,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+    "READING_ORDER_REPAIRED": 8,
+    "TABLE_HEADERS_UNKNOWN": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 2,
+    "OCR_HEADING_UNCERTAIN": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.667,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

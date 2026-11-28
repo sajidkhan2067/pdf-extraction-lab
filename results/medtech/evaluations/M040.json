@@ -1,0 +1,59 @@
+{
+  "id": "M040",
+  "key": "discovered",
+  "title": "Quick SARS-CoV-2rRT-PCR Kit",
+  "family": "ivd_ifu",
+  "url": "https://www.fda.gov/media/137781/download?attachment",
+  "sha256": "3949b85be62cb2fc3010cc4ec6e99f6de91509b07f0ee43b1c3fadd917572733",
+  "source_pages": 8,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/3949b85be62cb2fc",
+  "outcome": "extracted_no_detected_issues",
+  "summary": {
+    "pages_total": 8,
+    "pages_processed": 8,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 115,
+    "sections": 11,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 1,
+    "warnings": 0,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.097,
+    "chunks": 107,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 100,
+    "READING_ORDER_REPAIRED": 2,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.118,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

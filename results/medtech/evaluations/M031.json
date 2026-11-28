@@ -1,0 +1,59 @@
+{
+  "id": "M031",
+  "key": "risk_training",
+  "title": "FDA risk management and TPLC training",
+  "family": "risk_management_training",
+  "url": "https://www.fda.gov/media/150416/download",
+  "sha256": "58f2334c21d3c797358e2ab5ecd14413080298ab35f7efd3139159f8ab00fc96",
+  "source_pages": 26,
+  "selected_pages": [
+    1,
+    11,
+    12,
+    13,
+    14,
+    26
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/58f2334c21d3c797",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 26,
+    "pages_processed": 6,
+    "pages_excluded": 20,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 224,
+    "sections": 5,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 9,
+    "warnings": 3,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 2.536,
+    "chunks": 209,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 7,
+    "READING_ORDER_REPAIRED": 6,
+    "SECTION_CONTEXT_GAP": 2,
+    "HEADING_LEVEL_GAP": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 9
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 2.558,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

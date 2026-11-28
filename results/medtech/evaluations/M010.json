@@ -1,0 +1,60 @@
+{
+  "id": "M010",
+  "key": "bd_facs",
+  "title": "BD FACS Sample Prep Assistant III user guide",
+  "family": "operator_manual",
+  "url": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/instruments/pdf_0/23-10990.pdf",
+  "sha256": "1df6c59e69a8f2b2d99ac2e720f9914e163a0a9b45ec9d2297fce32dc1e26f85",
+  "source_pages": 280,
+  "selected_pages": [
+    1,
+    12,
+    13,
+    16,
+    140,
+    280
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/1df6c59e69a8f2b2",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 280,
+    "pages_processed": 5,
+    "pages_excluded": 274,
+    "pages_failed": 0,
+    "pages_blank": 1,
+    "blocks": 105,
+    "sections": 9,
+    "table_fragments": 2,
+    "logical_tables": 2,
+    "images": 10,
+    "warnings": 9,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 4.057,
+    "chunks": 104,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "OCR_LOW_QUALITY": 1,
+    "SOURCE_GLYPHS_RESTORED": 36,
+    "READING_ORDER_REPAIRED": 3,
+    "HEADING_LEVEL_GAP": 5,
+    "SECTION_CONTEXT_GAP": 3,
+    "VISUAL_CONTENT_UNVERIFIED": 10
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 4.14,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

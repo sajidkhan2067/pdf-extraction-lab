@@ -1,0 +1,63 @@
+{
+  "id": "M094",
+  "key": "discovered",
+  "title": "Revision: 5 (Revision Date: 2024-09-20)",
+  "family": "reprocessing_ifu",
+  "url": "https://www.avalign.com/ifu/RD_IFU-18002E-01_5.pdf",
+  "sha256": "a305288e23bbae28efa94f3a56a91dd7c370a3982574a7de1a54e9f782bc8784",
+  "source_pages": 247,
+  "selected_pages": [
+    1,
+    2,
+    9,
+    62,
+    124,
+    236
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/a305288e23bbae28",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 247,
+    "pages_processed": 6,
+    "pages_excluded": 241,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 152,
+    "sections": 21,
+    "table_fragments": 5,
+    "logical_tables": 5,
+    "images": 20,
+    "warnings": 14,
+    "errors": 1,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 37.138,
+    "chunks": 380,
+    "chunks_blocked_for_qa": 184,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "OPTIONAL_CONTENT_LAYERS": 1,
+    "SOURCE_GLYPHS_RESTORED": 335,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+    "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+    "READING_ORDER_REPAIRED": 4,
+    "HEADING_LEVEL_GAP": 6,
+    "SECTION_CONTEXT_GAP": 4,
+    "TABLE_HEADERS_UNKNOWN": 2,
+    "VISUAL_CONTENT_UNVERIFIED": 20
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 37.364,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

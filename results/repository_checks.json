@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "pytest": {
+    "passed": 175,
+    "warnings": 2,
+    "command": ".venv/bin/pytest -q"
+  },
+  "ruff": {
+    "passed": true,
+    "command": ".venv/bin/ruff check src scripts tests"
+  },
+  "added_public_native_page_accounting_checks": [
+    {"source_id": "M022", "physical_pages": 2, "passed": true},
+    {"source_id": "M024", "physical_pages": 3, "passed": true},
+    {"source_id": "M017", "physical_pages": 28, "passed": true}
+  ],
+  "structured_corpus_rerun": false,
+  "pagination": {
+    "public_pdfs": 100,
+    "physical_pages": 2103,
+    "selected_source_checks_passed": 12,
+    "selected_source_checks_total": 12,
+    "rendered_ocr_source_ids": ["M023", "M024"],
+    "rendered_ocr_pages": 5,
+    "states": {"observed": 1580, "not_detected": 361, "candidate": 156, "ambiguous": 2, "unavailable": 4}
+  },
+  "javascript_syntax_check_passed": true,
+  "notice": "Software regressions, detector states and selected source checks are not an overall extraction accuracy measurement. The original structured-corpus summary retains its historical 128-test count."
+}

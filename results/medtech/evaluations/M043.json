@@ -1,0 +1,53 @@
+{
+  "id": "M043",
+  "key": "discovered",
+  "title": "Appendix K - Sample Updated Fact Sheet for Patients",
+  "family": "patient_fact_sheet",
+  "url": "https://www.fda.gov/media/147736/download?attachment",
+  "sha256": "6f5fe54e71c365fff7c5bf5b787711ced3fb77ce0fd306adf823ac6fa242ab3a",
+  "source_pages": 3,
+  "selected_pages": [
+    1,
+    2,
+    3
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/6f5fe54e71c365ff",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 3,
+    "pages_processed": 3,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 64,
+    "sections": 11,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 0,
+    "warnings": 1,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.084,
+    "chunks": 52,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 37,
+    "HEADING_LEVEL_GAP": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.093,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

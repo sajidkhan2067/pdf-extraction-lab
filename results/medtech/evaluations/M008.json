@@ -1,0 +1,60 @@
+{
+  "id": "M008",
+  "key": "de_novo",
+  "title": "De Novo classification review K123422",
+  "family": "de_novo_review",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K123422.pdf",
+  "sha256": "3f897fc1b1345532aba2bac0142393d5b732b4154805e1907ecdfeaefa57c690",
+  "source_pages": 14,
+  "selected_pages": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    14
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/3f897fc1b1345532",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 14,
+    "pages_processed": 6,
+    "pages_excluded": 8,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 51,
+    "sections": 2,
+    "table_fragments": 1,
+    "logical_tables": 1,
+    "images": 8,
+    "warnings": 4,
+    "errors": 2,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.289,
+    "chunks": 43,
+    "chunks_blocked_for_qa": 6,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "BLACK_BANDS_REVIEW": 1,
+    "READING_ORDER_REPAIRED": 3,
+    "SECTION_CONTEXT_GAP": 2,
+    "TABLE_HEADERS_UNKNOWN": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 8,
+    "UNRESOLVED_TABLE_CAPTION": 2
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.301,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

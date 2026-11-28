@@ -1,0 +1,53 @@
+{
+  "id": "M055",
+  "key": "discovered",
+  "title": "Individuals",
+  "family": "patient_fact_sheet",
+  "url": "https://www.fda.gov/media/172390/download?attachment",
+  "sha256": "1f830b67e7d6d982cd73401e971503a42abc99fa1d48391007dfa72d1ef502d2",
+  "source_pages": 2,
+  "selected_pages": [
+    1,
+    2
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/1f830b67e7d6d982",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 2,
+    "pages_processed": 2,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 45,
+    "sections": 12,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 0,
+    "warnings": 7,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.262,
+    "chunks": 43,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 28,
+    "READING_ORDER_REPAIRED": 2,
+    "HEADING_LEVEL_GAP": 7
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.269,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

@@ -1,0 +1,61 @@
+{
+  "source_id": "M030",
+  "url": "https://www.fda.gov/media/183077/download",
+  "sha256": "fedf4fcc5db81471d1ec5361db1c25875269f9bbef7f414211b87b9211b57c56",
+  "source_pages": 1,
+  "ocr_enabled": false,
+  "states": {
+    "candidate": 1
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 1",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "02",
+            "raw_text": "02/2026 ",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": 2026,
+            "source": {
+              "page": 1,
+              "bbox": [
+                503.5199890136719,
+                763.16162109375,
+                541.0888671875,
+                776.7570190429688
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.36,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [],
+  "findings": []
+}

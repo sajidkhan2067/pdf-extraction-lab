@@ -1,0 +1,66 @@
+{
+  "id": "M069",
+  "key": "discovered",
+  "title": "IFU (Home Test)",
+  "family": "ivd_ifu",
+  "url": "https://www.fda.gov/media/162404/download?attachment",
+  "sha256": "7e8fd86a4911f64e27174ad629e5c985f144d39d67f73efff226a26078cd8e0b",
+  "source_pages": 10,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/7e8fd86a4911f64e",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 10,
+    "pages_processed": 10,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 670,
+    "sections": 93,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 123,
+    "warnings": 64,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 4.367,
+    "chunks": 541,
+    "chunks_blocked_for_qa": 49,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "EMBEDDED_ATTACHMENTS": 1,
+    "OPTIONAL_CONTENT_LAYERS": 1,
+    "BLACK_BANDS_REVIEW": 1,
+    "NATIVE_OCR_NUMERIC_DISAGREEMENT": 1,
+    "SOURCE_GLYPHS_RESTORED": 211,
+    "READING_ORDER_REPAIRED": 10,
+    "HEADING_LEVEL_GAP": 60,
+    "VISUAL_CONTENT_UNVERIFIED": 123
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 4.459,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

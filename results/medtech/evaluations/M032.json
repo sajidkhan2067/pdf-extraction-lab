@@ -1,0 +1,53 @@
+{
+  "id": "M032",
+  "key": "cover_sheet",
+  "title": "FDA 510(k) cover sheet memorandum",
+  "family": "regulatory_review_checklist",
+  "url": "https://www.fda.gov/media/75531/download",
+  "sha256": "1fd434029c5adb99876826bf426bc4fbf1b9421a9c928e9f3b9b27e146b3bb6c",
+  "source_pages": 1,
+  "selected_pages": [
+    1
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/1fd434029c5adb99",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 1,
+    "pages_processed": 1,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 30,
+    "sections": 2,
+    "table_fragments": 1,
+    "logical_tables": 1,
+    "images": 1,
+    "warnings": 0,
+    "errors": 1,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.146,
+    "chunks": 92,
+    "chunks_blocked_for_qa": 92,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 38,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+    "READING_ORDER_REPAIRED": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.156,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

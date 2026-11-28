@@ -1,0 +1,56 @@
+{
+  "id": "M022",
+  "key": "powerpro_doc",
+  "title": "Stryker Power-PRO declaration of conformity",
+  "family": "declaration_of_conformity",
+  "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-61RevB_6506.pdf",
+  "sha256": "40f637ea2082e3aea15bce3bbe0ca963e4ebe51cea6f26fd196dd3134f420a53",
+  "source_pages": 2,
+  "selected_pages": [
+    1,
+    2
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/40f637ea2082e3ae",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 2,
+    "pages_processed": 2,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 33,
+    "sections": 5,
+    "table_fragments": 6,
+    "logical_tables": 6,
+    "images": 1,
+    "warnings": 3,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.216,
+    "chunks": 87,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 97,
+    "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+    "TABLE_VECTOR_GRID_RECONCILED": 1,
+    "READING_ORDER_REPAIRED": 1,
+    "TABLE_HEADERS_UNKNOWN": 2,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.231,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

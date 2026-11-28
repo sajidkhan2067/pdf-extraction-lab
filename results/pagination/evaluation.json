@@ -1,0 +1,1272 @@
+{
+  "date": "2026-11-27",
+  "public_pdfs": 100,
+  "physical_pages": 2103,
+  "states": {
+    "observed": 1580,
+    "not_detected": 361,
+    "candidate": 156,
+    "ambiguous": 2,
+    "unavailable": 4
+  },
+  "selected_source_checks": [
+    {
+      "source_id": "M002",
+      "physical_page": 40,
+      "printed_label": "40",
+      "pdf_label": null,
+      "evidence": "Rendered bottom-right footer: Page 40 of 40",
+      "passed": true,
+      "actual_printed_label": "40"
+    },
+    {
+      "source_id": "M003",
+      "physical_page": 1,
+      "printed_label": "0",
+      "pdf_label": null,
+      "evidence": "Rendered bottom-right folio: 0",
+      "passed": true,
+      "actual_printed_label": "0"
+    },
+    {
+      "source_id": "M006",
+      "physical_page": 37,
+      "printed_label": "37",
+      "pdf_label": null,
+      "evidence": "Rendered footer: 37 of 37",
+      "passed": true,
+      "actual_printed_label": "37"
+    },
+    {
+      "source_id": "M011",
+      "physical_page": 316,
+      "printed_label": "316",
+      "pdf_label": "316",
+      "evidence": "Rendered lower-left folio: 316; explicit PDF label read separately",
+      "passed": true,
+      "actual_printed_label": "316"
+    },
+    {
+      "source_id": "M021",
+      "physical_page": 2,
+      "printed_label": "1",
+      "pdf_label": null,
+      "evidence": "Rendered upper-right certificate addendum: page 1 of 7",
+      "passed": true,
+      "actual_printed_label": "1"
+    },
+    {
+      "source_id": "M021",
+      "physical_page": 8,
+      "printed_label": "7",
+      "pdf_label": null,
+      "evidence": "Rendered upper-right certificate addendum: page 7 of 7",
+      "passed": true,
+      "actual_printed_label": "7"
+    },
+    {
+      "source_id": "M022",
+      "physical_page": 2,
+      "printed_label": "2",
+      "pdf_label": null,
+      "evidence": "Rendered lower-left footer: pg. 2",
+      "passed": true,
+      "actual_printed_label": "2"
+    },
+    {
+      "source_id": "M023",
+      "physical_page": 1,
+      "printed_label": "1",
+      "pdf_label": null,
+      "evidence": "Rendered original scanned declaration footer: pg. 1",
+      "passed": true,
+      "actual_printed_label": "1"
+    },
+    {
+      "source_id": "M024",
+      "physical_page": 3,
+      "printed_label": "3",
+      "pdf_label": null,
+      "evidence": "Rendered original scanned declaration footer: pg. 3",
+      "passed": true,
+      "actual_printed_label": "3"
+    },
+    {
+      "source_id": "M025",
+      "physical_page": 4,
+      "printed_label": "4",
+      "pdf_label": "4",
+      "evidence": "Rendered footer: Page 4 of 4; explicit PDF label read separately",
+      "passed": true,
+      "actual_printed_label": "4"
+    },
+    {
+      "source_id": "M033",
+      "physical_page": 71,
+      "printed_label": "66",
+      "pdf_label": null,
+      "evidence": "Rendered bottom-right folio: 66",
+      "passed": true,
+      "actual_printed_label": "66"
+    },
+    {
+      "source_id": "M036",
+      "physical_page": 6,
+      "printed_label": "6",
+      "pdf_label": null,
+      "evidence": "Rendered bottom-center folio: 6",
+      "passed": true,
+      "actual_printed_label": "6"
+    }
+  ],
+  "checks_passed": 12,
+  "checks_total": 12,
+  "documents": [
+    {
+      "source_id": "M001",
+      "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+      "sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "source_pages": 10,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 10
+      },
+      "details_file": "documents/M001.json"
+    },
+    {
+      "source_id": "M002",
+      "url": "https://health.ec.europa.eu/document/download/a7df24c3-d4a3-4218-a8e0-726febfa01c2_en?filename=mdcg_2022-21_en.pdf",
+      "sha256": "d1dc8af739e0eb1f92f2a3c8291703544a2d47008ade812cfff009f4342ea3f4",
+      "source_pages": 40,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 40
+      },
+      "details_file": "documents/M002.json"
+    },
+    {
+      "source_id": "M003",
+      "url": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf",
+      "sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+      "source_pages": 31,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 31
+      },
+      "details_file": "documents/M003.json"
+    },
+    {
+      "source_id": "M004",
+      "url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "source_pages": 8,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 3,
+        "observed": 5
+      },
+      "details_file": "documents/M004.json"
+    },
+    {
+      "source_id": "M005",
+      "url": "https://www.fda.gov/media/156096/download",
+      "sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "source_pages": 64,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 3,
+        "observed": 55,
+        "ambiguous": 1,
+        "not_detected": 5
+      },
+      "details_file": "documents/M005.json"
+    },
+    {
+      "source_id": "M006",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+      "sha256": "889c62bce38debd2e9a004bc29741e83cf3ad2ae21991eb92a2612cad00269c3",
+      "source_pages": 37,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 37
+      },
+      "details_file": "documents/M006.json"
+    },
+    {
+      "source_id": "M007",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf",
+      "sha256": "1eeabcc242dafd8013fdf8725689ef34892f87dc710fd49cc7f796b09f5f4c96",
+      "source_pages": 85,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 85
+      },
+      "details_file": "documents/M007.json"
+    },
+    {
+      "source_id": "M008",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K123422.pdf",
+      "sha256": "3f897fc1b1345532aba2bac0142393d5b732b4154805e1907ecdfeaefa57c690",
+      "source_pages": 14,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 14
+      },
+      "details_file": "documents/M008.json"
+    },
+    {
+      "source_id": "M009",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241125.pdf",
+      "sha256": "93e68b51d3c032f86c92de0d54c6a2a7b4d0e273307cd29c0c11ea319e81a1cb",
+      "source_pages": 9,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 8
+      },
+      "details_file": "documents/M009.json"
+    },
+    {
+      "source_id": "M010",
+      "url": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/instruments/pdf_0/23-10990.pdf",
+      "sha256": "1df6c59e69a8f2b2d99ac2e720f9914e163a0a9b45ec9d2297fce32dc1e26f85",
+      "source_pages": 280,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 12,
+        "observed": 268
+      },
+      "details_file": "documents/M010.json"
+    },
+    {
+      "source_id": "M011",
+      "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "source_pages": 316,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2,
+        "observed": 314
+      },
+      "details_file": "documents/M011.json"
+    },
+    {
+      "source_id": "M012",
+      "url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "sha256": "9004cd8a7c00c149ed949898990c71b9587a38215ba3743e992aaafe21f4da51",
+      "source_pages": 60,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2,
+        "observed": 58
+      },
+      "details_file": "documents/M012.json"
+    },
+    {
+      "source_id": "M013",
+      "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20250303/c5344bca7bc0458a8a9db29500cce127.pdf?feed=ifu_docs_feed",
+      "sha256": "ca9ff3c304ca5a273a50e3dfec5c10dfb3928d3a601bbebe16f0ca268d5975c9",
+      "source_pages": 2,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 1
+      },
+      "details_file": "documents/M013.json"
+    },
+    {
+      "source_id": "M014",
+      "url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "source_pages": 16,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 16
+      },
+      "details_file": "documents/M014.json"
+    },
+    {
+      "source_id": "M015",
+      "url": "https://www.adin-implants.com/wp-content/uploads/2025/06/SSCP-IMP-rev.2-English.pdf",
+      "sha256": "0dad9c8c05f852da102dc6eeb15fe47575364779ed3358c10ac237cad0aab284",
+      "source_pages": 30,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 30
+      },
+      "details_file": "documents/M015.json"
+    },
+    {
+      "source_id": "M016",
+      "url": "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Sensortechnologie/Mscio_1123/IC-IFC_M.scio_DE_EN_FR_ES_PT_IT_NL_V02_WEB.pdf",
+      "sha256": "ae1b837a7c2d282855c041cbf6ebce727cc5da3f3b1b2abb9ba42ef49306d99e",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M016.json"
+    },
+    {
+      "source_id": "M017",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "source_pages": 28,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 28
+      },
+      "details_file": "documents/M017.json"
+    },
+    {
+      "source_id": "M018",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/21/NCT02099721/Prot_001.pdf",
+      "sha256": "eb7c88fafe0d17e63e0d41d807ade84f7da591521689b437d6bc80bebe399fcb",
+      "source_pages": 79,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 78,
+        "not_detected": 1
+      },
+      "details_file": "documents/M018.json"
+    },
+    {
+      "source_id": "M019",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/21/NCT02099721/SAP_000.pdf",
+      "sha256": "b1dbb65626abcfdab5466a44e66b66ac8e36640731b6d7ad764449d5409cc429",
+      "source_pages": 26,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 26
+      },
+      "details_file": "documents/M019.json"
+    },
+    {
+      "source_id": "M020",
+      "url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+      "sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "source_pages": 21,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 21
+      },
+      "details_file": "documents/M020.json"
+    },
+    {
+      "source_id": "M021",
+      "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "source_pages": 8,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 7
+      },
+      "details_file": "documents/M021.json"
+    },
+    {
+      "source_id": "M022",
+      "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-61RevB_6506.pdf",
+      "sha256": "40f637ea2082e3aea15bce3bbe0ca963e4ebe51cea6f26fd196dd3134f420a53",
+      "source_pages": 2,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 2
+      },
+      "details_file": "documents/M022.json"
+    },
+    {
+      "source_id": "M023",
+      "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf",
+      "sha256": "2447e0879cbc166d579fadc5f60afc0e343f4ef7b611b2577cbdb71cca0ccff1",
+      "source_pages": 2,
+      "ocr_enabled": true,
+      "states": {
+        "observed": 2
+      },
+      "details_file": "documents/M023.json"
+    },
+    {
+      "source_id": "M024",
+      "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-67RevE_1105.pdf",
+      "sha256": "9f85b8efb0c4a74bd8115acfaaf2db82ac62982e3121b6a5f426bca795d87ae9",
+      "source_pages": 3,
+      "ocr_enabled": true,
+      "states": {
+        "observed": 3
+      },
+      "details_file": "documents/M024.json"
+    },
+    {
+      "source_id": "M025",
+      "url": "https://www.avalign.com/ifu/RD_IFU-0004_C.pdf",
+      "sha256": "c8279ce1534bb79dfe22e23f3b7c8e067f90c0fdc3ff9a619a557a63246e6f6d",
+      "source_pages": 4,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 4
+      },
+      "details_file": "documents/M025.json"
+    },
+    {
+      "source_id": "M026",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf",
+      "sha256": "3614ffd5e7802b266ee22a6e49da0ccff3396480740d03be47df566ae4b52e8f",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "unavailable": 1
+      },
+      "details_file": "documents/M026.json"
+    },
+    {
+      "source_id": "M027",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/declaration-of-conformity.pdf",
+      "sha256": "1607f09ec34c48870ef9d65845f81d36feb03b979f97be64b889306f64682f8c",
+      "source_pages": 7,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 6
+      },
+      "details_file": "documents/M027.json"
+    },
+    {
+      "source_id": "M028",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/reports-publications/medeffect-canada/foreign-risk-notification-medical-devices-form.pdf",
+      "sha256": "b4a17d442e0fa6b63cd9a00e4db3d0f4bf7e04eaeca4f051e9107854a4b57f9e",
+      "source_pages": 12,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 12
+      },
+      "details_file": "documents/M028.json"
+    },
+    {
+      "source_id": "M029",
+      "url": "https://assets.publishing.service.gov.uk/media/684ac60431f1fc7d0801ab76/FSN_flyer_02.05.2025.pdf",
+      "sha256": "7d230aac840927db04209276ddcc13db6557b5e0c89ae8ec800f183e5e0fcacf",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M029.json"
+    },
+    {
+      "source_id": "M030",
+      "url": "https://www.fda.gov/media/183077/download",
+      "sha256": "fedf4fcc5db81471d1ec5361db1c25875269f9bbef7f414211b87b9211b57c56",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 1
+      },
+      "details_file": "documents/M030.json"
+    },
+    {
+      "source_id": "M031",
+      "url": "https://www.fda.gov/media/150416/download",
+      "sha256": "58f2334c21d3c797358e2ab5ecd14413080298ab35f7efd3139159f8ab00fc96",
+      "source_pages": 26,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2,
+        "observed": 24
+      },
+      "details_file": "documents/M031.json"
+    },
+    {
+      "source_id": "M032",
+      "url": "https://www.fda.gov/media/75531/download",
+      "sha256": "1fd434029c5adb99876826bf426bc4fbf1b9421a9c928e9f3b9b27e146b3bb6c",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M032.json"
+    },
+    {
+      "source_id": "M033",
+      "url": "https://www.fda.gov/media/142959/download",
+      "sha256": "785a0c14ccd4471b5aecae34678327fa6bef29b3230653e910b7baf9188689eb",
+      "source_pages": 71,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 7,
+        "observed": 64
+      },
+      "details_file": "documents/M033.json"
+    },
+    {
+      "source_id": "M034",
+      "url": "https://www.fda.gov/media/181952/download",
+      "sha256": "da523cd37dd234e4c64ebb410f796a9272002f77143684410f742e6f32cac466",
+      "source_pages": 45,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2,
+        "candidate": 2,
+        "observed": 41
+      },
+      "details_file": "documents/M034.json"
+    },
+    {
+      "source_id": "M035",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+      "sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+      "source_pages": 27,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 12,
+        "candidate": 15
+      },
+      "details_file": "documents/M035.json"
+    },
+    {
+      "source_id": "M036",
+      "url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+      "sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "source_pages": 6,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 6
+      },
+      "details_file": "documents/M036.json"
+    },
+    {
+      "source_id": "M037",
+      "url": "https://www.fda.gov/media/172389/download?attachment",
+      "sha256": "ce7f5b720c23aab75cb8f61b56c820d349791def12422aceabc5f8fe65465014",
+      "source_pages": 8,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 7
+      },
+      "details_file": "documents/M037.json"
+    },
+    {
+      "source_id": "M038",
+      "url": "https://www.fda.gov/media/172392/download?attachment",
+      "sha256": "50f2492553f8e863f41432d795f9309a41336426b8b4ca50902c4bba458108da",
+      "source_pages": 56,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "ambiguous": 1,
+        "candidate": 54
+      },
+      "details_file": "documents/M038.json"
+    },
+    {
+      "source_id": "M039",
+      "url": "https://www.fda.gov/media/178649/download?attachment",
+      "sha256": "9a681821674985315a66c4b07d7e584d4bea816c64af363ce2adaa22312bd123",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M039.json"
+    },
+    {
+      "source_id": "M040",
+      "url": "https://www.fda.gov/media/137781/download?attachment",
+      "sha256": "3949b85be62cb2fc3010cc4ec6e99f6de91509b07f0ee43b1c3fadd917572733",
+      "source_pages": 8,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 7
+      },
+      "details_file": "documents/M040.json"
+    },
+    {
+      "source_id": "M041",
+      "url": "https://www.fda.gov/media/139569/download?attachment",
+      "sha256": "df7d65f9cc121b9d3537c974ad9dc4d6d47a7495454bf1f01da20e8f4595c79c",
+      "source_pages": 7,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 6
+      },
+      "details_file": "documents/M041.json"
+    },
+    {
+      "source_id": "M042",
+      "url": "https://www.fda.gov/media/147735/download?attachment",
+      "sha256": "fcd9f96fe4b3c92656a42189007af087e9b94da84f1658dd4c146175682e8994",
+      "source_pages": 4,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 4
+      },
+      "details_file": "documents/M042.json"
+    },
+    {
+      "source_id": "M043",
+      "url": "https://www.fda.gov/media/147736/download?attachment",
+      "sha256": "6f5fe54e71c365fff7c5bf5b787711ced3fb77ce0fd306adf823ac6fa242ab3a",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 3
+      },
+      "details_file": "documents/M043.json"
+    },
+    {
+      "source_id": "M044",
+      "url": "https://www.fda.gov/media/192777/download?attachment",
+      "sha256": "d7926c7699dab2e86b45062e228511650419d182f7255b3dee00519a3dfcfc93",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "unavailable": 1
+      },
+      "details_file": "documents/M044.json"
+    },
+    {
+      "source_id": "M045",
+      "url": "https://www.avalign.com/ifu/RD_IFU-0004_D.pdf",
+      "sha256": "2dce9779404a576bc9fb491b8b2dae76fd3c06533ba0cbe6cdc232ed16afcad7",
+      "source_pages": 5,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 5
+      },
+      "details_file": "documents/M045.json"
+    },
+    {
+      "source_id": "M046",
+      "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-55RevB_6390.pdf",
+      "sha256": "d726c7bb397a46a13a247ed06f8e3c0d69e57960b87a0ab238b174de413a3f8c",
+      "source_pages": 2,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 2
+      },
+      "details_file": "documents/M046.json"
+    },
+    {
+      "source_id": "M047",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/new-ita-form_fillablePDF_EN-Nov07.pdf",
+      "sha256": "410785032810cf05fd07f3c3985428e53524a1857498e928ed2d6daee1536d0b",
+      "source_pages": 9,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 8
+      },
+      "details_file": "documents/M047.json"
+    },
+    {
+      "source_id": "M048",
+      "url": "https://www.fda.gov/media/172391/download?attachment",
+      "sha256": "f18a310ad522d80d57a4fa9b32ba47722f9e08d8980dc842d50871de1ae7e77a",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 3
+      },
+      "details_file": "documents/M048.json"
+    },
+    {
+      "source_id": "M049",
+      "url": "https://www.fda.gov/media/172393/download?attachment",
+      "sha256": "bd34f0c519c9463e767fe418dae1be787ed07545fea5507578e14dbc6627a2af",
+      "source_pages": 14,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2,
+        "observed": 12
+      },
+      "details_file": "documents/M049.json"
+    },
+    {
+      "source_id": "M050",
+      "url": "https://www.fda.gov/media/165445/download?attachment",
+      "sha256": "322a82c4852b95b5badcd311b4af1f2a882ad7dfded586d69fa0304d1a5a66fd",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M050.json"
+    },
+    {
+      "source_id": "M051",
+      "url": "https://www.fda.gov/media/144665/download?attachment",
+      "sha256": "9cd93961cf741011a101e6f23622b77503681a0073a09713e904534f91edaf0d",
+      "source_pages": 10,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 9
+      },
+      "details_file": "documents/M051.json"
+    },
+    {
+      "source_id": "M052",
+      "url": "https://www.fda.gov/media/142802/download?attachment",
+      "sha256": "a23fd137bc6f0bc30841746a6092db054d4f83e3f231b0d636978e15e1f6a8a4",
+      "source_pages": 7,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 6
+      },
+      "details_file": "documents/M052.json"
+    },
+    {
+      "source_id": "M053",
+      "url": "https://www.fda.gov/media/192778/download?attachment",
+      "sha256": "df5e31dcbbe60e55b93c6006c4771c01df75a9d1c21e4b473605e20dfacce1e1",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "unavailable": 1
+      },
+      "details_file": "documents/M053.json"
+    },
+    {
+      "source_id": "M054",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/Revision-to-ITA-form_fillable-eng-Nov07.pdf",
+      "sha256": "a28e4c78ace31795e8920fdf7dd339f87c56fe0b02080c2152d417ea1a0c88d5",
+      "source_pages": 8,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 7
+      },
+      "details_file": "documents/M054.json"
+    },
+    {
+      "source_id": "M055",
+      "url": "https://www.fda.gov/media/172390/download?attachment",
+      "sha256": "1f830b67e7d6d982cd73401e971503a42abc99fa1d48391007dfa72d1ef502d2",
+      "source_pages": 2,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 2
+      },
+      "details_file": "documents/M055.json"
+    },
+    {
+      "source_id": "M056",
+      "url": "https://www.fda.gov/media/163102/download?attachment",
+      "sha256": "a2e19630c25126ac49db8f3829191dae39482c450a3f794bd89882b79a1f0c41",
+      "source_pages": 4,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 1,
+        "not_detected": 3
+      },
+      "details_file": "documents/M056.json"
+    },
+    {
+      "source_id": "M057",
+      "url": "https://www.fda.gov/media/170387/download?attachment",
+      "sha256": "39988e464144a943df6d8f1ed9ea350ec66dfe289a8ab1bdbce89c0c28e6ddff",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M057.json"
+    },
+    {
+      "source_id": "M058",
+      "url": "https://www.fda.gov/media/146309/download?attachment",
+      "sha256": "2516e4e14d1f7be626cd4271db92184213fe5bd645fc8e792ac70f0c62695f13",
+      "source_pages": 10,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 9
+      },
+      "details_file": "documents/M058.json"
+    },
+    {
+      "source_id": "M059",
+      "url": "https://www.fda.gov/media/192779/download?attachment",
+      "sha256": "3f134a223897312d965c5d4b05f3d68f4cad2ed6593b419fd6565124a61b58c3",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "unavailable": 1
+      },
+      "details_file": "documents/M059.json"
+    },
+    {
+      "source_id": "M060",
+      "url": "https://www.avalign.com/ifu/RD_IFU-0004_B.pdf",
+      "sha256": "61cde237644bede6f536ba7f368c0d163b331a5fe2fa1ca9024a66c1e54f8399",
+      "source_pages": 4,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 4
+      },
+      "details_file": "documents/M060.json"
+    },
+    {
+      "source_id": "M061",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medeffect-canada/adverse-reaction-reporting/mandatory-reporting-hospital-device-eng.pdf",
+      "sha256": "c30eb6f04c721da827e1b8e119cb4460bd46b25bca0991877dc26de1a8e9dd47",
+      "source_pages": 7,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 6
+      },
+      "details_file": "documents/M061.json"
+    },
+    {
+      "source_id": "M062",
+      "url": "https://www.fda.gov/media/169372/download?attachment",
+      "sha256": "927c1d699a222bff0461e07b495b7328bc6fabd87b438743eb63fb301afd7208",
+      "source_pages": 7,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 6
+      },
+      "details_file": "documents/M062.json"
+    },
+    {
+      "source_id": "M063",
+      "url": "https://www.fda.gov/media/162403/download?attachment",
+      "sha256": "f4f6256422a52290eace5bfee1b28466bcf590133354042f47b9d842d1c5b7e3",
+      "source_pages": 43,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2,
+        "observed": 41
+      },
+      "details_file": "documents/M063.json"
+    },
+    {
+      "source_id": "M064",
+      "url": "https://www.fda.gov/media/177833/download?attachment",
+      "sha256": "8b014841182468ea069cfef509f2fefc7f57b98a259e9c559814e404ad39f55f",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M064.json"
+    },
+    {
+      "source_id": "M065",
+      "url": "https://www.fda.gov/media/147247/download?attachment",
+      "sha256": "06945db987c236fdc9f8756767c0fa69b42c733c7abae15d84bb841b7e9c33a0",
+      "source_pages": 10,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 9
+      },
+      "details_file": "documents/M065.json"
+    },
+    {
+      "source_id": "M066",
+      "url": "https://www.avalign.com/ifu/RD_IFU-0004_A.pdf",
+      "sha256": "354aa2b273b3c0812f17ddb3690166c9f4677a799d9d3ab1ad7c43822b2e7bd5",
+      "source_pages": 4,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 4
+      },
+      "details_file": "documents/M066.json"
+    },
+    {
+      "source_id": "M067",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-clinical-trials-covid-19-regulations.pdf",
+      "sha256": "8e0fceee053d021e2b8d7bae3d0eb21f61f3d380ed7b6393b8b10ebec58e8d5b",
+      "source_pages": 10,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 9
+      },
+      "details_file": "documents/M067.json"
+    },
+    {
+      "source_id": "M068",
+      "url": "https://www.fda.gov/media/169369/download?attachment",
+      "sha256": "9c5661a4e43ccf9b02d2dd2cdf70066e8778dc830f917ab4dcba4be694564968",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 3
+      },
+      "details_file": "documents/M068.json"
+    },
+    {
+      "source_id": "M069",
+      "url": "https://www.fda.gov/media/162404/download?attachment",
+      "sha256": "7e8fd86a4911f64e27174ad629e5c985f144d39d67f73efff226a26078cd8e0b",
+      "source_pages": 10,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 9,
+        "candidate": 1
+      },
+      "details_file": "documents/M069.json"
+    },
+    {
+      "source_id": "M070",
+      "url": "https://www.fda.gov/media/185666/download?attachment",
+      "sha256": "4e8abd6ed314fa6d6f67955d022400a34360462d1d42a997c088a7cc04de110c",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M070.json"
+    },
+    {
+      "source_id": "M071",
+      "url": "https://www.avalign.com/ifu/RD_IFU-16001E_1.pdf",
+      "sha256": "c2cf4bf002511a5ebb229ce30a3ea486e8f9238ab0993a61d681b5906a2a45a0",
+      "source_pages": 5,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 5
+      },
+      "details_file": "documents/M071.json"
+    },
+    {
+      "source_id": "M072",
+      "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-72RevE_1115.pdf",
+      "sha256": "be5736d0ff6204faccbdad24fdc3979746974034bfd6b3b56d1438e1315d482b",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 3
+      },
+      "details_file": "documents/M072.json"
+    },
+    {
+      "source_id": "M073",
+      "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/amendment-medical-device-clinical-trials-covid-19-regulations.pdf",
+      "sha256": "4e55f6a21c7d0635e8c43d1b9e55f80adfda8b2ced59a07cdba3699b9f25536e",
+      "source_pages": 8,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 7
+      },
+      "details_file": "documents/M073.json"
+    },
+    {
+      "source_id": "M074",
+      "url": "https://www.fda.gov/media/169371/download?attachment",
+      "sha256": "add0d535590fdd3b1e6bac5430e06b27482f4f6b91575163b74d832001f50b41",
+      "source_pages": 2,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 2
+      },
+      "details_file": "documents/M074.json"
+    },
+    {
+      "source_id": "M075",
+      "url": "https://www.fda.gov/media/160159/download?attachment",
+      "sha256": "a71420fa50324d97e0d46e1d5205c832dec7c23ff2208b2b7da6ebb4dafa7c22",
+      "source_pages": 4,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 4
+      },
+      "details_file": "documents/M075.json"
+    },
+    {
+      "source_id": "M076",
+      "url": "https://www.fda.gov/media/160460/download?attachment",
+      "sha256": "1606fb62918c77c638674b53a0b08149d2a23df0e7d9eb40a5c44d6452b9180f",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M076.json"
+    },
+    {
+      "source_id": "M077",
+      "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-73RevE_1125.pdf",
+      "sha256": "b0e0a0958acc101ac6c686e90d8c819642047e15f7d01795f50f3f6ea9f74da5",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 3
+      },
+      "details_file": "documents/M077.json"
+    },
+    {
+      "source_id": "M078",
+      "url": "https://www.fda.gov/media/169368/download?attachment",
+      "sha256": "2f6092ef96111533cd185dc1e0855cff49c029a2d98a5f1433fe05287e4745e2",
+      "source_pages": 11,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 11
+      },
+      "details_file": "documents/M078.json"
+    },
+    {
+      "source_id": "M079",
+      "url": "https://www.fda.gov/media/158472/download?attachment",
+      "sha256": "ca3baf5bc2a79b78435a65d8b544ae3c8d74973871993bc2030c0e41ace03f18",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2,
+        "candidate": 1
+      },
+      "details_file": "documents/M079.json"
+    },
+    {
+      "source_id": "M080",
+      "url": "https://www.fda.gov/media/161300/download",
+      "sha256": "ab5fdffd8f2f21c420990e0c2fbbdcb9ba2182e0818096a79e50b096dff363ed",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M080.json"
+    },
+    {
+      "source_id": "M081",
+      "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-82RevE_3009.pdf",
+      "sha256": "d2568777e5e16d584e375e284beaafb1fc9e7917589661454a80814b1220d668",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 3
+      },
+      "details_file": "documents/M081.json"
+    },
+    {
+      "source_id": "M082",
+      "url": "https://www.fda.gov/media/169314/download?attachment",
+      "sha256": "4c3aa8f2ec271fd17d6c7df5667ab3777a55d5374ed713a4801daf890630fa59",
+      "source_pages": 7,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 6
+      },
+      "details_file": "documents/M082.json"
+    },
+    {
+      "source_id": "M083",
+      "url": "https://www.fda.gov/media/158136/download?attachment",
+      "sha256": "ed84d59e2977b95375ecbfb8d9c178625f569e455d9512eb8dc051ab5442b3a2",
+      "source_pages": 5,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 4,
+        "not_detected": 1
+      },
+      "details_file": "documents/M083.json"
+    },
+    {
+      "source_id": "M084",
+      "url": "https://www.fda.gov/media/154993/download?attachment",
+      "sha256": "c38b8859fce7ace55adb4b27bab87b5675bc28b96c746ecec229b2a0a525dac3",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M084.json"
+    },
+    {
+      "source_id": "M085",
+      "url": "https://www.fda.gov/media/169313/download?attachment",
+      "sha256": "d3de2131c7dbeac69b98967063bbac869189d1bf144f0c8e82f5eff1263780c4",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 3
+      },
+      "details_file": "documents/M085.json"
+    },
+    {
+      "source_id": "M086",
+      "url": "https://www.fda.gov/media/155009/download",
+      "sha256": "4b38dca912b6db6c5cc16a8012041da4cf5af79ad324ba30f0bfb018782e3d95",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M086.json"
+    },
+    {
+      "source_id": "M087",
+      "url": "https://www.fda.gov/media/155646/download?attachment",
+      "sha256": "442c0feca68454d326336d88d1e1ba67ea843cf0aad64b4575ce28846397393b",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M087.json"
+    },
+    {
+      "source_id": "M088",
+      "url": "https://www.fda.gov/media/169315/download?attachment",
+      "sha256": "89dd8e4f8778849d9dc68457ce1e769edb9aa83448b541b8e4013dd2b47246ae",
+      "source_pages": 2,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 2
+      },
+      "details_file": "documents/M088.json"
+    },
+    {
+      "source_id": "M089",
+      "url": "https://www.fda.gov/media/154991/download?attachment",
+      "sha256": "4353976f26f498603fbb07da954179128e28323574558fbddfdf8a131b552047",
+      "source_pages": 45,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 4,
+        "observed": 41
+      },
+      "details_file": "documents/M089.json"
+    },
+    {
+      "source_id": "M090",
+      "url": "https://www.fda.gov/media/160225/download?attachment",
+      "sha256": "65384f8505c15d89eddc1b6372cd3a3586657b63ebf5037e403f04f2f4b00c0f",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M090.json"
+    },
+    {
+      "source_id": "M091",
+      "url": "https://www.fda.gov/media/169312/download?attachment",
+      "sha256": "34debc5b2da6685085bfb5eaf9c42fdc1c2c419488c9c265add41938c841d27a",
+      "source_pages": 12,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 12
+      },
+      "details_file": "documents/M091.json"
+    },
+    {
+      "source_id": "M092",
+      "url": "https://www.fda.gov/media/154060/download?attachment",
+      "sha256": "cea3ed4cffd889b4640e4e272bb2e702b7130f3ea48bc1b247357399af56e291",
+      "source_pages": 13,
+      "ocr_enabled": false,
+      "states": {
+        "candidate": 12,
+        "not_detected": 1
+      },
+      "details_file": "documents/M092.json"
+    },
+    {
+      "source_id": "M093",
+      "url": "https://www.fda.gov/media/160461/download?attachment",
+      "sha256": "f16955d2093260e8048e47dec6c6ec874b2d75bd5f3a310af70c6f6572adb907",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M093.json"
+    },
+    {
+      "source_id": "M094",
+      "url": "https://www.avalign.com/ifu/RD_IFU-18002E-01_5.pdf",
+      "sha256": "a305288e23bbae28efa94f3a56a91dd7c370a3982574a7de1a54e9f782bc8784",
+      "source_pages": 247,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 195,
+        "observed": 14,
+        "candidate": 38
+      },
+      "details_file": "documents/M094.json"
+    },
+    {
+      "source_id": "M095",
+      "url": "https://www.fda.gov/media/167531/download?attachment",
+      "sha256": "d63b5f5004c7c9c1347eb10276b57b97fb1e3717ffe2b35ad3d271fa85165578",
+      "source_pages": 7,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1,
+        "observed": 6
+      },
+      "details_file": "documents/M095.json"
+    },
+    {
+      "source_id": "M096",
+      "url": "https://www.fda.gov/media/152968/download?attachment",
+      "sha256": "007bdf2dc995c8f1a3510ec2962fc3f3de3c646ca185492420f963b555f23b3f",
+      "source_pages": 66,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 65,
+        "candidate": 1
+      },
+      "details_file": "documents/M096.json"
+    },
+    {
+      "source_id": "M097",
+      "url": "https://www.fda.gov/media/153500/download?attachment",
+      "sha256": "b972d7cec5ff1e14edc928a46eb1ecccf2e3c1500941d200d82c3132f1df90a9",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M097.json"
+    },
+    {
+      "source_id": "M098",
+      "url": "https://www.fda.gov/media/167529/download?attachment",
+      "sha256": "f12dede435c40811cb7b0a7b9e94ecaa66d7df7cdd5fb1531b2e09b5a404e2c5",
+      "source_pages": 3,
+      "ocr_enabled": false,
+      "states": {
+        "observed": 3
+      },
+      "details_file": "documents/M098.json"
+    },
+    {
+      "source_id": "M099",
+      "url": "https://www.fda.gov/media/152958/download?attachment",
+      "sha256": "4573a7e036a5dd2ff7c154002116cc710cd2121eb570f72a26f975a2147ead61",
+      "source_pages": 2,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 2
+      },
+      "details_file": "documents/M099.json"
+    },
+    {
+      "source_id": "M100",
+      "url": "https://www.fda.gov/media/170388/download?attachment",
+      "sha256": "30300a8854948b7708596821ad56b39064b556f7aeb7a8de2fc59a299782c333",
+      "source_pages": 1,
+      "ocr_enabled": false,
+      "states": {
+        "not_detected": 1
+      },
+      "details_file": "documents/M100.json"
+    }
+  ],
+  "notice": "Page-numbering evaluation only. Native lines may reuse the prior all-page source inspection. OCR is enabled only for the listed inputs. Selected source checks are not global accuracy."
+}

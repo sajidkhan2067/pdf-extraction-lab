@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-extraction-lab"
+version = "0.3.0"
+description = "Local, source-linked document extraction and public MedTech validation"
+requires-python = ">=3.11,<3.14"
+dependencies = ["docling==2.151.1", "pymupdf>=1.26.6,<1.27", "pypdf>=6.21.4,<8", "pdfplumber>=0.11.9,<0.12", "fastapi>=0.115,<1", "uvicorn>=0.34,<1", "python-multipart>=0.0.20,<1", "pydantic>=2.10,<3", "Pillow>=11,<14", "lxml>=5,<7", "numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "httpx>=0.28,<1", "ruff>=0.9,<1", "beautifulsoup4>=4.12,<5"]
+
+[project.scripts]
+pdf-lab = "pdf_extractor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pdf_extractor = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["build", "dist", "corpus", "data", "results"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

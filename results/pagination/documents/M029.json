@@ -1,0 +1,32 @@
+{
+  "source_id": "M029",
+  "url": "https://assets.publishing.service.gov.uk/media/684ac60431f1fc7d0801ab76/FSN_flyer_02.05.2025.pdf",
+  "sha256": "7d230aac840927db04209276ddcc13db6557b5e0c89ae8ec800f183e5e0fcacf",
+  "source_pages": 1,
+  "ocr_enabled": false,
+  "states": {
+    "not_detected": 1
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 1",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [],
+  "findings": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "M030",
+  "key": "inspection",
+  "title": "FDA OMDRHI post-inspection resources",
+  "family": "inspection_resources",
+  "url": "https://www.fda.gov/media/183077/download",
+  "sha256": "fedf4fcc5db81471d1ec5361db1c25875269f9bbef7f414211b87b9211b57c56",
+  "source_pages": 1,
+  "selected_pages": [
+    1
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/fedf4fcc5db81471",
+  "outcome": "extracted_no_detected_issues",
+  "summary": {
+    "pages_total": 1,
+    "pages_processed": 1,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 43,
+    "sections": 10,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 5,
+    "warnings": 0,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.066,
+    "chunks": 36,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 31,
+    "READING_ORDER_REPAIRED": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 5
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.075,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

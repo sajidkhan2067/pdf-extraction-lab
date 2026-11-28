@@ -1,0 +1,64 @@
+{
+  "id": "M005",
+  "key": "advanta",
+  "title": "Advanta Dx COVID-19 EASE assay IFU",
+  "family": "ivd_ifu",
+  "url": "https://www.fda.gov/media/156096/download",
+  "sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+  "source_pages": 64,
+  "selected_pages": [
+    1,
+    21,
+    22,
+    32,
+    42,
+    64
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/f13be8a47012db9b",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 64,
+    "pages_processed": 6,
+    "pages_excluded": 58,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 156,
+    "sections": 5,
+    "table_fragments": 2,
+    "logical_tables": 2,
+    "images": 11,
+    "warnings": 22,
+    "errors": 2,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 8.867,
+    "chunks": 151,
+    "chunks_blocked_for_qa": 115,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "EMBEDDED_ATTACHMENTS": 1,
+    "OPTIONAL_CONTENT_LAYERS": 1,
+    "NATIVE_TEXT_RECOVERED": 15,
+    "SOURCE_GLYPHS_RESTORED": 139,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+    "READING_ORDER_REPAIRED": 6,
+    "SECTION_CONTEXT_GAP": 4,
+    "NATIVE_TEXT_GAP": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 11,
+    "UNRESOLVED_TABLE_CAPTION": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 8.927,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

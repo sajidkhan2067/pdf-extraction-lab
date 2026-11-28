@@ -1,0 +1,964 @@
+{
+  "source_id": "M035",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+  "sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+  "source_pages": 27,
+  "ocr_enabled": false,
+  "states": {
+    "not_detected": 12,
+    "candidate": 15
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 1",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 2",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 3,
+      "physical_index": 2,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 3",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 4,
+      "physical_index": 3,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 4",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 5,
+      "physical_index": 4,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 5",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "1",
+            "raw_text": "1 ",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 5,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 6,
+      "physical_index": 5,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 6",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "2",
+            "raw_text": "2 ",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 6,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 7",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "3",
+            "raw_text": "3 ",
+            "scheme": "decimal",
+            "value": 3,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 7,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 8,
+      "physical_index": 7,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 8",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "4",
+            "raw_text": "4 ",
+            "scheme": "decimal",
+            "value": 4,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 8,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 9,
+      "physical_index": 8,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 9",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "5",
+            "raw_text": "5 ",
+            "scheme": "decimal",
+            "value": 5,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 9,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 10,
+      "physical_index": 9,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 10",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "6",
+            "raw_text": "6 ",
+            "scheme": "decimal",
+            "value": 6,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 10,
+              "bbox": [
+                313.4947814941406,
+                736.7213134765625,
+                319.13677978515625,
+                746.3673095703125
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 11,
+      "physical_index": 10,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 11",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "7",
+            "raw_text": "7 ",
+            "scheme": "decimal",
+            "value": 7,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 11,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 12,
+      "physical_index": 11,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 12",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "8",
+            "raw_text": "8 ",
+            "scheme": "decimal",
+            "value": 8,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 12,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 13,
+      "physical_index": 12,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 13",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "9",
+            "raw_text": "9 ",
+            "scheme": "decimal",
+            "value": 9,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 13,
+              "bbox": [
+                313.5082092285156,
+                736.720703125,
+                319.15020751953125,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 14,
+      "physical_index": 13,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 14",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "10",
+            "raw_text": "10 ",
+            "scheme": "decimal",
+            "value": 10,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 14,
+              "bbox": [
+                311.5653991699219,
+                736.720703125,
+                321.0469055175781,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 15,
+      "physical_index": 14,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 15",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "11",
+            "raw_text": "11 ",
+            "scheme": "decimal",
+            "value": 11,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 15,
+              "bbox": [
+                311.82391357421875,
+                736.720703125,
+                320.8258972167969,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 16,
+      "physical_index": 15,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 16",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "12",
+            "raw_text": "12 ",
+            "scheme": "decimal",
+            "value": 12,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 16,
+              "bbox": [
+                311.5653991699219,
+                736.720703125,
+                321.0469055175781,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 17,
+      "physical_index": 16,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 17",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "13",
+            "raw_text": "13 ",
+            "scheme": "decimal",
+            "value": 13,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 17,
+              "bbox": [
+                311.5587158203125,
+                736.71875,
+                321.04022216796875,
+                746.36474609375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 18,
+      "physical_index": 17,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 18",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "14",
+            "raw_text": "14 ",
+            "scheme": "decimal",
+            "value": 14,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 18,
+              "bbox": [
+                311.5653991699219,
+                736.720703125,
+                321.0469055175781,
+                746.36669921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 19,
+      "physical_index": 18,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 19",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "1",
+            "raw_text": "1 ",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 19,
+              "bbox": [
+                173.0207977294922,
+                78.98471069335938,
+                178.6627960205078,
+                89.00871276855469
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          },
+          {
+            "label": "15",
+            "raw_text": "15 ",
+            "scheme": "decimal",
+            "value": 15,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 19,
+              "bbox": [
+                311.0478515625,
+                734.668212890625,
+                320.52935791015625,
+                744.314208984375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": false,
+            "ocr_confidence": null,
+            "score": 0.0,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 20,
+      "physical_index": 19,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 20",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 21,
+      "physical_index": 20,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 21",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 22,
+      "physical_index": 21,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 22",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 23,
+      "physical_index": 22,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 23",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 24,
+      "physical_index": 23,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 24",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 25,
+      "physical_index": 24,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 25",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 26,
+      "physical_index": 25,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 26",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "disabled",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 27,
+      "physical_index": 26,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 27",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [],
+  "findings": []
+}

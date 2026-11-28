@@ -1,0 +1,60 @@
+{
+  "id": "M007",
+  "key": "ssed_molecular",
+  "title": "Molecular diagnostic SSED P240040",
+  "family": "pma_safety_effectiveness",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf",
+  "sha256": "1eeabcc242dafd8013fdf8725689ef34892f87dc710fd49cc7f796b09f5f4c96",
+  "source_pages": 85,
+  "selected_pages": [
+    1,
+    30,
+    31,
+    42,
+    74,
+    85
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/1eeabcc242dafd80",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 85,
+    "pages_processed": 6,
+    "pages_excluded": 79,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 145,
+    "sections": 9,
+    "table_fragments": 6,
+    "logical_tables": 6,
+    "images": 1,
+    "warnings": 5,
+    "errors": 2,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 12.383,
+    "chunks": 586,
+    "chunks_blocked_for_qa": 427,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 533,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 2,
+    "READING_ORDER_REPAIRED": 4,
+    "SECTION_CONTEXT_GAP": 4,
+    "POSSIBLE_TABLE_CONTINUATION": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 12.5,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

@@ -1,0 +1,7 @@
+{
+  "name": "pdf-extraction-lab-preview",
+  "private": true,
+  "scripts": {
+    "dev": ".venv/bin/python -m pdf_extractor.cli serve"
+  }
+}

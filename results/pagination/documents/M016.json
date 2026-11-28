@@ -1,0 +1,32 @@
+{
+  "source_id": "M016",
+  "url": "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Sensortechnologie/Mscio_1123/IC-IFC_M.scio_DE_EN_FR_ES_PT_IT_NL_V02_WEB.pdf",
+  "sha256": "ae1b837a7c2d282855c041cbf6ebce727cc5da3f3b1b2abb9ba42ef49306d99e",
+  "source_pages": 1,
+  "ocr_enabled": false,
+  "states": {
+    "not_detected": 1
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": "1",
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 1 (PDF label 1)",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [],
+  "findings": []
+}

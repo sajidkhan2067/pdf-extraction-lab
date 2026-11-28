@@ -1,0 +1,55 @@
+{
+  "id": "M072",
+  "key": "discovered",
+  "title": "1115 Prime Big Wheel Stretcher",
+  "family": "declaration_of_conformity",
+  "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-72RevE_1115.pdf",
+  "sha256": "be5736d0ff6204faccbdad24fdc3979746974034bfd6b3b56d1438e1315d482b",
+  "source_pages": 3,
+  "selected_pages": [
+    1,
+    2,
+    3
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/be5736d0ff6204fa",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 3,
+    "pages_processed": 3,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 39,
+    "sections": 7,
+    "table_fragments": 5,
+    "logical_tables": 5,
+    "images": 1,
+    "warnings": 5,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 18.67,
+    "chunks": 180,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "READING_ORDER_REPAIRED": 1,
+    "HEADING_LEVEL_GAP": 4,
+    "TABLE_HEADERS_UNKNOWN": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 18.681,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

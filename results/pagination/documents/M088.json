@@ -1,0 +1,166 @@
+{
+  "source_id": "M088",
+  "url": "https://www.fda.gov/media/169315/download?attachment",
+  "sha256": "89dd8e4f8778849d9dc68457ce1e769edb9aa83448b541b8e4013dd2b47246ae",
+  "source_pages": 2,
+  "ocr_enabled": false,
+  "states": {
+    "candidate": 2
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 1",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "COVID-19",
+            "raw_text": "(COVID-19)",
+            "scheme": "prefixed_decimal",
+            "value": 19,
+            "prefix": "COVID-",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                516.3599853515625,
+                86.82000732421875,
+                581.3214721679688,
+                100.82000732421875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          },
+          {
+            "label": "1",
+            "raw_text": "1",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                583.7999877929688,
+                727.054931640625,
+                588.8040161132812,
+                736.054931640625
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.52,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "candidate",
+      "printed_confidence": "low",
+      "display": "PDF page 2",
+      "numbering": {
+        "status": "candidate",
+        "selected": null,
+        "candidates": [
+          {
+            "label": "COVID-19",
+            "raw_text": "(COVID-19)",
+            "scheme": "prefixed_decimal",
+            "value": 19,
+            "prefix": "COVID-",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                516.3599853515625,
+                86.82000732421875,
+                581.3214721679688,
+                100.82000732421875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          },
+          {
+            "label": "2",
+            "raw_text": "2",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                583.7999877929688,
+                727.054931640625,
+                588.8040161132812,
+                736.054931640625
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.52,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "low",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [],
+  "findings": []
+}

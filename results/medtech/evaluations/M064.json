@@ -1,0 +1,52 @@
+{
+  "id": "M064",
+  "key": "discovered",
+  "title": "Letter Granting EUA Revision(s) (April 12, 2024)",
+  "family": "authorization_letter",
+  "url": "https://www.fda.gov/media/177833/download?attachment",
+  "sha256": "8b014841182468ea069cfef509f2fefc7f57b98a259e9c559814e404ad39f55f",
+  "source_pages": 1,
+  "selected_pages": [
+    1
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/8b014841182468ea",
+  "outcome": "extracted_no_detected_issues",
+  "summary": {
+    "pages_total": 1,
+    "pages_processed": 1,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 21,
+    "sections": 0,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 1,
+    "warnings": 0,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.02,
+    "chunks": 16,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 11,
+    "READING_ORDER_REPAIRED": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.026,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

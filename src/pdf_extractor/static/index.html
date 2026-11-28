@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PDF Extraction Lab</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">P</span>
+        <div>
+          <strong>PDF Extraction Lab</strong
+          ><span>Extract. Inspect. Keep the evidence.</span>
+        </div>
+      </div>
+      <div class="top-links">
+        <a class="link" href="/validation.html" target="_blank" rel="noopener"
+          >Public validation report</a
+        ><span class="local-badge">Local document processing</span>
+      </div>
+    </header>
+    <div class="shell">
+      <aside class="sidebar">
+        <h2>Your documents</h2>
+        <p class="muted">PDF, DOCX and DOC</p>
+        <form id="upload-form">
+          <label class="dropzone" for="file"
+            ><strong>Choose a document</strong
+            ><span id="file-label">Browse files up to 100 MB</span
+            ><input id="file" type="file" accept=".pdf,.docx,.doc" required
+          /></label>
+          <details>
+            <summary>Extraction options</summary>
+            <label
+              >Parser<select id="engine">
+                <option value="docling">Structured extraction</option>
+                <option value="native">Native text only</option>
+              </select></label
+            ><label
+              >Physical pages<input
+                id="pages"
+                placeholder="All pages, or 1,2,8-12" /></label
+            ><label
+              >PDF password<input
+                id="password"
+                type="password"
+                autocomplete="off" /></label
+            ><label class="check"
+              ><input id="verify" type="checkbox" checked />Compare rendered OCR
+              on scans</label
+            >
+            <label class="check"><input id="page-number-ocr" type="checkbox" checked />Read printed page numbers on scans</label>
+          </details>
+          <button class="primary" id="extract-button" type="submit">
+            Extract document
+          </button>
+        </form>
+        <p id="upload-error" class="error hidden" role="alert"></p>
+        <div class="sidebar-title">
+          <h3>Recent uploads</h3>
+          <button class="link" id="refresh">Refresh</button>
+        </div>
+        <div id="jobs"></div>
+        <p class="sidebar-note">
+          Files stay in this app's local data directory. First use downloads the
+          parser models.
+        </p>
+      </aside>
+      <main>
+        <section id="welcome" class="welcome">
+          <span class="eyebrow">FROM DOCUMENT TO EVIDENCE</span>
+          <h1>Understand what your<br />document contains.</h1>
+          <p>
+            Extract text, sections and tables with links back to the original
+            pages. Review uncertain regions before using the data for answers.
+          </p>
+          <div class="feature-grid">
+            <div>
+              <strong>Document structure</strong>
+              <p>Heading paths and text across pages</p>
+            </div>
+            <div>
+              <strong>Complex tables</strong>
+              <p>Headers, spans and continuation candidates</p>
+            </div>
+            <div>
+              <strong>Visible findings</strong>
+              <p>OCR and structure disagreements</p>
+            </div>
+          </div>
+          <div class="notice">
+            No parser can certify every value in an arbitrary document. This app
+            shows detected risks and preserves sources for review.
+          </div>
+        </section>
+        <section id="job-view" class="hidden">
+          <div class="document-heading">
+            <div>
+              <span class="eyebrow">DOCUMENT REVIEW</span>
+              <h1 id="document-name"></h1>
+              <p id="job-message" class="muted" aria-live="polite"></p>
+            </div>
+            <span id="job-status" class="badge"></span>
+          </div>
+          <progress id="progress" max="1" value="0"></progress>
+          <div id="failure" class="notice error hidden"></div>
+          <button id="resume" class="button hidden">
+            Resume interrupted extraction
+          </button>
+          <div id="result-view" class="hidden">
+            <div id="metrics" class="metrics"></div>
+            <div class="review-notice">
+              Automatically extracted. All results remain unverified. Known
+              severe issues block affected chunks for Q/A; other errors may
+              escape the checks.
+            </div>
+            <div class="toolbar">
+              <select id="section" aria-label="Filter section"></select
+              ><input
+                id="search"
+                type="search"
+                placeholder="Search extracted content"
+                aria-label="Search extracted content"
+              />
+            </div>
+            <div class="workspace">
+              <div class="extracted">
+                <nav id="tabs" class="tabs" aria-label="Extraction views">
+                  <button data-tab="text" class="active">Text</button
+                  ><button data-tab="tables">Tables</button
+                  ><button data-tab="findings">Findings</button
+                  ><button data-tab="images">Images</button
+                  ><button data-tab="exports">Exports</button>
+                </nav>
+                <div id="content" class="content"></div>
+              </div>
+              <aside class="source-panel">
+                <div class="source-heading">
+                  <strong>Original source</strong
+                  ><span id="source-selection" class="muted"
+                    >Select extracted text or a table cell</span
+                  >
+                </div>
+                <div class="page-controls">
+                  <button
+                    id="previous"
+                    class="button"
+                    aria-label="Previous source page"
+                  >
+                    Previous</button
+                  ><label
+                    >PDF page<input
+                      id="page-number"
+                      type="number"
+                      min="1"
+                      value="1" /></label
+                  ><span id="page-count"></span
+                  ><button
+                    id="next"
+                    class="button"
+                    aria-label="Next source page"
+                  >
+                    Next
+                  </button>
+                </div>
+                <div id="source-pages"></div>
+                <p id="source-status" class="muted"></p>
+                <p id="source-pagination" class="muted"></p>
+                <div class="source-scroll">
+                  <img
+                    id="source-image"
+                    alt="Original page with selected source region highlighted"
+                  />
+                  <p id="no-preview" class="notice hidden"></p>
+                </div>
+                <p class="source-help">
+                  Amber highlights identify the selected region. Page numbers
+                  refer to physical PDF pages.
+                </p>
+              </aside>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

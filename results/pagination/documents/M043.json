@@ -1,0 +1,339 @@
+{
+  "source_id": "M043",
+  "url": "https://www.fda.gov/media/147736/download?attachment",
+  "sha256": "6f5fe54e71c365fff7c5bf5b787711ced3fb77ce0fd306adf823ac6fa242ab3a",
+  "source_pages": 3,
+  "ocr_enabled": false,
+  "states": {
+    "observed": 3
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": "1",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 1 (printed 1)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "1",
+          "raw_text": "1",
+          "scheme": "decimal",
+          "value": 1,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 1,
+            "bbox": [
+              583.7999877929688,
+              726.9949340820312,
+              588.8040161132812,
+              735.9949340820312
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "COVID-19",
+            "raw_text": "(COVID-19)",
+            "scheme": "prefixed_decimal",
+            "value": 19,
+            "prefix": "COVID-",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                516.2999877929688,
+                86.760009765625,
+                581.197509765625,
+                100.760009765625
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          },
+          {
+            "label": "1",
+            "raw_text": "1",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                583.7999877929688,
+                726.9949340820312,
+                588.8040161132812,
+                735.9949340820312
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": "2",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 2 (printed 2)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "2",
+          "raw_text": "2",
+          "scheme": "decimal",
+          "value": 2,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 2,
+            "bbox": [
+              583.7999877929688,
+              726.9949340820312,
+              588.8040161132812,
+              735.9949340820312
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "COVID-19",
+            "raw_text": "(COVID-19)",
+            "scheme": "prefixed_decimal",
+            "value": 19,
+            "prefix": "COVID-",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                516.2999877929688,
+                86.760009765625,
+                581.197509765625,
+                100.760009765625
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          },
+          {
+            "label": "2",
+            "raw_text": "2",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                583.7999877929688,
+                726.9949340820312,
+                588.8040161132812,
+                735.9949340820312
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 3,
+      "physical_index": 2,
+      "pdf_label": null,
+      "printed_label": "3",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 3 (printed 3)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "3",
+          "raw_text": "3",
+          "scheme": "decimal",
+          "value": 3,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 3,
+            "bbox": [
+              583.7999877929688,
+              726.9949340820312,
+              588.8040161132812,
+              735.9949340820312
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "COVID-19",
+            "raw_text": "(COVID-19)",
+            "scheme": "prefixed_decimal",
+            "value": 19,
+            "prefix": "COVID-",
+            "total": null,
+            "source": {
+              "page": 3,
+              "bbox": [
+                516.2999877929688,
+                86.760009765625,
+                581.197509765625,
+                100.760009765625
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          },
+          {
+            "label": "3",
+            "raw_text": "3",
+            "scheme": "decimal",
+            "value": 3,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 3,
+              "bbox": [
+                583.7999877929688,
+                726.9949340820312,
+                588.8040161132812,
+                735.9949340820312
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [
+    {
+      "scheme": "decimal",
+      "prefix": "",
+      "physical_pages": [
+        1,
+        2,
+        3
+      ],
+      "first_label": "1",
+      "last_label": "3",
+      "review_state": "unverified"
+    }
+  ],
+  "findings": []
+}

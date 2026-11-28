@@ -1,0 +1,14 @@
+[
+  {"source_id":"M002","physical_page":40,"printed_label":"40","pdf_label":null,"evidence":"Rendered bottom-right footer: Page 40 of 40"},
+  {"source_id":"M003","physical_page":1,"printed_label":"0","pdf_label":null,"evidence":"Rendered bottom-right folio: 0"},
+  {"source_id":"M006","physical_page":37,"printed_label":"37","pdf_label":null,"evidence":"Rendered footer: 37 of 37"},
+  {"source_id":"M021","physical_page":2,"printed_label":"1","pdf_label":null,"evidence":"Rendered upper-right certificate addendum: page 1 of 7"},
+  {"source_id":"M021","physical_page":8,"printed_label":"7","pdf_label":null,"evidence":"Rendered upper-right certificate addendum: page 7 of 7"},
+  {"source_id":"M025","physical_page":4,"printed_label":"4","pdf_label":"4","evidence":"Rendered footer: Page 4 of 4; explicit PDF label read separately"},
+  {"source_id":"M033","physical_page":71,"printed_label":"66","pdf_label":null,"evidence":"Rendered bottom-right folio: 66"},
+  {"source_id":"M036","physical_page":6,"printed_label":"6","pdf_label":null,"evidence":"Rendered bottom-center folio: 6"},
+  {"source_id":"M011","physical_page":316,"printed_label":"316","pdf_label":"316","evidence":"Rendered lower-left folio: 316; explicit PDF label read separately"},
+  {"source_id":"M022","physical_page":2,"printed_label":"2","pdf_label":null,"evidence":"Rendered lower-left footer: pg. 2"},
+  {"source_id":"M023","physical_page":1,"printed_label":"1","pdf_label":null,"evidence":"Rendered original scanned declaration footer: pg. 1"},
+  {"source_id":"M024","physical_page":3,"printed_label":"3","pdf_label":null,"evidence":"Rendered original scanned declaration footer: pg. 3"}
+]

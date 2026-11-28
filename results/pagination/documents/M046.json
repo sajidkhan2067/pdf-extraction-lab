@@ -1,0 +1,234 @@
+{
+  "source_id": "M046",
+  "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-55RevB_6390.pdf",
+  "sha256": "d726c7bb397a46a13a247ed06f8e3c0d69e57960b87a0ab238b174de413a3f8c",
+  "source_pages": 2,
+  "ocr_enabled": false,
+  "states": {
+    "observed": 2
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": "1",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 1 (printed 1)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "1",
+          "raw_text": " pg. 1                                                                                                                                                                      FM-1005, Rev A.2 ",
+          "scheme": "decimal",
+          "value": 1,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 1,
+            "bbox": [
+              99.83999633789062,
+              734.7129516601562,
+              541.3560180664062,
+              749.4844360351562
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "1",
+            "raw_text": " pg. 1                                                                                                                                                                      FM-1005, Rev A.2 ",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                99.83999633789062,
+                734.7129516601562,
+                541.3560180664062,
+                749.4844360351562
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          },
+          {
+            "label": "WI-350",
+            "raw_text": "WI-350 ",
+            "scheme": "prefixed_decimal",
+            "value": 350,
+            "prefix": "WI-",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                522.239990234375,
+                748.2839965820312,
+                541.35595703125,
+                756.31201171875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": "2",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 2 (printed 2)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "2",
+          "raw_text": " pg. 2                                                                                                                                                                      FM-1005, Rev A.2 ",
+          "scheme": "decimal",
+          "value": 2,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 2,
+            "bbox": [
+              99.83999633789062,
+              734.7129516601562,
+              541.35595703125,
+              749.4844360351562
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "2",
+            "raw_text": " pg. 2                                                                                                                                                                      FM-1005, Rev A.2 ",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                99.83999633789062,
+                734.7129516601562,
+                541.35595703125,
+                749.4844360351562
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          },
+          {
+            "label": "WI-350",
+            "raw_text": "WI-350 ",
+            "scheme": "prefixed_decimal",
+            "value": 350,
+            "prefix": "WI-",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                522.2399291992188,
+                748.2839965820312,
+                541.3558959960938,
+                756.31201171875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [
+    {
+      "scheme": "decimal",
+      "prefix": "",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "first_label": "1",
+      "last_label": "2",
+      "review_state": "unverified"
+    }
+  ],
+  "findings": []
+}

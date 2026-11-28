@@ -1,0 +1,55 @@
+{
+  "id": "M081",
+  "key": "discovered",
+  "title": "3009 ProCuity Bed",
+  "family": "declaration_of_conformity",
+  "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-82RevE_3009.pdf",
+  "sha256": "d2568777e5e16d584e375e284beaafb1fc9e7917589661454a80814b1220d668",
+  "source_pages": 3,
+  "selected_pages": [
+    1,
+    2,
+    3
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/d2568777e5e16d58",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 3,
+    "pages_processed": 3,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 47,
+    "sections": 8,
+    "table_fragments": 5,
+    "logical_tables": 5,
+    "images": 1,
+    "warnings": 7,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 16.98,
+    "chunks": 95,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "READING_ORDER_REPAIRED": 2,
+    "HEADING_LEVEL_GAP": 6,
+    "TABLE_HEADERS_UNKNOWN": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 16.994,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

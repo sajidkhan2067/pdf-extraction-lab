@@ -1,0 +1,5793 @@
+[
+  {
+    "id": "M001",
+    "key": "pmcf_evaluation",
+    "title": "PMCF evaluation report template",
+    "family": "pmcf_report_template",
+    "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+    "sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+    "source_pages": 10,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/3ea53b2ed18ff2f1",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 10,
+      "pages_processed": 10,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 117,
+      "sections": 21,
+      "table_fragments": 4,
+      "logical_tables": 3,
+      "images": 0,
+      "warnings": 14,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.124,
+      "chunks": 124,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_TEXT_RECOVERED": 4,
+      "SOURCE_GLYPHS_RESTORED": 118,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 3,
+      "TABLE_REGION_WITHOUT_CELLS": 1,
+      "NATIVE_TEXT_GAP": 1,
+      "SECTION_LABEL_INSIDE_TABLE": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.156,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M002",
+    "key": "psur",
+    "title": "PSUR guidance and template",
+    "family": "psur_guidance_template",
+    "url": "https://health.ec.europa.eu/document/download/a7df24c3-d4a3-4218-a8e0-726febfa01c2_en?filename=mdcg_2022-21_en.pdf",
+    "sha256": "d1dc8af739e0eb1f92f2a3c8291703544a2d47008ade812cfff009f4342ea3f4",
+    "source_pages": 40,
+    "selected_pages": [
+      1,
+      10,
+      20,
+      30,
+      31,
+      40
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/d1dc8af739e0eb1f",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 40,
+      "pages_processed": 6,
+      "pages_excluded": 34,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 47,
+      "sections": 6,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 0,
+      "warnings": 8,
+      "errors": 8,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.912,
+      "chunks": 185,
+      "chunks_blocked_for_qa": 174,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 109,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+      "SECTION_CONTEXT_GAP": 4,
+      "HEADING_LEVEL_GAP": 1,
+      "TABLE_HEADERS_UNKNOWN": 3,
+      "UNRESOLVED_TABLE_CAPTION": 5
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.966,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M003",
+    "key": "cear",
+    "title": "Clinical evaluation assessment report template",
+    "family": "clinical_evaluation_assessment_template",
+    "url": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf",
+    "sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+    "source_pages": 31,
+    "selected_pages": [
+      1,
+      2,
+      8,
+      16,
+      23,
+      31
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/2f4250cf66857b3f",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 31,
+      "pages_processed": 6,
+      "pages_excluded": 25,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 97,
+      "sections": 16,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 24,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.432,
+      "chunks": 78,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_TEXT_RECOVERED": 8,
+      "SOURCE_GLYPHS_RESTORED": 77,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 11,
+      "SECTION_CONTEXT_GAP": 4,
+      "NATIVE_TEXT_GAP": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.455,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M004",
+    "key": "darco",
+    "title": "DARCO headed cannulated screw surgical technique",
+    "family": "surgical_technique",
+    "url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+    "sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+    "source_pages": 8,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/357f7e6b1cfed782",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 8,
+      "pages_processed": 8,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 64,
+      "sections": 14,
+      "table_fragments": 4,
+      "logical_tables": 4,
+      "images": 6,
+      "warnings": 10,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.221,
+      "chunks": 76,
+      "chunks_blocked_for_qa": 1,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OCR_LOW_QUALITY": 1,
+      "SOURCE_GLYPHS_RESTORED": 40,
+      "READING_ORDER_REPAIRED": 1,
+      "HEADING_LEVEL_GAP": 5,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "CONTENTS_HEADER_ROLES_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 6,
+      "TABLE_OR_TITLE_AMBIGUOUS": 1,
+      "TABLE_SUBROW_ALIGNMENT_UNVERIFIED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.243,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M005",
+    "key": "advanta",
+    "title": "Advanta Dx COVID-19 EASE assay IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/156096/download",
+    "sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+    "source_pages": 64,
+    "selected_pages": [
+      1,
+      21,
+      22,
+      32,
+      42,
+      64
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/f13be8a47012db9b",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 64,
+      "pages_processed": 6,
+      "pages_excluded": 58,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 156,
+      "sections": 5,
+      "table_fragments": 2,
+      "logical_tables": 2,
+      "images": 11,
+      "warnings": 22,
+      "errors": 2,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 8.867,
+      "chunks": 151,
+      "chunks_blocked_for_qa": 115,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "EMBEDDED_ATTACHMENTS": 1,
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "NATIVE_TEXT_RECOVERED": 15,
+      "SOURCE_GLYPHS_RESTORED": 139,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 6,
+      "SECTION_CONTEXT_GAP": 4,
+      "NATIVE_TEXT_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 11,
+      "UNRESOLVED_TABLE_CAPTION": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 8.927,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M006",
+    "key": "ssed_restylane",
+    "title": "Restylane Contour SSED",
+    "family": "pma_safety_effectiveness",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+    "sha256": "889c62bce38debd2e9a004bc29741e83cf3ad2ae21991eb92a2612cad00269c3",
+    "source_pages": 37,
+    "selected_pages": [
+      1,
+      14,
+      15,
+      18,
+      26,
+      37
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/889c62bce38debd2",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 37,
+      "pages_processed": 6,
+      "pages_excluded": 31,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 161,
+      "sections": 6,
+      "table_fragments": 3,
+      "logical_tables": 3,
+      "images": 1,
+      "warnings": 5,
+      "errors": 3,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.265,
+      "chunks": 415,
+      "chunks_blocked_for_qa": 292,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 289,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+      "READING_ORDER_REPAIRED": 4,
+      "SECTION_CONTEXT_GAP": 4,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.337,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M007",
+    "key": "ssed_molecular",
+    "title": "Molecular diagnostic SSED P240040",
+    "family": "pma_safety_effectiveness",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf",
+    "sha256": "1eeabcc242dafd8013fdf8725689ef34892f87dc710fd49cc7f796b09f5f4c96",
+    "source_pages": 85,
+    "selected_pages": [
+      1,
+      30,
+      31,
+      42,
+      74,
+      85
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/1eeabcc242dafd80",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 85,
+      "pages_processed": 6,
+      "pages_excluded": 79,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 145,
+      "sections": 9,
+      "table_fragments": 6,
+      "logical_tables": 6,
+      "images": 1,
+      "warnings": 5,
+      "errors": 2,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 12.383,
+      "chunks": 586,
+      "chunks_blocked_for_qa": 427,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 533,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 2,
+      "READING_ORDER_REPAIRED": 4,
+      "SECTION_CONTEXT_GAP": 4,
+      "POSSIBLE_TABLE_CONTINUATION": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 12.5,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M008",
+    "key": "de_novo",
+    "title": "De Novo classification review K123422",
+    "family": "de_novo_review",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K123422.pdf",
+    "sha256": "3f897fc1b1345532aba2bac0142393d5b732b4154805e1907ecdfeaefa57c690",
+    "source_pages": 14,
+    "selected_pages": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      14
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/3f897fc1b1345532",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 14,
+      "pages_processed": 6,
+      "pages_excluded": 8,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 51,
+      "sections": 2,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 8,
+      "warnings": 4,
+      "errors": 2,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.289,
+      "chunks": 43,
+      "chunks_blocked_for_qa": 6,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "BLACK_BANDS_REVIEW": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "SECTION_CONTEXT_GAP": 2,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 8,
+      "UNRESOLVED_TABLE_CAPTION": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.301,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M009",
+    "key": "510k",
+    "title": "VIVIX-S 1751S 510(k) clearance and summary",
+    "family": "510k_summary",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241125.pdf",
+    "sha256": "93e68b51d3c032f86c92de0d54c6a2a7b4d0e273307cd29c0c11ea319e81a1cb",
+    "source_pages": 9,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/93e68b51d3c032f8",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 9,
+      "pages_processed": 9,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 117,
+      "sections": 18,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 2,
+      "warnings": 7,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.256,
+      "chunks": 203,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "NATIVE_TEXT_RECOVERED": 1,
+      "SOURCE_GLYPHS_RESTORED": 145,
+      "TABLE_VECTOR_GRID_RECONCILED": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 5,
+      "VISUAL_CONTENT_UNVERIFIED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.281,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M010",
+    "key": "bd_facs",
+    "title": "BD FACS Sample Prep Assistant III user guide",
+    "family": "operator_manual",
+    "url": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/instruments/pdf_0/23-10990.pdf",
+    "sha256": "1df6c59e69a8f2b2d99ac2e720f9914e163a0a9b45ec9d2297fce32dc1e26f85",
+    "source_pages": 280,
+    "selected_pages": [
+      1,
+      12,
+      13,
+      16,
+      140,
+      280
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/1df6c59e69a8f2b2",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 280,
+      "pages_processed": 5,
+      "pages_excluded": 274,
+      "pages_failed": 0,
+      "pages_blank": 1,
+      "blocks": 105,
+      "sections": 9,
+      "table_fragments": 2,
+      "logical_tables": 2,
+      "images": 10,
+      "warnings": 9,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 4.057,
+      "chunks": 104,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OCR_LOW_QUALITY": 1,
+      "SOURCE_GLYPHS_RESTORED": 36,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 5,
+      "SECTION_CONTEXT_GAP": 3,
+      "VISUAL_CONTENT_UNVERIFIED": 10
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 4.14,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M011",
+    "key": "philips_config",
+    "title": "Philips IntelliVue configuration guide",
+    "family": "configuration_manual",
+    "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+    "sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+    "source_pages": 316,
+    "selected_pages": [
+      1,
+      42,
+      43,
+      158,
+      306,
+      316
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/c3aacfa309f9300b",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 316,
+      "pages_processed": 6,
+      "pages_excluded": 310,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 120,
+      "sections": 8,
+      "table_fragments": 7,
+      "logical_tables": 7,
+      "images": 3,
+      "warnings": 12,
+      "errors": 3,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 19.546,
+      "chunks": 593,
+      "chunks_blocked_for_qa": 32,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 40,
+      "TABLE_VECTOR_GRID_RECONCILED": 2,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+      "READING_ORDER_REPAIRED": 2,
+      "SECTION_CONTEXT_GAP": 3,
+      "HEADING_LEVEL_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 5,
+      "VISUAL_CONTENT_UNVERIFIED": 3
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 19.773,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M012",
+    "key": "cryo_ifu",
+    "title": "Boston Scientific classic cryoablation needle IFU",
+    "family": "multilingual_ifu",
+    "url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+    "sha256": "9004cd8a7c00c149ed949898990c71b9587a38215ba3743e992aaafe21f4da51",
+    "source_pages": 60,
+    "selected_pages": [
+      1,
+      4,
+      5,
+      15,
+      30,
+      56
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/9004cd8a7c00c149",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 60,
+      "pages_processed": 6,
+      "pages_excluded": 54,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 211,
+      "sections": 25,
+      "table_fragments": 4,
+      "logical_tables": 4,
+      "images": 8,
+      "warnings": 30,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 2.698,
+      "chunks": 261,
+      "chunks_blocked_for_qa": 156,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_OCR_NUMERIC_DISAGREEMENT": 1,
+      "NATIVE_TEXT_RECOVERED": 8,
+      "SOURCE_GLYPHS_RESTORED": 89,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 13,
+      "SECTION_CONTEXT_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 2,
+      "BROKEN_CHARACTER_MAPPING": 1,
+      "NATIVE_TEXT_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 8
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 2.755,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M013",
+    "key": "guardian_addendum",
+    "title": "IntelliVue GuardianSoftware IFU addendum",
+    "family": "ifu_addendum",
+    "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20250303/c5344bca7bc0458a8a9db29500cce127.pdf?feed=ifu_docs_feed",
+    "sha256": "ca9ff3c304ca5a273a50e3dfec5c10dfb3928d3a601bbebe16f0ca268d5975c9",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/ca9ff3c304ca5a27",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 44,
+      "sections": 14,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 3,
+      "warnings": 6,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.031,
+      "chunks": 41,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 17,
+      "READING_ORDER_REPAIRED": 2,
+      "HEADING_LEVEL_GAP": 6,
+      "VISUAL_CONTENT_UNVERIFIED": 3
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.038,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M014",
+    "key": "lisa_sscp",
+    "title": "LISA implants patient SSCP",
+    "family": "manufacturer_sscp",
+    "url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+    "sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+    "source_pages": 16,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/6d8906f746cb0443",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 16,
+      "pages_processed": 16,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 361,
+      "sections": 42,
+      "table_fragments": 7,
+      "logical_tables": 6,
+      "images": 20,
+      "warnings": 10,
+      "errors": 7,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.074,
+      "chunks": 273,
+      "chunks_blocked_for_qa": 139,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_TEXT_RECOVERED": 6,
+      "SOURCE_GLYPHS_RESTORED": 331,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 7,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 1,
+      "KEY_VALUE_HEADER_ROLES_REPAIRED": 1,
+      "TABLE_CONTINUATION_INFERRED": 1,
+      "TABLE_JOIN_REVIEW": 1,
+      "POSSIBLE_TABLE_CONTINUATION": 1,
+      "NATIVE_TEXT_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 20
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.156,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M015",
+    "key": "dental_sscp",
+    "title": "Adin dental implants and abutments SSCP",
+    "family": "manufacturer_sscp",
+    "url": "https://www.adin-implants.com/wp-content/uploads/2025/06/SSCP-IMP-rev.2-English.pdf",
+    "sha256": "0dad9c8c05f852da102dc6eeb15fe47575364779ed3358c10ac237cad0aab284",
+    "source_pages": 30,
+    "selected_pages": [
+      1,
+      4,
+      5,
+      15,
+      26,
+      30
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/0dad9c8c05f852da",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 30,
+      "pages_processed": 6,
+      "pages_excluded": 24,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 194,
+      "sections": 15,
+      "table_fragments": 6,
+      "logical_tables": 6,
+      "images": 33,
+      "warnings": 4,
+      "errors": 5,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.763,
+      "chunks": 282,
+      "chunks_blocked_for_qa": 200,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 225,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 5,
+      "READING_ORDER_REPAIRED": 6,
+      "SECTION_CONTEXT_GAP": 4,
+      "VISUAL_CONTENT_UNVERIFIED": 33
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.817,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M016",
+    "key": "implant_card",
+    "title": "M.scio implant card completion instructions",
+    "family": "implant_card_instructions",
+    "url": "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Sensortechnologie/Mscio_1123/IC-IFC_M.scio_DE_EN_FR_ES_PT_IT_NL_V02_WEB.pdf",
+    "sha256": "ae1b837a7c2d282855c041cbf6ebce727cc5da3f3b1b2abb9ba42ef49306d99e",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/ae1b837a7c2d2828",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 71,
+      "sections": 2,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 6,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.286,
+      "chunks": 64,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 9,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 6
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.295,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M017",
+    "key": "protocol_predict",
+    "title": "PREDICT neurostimulator clinical protocol",
+    "family": "clinical_protocol",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+    "sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+    "source_pages": 28,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/b4271ef45bed7f0d",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 28,
+      "pages_processed": 28,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 374,
+      "sections": 70,
+      "table_fragments": 3,
+      "logical_tables": 3,
+      "images": 10,
+      "warnings": 21,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 136.051,
+      "chunks": 344,
+      "chunks_blocked_for_qa": 47,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "BLACK_BANDS_REVIEW": 4,
+      "OCR_TEXT_DISAGREEMENT": 2,
+      "READING_ORDER_REPAIRED": 1,
+      "HEADING_LEVEL_GAP": 12,
+      "KEY_VALUE_HEADER_ROLES_REPAIRED": 1,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 10,
+      "OCR_HEADING_UNCERTAIN": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 136.084,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M018",
+    "key": "protocol_sca",
+    "title": "Improve SCA clinical investigation plan",
+    "family": "clinical_protocol",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/21/NCT02099721/Prot_001.pdf",
+    "sha256": "eb7c88fafe0d17e63e0d41d807ade84f7da591521689b437d6bc80bebe399fcb",
+    "source_pages": 79,
+    "selected_pages": [
+      1,
+      5,
+      6,
+      11,
+      40,
+      79
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/eb7c88fafe0d17e6",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 79,
+      "pages_processed": 6,
+      "pages_excluded": 73,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 195,
+      "sections": 7,
+      "table_fragments": 3,
+      "logical_tables": 3,
+      "images": 2,
+      "warnings": 15,
+      "errors": 3,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.653,
+      "chunks": 181,
+      "chunks_blocked_for_qa": 136,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_OCR_NUMERIC_DISAGREEMENT": 1,
+      "NATIVE_TEXT_RECOVERED": 6,
+      "SOURCE_GLYPHS_RESTORED": 71,
+      "READING_ORDER_REPAIRED": 3,
+      "SECTION_CONTEXT_GAP": 4,
+      "HEADING_LEVEL_GAP": 2,
+      "NATIVE_TEXT_GAP": 1,
+      "BROKEN_CHARACTER_MAPPING": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 2,
+      "UNRESOLVED_TABLE_CAPTION": 3
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.711,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M019",
+    "key": "sap_sca",
+    "title": "Improve SCA statistical analysis plan",
+    "family": "statistical_analysis_plan",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/21/NCT02099721/SAP_000.pdf",
+    "sha256": "b1dbb65626abcfdab5466a44e66b66ac8e36640731b6d7ad764449d5409cc429",
+    "source_pages": 26,
+    "selected_pages": [
+      2,
+      6,
+      10,
+      11,
+      13,
+      24
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/b1dbb65626abcfda",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 26,
+      "pages_processed": 6,
+      "pages_excluded": 20,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 231,
+      "sections": 8,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 10,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.534,
+      "chunks": 207,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_TEXT_RECOVERED": 2,
+      "SOURCE_GLYPHS_RESTORED": 72,
+      "READING_ORDER_REPAIRED": 1,
+      "SECTION_CONTEXT_GAP": 4,
+      "HEADING_LEVEL_GAP": 3,
+      "NATIVE_TEXT_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.567,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M020",
+    "key": "knee_prices",
+    "title": "Stryker India knee implant price and registration schedule",
+    "family": "device_price_registration_schedule",
+    "url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+    "sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+    "source_pages": 21,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/6e4e4c6f4590252d",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 21,
+      "pages_processed": 21,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 1191,
+      "sections": 0,
+      "table_fragments": 21,
+      "logical_tables": 21,
+      "images": 0,
+      "warnings": 19,
+      "errors": 20,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 15.832,
+      "chunks": 14445,
+      "chunks_blocked_for_qa": 13274,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 1692,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 20,
+      "READING_ORDER_REPAIRED": 1,
+      "TABLE_HEADERS_UNKNOWN": 7,
+      "POSSIBLE_TABLE_CONTINUATION": 8,
+      "SECTION_LABEL_INSIDE_TABLE": 4
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 16.587,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M021",
+    "key": "iso_certificate",
+    "title": "Medtronic EN ISO 13485 certificate",
+    "family": "qms_certificate",
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+    "sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+    "source_pages": 8,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/3272e7fd8f1325b9",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 8,
+      "pages_processed": 8,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 206,
+      "sections": 10,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 11,
+      "warnings": 9,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.284,
+      "chunks": 166,
+      "chunks_blocked_for_qa": 166,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_OCR_NUMERIC_DISAGREEMENT": 8,
+      "SOURCE_GLYPHS_RESTORED": 127,
+      "READING_ORDER_REPAIRED": 7,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 11
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.307,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M022",
+    "key": "powerpro_doc",
+    "title": "Stryker Power-PRO declaration of conformity",
+    "family": "declaration_of_conformity",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-61RevB_6506.pdf",
+    "sha256": "40f637ea2082e3aea15bce3bbe0ca963e4ebe51cea6f26fd196dd3134f420a53",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/40f637ea2082e3ae",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 33,
+      "sections": 5,
+      "table_fragments": 6,
+      "logical_tables": 6,
+      "images": 1,
+      "warnings": 3,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.216,
+      "chunks": 87,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 97,
+      "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+      "TABLE_VECTOR_GRID_RECONCILED": 1,
+      "READING_ORDER_REPAIRED": 1,
+      "TABLE_HEADERS_UNKNOWN": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.231,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M023",
+    "key": "powerpro2_doc",
+    "title": "Stryker Power-PRO 2 declaration of conformity",
+    "family": "scanned_declaration_of_conformity",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf",
+    "sha256": "2447e0879cbc166d579fadc5f60afc0e343f4ef7b611b2577cbdb71cca0ccff1",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/2447e0879cbc166d",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 31,
+      "sections": 6,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 1,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 20.884,
+      "chunks": 72,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "READING_ORDER_REPAIRED": 1,
+      "HEADING_LEVEL_GAP": 3,
+      "TABLE_HEADERS_UNKNOWN": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 20.894,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M024",
+    "key": "stretcher_doc",
+    "title": "Stryker Prime stretcher declaration of conformity",
+    "family": "scanned_declaration_of_conformity",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-67RevE_1105.pdf",
+    "sha256": "9f85b8efb0c4a74bd8115acfaaf2db82ac62982e3121b6a5f426bca795d87ae9",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/9f85b8efb0c4a74b",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 37,
+      "sections": 7,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 1,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 19.921,
+      "chunks": 179,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "HEADING_LEVEL_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 19.936,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M025",
+    "key": "drill_ifu",
+    "title": "Avalign drill bit IFU and reprocessing revision C",
+    "family": "reprocessing_ifu",
+    "url": "https://www.avalign.com/ifu/RD_IFU-0004_C.pdf",
+    "sha256": "c8279ce1534bb79dfe22e23f3b7c8e067f90c0fdc3ff9a619a557a63246e6f6d",
+    "source_pages": 4,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/c8279ce1534bb79d",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 4,
+      "pages_processed": 4,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 67,
+      "sections": 12,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 4,
+      "warnings": 6,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.243,
+      "chunks": 109,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 117,
+      "TABLE_VECTOR_GRID_RECONCILED": 1,
+      "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 4
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.261,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M026",
+    "key": "licence_fee",
+    "title": "Health Canada medical device licence fee form",
+    "family": "licence_fee_form",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf",
+    "sha256": "3614ffd5e7802b266ee22a6e49da0ccff3396480740d03be47df566ae4b52e8f",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/3614ffd5e7802b26",
+    "outcome": "partial_xfa_native_content",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 112,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 2,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.034,
+      "chunks": 109,
+      "chunks_blocked_for_qa": 109,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "XFA_FORM_REVIEW": 1,
+      "XFA_PARTIAL_NATIVE_RECOVERY": 1,
+      "SOURCE_GLYPHS_RESTORED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.041,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M027",
+    "key": "canada_doc",
+    "title": "Health Canada declaration of conformity template",
+    "family": "declaration_template",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/declaration-of-conformity.pdf",
+    "sha256": "1607f09ec34c48870ef9d65845f81d36feb03b979f97be64b889306f64682f8c",
+    "source_pages": 7,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/1607f09ec34c4887",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 186,
+      "sections": 8,
+      "table_fragments": 6,
+      "logical_tables": 6,
+      "images": 8,
+      "warnings": 2,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.347,
+      "chunks": 162,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 45,
+      "READING_ORDER_REPAIRED": 7,
+      "TABLE_HEADERS_UNKNOWN": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 8
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.362,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M028",
+    "key": "foreign_risk",
+    "title": "Health Canada foreign risk notification form",
+    "family": "foreign_risk_notification_form",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/reports-publications/medeffect-canada/foreign-risk-notification-medical-devices-form.pdf",
+    "sha256": "b4a17d442e0fa6b63cd9a00e4db3d0f4bf7e04eaeca4f051e9107854a4b57f9e",
+    "source_pages": 12,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      6,
+      9,
+      12
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/b4a17d442e0fa6b6",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 12,
+      "pages_processed": 6,
+      "pages_excluded": 6,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 227,
+      "sections": 11,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 12,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.588,
+      "chunks": 188,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 123,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 2,
+      "SECTION_CONTEXT_GAP": 3,
+      "VISUAL_CONTENT_UNVERIFIED": 12
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.614,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M029",
+    "key": "fsn_explainer",
+    "title": "MHRA field safety notice explainer",
+    "family": "safety_notice_explainer",
+    "url": "https://assets.publishing.service.gov.uk/media/684ac60431f1fc7d0801ab76/FSN_flyer_02.05.2025.pdf",
+    "sha256": "7d230aac840927db04209276ddcc13db6557b5e0c89ae8ec800f183e5e0fcacf",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/7d230aac840927db",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 11,
+      "sections": 3,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 1,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.027,
+      "chunks": 9,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 9,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.031,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M030",
+    "key": "inspection",
+    "title": "FDA OMDRHI post-inspection resources",
+    "family": "inspection_resources",
+    "url": "https://www.fda.gov/media/183077/download",
+    "sha256": "fedf4fcc5db81471d1ec5361db1c25875269f9bbef7f414211b87b9211b57c56",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/fedf4fcc5db81471",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 43,
+      "sections": 10,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 5,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.066,
+      "chunks": 36,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 31,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 5
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.075,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M031",
+    "key": "risk_training",
+    "title": "FDA risk management and TPLC training",
+    "family": "risk_management_training",
+    "url": "https://www.fda.gov/media/150416/download",
+    "sha256": "58f2334c21d3c797358e2ab5ecd14413080298ab35f7efd3139159f8ab00fc96",
+    "source_pages": 26,
+    "selected_pages": [
+      1,
+      11,
+      12,
+      13,
+      14,
+      26
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/58f2334c21d3c797",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 26,
+      "pages_processed": 6,
+      "pages_excluded": 20,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 224,
+      "sections": 5,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 9,
+      "warnings": 3,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 2.536,
+      "chunks": 209,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 7,
+      "READING_ORDER_REPAIRED": 6,
+      "SECTION_CONTEXT_GAP": 2,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 9
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 2.558,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M032",
+    "key": "cover_sheet",
+    "title": "FDA 510(k) cover sheet memorandum",
+    "family": "regulatory_review_checklist",
+    "url": "https://www.fda.gov/media/75531/download",
+    "sha256": "1fd434029c5adb99876826bf426bc4fbf1b9421a9c928e9f3b9b27e146b3bb6c",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/1fd434029c5adb99",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 30,
+      "sections": 2,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 1,
+      "warnings": 0,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.146,
+      "chunks": 92,
+      "chunks_blocked_for_qa": 92,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 38,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.156,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M033",
+    "key": "qms_guidance",
+    "title": "FDA quality systems guidance",
+    "family": "qms_guidance",
+    "url": "https://www.fda.gov/media/142959/download",
+    "sha256": "785a0c14ccd4471b5aecae34678327fa6bef29b3230653e910b7baf9188689eb",
+    "source_pages": 71,
+    "selected_pages": [
+      1,
+      2,
+      36,
+      53,
+      54,
+      71
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/785a0c14ccd4471b",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 71,
+      "pages_processed": 6,
+      "pages_excluded": 65,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 45,
+      "sections": 4,
+      "table_fragments": 2,
+      "logical_tables": 2,
+      "images": 1,
+      "warnings": 3,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.719,
+      "chunks": 62,
+      "chunks_blocked_for_qa": 15,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 46,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 2,
+      "SECTION_CONTEXT_GAP": 3,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.754,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M034",
+    "key": "biocompatibility",
+    "title": "FDA chemical analysis biocompatibility draft guidance",
+    "family": "biocompatibility_guidance",
+    "url": "https://www.fda.gov/media/181952/download",
+    "sha256": "da523cd37dd234e4c64ebb410f796a9272002f77143684410f742e6f32cac466",
+    "source_pages": 45,
+    "selected_pages": [
+      1,
+      3,
+      10,
+      11,
+      22,
+      45
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/da523cd37dd234e4",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 45,
+      "pages_processed": 6,
+      "pages_excluded": 39,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 175,
+      "sections": 9,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 1,
+      "warnings": 16,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.739,
+      "chunks": 164,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_TEXT_RECOVERED": 11,
+      "SOURCE_GLYPHS_RESTORED": 168,
+      "READING_ORDER_REPAIRED": 2,
+      "SECTION_CONTEXT_GAP": 4,
+      "NATIVE_TEXT_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.78,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M035",
+    "key": "amulet_ifu",
+    "title": "Amplatzer Amulet IFU",
+    "family": "implant_ifu",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+    "sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+    "source_pages": 27,
+    "selected_pages": [
+      1,
+      12,
+      13,
+      14,
+      21,
+      27
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/91c592b74067223b",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 27,
+      "pages_processed": 6,
+      "pages_excluded": 21,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 328,
+      "sections": 33,
+      "table_fragments": 7,
+      "logical_tables": 7,
+      "images": 6,
+      "warnings": 22,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 15.243,
+      "chunks": 428,
+      "chunks_blocked_for_qa": 108,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OCR_LOW_QUALITY": 1,
+      "OCR_TEXT_DISAGREEMENT": 1,
+      "SOURCE_GLYPHS_RESTORED": 31,
+      "READING_ORDER_REPAIRED": 4,
+      "HEADING_LEVEL_GAP": 17,
+      "SECTION_CONTEXT_GAP": 3,
+      "VISUAL_CONTENT_UNVERIFIED": 6
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 15.307,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M036",
+    "key": "mdcg_work",
+    "title": "MDCG work programme January 2025",
+    "family": "regulatory_work_programme",
+    "url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+    "sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+    "source_pages": 6,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/856c305d059d7dde",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 6,
+      "pages_processed": 6,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 32,
+      "sections": 1,
+      "table_fragments": 6,
+      "logical_tables": 6,
+      "images": 1,
+      "warnings": 9,
+      "errors": 6,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.45,
+      "chunks": 294,
+      "chunks_blocked_for_qa": 294,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 242,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 6,
+      "READING_ORDER_REPAIRED": 1,
+      "TABLE_HEADERS_UNKNOWN": 4,
+      "POSSIBLE_TABLE_CONTINUATION": 5,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.477,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M037",
+    "key": "discovered",
+    "title": "3EO Health COVID-19 Test",
+    "family": "medical_device_document",
+    "url": "https://www.fda.gov/media/172389/download?attachment",
+    "sha256": "ce7f5b720c23aab75cb8f61b56c820d349791def12422aceabc5f8fe65465014",
+    "source_pages": 8,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/ce7f5b720c23aab7",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 8,
+      "pages_processed": 8,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 114,
+      "sections": 9,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.138,
+      "chunks": 105,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 81,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.153,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M038",
+    "key": "discovered",
+    "title": "IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/172392/download?attachment",
+    "sha256": "50f2492553f8e863f41432d795f9309a41336426b8b4ca50902c4bba458108da",
+    "source_pages": 56,
+    "selected_pages": [
+      1,
+      28,
+      31,
+      33,
+      34,
+      56
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/50f2492553f8e863",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 56,
+      "pages_processed": 6,
+      "pages_excluded": 50,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 99,
+      "sections": 10,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 9,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.753,
+      "chunks": 83,
+      "chunks_blocked_for_qa": 16,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_OCR_NUMERIC_DISAGREEMENT": 1,
+      "SOURCE_GLYPHS_RESTORED": 3,
+      "READING_ORDER_REPAIRED": 2,
+      "SECTION_CONTEXT_GAP": 4,
+      "VISUAL_CONTENT_UNVERIFIED": 9
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.775,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M039",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (May 14, 2024)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/178649/download?attachment",
+    "sha256": "9a681821674985315a66c4b07d7e584d4bea816c64af363ce2adaa22312bd123",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/9a68182167498531",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 19,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.025,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 9,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.031,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M040",
+    "key": "discovered",
+    "title": "Quick SARS-CoV-2rRT-PCR Kit",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/137781/download?attachment",
+    "sha256": "3949b85be62cb2fc3010cc4ec6e99f6de91509b07f0ee43b1c3fadd917572733",
+    "source_pages": 8,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/3949b85be62cb2fc",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 8,
+      "pages_processed": 8,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 115,
+      "sections": 11,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.097,
+      "chunks": 107,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 100,
+      "READING_ORDER_REPAIRED": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.118,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M041",
+    "key": "discovered",
+    "title": "Inform Diagnostics SARS-CoV-2 RT-PCR Assay",
+    "family": "eua_performance_summary",
+    "url": "https://www.fda.gov/media/139569/download?attachment",
+    "sha256": "df7d65f9cc121b9d3537c974ad9dc4d6d47a7495454bf1f01da20e8f4595c79c",
+    "source_pages": 7,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/df7d65f9cc121b9d",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 107,
+      "sections": 8,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.221,
+      "chunks": 99,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 93,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.237,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M042",
+    "key": "discovered",
+    "title": "Appendix J - Sample Updated Fact Sheet for Health Care Providers",
+    "family": "hcp_fact_sheet",
+    "url": "https://www.fda.gov/media/147735/download?attachment",
+    "sha256": "fcd9f96fe4b3c92656a42189007af087e9b94da84f1658dd4c146175682e8994",
+    "source_pages": 4,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/fcd9f96fe4b3c926",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 4,
+      "pages_processed": 4,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 90,
+      "sections": 13,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 13,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.09,
+      "chunks": 66,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 59,
+      "HEADING_LEVEL_GAP": 13
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.104,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M043",
+    "key": "discovered",
+    "title": "Appendix K - Sample Updated Fact Sheet for Patients",
+    "family": "patient_fact_sheet",
+    "url": "https://www.fda.gov/media/147736/download?attachment",
+    "sha256": "6f5fe54e71c365fff7c5bf5b787711ced3fb77ce0fd306adf823ac6fa242ab3a",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/6f5fe54e71c365ff",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 64,
+      "sections": 11,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 1,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.084,
+      "chunks": 52,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 37,
+      "HEADING_LEVEL_GAP": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.093,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M044",
+    "key": "discovered",
+    "title": "Non-In Vitro Diagnostic (nIVD) eSTAR Version 7.1",
+    "family": "electronic_submission_template",
+    "url": "https://www.fda.gov/media/192777/download?attachment",
+    "sha256": "d7926c7699dab2e86b45062e228511650419d182f7255b3dee00519a3dfcfc93",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/d7926c7699dab2e8",
+    "outcome": "partial_xfa_native_content",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 1729,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 2,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.325,
+      "chunks": 1733,
+      "chunks_blocked_for_qa": 1733,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "XFA_FORM_REVIEW": 1,
+      "XFA_PARTIAL_NATIVE_RECOVERY": 1,
+      "SOURCE_GLYPHS_RESTORED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.399,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M045",
+    "key": "discovered",
+    "title": "Avalign Drills Distributed by Millennium Surgical",
+    "family": "reprocessing_ifu",
+    "url": "https://www.avalign.com/ifu/RD_IFU-0004_D.pdf",
+    "sha256": "2dce9779404a576bc9fb491b8b2dae76fd3c06533ba0cbe6cdc232ed16afcad7",
+    "source_pages": 5,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/2dce9779404a576b",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 5,
+      "pages_processed": 5,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 122,
+      "sections": 26,
+      "table_fragments": 8,
+      "logical_tables": 8,
+      "images": 9,
+      "warnings": 17,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.944,
+      "chunks": 257,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 273,
+      "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 4,
+      "HEADING_LEVEL_GAP": 15,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 9
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.989,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M046",
+    "key": "discovered",
+    "title": "6390 Power-LOAD",
+    "family": "declaration_of_conformity",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-55RevB_6390.pdf",
+    "sha256": "d726c7bb397a46a13a247ed06f8e3c0d69e57960b87a0ab238b174de413a3f8c",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/d726c7bb397a46a1",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 33,
+      "sections": 5,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 1,
+      "warnings": 1,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.121,
+      "chunks": 60,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 74,
+      "TABLE_VECTOR_GRID_RECONCILED": 1,
+      "READING_ORDER_REPAIRED": 1,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.132,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M047",
+    "key": "discovered",
+    "title": "Application Form for New Investigational Testing Authorization (ITA)",
+    "family": "investigational_authorization_form",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/new-ita-form_fillablePDF_EN-Nov07.pdf",
+    "sha256": "410785032810cf05fd07f3c3985428e53524a1857498e928ed2d6daee1536d0b",
+    "source_pages": 9,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/410785032810cf05",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 9,
+      "pages_processed": 9,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 388,
+      "sections": 16,
+      "table_fragments": 2,
+      "logical_tables": 2,
+      "images": 2,
+      "warnings": 1,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.248,
+      "chunks": 379,
+      "chunks_blocked_for_qa": 61,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 89,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 8,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.273,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M048",
+    "key": "discovered",
+    "title": "HCP",
+    "family": "hcp_fact_sheet",
+    "url": "https://www.fda.gov/media/172391/download?attachment",
+    "sha256": "f18a310ad522d80d57a4fa9b32ba47722f9e08d8980dc842d50871de1ae7e77a",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/f18a310ad522d80d",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 72,
+      "sections": 14,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 13,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.403,
+      "chunks": 54,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 53,
+      "HEADING_LEVEL_GAP": 13
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.413,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M049",
+    "key": "discovered",
+    "title": "IFU Home",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/172393/download?attachment",
+    "sha256": "bd34f0c519c9463e767fe418dae1be787ed07545fea5507578e14dbc6627a2af",
+    "source_pages": 14,
+    "selected_pages": [
+      1,
+      4,
+      5,
+      7,
+      10,
+      13
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/bd34f0c519c9463e",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 14,
+      "pages_processed": 6,
+      "pages_excluded": 8,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 186,
+      "sections": 18,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 23,
+      "warnings": 7,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.25,
+      "chunks": 158,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 67,
+      "READING_ORDER_REPAIRED": 5,
+      "SECTION_CONTEXT_GAP": 4,
+      "HEADING_LEVEL_GAP": 3,
+      "VISUAL_CONTENT_UNVERIFIED": 23
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.281,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M050",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (February 10, 2023)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/165445/download?attachment",
+    "sha256": "322a82c4852b95b5badcd311b4af1f2a882ad7dfded586d69fa0304d1a5a66fd",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/322a82c4852b95b5",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 19,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.042,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.049,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M051",
+    "key": "discovered",
+    "title": "QuickVue SARS Antigen Test",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/144665/download?attachment",
+    "sha256": "9cd93961cf741011a101e6f23622b77503681a0073a09713e904534f91edaf0d",
+    "source_pages": 10,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/9cd93961cf741011",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 10,
+      "pages_processed": 10,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 120,
+      "sections": 11,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.125,
+      "chunks": 110,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 109,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.143,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M052",
+    "key": "discovered",
+    "title": "UCLA SwabSeq COVID-19 Diagnostic Platform",
+    "family": "eua_performance_summary",
+    "url": "https://www.fda.gov/media/142802/download?attachment",
+    "sha256": "a23fd137bc6f0bc30841746a6092db054d4f83e3f231b0d636978e15e1f6a8a4",
+    "source_pages": 7,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/a23fd137bc6f0bc3",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 108,
+      "sections": 12,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.191,
+      "chunks": 99,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 93,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.205,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M053",
+    "key": "discovered",
+    "title": "In Vitro Diagnostic (IVD) eSTAR Version 7.1",
+    "family": "electronic_submission_template",
+    "url": "https://www.fda.gov/media/192778/download?attachment",
+    "sha256": "df5e31dcbbe60e55b93c6006c4771c01df75a9d1c21e4b473605e20dfacce1e1",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/df5e31dcbbe60e55",
+    "outcome": "partial_xfa_native_content",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 2036,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 2,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.284,
+      "chunks": 2040,
+      "chunks_blocked_for_qa": 2040,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "XFA_FORM_REVIEW": 1,
+      "XFA_PARTIAL_NATIVE_RECOVERY": 1,
+      "SOURCE_GLYPHS_RESTORED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.364,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M054",
+    "key": "discovered",
+    "title": "Application Form for Revised Investigational Testing Authorization (ITA)",
+    "family": "investigational_authorization_form",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/Revision-to-ITA-form_fillable-eng-Nov07.pdf",
+    "sha256": "a28e4c78ace31795e8920fdf7dd339f87c56fe0b02080c2152d417ea1a0c88d5",
+    "source_pages": 8,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/a28e4c78ace31795",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 8,
+      "pages_processed": 8,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 262,
+      "sections": 13,
+      "table_fragments": 3,
+      "logical_tables": 3,
+      "images": 2,
+      "warnings": 2,
+      "errors": 3,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.644,
+      "chunks": 328,
+      "chunks_blocked_for_qa": 251,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 84,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+      "READING_ORDER_REPAIRED": 8,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 2,
+      "OCR_HEADING_UNCERTAIN": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.667,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M055",
+    "key": "discovered",
+    "title": "Individuals",
+    "family": "patient_fact_sheet",
+    "url": "https://www.fda.gov/media/172390/download?attachment",
+    "sha256": "1f830b67e7d6d982cd73401e971503a42abc99fa1d48391007dfa72d1ef502d2",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/1f830b67e7d6d982",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 45,
+      "sections": 12,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 7,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.262,
+      "chunks": 43,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 28,
+      "READING_ORDER_REPAIRED": 2,
+      "HEADING_LEVEL_GAP": 7
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.269,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M056",
+    "key": "discovered",
+    "title": "IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/163102/download?attachment",
+    "sha256": "a2e19630c25126ac49db8f3829191dae39482c450a3f794bd89882b79a1f0c41",
+    "source_pages": 4,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/a2e19630c25126ac",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 4,
+      "pages_processed": 4,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 202,
+      "sections": 17,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 36,
+      "warnings": 10,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.455,
+      "chunks": 162,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "SOURCE_GLYPHS_RESTORED": 17,
+      "READING_ORDER_REPAIRED": 4,
+      "HEADING_LEVEL_GAP": 9,
+      "VISUAL_CONTENT_UNVERIFIED": 36
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.482,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M057",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (July 18, 2023)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/170387/download?attachment",
+    "sha256": "39988e464144a943df6d8f1ed9ea350ec66dfe289a8ab1bdbce89c0c28e6ddff",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/39988e464144a943",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 21,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.02,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.024,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M058",
+    "key": "discovered",
+    "title": "QuickVue At-Home COVID-19 Test",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/146309/download?attachment",
+    "sha256": "2516e4e14d1f7be626cd4271db92184213fe5bd645fc8e792ac70f0c62695f13",
+    "source_pages": 10,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/2516e4e14d1f7be6",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 10,
+      "pages_processed": 10,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 114,
+      "sections": 11,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.131,
+      "chunks": 104,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 101,
+      "READING_ORDER_REPAIRED": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.195,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M059",
+    "key": "discovered",
+    "title": "Early Submission Requests eSTAR (PreSTAR 2 ) Version 3.1",
+    "family": "electronic_submission_template",
+    "url": "https://www.fda.gov/media/192779/download?attachment",
+    "sha256": "3f134a223897312d965c5d4b05f3d68f4cad2ed6593b419fd6565124a61b58c3",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/3f134a223897312d",
+    "outcome": "partial_xfa_native_content",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 1500,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 2,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.26,
+      "chunks": 1500,
+      "chunks_blocked_for_qa": 1500,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "XFA_FORM_REVIEW": 1,
+      "XFA_PARTIAL_NATIVE_RECOVERY": 1,
+      "SOURCE_GLYPHS_RESTORED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.331,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M060",
+    "key": "discovered",
+    "title": "Revision: B (Revision Date: 2018-01-05)",
+    "family": "reprocessing_ifu",
+    "url": "https://www.avalign.com/ifu/RD_IFU-0004_B.pdf",
+    "sha256": "61cde237644bede6f536ba7f368c0d163b331a5fe2fa1ca9024a66c1e54f8399",
+    "source_pages": 4,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/61cde237644bede6",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 4,
+      "pages_processed": 4,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 71,
+      "sections": 12,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 4,
+      "warnings": 7,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.66,
+      "chunks": 113,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 120,
+      "TABLE_VECTOR_GRID_RECONCILED": 1,
+      "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 5,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 4
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.678,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M061",
+    "key": "discovered",
+    "title": "Medical device problem report form for health care professionals",
+    "family": "device_report_form",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medeffect-canada/adverse-reaction-reporting/mandatory-reporting-hospital-device-eng.pdf",
+    "sha256": "c30eb6f04c721da827e1b8e119cb4460bd46b25bca0991877dc26de1a8e9dd47",
+    "source_pages": 7,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/c30eb6f04c721da8",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 393,
+      "sections": 27,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 2,
+      "warnings": 7,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.883,
+      "chunks": 382,
+      "chunks_blocked_for_qa": 297,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 118,
+      "READING_ORDER_REPAIRED": 7,
+      "HEADING_LEVEL_GAP": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 2,
+      "OCR_HEADING_UNCERTAIN": 5
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.913,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M062",
+    "key": "discovered",
+    "title": "In-Dx SARS-CoV-2 RT-LAMP Assay",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/169372/download?attachment",
+    "sha256": "927c1d699a222bff0461e07b495b7328bc6fabd87b438743eb63fb301afd7208",
+    "source_pages": 7,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/927c1d699a222bff",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 95,
+      "sections": 8,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.078,
+      "chunks": 94,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 81,
+      "READING_ORDER_REPAIRED": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.093,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M063",
+    "key": "discovered",
+    "title": "IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/162403/download?attachment",
+    "sha256": "f4f6256422a52290eace5bfee1b28466bcf590133354042f47b9d842d1c5b7e3",
+    "source_pages": 43,
+    "selected_pages": [
+      1,
+      2,
+      11,
+      22,
+      41,
+      42
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/f4f6256422a52290",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 43,
+      "pages_processed": 6,
+      "pages_excluded": 37,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 110,
+      "sections": 9,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 20,
+      "warnings": 11,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 3.065,
+      "chunks": 95,
+      "chunks_blocked_for_qa": 37,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_TEXT_RECOVERED": 4,
+      "SOURCE_GLYPHS_RESTORED": 54,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "SECTION_CONTEXT_GAP": 3,
+      "HEADING_LEVEL_GAP": 3,
+      "NATIVE_TEXT_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 20
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 3.095,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M064",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (April 12, 2024)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/177833/download?attachment",
+    "sha256": "8b014841182468ea069cfef509f2fefc7f57b98a259e9c559814e404ad39f55f",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/8b014841182468ea",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 21,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.02,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.026,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M065",
+    "key": "discovered",
+    "title": "QuickVue At-Home OTC COVID-19 Test",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/147247/download?attachment",
+    "sha256": "06945db987c236fdc9f8756767c0fa69b42c733c7abae15d84bb841b7e9c33a0",
+    "source_pages": 10,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/06945db987c236fd",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 10,
+      "pages_processed": 10,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 116,
+      "sections": 9,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.14,
+      "chunks": 106,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 103,
+      "READING_ORDER_REPAIRED": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.161,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M066",
+    "key": "discovered",
+    "title": "Revision: A (Revision Date: 2017-12-28)",
+    "family": "reprocessing_ifu",
+    "url": "https://www.avalign.com/ifu/RD_IFU-0004_A.pdf",
+    "sha256": "354aa2b273b3c0812f17ddb3690166c9f4677a799d9d3ab1ad7c43822b2e7bd5",
+    "source_pages": 4,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/354aa2b273b3c081",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 4,
+      "pages_processed": 4,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 71,
+      "sections": 12,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 4,
+      "warnings": 7,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.363,
+      "chunks": 113,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 120,
+      "TABLE_VECTOR_GRID_RECONCILED": 1,
+      "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 5,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 4
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.38,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M067",
+    "key": "discovered",
+    "title": "PDF  version \u2013 423 KB",
+    "family": "medical_device_licence_form",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-clinical-trials-covid-19-regulations.pdf",
+    "sha256": "8e0fceee053d021e2b8d7bae3d0eb21f61f3d380ed7b6393b8b10ebec58e8d5b",
+    "source_pages": 10,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/8e0fceee053d021e",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 10,
+      "pages_processed": 10,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 440,
+      "sections": 21,
+      "table_fragments": 3,
+      "logical_tables": 3,
+      "images": 2,
+      "warnings": 6,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.288,
+      "chunks": 410,
+      "chunks_blocked_for_qa": 83,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 183,
+      "READING_ORDER_REPAIRED": 10,
+      "HEADING_LEVEL_GAP": 4,
+      "VISUAL_CONTENT_UNVERIFIED": 2,
+      "OCR_HEADING_UNCERTAIN": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.325,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M068",
+    "key": "discovered",
+    "title": "HCP",
+    "family": "hcp_fact_sheet",
+    "url": "https://www.fda.gov/media/169369/download?attachment",
+    "sha256": "9c5661a4e43ccf9b02d2dd2cdf70066e8778dc830f917ab4dcba4be694564968",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/9c5661a4e43ccf9b",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 69,
+      "sections": 11,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.243,
+      "chunks": 57,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 61,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 5
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.257,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M069",
+    "key": "discovered",
+    "title": "IFU (Home Test)",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/162404/download?attachment",
+    "sha256": "7e8fd86a4911f64e27174ad629e5c985f144d39d67f73efff226a26078cd8e0b",
+    "source_pages": 10,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/7e8fd86a4911f64e",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 10,
+      "pages_processed": 10,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 670,
+      "sections": 93,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 123,
+      "warnings": 64,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 4.367,
+      "chunks": 541,
+      "chunks_blocked_for_qa": 49,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "EMBEDDED_ATTACHMENTS": 1,
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "BLACK_BANDS_REVIEW": 1,
+      "NATIVE_OCR_NUMERIC_DISAGREEMENT": 1,
+      "SOURCE_GLYPHS_RESTORED": 211,
+      "READING_ORDER_REPAIRED": 10,
+      "HEADING_LEVEL_GAP": 60,
+      "VISUAL_CONTENT_UNVERIFIED": 123
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 4.459,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M070",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (February 26, 2025)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/185666/download?attachment",
+    "sha256": "4e8abd6ed314fa6d6f67955d022400a34360462d1d42a997c088a7cc04de110c",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/4e8abd6ed314fa6d",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 21,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.024,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.029,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M071",
+    "key": "discovered",
+    "title": "Avalign Modular Flex Reamer Vilex",
+    "family": "reprocessing_ifu",
+    "url": "https://www.avalign.com/ifu/RD_IFU-16001E_1.pdf",
+    "sha256": "c2cf4bf002511a5ebb229ce30a3ea486e8f9238ab0993a61d681b5906a2a45a0",
+    "source_pages": 5,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/c2cf4bf002511a5e",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 5,
+      "pages_processed": 5,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 140,
+      "sections": 26,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 6,
+      "warnings": 9,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.766,
+      "chunks": 198,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 221,
+      "READING_ORDER_REPAIRED": 4,
+      "HEADING_LEVEL_GAP": 8,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 6
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.794,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M072",
+    "key": "discovered",
+    "title": "1115 Prime Big Wheel Stretcher",
+    "family": "declaration_of_conformity",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-72RevE_1115.pdf",
+    "sha256": "be5736d0ff6204faccbdad24fdc3979746974034bfd6b3b56d1438e1315d482b",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/be5736d0ff6204fa",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 39,
+      "sections": 7,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 1,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 18.67,
+      "chunks": 180,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "READING_ORDER_REPAIRED": 1,
+      "HEADING_LEVEL_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 18.681,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M073",
+    "key": "discovered",
+    "title": "PDF  version \u2013 504 KB",
+    "family": "medical_device_licence_form",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/amendment-medical-device-clinical-trials-covid-19-regulations.pdf",
+    "sha256": "4e55f6a21c7d0635e8c43d1b9e55f80adfda8b2ced59a07cdba3699b9f25536e",
+    "source_pages": 8,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/4e55f6a21c7d0635",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 8,
+      "pages_processed": 8,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 346,
+      "sections": 14,
+      "table_fragments": 4,
+      "logical_tables": 4,
+      "images": 2,
+      "warnings": 1,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.283,
+      "chunks": 370,
+      "chunks_blocked_for_qa": 124,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 147,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 7,
+      "VISUAL_CONTENT_UNVERIFIED": 2,
+      "OCR_HEADING_UNCERTAIN": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.319,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M074",
+    "key": "discovered",
+    "title": "Patients",
+    "family": "patient_fact_sheet",
+    "url": "https://www.fda.gov/media/169371/download?attachment",
+    "sha256": "add0d535590fdd3b1e6bac5430e06b27482f4f6b91575163b74d832001f50b41",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/add0d535590fdd3b",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 44,
+      "sections": 9,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.153,
+      "chunks": 42,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 43,
+      "READING_ORDER_REPAIRED": 2
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.161,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M075",
+    "key": "discovered",
+    "title": "IFU (Home Collect)",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/160159/download?attachment",
+    "sha256": "a71420fa50324d97e0d46e1d5205c832dec7c23ff2208b2b7da6ebb4dafa7c22",
+    "source_pages": 4,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/a71420fa50324d97",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 4,
+      "pages_processed": 4,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 177,
+      "sections": 22,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 31,
+      "warnings": 1,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.369,
+      "chunks": 143,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 65,
+      "READING_ORDER_REPAIRED": 4,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 31
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.392,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M076",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (July 28, 2022)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/160460/download?attachment",
+    "sha256": "1606fb62918c77c638674b53a0b08149d2a23df0e7d9eb40a5c44d6452b9180f",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/1606fb62918c77c6",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 21,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.064,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.075,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M077",
+    "key": "discovered",
+    "title": "1125 Prime Zoom Stretcher",
+    "family": "declaration_of_conformity",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-73RevE_1125.pdf",
+    "sha256": "b0e0a0958acc101ac6c686e90d8c819642047e15f7d01795f50f3f6ea9f74da5",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/b0e0a0958acc101a",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 39,
+      "sections": 7,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 1,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 21.891,
+      "chunks": 175,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "READING_ORDER_REPAIRED": 1,
+      "HEADING_LEVEL_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 21.912,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M078",
+    "key": "discovered",
+    "title": "EUA Summary",
+    "family": "eua_performance_summary",
+    "url": "https://www.fda.gov/media/169368/download?attachment",
+    "sha256": "2f6092ef96111533cd185dc1e0855cff49c029a2d98a5f1433fe05287e4745e2",
+    "source_pages": 11,
+    "selected_pages": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      11
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/2f6092ef96111533",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 11,
+      "pages_processed": 6,
+      "pages_excluded": 5,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 66,
+      "sections": 12,
+      "table_fragments": 9,
+      "logical_tables": 9,
+      "images": 0,
+      "warnings": 8,
+      "errors": 8,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.487,
+      "chunks": 223,
+      "chunks_blocked_for_qa": 203,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 253,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 8,
+      "READING_ORDER_REPAIRED": 4,
+      "HEADING_LEVEL_GAP": 3,
+      "SECTION_CONTEXT_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.514,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M079",
+    "key": "discovered",
+    "title": "IFU (Home Collect)",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/158472/download?attachment",
+    "sha256": "ca3baf5bc2a79b78435a65d8b544ae3c8d74973871993bc2030c0e41ace03f18",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/ca3baf5bc2a79b78",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 182,
+      "sections": 8,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 34,
+      "warnings": 4,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.085,
+      "chunks": 145,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "READING_ORDER_REPAIRED": 3,
+      "HEADING_LEVEL_GAP": 3,
+      "VISUAL_CONTENT_UNVERIFIED": 34
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.113,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M080",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (August 24, 2022)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/161300/download",
+    "sha256": "ab5fdffd8f2f21c420990e0c2fbbdcb9ba2182e0818096a79e50b096dff363ed",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/ab5fdffd8f2f21c4",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 21,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.05,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.057,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M081",
+    "key": "discovered",
+    "title": "3009 ProCuity Bed",
+    "family": "declaration_of_conformity",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-82RevE_3009.pdf",
+    "sha256": "d2568777e5e16d584e375e284beaafb1fc9e7917589661454a80814b1220d668",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/d2568777e5e16d58",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 47,
+      "sections": 8,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 1,
+      "warnings": 7,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 16.98,
+      "chunks": 95,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "READING_ORDER_REPAIRED": 2,
+      "HEADING_LEVEL_GAP": 6,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 16.994,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M082",
+    "key": "discovered",
+    "title": "SARS-CoV-2 Acutis Multiplex Assay",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/169314/download?attachment",
+    "sha256": "4c3aa8f2ec271fd17d6c7df5667ab3777a55d5374ed713a4801daf890630fa59",
+    "source_pages": 7,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/4c3aa8f2ec271fd1",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 99,
+      "sections": 9,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 1,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.143,
+      "chunks": 92,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 65,
+      "READING_ORDER_REPAIRED": 1,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.16,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M083",
+    "key": "discovered",
+    "title": "IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/158136/download?attachment",
+    "sha256": "ed84d59e2977b95375ecbfb8d9c178625f569e455d9512eb8dc051ab5442b3a2",
+    "source_pages": 5,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/ed84d59e2977b953",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 5,
+      "pages_processed": 5,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 278,
+      "sections": 27,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 53,
+      "warnings": 14,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.664,
+      "chunks": 217,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "SOURCE_GLYPHS_RESTORED": 75,
+      "READING_ORDER_REPAIRED": 5,
+      "HEADING_LEVEL_GAP": 13,
+      "VISUAL_CONTENT_UNVERIFIED": 53
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.706,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M084",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (December 14, 2021)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/154993/download?attachment",
+    "sha256": "c38b8859fce7ace55adb4b27bab87b5675bc28b96c746ecec229b2a0a525dac3",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/c38b8859fce7ace5",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 17,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.028,
+      "chunks": 12,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.034,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M085",
+    "key": "discovered",
+    "title": "HCP",
+    "family": "hcp_fact_sheet",
+    "url": "https://www.fda.gov/media/169313/download?attachment",
+    "sha256": "d3de2131c7dbeac69b98967063bbac869189d1bf144f0c8e82f5eff1263780c4",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/d3de2131c7dbeac6",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 71,
+      "sections": 12,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 9,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.428,
+      "chunks": 62,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 48,
+      "READING_ORDER_REPAIRED": 2,
+      "HEADING_LEVEL_GAP": 9
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.439,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M086",
+    "key": "discovered",
+    "title": "IFU (Home Collect)",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/155009/download",
+    "sha256": "4b38dca912b6db6c5cc16a8012041da4cf5af79ad324ba30f0bfb018782e3d95",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/4b38dca912b6db6c",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 109,
+      "sections": 4,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 21,
+      "warnings": 2,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.876,
+      "chunks": 86,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "SOURCE_GLYPHS_RESTORED": 3,
+      "READING_ORDER_REPAIRED": 1,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 21
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.929,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M087",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (January 21, 2022)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/155646/download?attachment",
+    "sha256": "442c0feca68454d326336d88d1e1ba67ea843cf0aad64b4575ce28846397393b",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/442c0feca68454d3",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 17,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.025,
+      "chunks": 12,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.029,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M088",
+    "key": "discovered",
+    "title": "Patient",
+    "family": "patient_fact_sheet",
+    "url": "https://www.fda.gov/media/169315/download?attachment",
+    "sha256": "89dd8e4f8778849d9dc68457ce1e769edb9aa83448b541b8e4013dd2b47246ae",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/89dd8e4f8778849d",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 44,
+      "sections": 11,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.273,
+      "chunks": 42,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 28,
+      "READING_ORDER_REPAIRED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.281,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M089",
+    "key": "discovered",
+    "title": "IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/154991/download?attachment",
+    "sha256": "4353976f26f498603fbb07da954179128e28323574558fbddfdf8a131b552047",
+    "source_pages": 45,
+    "selected_pages": [
+      1,
+      9,
+      10,
+      22,
+      43,
+      45
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/4353976f26f49860",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 45,
+      "pages_processed": 6,
+      "pages_excluded": 39,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 150,
+      "sections": 11,
+      "table_fragments": 7,
+      "logical_tables": 7,
+      "images": 6,
+      "warnings": 15,
+      "errors": 6,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 4.128,
+      "chunks": 266,
+      "chunks_blocked_for_qa": 198,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "NATIVE_OCR_NUMERIC_DISAGREEMENT": 3,
+      "SOURCE_GLYPHS_RESTORED": 281,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 6,
+      "READING_ORDER_REPAIRED": 4,
+      "SECTION_CONTEXT_GAP": 4,
+      "HEADING_LEVEL_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "POSSIBLE_TABLE_CONTINUATION": 1,
+      "NATIVE_TEXT_GAP": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 6
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 4.18,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M090",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (July 21, 2022)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/160225/download?attachment",
+    "sha256": "65384f8505c15d89eddc1b6372cd3a3586657b63ebf5037e403f04f2f4b00c0f",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/65384f8505c15d89",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 19,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.024,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 9,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.029,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M091",
+    "key": "discovered",
+    "title": "EUA Summary",
+    "family": "eua_performance_summary",
+    "url": "https://www.fda.gov/media/169312/download?attachment",
+    "sha256": "34debc5b2da6685085bfb5eaf9c42fdc1c2c419488c9c265add41938c841d27a",
+    "source_pages": 12,
+    "selected_pages": [
+      1,
+      3,
+      6,
+      7,
+      8,
+      12
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/34debc5b2da66850",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 12,
+      "pages_processed": 6,
+      "pages_excluded": 6,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 62,
+      "sections": 13,
+      "table_fragments": 7,
+      "logical_tables": 7,
+      "images": 0,
+      "warnings": 5,
+      "errors": 4,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.059,
+      "chunks": 451,
+      "chunks_blocked_for_qa": 360,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 478,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 4,
+      "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 4,
+      "SECTION_CONTEXT_GAP": 3,
+      "HEADING_LEVEL_GAP": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.14,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M092",
+    "key": "discovered",
+    "title": "IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/154060/download?attachment",
+    "sha256": "cea3ed4cffd889b4640e4e272bb2e702b7130f3ea48bc1b247357399af56e291",
+    "source_pages": 13,
+    "selected_pages": [
+      1,
+      3,
+      6,
+      8,
+      9,
+      13
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/cea3ed4cffd889b4",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 13,
+      "pages_processed": 6,
+      "pages_excluded": 7,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 186,
+      "sections": 21,
+      "table_fragments": 3,
+      "logical_tables": 3,
+      "images": 27,
+      "warnings": 5,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 1.061,
+      "chunks": 235,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "READING_ORDER_REPAIRED": 4,
+      "SECTION_CONTEXT_GAP": 4,
+      "VISUAL_CONTENT_UNVERIFIED": 27
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 1.119,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M093",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (July 28, 2022)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/160461/download?attachment",
+    "sha256": "f16955d2093260e8048e47dec6c6ec874b2d75bd5f3a310af70c6f6572adb907",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/f16955d2093260e8",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 21,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.021,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.027,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M094",
+    "key": "discovered",
+    "title": "Revision: 5 (Revision Date: 2024-09-20)",
+    "family": "reprocessing_ifu",
+    "url": "https://www.avalign.com/ifu/RD_IFU-18002E-01_5.pdf",
+    "sha256": "a305288e23bbae28efa94f3a56a91dd7c370a3982574a7de1a54e9f782bc8784",
+    "source_pages": 247,
+    "selected_pages": [
+      1,
+      2,
+      9,
+      62,
+      124,
+      236
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/a305288e23bbae28",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 247,
+      "pages_processed": 6,
+      "pages_excluded": 241,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 152,
+      "sections": 21,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 20,
+      "warnings": 14,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 37.138,
+      "chunks": 380,
+      "chunks_blocked_for_qa": 184,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "OPTIONAL_CONTENT_LAYERS": 1,
+      "SOURCE_GLYPHS_RESTORED": 335,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+      "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+      "READING_ORDER_REPAIRED": 4,
+      "HEADING_LEVEL_GAP": 6,
+      "SECTION_CONTEXT_GAP": 4,
+      "TABLE_HEADERS_UNKNOWN": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 20
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 37.364,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M095",
+    "key": "discovered",
+    "title": "ICTC SARS-CoV-2 RT-PCR Assay",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/167531/download?attachment",
+    "sha256": "d63b5f5004c7c9c1347eb10276b57b97fb1e3717ffe2b35ad3d271fa85165578",
+    "source_pages": 7,
+    "selected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/d63b5f5004c7c9c1",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 97,
+      "sections": 8,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.077,
+      "chunks": 90,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 84,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.091,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M096",
+    "key": "discovered",
+    "title": "IFU",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/152968/download?attachment",
+    "sha256": "007bdf2dc995c8f1a3510ec2962fc3f3de3c646ca185492420f963b555f23b3f",
+    "source_pages": 66,
+    "selected_pages": [
+      1,
+      2,
+      16,
+      33,
+      50,
+      66
+    ],
+    "scope": "selected_page_groups",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/007bdf2dc995c8f1",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 66,
+      "pages_processed": 6,
+      "pages_excluded": 60,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 82,
+      "sections": 4,
+      "table_fragments": 5,
+      "logical_tables": 5,
+      "images": 5,
+      "warnings": 7,
+      "errors": 4,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 53.337,
+      "chunks": 372,
+      "chunks_blocked_for_qa": 326,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 322,
+      "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+      "READING_ORDER_REPAIRED": 5,
+      "SECTION_CONTEXT_GAP": 4,
+      "HEADING_LEVEL_GAP": 2,
+      "TABLE_HEADERS_UNKNOWN": 1,
+      "OVERLAPPING_CELLS": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 5
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": 1.0,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 53.416,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M097",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (October 20, 2021)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/153500/download?attachment",
+    "sha256": "b972d7cec5ff1e14edc928a46eb1ecccf2e3c1500941d200d82c3132f1df90a9",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/b972d7cec5ff1e14",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 18,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.043,
+      "chunks": 13,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 2,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.047,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M098",
+    "key": "discovered",
+    "title": "HCP",
+    "family": "hcp_fact_sheet",
+    "url": "https://www.fda.gov/media/167529/download?attachment",
+    "sha256": "f12dede435c40811cb7b0a7b9e94ecaa66d7df7cdd5fb1531b2e09b5a404e2c5",
+    "source_pages": 3,
+    "selected_pages": [
+      1,
+      2,
+      3
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/f12dede435c40811",
+    "outcome": "extracted_with_findings",
+    "summary": {
+      "pages_total": 3,
+      "pages_processed": 3,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 72,
+      "sections": 13,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 0,
+      "warnings": 10,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.175,
+      "chunks": 63,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 63,
+      "READING_ORDER_REPAIRED": 2,
+      "HEADING_LEVEL_GAP": 10
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.186,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M099",
+    "key": "discovered",
+    "title": "IFU (Home Collect)",
+    "family": "ivd_ifu",
+    "url": "https://www.fda.gov/media/152958/download?attachment",
+    "sha256": "4573a7e036a5dd2ff7c154002116cc710cd2121eb570f72a26f975a2147ead61",
+    "source_pages": 2,
+    "selected_pages": [
+      1,
+      2
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/4573a7e036a5dd2f",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 2,
+      "pages_processed": 2,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 152,
+      "sections": 4,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 16,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.215,
+      "chunks": 135,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 39,
+      "READING_ORDER_REPAIRED": 2,
+      "VISUAL_CONTENT_UNVERIFIED": 16
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.235,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  },
+  {
+    "id": "M100",
+    "key": "discovered",
+    "title": "Letter Granting EUA Revision(s) (July 18, 2023)",
+    "family": "authorization_letter",
+    "url": "https://www.fda.gov/media/170388/download?attachment",
+    "sha256": "30300a8854948b7708596821ad56b39064b556f7aeb7a8de2fc59a299782c333",
+    "source_pages": 1,
+    "selected_pages": [
+      1
+    ],
+    "scope": "full_document",
+    "synthetic": false,
+    "output_path": "results/medtech/runs/30300a8854948b77",
+    "outcome": "extracted_no_detected_issues",
+    "summary": {
+      "pages_total": 1,
+      "pages_processed": 1,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 21,
+      "sections": 0,
+      "table_fragments": 0,
+      "logical_tables": 0,
+      "images": 1,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "elapsed_seconds": 0.023,
+      "chunks": 16,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pymupdf": "1.26.6",
+        "pdfplumber": "0.11.9"
+      }
+    },
+    "finding_codes": {
+      "SOURCE_GLYPHS_RESTORED": 11,
+      "READING_ORDER_REPAIRED": 1,
+      "VISUAL_CONTENT_UNVERIFIED": 1
+    },
+    "invariants": {
+      "unique_block_ids": true,
+      "assembly_cell_reference_coverage": null,
+      "source_pages_accounted": true
+    },
+    "wall_seconds": 0.028,
+    "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+  }
+]

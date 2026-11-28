@@ -1,0 +1,58 @@
+{
+  "id": "M071",
+  "key": "discovered",
+  "title": "Avalign Modular Flex Reamer Vilex",
+  "family": "reprocessing_ifu",
+  "url": "https://www.avalign.com/ifu/RD_IFU-16001E_1.pdf",
+  "sha256": "c2cf4bf002511a5ebb229ce30a3ea486e8f9238ab0993a61d681b5906a2a45a0",
+  "source_pages": 5,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/c2cf4bf002511a5e",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 5,
+    "pages_processed": 5,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 140,
+    "sections": 26,
+    "table_fragments": 5,
+    "logical_tables": 5,
+    "images": 6,
+    "warnings": 9,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.766,
+    "chunks": 198,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 221,
+    "READING_ORDER_REPAIRED": 4,
+    "HEADING_LEVEL_GAP": 8,
+    "TABLE_HEADERS_UNKNOWN": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 6
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.794,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

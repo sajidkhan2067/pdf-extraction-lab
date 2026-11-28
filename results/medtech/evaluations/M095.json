@@ -1,0 +1,58 @@
+{
+  "id": "M095",
+  "key": "discovered",
+  "title": "ICTC SARS-CoV-2 RT-PCR Assay",
+  "family": "ivd_ifu",
+  "url": "https://www.fda.gov/media/167531/download?attachment",
+  "sha256": "d63b5f5004c7c9c1347eb10276b57b97fb1e3717ffe2b35ad3d271fa85165578",
+  "source_pages": 7,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/d63b5f5004c7c9c1",
+  "outcome": "extracted_no_detected_issues",
+  "summary": {
+    "pages_total": 7,
+    "pages_processed": 7,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 97,
+    "sections": 8,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 1,
+    "warnings": 0,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.077,
+    "chunks": 90,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 84,
+    "READING_ORDER_REPAIRED": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.091,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

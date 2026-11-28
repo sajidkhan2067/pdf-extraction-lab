@@ -1,0 +1,52 @@
+{
+  "id": "M026",
+  "key": "licence_fee",
+  "title": "Health Canada medical device licence fee form",
+  "family": "licence_fee_form",
+  "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf",
+  "sha256": "3614ffd5e7802b266ee22a6e49da0ccff3396480740d03be47df566ae4b52e8f",
+  "source_pages": 1,
+  "selected_pages": [
+    1
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/3614ffd5e7802b26",
+  "outcome": "partial_xfa_native_content",
+  "summary": {
+    "pages_total": 1,
+    "pages_processed": 1,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 112,
+    "sections": 0,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 0,
+    "warnings": 2,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.034,
+    "chunks": 109,
+    "chunks_blocked_for_qa": 109,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "XFA_FORM_REVIEW": 1,
+    "XFA_PARTIAL_NATIVE_RECOVERY": 1,
+    "SOURCE_GLYPHS_RESTORED": 2
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.041,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

@@ -1,0 +1,514 @@
+{
+  "source_id": "M036",
+  "url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+  "sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+  "source_pages": 6,
+  "ocr_enabled": false,
+  "states": {
+    "observed": 6
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": "1",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 1 (printed 1)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "1",
+          "raw_text": "1 ",
+          "scheme": "decimal",
+          "value": 1,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 1,
+            "bbox": [
+              387.1300048828125,
+              554.0029907226562,
+              395.1159973144531,
+              567.2249755859375
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "1",
+            "raw_text": "1 ",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                387.1300048828125,
+                554.0029907226562,
+                395.1159973144531,
+                567.2249755859375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": "2",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 2 (printed 2)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "2",
+          "raw_text": "2 ",
+          "scheme": "decimal",
+          "value": 2,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 2,
+            "bbox": [
+              387.1300048828125,
+              554.0029907226562,
+              395.1159973144531,
+              567.2249755859375
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "2",
+            "raw_text": "2 ",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                387.1300048828125,
+                554.0029907226562,
+                395.1159973144531,
+                567.2249755859375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          },
+          {
+            "label": "2025",
+            "raw_text": "2025 ",
+            "scheme": "decimal",
+            "value": 2025,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                501.8999938964844,
+                57.10602951049805,
+                528.8819580078125,
+                71.530029296875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "header",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 3,
+      "physical_index": 2,
+      "pdf_label": null,
+      "printed_label": "3",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 3 (printed 3)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "3",
+          "raw_text": "3 ",
+          "scheme": "decimal",
+          "value": 3,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 3,
+            "bbox": [
+              387.1300048828125,
+              554.0029907226562,
+              395.1159973144531,
+              567.2249755859375
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "3",
+            "raw_text": "3 ",
+            "scheme": "decimal",
+            "value": 3,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 3,
+              "bbox": [
+                387.1300048828125,
+                554.0029907226562,
+                395.1159973144531,
+                567.2249755859375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 4,
+      "physical_index": 3,
+      "pdf_label": null,
+      "printed_label": "4",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 4 (printed 4)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "4",
+          "raw_text": "4 ",
+          "scheme": "decimal",
+          "value": 4,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 4,
+            "bbox": [
+              387.1300048828125,
+              554.0029907226562,
+              395.1159973144531,
+              567.2249755859375
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "4",
+            "raw_text": "4 ",
+            "scheme": "decimal",
+            "value": 4,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 4,
+              "bbox": [
+                387.1300048828125,
+                554.0029907226562,
+                395.1159973144531,
+                567.2249755859375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 5,
+      "physical_index": 4,
+      "pdf_label": null,
+      "printed_label": "5",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 5 (printed 5)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "5",
+          "raw_text": "5 ",
+          "scheme": "decimal",
+          "value": 5,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 5,
+            "bbox": [
+              387.1300048828125,
+              554.0029907226562,
+              395.1159973144531,
+              567.2249755859375
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "5",
+            "raw_text": "5 ",
+            "scheme": "decimal",
+            "value": 5,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 5,
+              "bbox": [
+                387.1300048828125,
+                554.0029907226562,
+                395.1159973144531,
+                567.2249755859375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 6,
+      "physical_index": 5,
+      "pdf_label": null,
+      "printed_label": "6",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 6 (printed 6)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "6",
+          "raw_text": "6 ",
+          "scheme": "decimal",
+          "value": 6,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 6,
+            "bbox": [
+              387.1300048828125,
+              554.0029907226562,
+              395.1159973144531,
+              567.2249755859375
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "6",
+            "raw_text": "6 ",
+            "scheme": "decimal",
+            "value": 6,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 6,
+              "bbox": [
+                387.1300048828125,
+                554.0029907226562,
+                395.1159973144531,
+                567.2249755859375
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [
+    {
+      "scheme": "decimal",
+      "prefix": "",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "first_label": "1",
+      "last_label": "6",
+      "review_state": "unverified"
+    }
+  ],
+  "findings": []
+}

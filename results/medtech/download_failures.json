@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://health.ec.europa.eu/document/download/5f082b2f-8d51-495c-9ab9-985a9f39ece4_en?filename=md_mdcg_2019_9_sscp_en.pdf",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-32RevC_6390.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.jnjmedtech.com/sites/default/files/user_uploaded_assets/pdf_assets/2020-05/eIFU-0902-90-044%20IFU%20NON-STERILE%20SURGICAL%20SPINE.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.fda.gov/media/154112/download?attachment",
+    "error": "not a PDF response"
+  },
+  {
+    "url": "https://www.fda.gov/media/154114/download?attachment",
+    "error": "not a PDF response"
+  },
+  {
+    "url": "https://www.avalign.com/uploads/ifu/RD_IFU-18002E-01 Rev. 6_05Nov2026.pdf",
+    "error": "URL can't contain control characters. '/uploads/ifu/RD_IFU-18002E-01 Rev. 6_05Nov2026.pdf' (found at least ' ')"
+  },
+  {
+    "url": "https://www.avalign.com/uploads/ifu/RD_IFU-18002E-01 Rev. 6_4.pdf",
+    "error": "URL can't contain control characters. '/uploads/ifu/RD_IFU-18002E-01 Rev. 6_4.pdf' (found at least ' ')"
+  },
+  {
+    "url": "https://www.avalign.com/uploads/ifu/RD_IFU-18002E-01 Rev. 6_C.pdf",
+    "error": "URL can't contain control characters. '/uploads/ifu/RD_IFU-18002E-01 Rev. 6_C.pdf' (found at least ' ')"
+  },
+  {
+    "url": "https://www.avalign.com/uploads/ifu/RD_IFU-18002E-01 Rev. 6_B.pdf",
+    "error": "URL can't contain control characters. '/uploads/ifu/RD_IFU-18002E-01 Rev. 6_B.pdf' (found at least ' ')"
+  },
+  {
+    "url": "https://www.avalign.com/uploads/ifu/RD_IFU-18002E-01 Rev. 6_A.pdf",
+    "error": "URL can't contain control characters. '/uploads/ifu/RD_IFU-18002E-01 Rev. 6_A.pdf' (found at least ' ')"
+  },
+  {
+    "url": "https://www.avalign.com/uploads/ifu/RD_IFU-16001C-01 Rev 7 All Languages.pdf",
+    "error": "URL can't contain control characters. '/uploads/ifu/RD_IFU-16001C-01 Rev 7 All Languages.pdf' (found at least ' ')"
+  }
+]

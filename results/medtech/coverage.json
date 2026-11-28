@@ -1,0 +1,947 @@
+[
+  {
+    "id": "C001",
+    "group": "Input and representation",
+    "status": "source_observed",
+    "challenge": "Born-digital PDF",
+    "handling": "Native evidence and structured layout parsing.",
+    "source_id": "M004",
+    "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf"
+  },
+  {
+    "id": "C002",
+    "group": "Input and representation",
+    "status": "spot_checked",
+    "challenge": "Image-only scanned PDF",
+    "handling": "Rendered OCR; selected identifier checked against source.",
+    "source_id": "M023",
+    "source_url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf"
+  },
+  {
+    "id": "C003",
+    "group": "Input and representation",
+    "status": "source_observed",
+    "challenge": "Native text over a large decorative background",
+    "handling": "Independent OCR disagreement; extra OCR text remains a known problem.",
+    "source_id": "M021",
+    "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf"
+  },
+  {
+    "id": "C004",
+    "group": "Input and representation",
+    "status": "source_observed",
+    "challenge": "Document mixing visible content and black bands",
+    "handling": "Dark-band review hint; no inference of blacked-out content.",
+    "source_id": "M017",
+    "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf"
+  },
+  {
+    "id": "C005",
+    "group": "Input and representation",
+    "status": "source_observed",
+    "challenge": "XFA placeholder page",
+    "handling": "Embedded XML recovery, explicitly partial.",
+    "source_id": "M026",
+    "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf"
+  },
+  {
+    "id": "C006",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Encrypted PDF with a correct password",
+    "handling": "Password path implemented; no public password fixture used.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C007",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Encrypted PDF with missing or wrong password",
+    "handling": "Explicit password-required error; not public-corpus tested.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C008",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Corrupt xref or truncated object stream",
+    "handling": "Reader errors and repaired-file warning; no damaged public source benchmark.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C009",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Damaged but reader-repairable PDF",
+    "handling": "Repair status reported; cannot certify recovered objects.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C010",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Embedded PDF portfolio or attachments",
+    "handling": "Attachment count reported; no recursive parsing.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C011",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Optional content layers",
+    "handling": "Layer existence reported; visibility-dependent content needs review.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C012",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Tagged PDF logical structure conflicts with visible layout",
+    "handling": "Not a validated tag-tree fidelity implementation.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C013",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Native DOCX headings and tables",
+    "handling": "Docling adapter implemented; this corpus contains only public PDFs.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C014",
+    "group": "Input and representation",
+    "status": "not_validated",
+    "challenge": "Legacy binary DOC",
+    "handling": "LibreOffice required; not executed here.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C015",
+    "group": "Input and representation",
+    "status": "unit_only",
+    "challenge": "Empty or unsupported upload",
+    "handling": "HTTP input validation checked without generating a PDF.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C016",
+    "group": "Input and representation",
+    "status": "unit_only",
+    "challenge": "Malformed or excessive table dimensions",
+    "handling": "Allocation bound and original-cell retention checked with model objects.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C017",
+    "group": "Page layout and reading order",
+    "status": "source_observed",
+    "challenge": "Single-column narrative",
+    "handling": "Page-local layout with document-wide section state.",
+    "source_id": "M017",
+    "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf"
+  },
+  {
+    "id": "C018",
+    "group": "Page layout and reading order",
+    "status": "spot_checked",
+    "challenge": "Two-column text with tables and figures",
+    "handling": "Selected left-before-right ordering checked on page 4.",
+    "source_id": "M012",
+    "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf"
+  },
+  {
+    "id": "C019",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "Three or more interleaved text columns",
+    "handling": "Recursive gutter logic exists; no independent public gold check.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C020",
+    "group": "Page layout and reading order",
+    "status": "source_observed",
+    "challenge": "Landscape tabular pages",
+    "handling": "Displayed page geometry retained.",
+    "source_id": "M036",
+    "source_url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf"
+  },
+  {
+    "id": "C021",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "Mixed page sizes in one file",
+    "handling": "Each page carries its own size; no separate gold case.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C022",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "Rotated native pages",
+    "handling": "Rotation mapping implemented; no public gold case in this run.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C023",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "Rotated scanned text",
+    "handling": "OCR routing; independent quality may flag failure; no public gold case.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C024",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "Skewed or warped scans",
+    "handling": "No certified deskew or dewarping implementation.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C025",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "CropBox differs from MediaBox",
+    "handling": "Reader display geometry used; no public gold coordinate test.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C026",
+    "group": "Page layout and reading order",
+    "status": "source_observed",
+    "challenge": "Figure inserted into a text column",
+    "handling": "Retained source crop; chart semantics remain unverified.",
+    "source_id": "M012",
+    "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf"
+  },
+  {
+    "id": "C027",
+    "group": "Page layout and reading order",
+    "status": "source_observed",
+    "challenge": "Full-width table among text",
+    "handling": "Spanning bands preserved while ordering column regions.",
+    "source_id": "M011",
+    "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed"
+  },
+  {
+    "id": "C028",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "Sidebar or floating callout overlaps body",
+    "handling": "Geometric ordering can be ambiguous; no certified relation graph.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C029",
+    "group": "Page layout and reading order",
+    "status": "source_observed",
+    "challenge": "Vertical marginal text or printer marks",
+    "handling": "Retained source; may be excluded as furniture imperfectly.",
+    "source_id": "M012",
+    "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf"
+  },
+  {
+    "id": "C030",
+    "group": "Page layout and reading order",
+    "status": "source_observed",
+    "challenge": "Background graphics resemble characters",
+    "handling": "Known extra-text defect; source review required.",
+    "source_id": "M021",
+    "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf"
+  },
+  {
+    "id": "C031",
+    "group": "Page layout and reading order",
+    "status": "source_observed",
+    "challenge": "Large blank gaps",
+    "handling": "Blank space does not itself create a section.",
+    "source_id": "M004",
+    "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf"
+  },
+  {
+    "id": "C032",
+    "group": "Page layout and reading order",
+    "status": "not_validated",
+    "challenge": "Overlapping text layers or exact duplicate glyphs",
+    "handling": "Not exhaustively deduplicated; underlying page evidence retained.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C033",
+    "group": "Headings and document scope",
+    "status": "spot_checked",
+    "challenge": "Numbered section and subsection paths",
+    "handling": "Selected table inherits the 1.3 heading scope.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C034",
+    "group": "Headings and document scope",
+    "status": "source_observed",
+    "challenge": "Roman-numbered sections",
+    "handling": "Parser levels and outline hints; complete hierarchy not gold-scored.",
+    "source_id": "M006",
+    "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf"
+  },
+  {
+    "id": "C035",
+    "group": "Headings and document scope",
+    "status": "source_observed",
+    "challenge": "Unnumbered styled headings",
+    "handling": "Model heading classification and hierarchy stage enabled.",
+    "source_id": "M004",
+    "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf"
+  },
+  {
+    "id": "C036",
+    "group": "Headings and document scope",
+    "status": "spot_checked",
+    "challenge": "Section continuing across parser batches",
+    "handling": "Subsection 1.4 on physical pages 8 and 9 checked.",
+    "source_id": "M017",
+    "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf"
+  },
+  {
+    "id": "C037",
+    "group": "Headings and document scope",
+    "status": "source_observed",
+    "challenge": "Section continues over several physical pages",
+    "handling": "Global state persists until another heading; arbitrary parentage still unverified.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C038",
+    "group": "Headings and document scope",
+    "status": "unit_only",
+    "challenge": "Forty-page uninterrupted section state",
+    "handling": "State logic tested using model objects, not generated PDFs.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C039",
+    "group": "Headings and document scope",
+    "status": "unit_only",
+    "challenge": "Excluded pages may contain missing headings",
+    "handling": "Context reset at unprocessed gaps; no invented parent continuity.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C040",
+    "group": "Headings and document scope",
+    "status": "spot_checked",
+    "challenge": "Table of contents mistaken for header rows",
+    "handling": "Contents entries retained after role repair.",
+    "source_id": "M004",
+    "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf"
+  },
+  {
+    "id": "C041",
+    "group": "Headings and document scope",
+    "status": "source_observed",
+    "challenge": "Running header resembles a section title",
+    "handling": "Repeated margin text and parser furniture labels suppressed.",
+    "source_id": "M011",
+    "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed"
+  },
+  {
+    "id": "C042",
+    "group": "Headings and document scope",
+    "status": "spot_checked",
+    "challenge": "Visible heading partially lost to OCR",
+    "handling": "The specific Annual-progress heading was recovered through rendered OCR routing and source checked.",
+    "source_id": "M017",
+    "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf"
+  },
+  {
+    "id": "C043",
+    "group": "Headings and document scope",
+    "status": "unresolved",
+    "challenge": "Section label inside a form grid",
+    "handling": "Preserved cell plus warning; nested scope not automatically reconstructed.",
+    "source_id": "M001",
+    "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf"
+  },
+  {
+    "id": "C044",
+    "group": "Headings and document scope",
+    "status": "not_validated",
+    "challenge": "Two independent numbering schemes restart",
+    "handling": "No certified semantic disambiguation across appendices.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C045",
+    "group": "Headings and document scope",
+    "status": "not_validated",
+    "challenge": "Heading implied by meaning without typographic cues",
+    "handling": "No general semantic heading oracle.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C046",
+    "group": "Headings and document scope",
+    "status": "not_validated",
+    "challenge": "PDF bookmark points to the wrong visible heading",
+    "handling": "Exact-title outline hints only; bad bookmarks can still mislead.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C047",
+    "group": "Headings and document scope",
+    "status": "source_observed",
+    "challenge": "Heading depth skips a level",
+    "handling": "A warning exposes missing parent levels; no fabricated heading title.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C048",
+    "group": "Headings and document scope",
+    "status": "spot_checked",
+    "challenge": "Paragraph continues across page break",
+    "handling": "Pages 7 and 8 linked without replacing original blocks.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C049",
+    "group": "Tables and relationships",
+    "status": "unresolved",
+    "challenge": "Cover title mistaken for a small one-column table",
+    "handling": "Title/table ambiguity is flagged; the source cells are retained rather than silently deleted.",
+    "source_id": "M004",
+    "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf"
+  },
+  {
+    "id": "C050",
+    "group": "Tables and relationships",
+    "status": "spot_checked",
+    "challenge": "Simple component/value table",
+    "handling": "Selected decimal values and total checked.",
+    "source_id": "M005",
+    "source_url": "https://www.fda.gov/media/156096/download"
+  },
+  {
+    "id": "C051",
+    "group": "Tables and relationships",
+    "status": "spot_checked",
+    "challenge": "Nested grouped column headers",
+    "handling": "Selected mean/SD cells and header associations checked.",
+    "source_id": "M006",
+    "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf"
+  },
+  {
+    "id": "C052",
+    "group": "Tables and relationships",
+    "status": "spot_checked",
+    "challenge": "Merged cells spanning multiple columns",
+    "handling": "Drawn-grid agreement repairs selected profile settings.",
+    "source_id": "M011",
+    "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed"
+  },
+  {
+    "id": "C053",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "Row-spanning header cells",
+    "handling": "Native vector-grid spans retained where dimensions and text agree.",
+    "source_id": "M011",
+    "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed"
+  },
+  {
+    "id": "C054",
+    "group": "Tables and relationships",
+    "status": "spot_checked",
+    "challenge": "Repeated headers across adjacent pages",
+    "handling": "A specific UDI continuation assembled with per-cell source pages.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C055",
+    "group": "Tables and relationships",
+    "status": "unresolved",
+    "challenge": "Continuation without repeated headers",
+    "handling": "Aligned fragments flagged; automatic merge withheld.",
+    "source_id": "M036",
+    "source_url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf"
+  },
+  {
+    "id": "C056",
+    "group": "Tables and relationships",
+    "status": "unresolved",
+    "challenge": "Very dense multi-page fourteen-column schedule",
+    "handling": "Layout and vector grid disagree; affected chunks blocked for Q/A.",
+    "source_id": "M020",
+    "source_url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf"
+  },
+  {
+    "id": "C057",
+    "group": "Tables and relationships",
+    "status": "unresolved",
+    "challenge": "Watermark prevents table structure detection",
+    "handling": "Table 5 omission flagged even though text coverage is high.",
+    "source_id": "M005",
+    "source_url": "https://www.fda.gov/media/156096/download"
+  },
+  {
+    "id": "C058",
+    "group": "Tables and relationships",
+    "status": "unresolved",
+    "challenge": "Multiple options or subrows flattened in one cell",
+    "handling": "Short/long alternatives flagged; pair mapping remains unverified.",
+    "source_id": "M004",
+    "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf"
+  },
+  {
+    "id": "C059",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "Blank form grid with no recovered cells",
+    "handling": "Source region retained as a finding, not an empty logical data table.",
+    "source_id": "M001",
+    "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf"
+  },
+  {
+    "id": "C060",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "Header-only form awaiting user values",
+    "handling": "No values invented for blank fields.",
+    "source_id": "M027",
+    "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/declaration-of-conformity.pdf"
+  },
+  {
+    "id": "C061",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "Key/value grid misclassified as column headers",
+    "handling": "Generic model header roles can be wrong; complete form semantics unverified.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C062",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "Long identifiers wrapped over several lines",
+    "handling": "Raw strings and cell evidence retained; full identifier precision not scored.",
+    "source_id": "M007",
+    "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf"
+  },
+  {
+    "id": "C063",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "More than one table on a page",
+    "handling": "Separate fragment identities and source boxes.",
+    "source_id": "M012",
+    "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf"
+  },
+  {
+    "id": "C064",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "Table embedded within a figure or diagram",
+    "handling": "Source crop retained; model may use figure caption for the table region.",
+    "source_id": "M012",
+    "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf"
+  },
+  {
+    "id": "C065",
+    "group": "Tables and relationships",
+    "status": "not_validated",
+    "challenge": "Horizontal panels with repeated row keys",
+    "handling": "Key-based assembly implemented; no public source gold case.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C066",
+    "group": "Tables and relationships",
+    "status": "not_validated",
+    "challenge": "Row split across a page boundary",
+    "handling": "Blank-key ambiguity flags review; general row stitching not implemented.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C067",
+    "group": "Tables and relationships",
+    "status": "not_validated",
+    "challenge": "Nested table inside a table cell",
+    "handling": "Not a certified nested-table representation.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C068",
+    "group": "Tables and relationships",
+    "status": "not_validated",
+    "challenge": "Continuation after an intervening full-page image",
+    "handling": "Explicit continued marker required; not public gold-tested.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C069",
+    "group": "Tables and relationships",
+    "status": "not_validated",
+    "challenge": "A second table reuses the same caption number",
+    "handling": "Caption, scope and gap checks reduce joins; no universal guarantee.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C070",
+    "group": "Tables and relationships",
+    "status": "not_validated",
+    "challenge": "Borderless table indistinguishable from columns of prose",
+    "handling": "Learned table detection; vector fallback cannot establish its grid.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C071",
+    "group": "Tables and relationships",
+    "status": "source_observed",
+    "challenge": "Internal group heading spans an entire table",
+    "handling": "Preserved as source cells; row role may remain ambiguous.",
+    "source_id": "M036",
+    "source_url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf"
+  },
+  {
+    "id": "C072",
+    "group": "Tables and relationships",
+    "status": "not_validated",
+    "challenge": "Table changes schema halfway through continuation",
+    "handling": "Schema conflict finding withholds merge.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C073",
+    "group": "Tables and relationships",
+    "status": "unit_only",
+    "challenge": "Invalid spans and overlapping grid positions",
+    "handling": "Error findings retain original cells; model-object tests.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C074",
+    "group": "Text, values and OCR",
+    "status": "spot_checked",
+    "challenge": "Decimal values with units in a header",
+    "handling": "Selected values and microlitre header retained.",
+    "source_id": "M005",
+    "source_url": "https://www.fda.gov/media/156096/download"
+  },
+  {
+    "id": "C075",
+    "group": "Text, values and OCR",
+    "status": "spot_checked",
+    "challenge": "Trailing zero and mean/SD pairs",
+    "handling": "Selected exact source strings checked.",
+    "source_id": "M006",
+    "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf"
+  },
+  {
+    "id": "C076",
+    "group": "Text, values and OCR",
+    "status": "unit_only",
+    "challenge": "Negative signs versus typographic minus",
+    "handling": "Explicit numeric parser and source strings; no float coercion.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C077",
+    "group": "Text, values and OCR",
+    "status": "unit_only",
+    "challenge": "Missing dash versus numeric zero",
+    "handling": "Missing remains distinct from zero.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C078",
+    "group": "Text, values and OCR",
+    "status": "unit_only",
+    "challenge": "Locale-ambiguous numbers",
+    "handling": "Ambiguous commas/decimals rejected by numeric conversion.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C079",
+    "group": "Text, values and OCR",
+    "status": "unit_only",
+    "challenge": "Inequalities, ranges and unit-bearing strings",
+    "handling": "Raw strings retained; simple numeric coercion rejects them.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C080",
+    "group": "Text, values and OCR",
+    "status": "source_observed",
+    "challenge": "Spaces inside a printed number",
+    "handling": "Raw evidence retained; strict conversion refuses ambiguous spacing.",
+    "source_id": "M020",
+    "source_url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf"
+  },
+  {
+    "id": "C081",
+    "group": "Text, values and OCR",
+    "status": "source_observed",
+    "challenge": "Percentage, comparator and confidence range in one cell",
+    "handling": "Text retained; no certified semantic decomposition.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C082",
+    "group": "Text, values and OCR",
+    "status": "source_observed",
+    "challenge": "Degree symbols and symbol labels",
+    "handling": "Original text and source crop retained.",
+    "source_id": "M012",
+    "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf"
+  },
+  {
+    "id": "C083",
+    "group": "Text, values and OCR",
+    "status": "source_observed",
+    "challenge": "Scientific gene and variant identifiers",
+    "handling": "Selected columns checked, complete transcription not established.",
+    "source_id": "M007",
+    "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf"
+  },
+  {
+    "id": "C084",
+    "group": "Text, values and OCR",
+    "status": "source_observed",
+    "challenge": "Multiple languages in one document",
+    "handling": "Raw text retained without translation; language hints are heuristic.",
+    "source_id": "M016",
+    "source_url": "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Sensortechnologie/Mscio_1123/IC-IFC_M.scio_DE_EN_FR_ES_PT_IT_NL_V02_WEB.pdf"
+  },
+  {
+    "id": "C085",
+    "group": "Text, values and OCR",
+    "status": "not_validated",
+    "challenge": "Non-English scans without language packs",
+    "handling": "English OCR cannot certify them; install appropriate packs.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C086",
+    "group": "Text, values and OCR",
+    "status": "not_validated",
+    "challenge": "Tiny, blurred or severely compressed print",
+    "handling": "Quality diagnostics may flag it; no comprehensive public gold corpus.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C087",
+    "group": "Text, values and OCR",
+    "status": "not_validated",
+    "challenge": "Handwritten values or signature transcription",
+    "handling": "Source crop only; handwriting and identity are unverified.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C088",
+    "group": "Text, values and OCR",
+    "status": "source_observed",
+    "challenge": "Handwritten signature on an otherwise typed form",
+    "handling": "Retained visually, never treated as verified identity or transcription.",
+    "source_id": "M023",
+    "source_url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf"
+  },
+  {
+    "id": "C089",
+    "group": "Text, values and OCR",
+    "status": "not_validated",
+    "challenge": "Correct alphabet but wrong native character mapping",
+    "handling": "Can evade bad-character tests; rendered comparison is imperfect.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C090",
+    "group": "Evidence and operational limits",
+    "status": "spot_checked",
+    "challenge": "Cell still points to page 5 after merging",
+    "handling": "Explicit original source-page assertion and browser inspection.",
+    "source_id": "M014",
+    "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf"
+  },
+  {
+    "id": "C091",
+    "group": "Evidence and operational limits",
+    "status": "source_observed",
+    "challenge": "Printed pagination differs from physical page count",
+    "handling": "Citations use physical pages; printed numbers are source text.",
+    "source_id": "M017",
+    "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf"
+  },
+  {
+    "id": "C092",
+    "group": "Evidence and operational limits",
+    "status": "source_observed",
+    "challenge": "Document is marked revoked or outdated",
+    "handling": "Source text preserved; corpus membership is not a clinical-use endorsement.",
+    "source_id": "M005",
+    "source_url": "https://www.fda.gov/media/156096/download"
+  },
+  {
+    "id": "C093",
+    "group": "Evidence and operational limits",
+    "status": "source_observed",
+    "challenge": "Document version and certificate dates",
+    "handling": "Source hashes prevent silent replacement; selected dates checked.",
+    "source_id": "M021",
+    "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf"
+  },
+  {
+    "id": "C094",
+    "group": "Evidence and operational limits",
+    "status": "source_observed",
+    "challenge": "Conditional XFA visibility and computed fields",
+    "handling": "Explicit partial mode; calculations and hidden branches not executed.",
+    "source_id": "M026",
+    "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf"
+  },
+  {
+    "id": "C095",
+    "group": "Evidence and operational limits",
+    "status": "source_observed",
+    "challenge": "XFA contains base64 images and scripts",
+    "handling": "Only text-bearing fields and dataset leaves read; image/script execution excluded.",
+    "source_id": "M026",
+    "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf"
+  },
+  {
+    "id": "C096",
+    "group": "Evidence and operational limits",
+    "status": "not_validated",
+    "challenge": "AcroForm checkboxes with off or hidden states",
+    "handling": "Widget values exposed where supplied; all state semantics not gold-tested.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C097",
+    "group": "Evidence and operational limits",
+    "status": "not_validated",
+    "challenge": "PDF annotations affect interpretation",
+    "handling": "Annotation content preserved; no complete editorial relationship graph.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C098",
+    "group": "Evidence and operational limits",
+    "status": "source_observed",
+    "challenge": "Chart or isotherm values embedded in graphics",
+    "handling": "Crop and labels retained; scientific meaning not extracted as certified data.",
+    "source_id": "M012",
+    "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf"
+  },
+  {
+    "id": "C099",
+    "group": "Evidence and operational limits",
+    "status": "not_validated",
+    "challenge": "Equation, chemical structure or reaction diagram",
+    "handling": "No certified formula or chemical-semantic extraction.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C100",
+    "group": "Evidence and operational limits",
+    "status": "unit_only",
+    "challenge": "Document-wide source digest integrity",
+    "handling": "Every downloaded public PDF checked against its recorded SHA-256.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C101",
+    "group": "Evidence and operational limits",
+    "status": "unit_only",
+    "challenge": "Upload, source preview and portable exports",
+    "handling": "API exercised with an actual public PDF.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C102",
+    "group": "Evidence and operational limits",
+    "status": "unit_only",
+    "challenge": "Reviewer status survives reload and export",
+    "handling": "Persistence checked through the API and browser.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C103",
+    "group": "Evidence and operational limits",
+    "status": "source_observed",
+    "challenge": "High token recall hides a structural failure",
+    "handling": "Documented counterexample: complete-looking text without Table 5 structure.",
+    "source_id": "M005",
+    "source_url": "https://www.fda.gov/media/156096/download"
+  },
+  {
+    "id": "C104",
+    "group": "Evidence and operational limits",
+    "status": "not_validated",
+    "challenge": "A thousand pages of full learned OCR/layout extraction",
+    "handling": "Bounded batches are implemented; this scale is not claimed as tested.",
+    "source_id": null,
+    "source_url": null
+  },
+  {
+    "id": "C105",
+    "group": "Evidence and operational limits",
+    "status": "not_validated",
+    "challenge": "All private templates and every future corner-case combination",
+    "handling": "Public proxies cannot establish this coverage or universal accuracy.",
+    "source_id": null,
+    "source_url": null
+  }
+]

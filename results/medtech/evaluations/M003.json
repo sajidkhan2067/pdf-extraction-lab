@@ -1,0 +1,60 @@
+{
+  "id": "M003",
+  "key": "cear",
+  "title": "Clinical evaluation assessment report template",
+  "family": "clinical_evaluation_assessment_template",
+  "url": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf",
+  "sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+  "source_pages": 31,
+  "selected_pages": [
+    1,
+    2,
+    8,
+    16,
+    23,
+    31
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/2f4250cf66857b3f",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 31,
+    "pages_processed": 6,
+    "pages_excluded": 25,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 97,
+    "sections": 16,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 0,
+    "warnings": 24,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.432,
+    "chunks": 78,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "NATIVE_TEXT_RECOVERED": 8,
+    "SOURCE_GLYPHS_RESTORED": 77,
+    "READING_ORDER_REPAIRED": 3,
+    "HEADING_LEVEL_GAP": 11,
+    "SECTION_CONTEXT_GAP": 4,
+    "NATIVE_TEXT_GAP": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.455,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

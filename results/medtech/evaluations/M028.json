@@ -1,0 +1,59 @@
+{
+  "id": "M028",
+  "key": "foreign_risk",
+  "title": "Health Canada foreign risk notification form",
+  "family": "foreign_risk_notification_form",
+  "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/reports-publications/medeffect-canada/foreign-risk-notification-medical-devices-form.pdf",
+  "sha256": "b4a17d442e0fa6b63cd9a00e4db3d0f4bf7e04eaeca4f051e9107854a4b57f9e",
+  "source_pages": 12,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    12
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/b4a17d442e0fa6b6",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 12,
+    "pages_processed": 6,
+    "pages_excluded": 6,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 227,
+    "sections": 11,
+    "table_fragments": 1,
+    "logical_tables": 1,
+    "images": 12,
+    "warnings": 5,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.588,
+    "chunks": 188,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 123,
+    "READING_ORDER_REPAIRED": 3,
+    "HEADING_LEVEL_GAP": 2,
+    "SECTION_CONTEXT_GAP": 3,
+    "VISUAL_CONTENT_UNVERIFIED": 12
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.614,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

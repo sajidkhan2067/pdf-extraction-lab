@@ -1,0 +1,139 @@
+# Extraction and review architecture
+
+This is a modular, local Python application for extracting evidence from PDFs
+and reviewing it before retrieval. It processes actual pages in bounded batches,
+reconstructs document relationships, and preserves references back to the source.
+It does not use a fixed MedTech document template.
+
+## Processing flow
+
+```mermaid
+flowchart TD
+    A[Upload or CLI] --> B[Inspect every physical page]
+    B --> C{Usable native text?}
+    C -->|Yes| D[Layout and table parser]
+    C -->|No or unreliable| E[Rendered OCR and parser]
+    D --> F[Canonical blocks and cells]
+    E --> F
+    F --> G[Order blocks and assemble sections]
+    G --> H[Normalize and link table fragments]
+    H --> I[Compare source evidence and flag risks]
+    I --> J[Source review and exports]
+    J --> K[Contextual retrieval chunks]
+```
+
+This diagram shows the main PDF path. Native-only mode is an explicitly limited
+fallback. Embedded XFA XML is a separate partial recovery path. DOCX uses a native
+document adapter; legacy DOC first requires LibreOffice conversion.
+
+## Boundaries and contracts
+
+| Layer | Modules | Contract |
+| --- | --- | --- |
+| Entry points | `web`, `cli` | File, options, job directory and progress callback |
+| Inspection | `preflight` | Physical pages, native lines, fonts, geometry, form and layer hints |
+| Parser interface | `parsing` | Replaceable `Parser` protocol returning typed blocks and table fragments |
+| Relationship reconstruction | `layout`, `tables` | Ordered blocks, heading paths, section membership and logical tables |
+| Source comparison | `source_grid`, `ocr`, `quality` | Evidence, supported repairs and explicit findings |
+| Partial form recovery | `xfa` | XML-backed text with XPath references rather than invented page coordinates |
+| Page identity | `page_labels`, `pagination` | Explicit PDF metadata, printed-number observations, typed citation lookup and conflicts |
+| Retrieval records | `chunking` | Raw values, contextual metadata, source references and known-risk gate |
+| Persistence | `storage`, `exports` | Atomic job metadata, review state and portable outputs |
+
+`models.py` defines Pydantic contracts for `Options`, `Page`, `Source`, `Block`,
+`Cell`, `Table`, `LogicalTable`, `Section`, `Finding`, `Chunk` and `Result`.
+Derived tables retain references to original cells. Supported cell repairs retain
+the original parser cells too. Strings and exact raw values remain available
+even when a readable Markdown or CSV representation simplifies their layout.
+
+## Dynamic layouts and page boundaries
+
+`Options.pages=None` is the normal upload behavior. The orchestrator enumerates
+all physical pages from the uploaded file. Explicit page selections are optional
+and recorded as partial runs. The benchmark's recorded page selections belong to
+the evaluation harness and do not control normal uploads.
+
+Native/OCR routing is decided for each page. Consecutive pages with the same
+routing are grouped up to `batch_pages`, which defaults to eight. Reading order
+is recomputed for each page from detected blocks, gaps and spanning regions.
+This supports layout variation within a document, with fallible geometry rules.
+
+Section assembly runs after parsing the batches, using one document-wide heading
+stack. Numbering, model heading levels and matching PDF outlines provide evidence.
+Unprocessed gaps reset unknown parent context. Missing headings or incorrect
+model classifications can still attach text to the wrong section. Unnumbered
+heading depth is particularly vulnerable when parser batches infer different
+hierarchies.
+
+Table normalization retains row and column spans, header paths, captions and
+cell references. Continuation assembly compares candidate fragments using
+caption identity, schemas, headings and boundary evidence. It supports candidate
+vertical and horizontal joins. Inferred joins remain unverified. Headerless,
+nested, interrupted or changing-schema tables can remain separate or be wrong.
+
+See [DYNAMIC_LAYOUTS.md](docs/DYNAMIC_LAYOUTS.md) for measured coverage and limits.
+
+## Evidence and review
+
+The [page-numbering standard](docs/PAGE_NUMBERING.md) keeps physical page
+position, explicit PDF labels and observed printed numbers separate. Physical
+position is the source key. Pagination observations retain candidates and do
+not fill missing labels or select the first duplicate. `pagination.json` and
+`page_map.csv` expose the mapping; chunks retain typed page references.
+
+PDF references use physical one-based page numbers and display-page point
+coordinates with a top-left origin. Document-native and XFA sources can instead
+have a `native_ref` without page coordinates. The source viewer renders the
+original page and highlights the recorded box when available.
+
+The source-grid comparator examines drawn grids independently of the layout
+model. A span repair requires matching dimensions, strong geometric overlap and
+at least 98% token agreement. Disagreement produces a finding. Native token
+recall checks omission of available text, not table relationships or precision.
+The rendered comparison uses Tesseract like the main OCR path, so agreement is
+correlated evidence, not independent ground truth.
+
+The review UI persists finding decisions and notes. `acknowledged` does not mean
+correct. Every retrieval chunk starts as `unverified`; a detected severe risk
+sets `blocked_for_qa=true`. Absence of a blocking flag is not a correctness
+certificate. Automated checks do not detect every wrong value or association.
+
+## Runtime and persistence
+
+- The web application runs one processing worker in a thread pool and keeps job
+  state in local directories keyed by opaque UUIDs. It is a single-user tool.
+- Parser conversion runs with bounded page batches and configurable timeouts.
+  A timeout or partial conversion yields a visible fallback finding.
+- Successful parser checkpoints include the source SHA-256, physical page group,
+  OCR choice, semantic options and Docling version. A successful checkpoint can
+  be reused after interruption. This is page-batch resume, not incremental
+  extraction of arbitrary edits to a document.
+- Exports and metadata are written atomically. Raw model output and diagnostics
+  remain in the job directory; the portable ZIP omits those raw checkpoints.
+- The web upload limit is 100 MB. There is no fixed total-page limit in the
+  extraction loop, but CPU, memory, disk and time remain finite. Oversized table
+  grids are retained as source cells with a finding instead of allocating an
+  unbounded dense grid.
+
+Current output files are `document.json`, `document.md`, table CSVs,
+`chunks.jsonl`, `issues.json`, `review.json` and source figure crops. The app does
+not deploy a vector database or an answer-generation model.
+
+## Deployment choices
+
+The provided implementation needs no paid API key and performs document
+processing locally after dependencies and models are downloaded. Run it on a
+workstation, or package the same Python service in a container on an AWS host.
+The Docker recipe is provided but has not been built in this environment.
+
+A future production deployment can separate upload storage, a job queue,
+isolated workers, review storage and retrieval indexing. An AWS implementation
+could use S3, SQS and ECS or AWS Batch with a database for jobs and review state.
+Those services are architecture options, not implemented integrations. The
+`Parser` protocol is the extension point for Textract or a hosted vision parser;
+neither has been benchmarked in this implementation.
+
+Before shared access, implement authentication, tenant isolation, authorization,
+resource quotas and a policy for retaining originals. Before enabling clinical
+or other consequential Q/A, define source-grounded acceptance criteria and a
+review/release process using representative documents from the actual workflow.

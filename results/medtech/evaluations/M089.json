@@ -1,0 +1,64 @@
+{
+  "id": "M089",
+  "key": "discovered",
+  "title": "IFU",
+  "family": "ivd_ifu",
+  "url": "https://www.fda.gov/media/154991/download?attachment",
+  "sha256": "4353976f26f498603fbb07da954179128e28323574558fbddfdf8a131b552047",
+  "source_pages": 45,
+  "selected_pages": [
+    1,
+    9,
+    10,
+    22,
+    43,
+    45
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/4353976f26f49860",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 45,
+    "pages_processed": 6,
+    "pages_excluded": 39,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 150,
+    "sections": 11,
+    "table_fragments": 7,
+    "logical_tables": 7,
+    "images": 6,
+    "warnings": 15,
+    "errors": 6,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 4.128,
+    "chunks": 266,
+    "chunks_blocked_for_qa": 198,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "NATIVE_OCR_NUMERIC_DISAGREEMENT": 3,
+    "SOURCE_GLYPHS_RESTORED": 281,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 6,
+    "READING_ORDER_REPAIRED": 4,
+    "SECTION_CONTEXT_GAP": 4,
+    "HEADING_LEVEL_GAP": 4,
+    "TABLE_HEADERS_UNKNOWN": 1,
+    "POSSIBLE_TABLE_CONTINUATION": 1,
+    "NATIVE_TEXT_GAP": 2,
+    "VISUAL_CONTENT_UNVERIFIED": 6
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 4.18,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

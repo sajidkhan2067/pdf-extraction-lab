@@ -1,0 +1,66 @@
+{
+  "id": "M001",
+  "key": "pmcf_evaluation",
+  "title": "PMCF evaluation report template",
+  "family": "pmcf_report_template",
+  "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+  "sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+  "source_pages": 10,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/3ea53b2ed18ff2f1",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 10,
+    "pages_processed": 10,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 117,
+    "sections": 21,
+    "table_fragments": 4,
+    "logical_tables": 3,
+    "images": 0,
+    "warnings": 14,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.124,
+    "chunks": 124,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "NATIVE_TEXT_RECOVERED": 4,
+    "SOURCE_GLYPHS_RESTORED": 118,
+    "READING_ORDER_REPAIRED": 3,
+    "HEADING_LEVEL_GAP": 4,
+    "TABLE_HEADERS_UNKNOWN": 3,
+    "TABLE_REGION_WITHOUT_CELLS": 1,
+    "NATIVE_TEXT_GAP": 1,
+    "SECTION_LABEL_INSIDE_TABLE": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.156,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

@@ -1,0 +1,311 @@
+{
+  "source_id": "M024",
+  "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-67RevE_1105.pdf",
+  "sha256": "9f85b8efb0c4a74bd8115acfaaf2db82ac62982e3121b6a5f426bca795d87ae9",
+  "source_pages": 3,
+  "ocr_enabled": true,
+  "states": {
+    "observed": 3
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": "1",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 1 (printed 1)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "1",
+          "raw_text": "pg. 1 FM-1005, Rev D.0",
+          "scheme": "decimal",
+          "value": 1,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 1,
+            "bbox": [
+              107.64,
+              728.28,
+              525.96,
+              739.44
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "rendered_ocr",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": 87.4973434,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "1",
+            "raw_text": "pg. 1 FM-1005, Rev D.0",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                107.64,
+                728.28,
+                525.96,
+                739.44
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "rendered_ocr",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": 87.4973434,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          },
+          {
+            "label": "WI-350",
+            "raw_text": "WI-350",
+            "scheme": "prefixed_decimal",
+            "value": 350,
+            "prefix": "WI-",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                509.40000000000003,
+                740.1600000000001,
+                526.32,
+                743.76
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "rendered_ocr",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": 66.626205,
+            "score": 0.18,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "success",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": "2",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 2 (printed 2)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "2",
+          "raw_text": "pg. 2 FIM-1005, Rev 0.0",
+          "scheme": "decimal",
+          "value": 2,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 2,
+            "bbox": [
+              107.28,
+              727.9200000000001,
+              525.6,
+              739.08
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "rendered_ocr",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": 76.3936722,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "2",
+            "raw_text": "pg. 2 FIM-1005, Rev 0.0",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                107.28,
+                727.9200000000001,
+                525.6,
+                739.08
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "rendered_ocr",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": 76.3936722,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "success",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 3,
+      "physical_index": 2,
+      "pdf_label": null,
+      "printed_label": "3",
+      "printed_status": "observed",
+      "printed_confidence": "high",
+      "display": "PDF page 3 (printed 3)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "3",
+          "raw_text": "pg. 3 FM-1005, Rev D.0",
+          "scheme": "decimal",
+          "value": 3,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 3,
+            "bbox": [
+              107.28,
+              728.28,
+              525.6,
+              736.2
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "rendered_ocr",
+          "explicit": true,
+          "reliable": true,
+          "ocr_confidence": 92.0670044,
+          "score": 1.0,
+          "evidence": [
+            "explicit_page_marker",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "3",
+            "raw_text": "pg. 3 FM-1005, Rev D.0",
+            "scheme": "decimal",
+            "value": 3,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 3,
+              "bbox": [
+                107.28,
+                728.28,
+                525.6,
+                736.2
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "rendered_ocr",
+            "explicit": true,
+            "reliable": true,
+            "ocr_confidence": 92.0670044,
+            "score": 1.0,
+            "evidence": [
+              "explicit_page_marker",
+              "adjacent_number_sequence"
+            ]
+          },
+          {
+            "label": "WI-350",
+            "raw_text": "WI-350",
+            "scheme": "prefixed_decimal",
+            "value": 350,
+            "prefix": "WI-",
+            "total": null,
+            "source": {
+              "page": 3,
+              "bbox": [
+                509.04,
+                739.8000000000001,
+                525.6,
+                743.4
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "rendered_ocr",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": 90.807823,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "high",
+        "pdf_label_agrees": null,
+        "ocr_status": "success",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [
+    {
+      "scheme": "decimal",
+      "prefix": "",
+      "physical_pages": [
+        1,
+        2,
+        3
+      ],
+      "first_label": "1",
+      "last_label": "3",
+      "review_state": "unverified"
+    }
+  ],
+  "findings": []
+}

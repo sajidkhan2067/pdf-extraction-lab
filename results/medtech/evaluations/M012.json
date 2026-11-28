@@ -1,0 +1,65 @@
+{
+  "id": "M012",
+  "key": "cryo_ifu",
+  "title": "Boston Scientific classic cryoablation needle IFU",
+  "family": "multilingual_ifu",
+  "url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+  "sha256": "9004cd8a7c00c149ed949898990c71b9587a38215ba3743e992aaafe21f4da51",
+  "source_pages": 60,
+  "selected_pages": [
+    1,
+    4,
+    5,
+    15,
+    30,
+    56
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/9004cd8a7c00c149",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 60,
+    "pages_processed": 6,
+    "pages_excluded": 54,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 211,
+    "sections": 25,
+    "table_fragments": 4,
+    "logical_tables": 4,
+    "images": 8,
+    "warnings": 30,
+    "errors": 1,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 2.698,
+    "chunks": 261,
+    "chunks_blocked_for_qa": 156,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "NATIVE_OCR_NUMERIC_DISAGREEMENT": 1,
+    "NATIVE_TEXT_RECOVERED": 8,
+    "SOURCE_GLYPHS_RESTORED": 89,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 1,
+    "READING_ORDER_REPAIRED": 3,
+    "HEADING_LEVEL_GAP": 13,
+    "SECTION_CONTEXT_GAP": 4,
+    "TABLE_HEADERS_UNKNOWN": 2,
+    "BROKEN_CHARACTER_MAPPING": 1,
+    "NATIVE_TEXT_GAP": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 8
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 2.755,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "M029",
+  "key": "fsn_explainer",
+  "title": "MHRA field safety notice explainer",
+  "family": "safety_notice_explainer",
+  "url": "https://assets.publishing.service.gov.uk/media/684ac60431f1fc7d0801ab76/FSN_flyer_02.05.2025.pdf",
+  "sha256": "7d230aac840927db04209276ddcc13db6557b5e0c89ae8ec800f183e5e0fcacf",
+  "source_pages": 1,
+  "selected_pages": [
+    1
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/7d230aac840927db",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 1,
+    "pages_processed": 1,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 11,
+    "sections": 3,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 1,
+    "warnings": 1,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.027,
+    "chunks": 9,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 9,
+    "HEADING_LEVEL_GAP": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.031,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

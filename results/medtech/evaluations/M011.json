@@ -1,0 +1,62 @@
+{
+  "id": "M011",
+  "key": "philips_config",
+  "title": "Philips IntelliVue configuration guide",
+  "family": "configuration_manual",
+  "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+  "sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+  "source_pages": 316,
+  "selected_pages": [
+    1,
+    42,
+    43,
+    158,
+    306,
+    316
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/c3aacfa309f9300b",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 316,
+    "pages_processed": 6,
+    "pages_excluded": 310,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 120,
+    "sections": 8,
+    "table_fragments": 7,
+    "logical_tables": 7,
+    "images": 3,
+    "warnings": 12,
+    "errors": 3,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 19.546,
+    "chunks": 593,
+    "chunks_blocked_for_qa": 32,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 40,
+    "TABLE_VECTOR_GRID_RECONCILED": 2,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+    "READING_ORDER_REPAIRED": 2,
+    "SECTION_CONTEXT_GAP": 3,
+    "HEADING_LEVEL_GAP": 4,
+    "TABLE_HEADERS_UNKNOWN": 5,
+    "VISUAL_CONTENT_UNVERIFIED": 3
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 19.773,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

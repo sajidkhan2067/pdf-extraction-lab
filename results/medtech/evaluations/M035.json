@@ -1,0 +1,61 @@
+{
+  "id": "M035",
+  "key": "amulet_ifu",
+  "title": "Amplatzer Amulet IFU",
+  "family": "implant_ifu",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+  "sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+  "source_pages": 27,
+  "selected_pages": [
+    1,
+    12,
+    13,
+    14,
+    21,
+    27
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/91c592b74067223b",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 27,
+    "pages_processed": 6,
+    "pages_excluded": 21,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 328,
+    "sections": 33,
+    "table_fragments": 7,
+    "logical_tables": 7,
+    "images": 6,
+    "warnings": 22,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 15.243,
+    "chunks": 428,
+    "chunks_blocked_for_qa": 108,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "OCR_LOW_QUALITY": 1,
+    "OCR_TEXT_DISAGREEMENT": 1,
+    "SOURCE_GLYPHS_RESTORED": 31,
+    "READING_ORDER_REPAIRED": 4,
+    "HEADING_LEVEL_GAP": 17,
+    "SECTION_CONTEXT_GAP": 3,
+    "VISUAL_CONTENT_UNVERIFIED": 6
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 15.307,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

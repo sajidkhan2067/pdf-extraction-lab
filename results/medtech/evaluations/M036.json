@@ -1,0 +1,60 @@
+{
+  "id": "M036",
+  "key": "mdcg_work",
+  "title": "MDCG work programme January 2025",
+  "family": "regulatory_work_programme",
+  "url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+  "sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+  "source_pages": 6,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/856c305d059d7dde",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 6,
+    "pages_processed": 6,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 32,
+    "sections": 1,
+    "table_fragments": 6,
+    "logical_tables": 6,
+    "images": 1,
+    "warnings": 9,
+    "errors": 6,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.45,
+    "chunks": 294,
+    "chunks_blocked_for_qa": 294,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 242,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 6,
+    "READING_ORDER_REPAIRED": 1,
+    "TABLE_HEADERS_UNKNOWN": 4,
+    "POSSIBLE_TABLE_CONTINUATION": 5,
+    "VISUAL_CONTENT_UNVERIFIED": 1
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.477,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

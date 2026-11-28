@@ -1,0 +1,32 @@
+{
+  "source_id": "M086",
+  "url": "https://www.fda.gov/media/155009/download",
+  "sha256": "4b38dca912b6db6c5cc16a8012041da4cf5af79ad324ba30f0bfb018782e3d95",
+  "source_pages": 1,
+  "ocr_enabled": false,
+  "states": {
+    "not_detected": 1
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 1",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [],
+  "findings": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "M002",
+  "key": "psur",
+  "title": "PSUR guidance and template",
+  "family": "psur_guidance_template",
+  "url": "https://health.ec.europa.eu/document/download/a7df24c3-d4a3-4218-a8e0-726febfa01c2_en?filename=mdcg_2022-21_en.pdf",
+  "sha256": "d1dc8af739e0eb1f92f2a3c8291703544a2d47008ade812cfff009f4342ea3f4",
+  "source_pages": 40,
+  "selected_pages": [
+    1,
+    10,
+    20,
+    30,
+    31,
+    40
+  ],
+  "scope": "selected_page_groups",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/d1dc8af739e0eb1f",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 40,
+    "pages_processed": 6,
+    "pages_excluded": 34,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 47,
+    "sections": 6,
+    "table_fragments": 5,
+    "logical_tables": 5,
+    "images": 0,
+    "warnings": 8,
+    "errors": 8,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.912,
+    "chunks": 185,
+    "chunks_blocked_for_qa": 174,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 109,
+    "TABLE_VECTOR_GRID_DISAGREEMENT": 3,
+    "SECTION_CONTEXT_GAP": 4,
+    "HEADING_LEVEL_GAP": 1,
+    "TABLE_HEADERS_UNKNOWN": 3,
+    "UNRESOLVED_TABLE_CAPTION": 5
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.966,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

@@ -1,0 +1,670 @@
+{
+  "scope": "Selected source-reviewed facts only. This is not overall extraction accuracy.",
+  "checks": [
+    {
+      "id": "A001",
+      "source_id": "M004",
+      "key": "darco",
+      "pages": [
+        3
+      ],
+      "challenge": "Contents entry remains a data row",
+      "expected": "Introduction",
+      "observed": "Introduction",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A002",
+      "source_id": "M004",
+      "key": "darco",
+      "pages": [
+        3
+      ],
+      "challenge": "Contents page range",
+      "expected": "5-7",
+      "observed": "5-7",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A003",
+      "source_id": "M004",
+      "key": "darco",
+      "pages": [
+        4
+      ],
+      "challenge": "Screw option belongs to its diameter",
+      "expected": "Full, Short",
+      "observed": "Full, Short",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A004",
+      "source_id": "M004",
+      "key": "darco",
+      "pages": [
+        4
+      ],
+      "challenge": "Length range remains a range",
+      "expected": "8mm-34mm",
+      "observed": "8mm-34mm",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A005",
+      "source_id": "M004",
+      "key": "darco",
+      "pages": [
+        4
+      ],
+      "challenge": "Correct diameter-to-length association",
+      "expected": "8mm-60mm",
+      "observed": "8mm-60mm",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A006",
+      "source_id": "M005",
+      "key": "advanta",
+      "pages": [
+        21
+      ],
+      "challenge": "Assay component value",
+      "expected": "57.6",
+      "observed": "57.6",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A007",
+      "source_id": "M005",
+      "key": "advanta",
+      "pages": [
+        21
+      ],
+      "challenge": "Assay component decimal",
+      "expected": "5.8",
+      "observed": "5.8",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A008",
+      "source_id": "M005",
+      "key": "advanta",
+      "pages": [
+        21
+      ],
+      "challenge": "Assay component value",
+      "expected": "51.8",
+      "observed": "51.8",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A009",
+      "source_id": "M005",
+      "key": "advanta",
+      "pages": [
+        21
+      ],
+      "challenge": "Assay table total retained",
+      "expected": "115.2",
+      "observed": "115.2",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A010",
+      "source_id": "M005",
+      "key": "advanta",
+      "pages": [
+        21
+      ],
+      "challenge": "Microlitre unit remains in the column header",
+      "expected": "\u03bcL",
+      "observed": "Vol for 1 IFC (\u03bcL)*",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A011",
+      "source_id": "M006",
+      "key": "ssed_restylane",
+      "pages": [
+        14
+      ],
+      "challenge": "Mean and standard deviation remain paired",
+      "expected": "2.189 (0.8542)",
+      "observed": "2.189 (0.8542)",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+      "source_sha256": "889c62bce38debd2e9a004bc29741e83cf3ad2ae21991eb92a2612cad00269c3",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A012",
+      "source_id": "M006",
+      "key": "ssed_restylane",
+      "pages": [
+        14
+      ],
+      "challenge": "Grouped-header total-volume association",
+      "expected": "2.910 (1.2666)",
+      "observed": "2.910 (1.2666)",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+      "source_sha256": "889c62bce38debd2e9a004bc29741e83cf3ad2ae21991eb92a2612cad00269c3",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A013",
+      "source_id": "M006",
+      "key": "ssed_restylane",
+      "pages": [
+        14
+      ],
+      "challenge": "Trailing zero and optional treatment column",
+      "expected": "0.750",
+      "observed": "0.750",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+      "source_sha256": "889c62bce38debd2e9a004bc29741e83cf3ad2ae21991eb92a2612cad00269c3",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A014",
+      "source_id": "M007",
+      "key": "ssed_molecular",
+      "pages": [
+        30
+      ],
+      "challenge": "NTRK2 molecular count",
+      "expected": "5.93",
+      "observed": "5.93",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf",
+      "source_sha256": "1eeabcc242dafd8013fdf8725689ef34892f87dc710fd49cc7f796b09f5f4c96",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A015",
+      "source_id": "M007",
+      "key": "ssed_molecular",
+      "pages": [
+        30
+      ],
+      "challenge": "NTRK2 read count stays in a different column",
+      "expected": "46.67",
+      "observed": "46.67",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf",
+      "source_sha256": "1eeabcc242dafd8013fdf8725689ef34892f87dc710fd49cc7f796b09f5f4c96",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A016",
+      "source_id": "M011",
+      "key": "philips_config",
+      "pages": [
+        42
+      ],
+      "challenge": "Merged profile settings follow drawn cell spans",
+      "expected": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "observed": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A017",
+      "source_id": "M011",
+      "key": "philips_config",
+      "pages": [
+        42
+      ],
+      "challenge": "Header includes model group and adult profile",
+      "expected": "MP2/X2 / Profile Adult",
+      "observed": "Factory Defaults / MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2 / Profile Adult",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A018",
+      "source_id": "M011",
+      "key": "philips_config",
+      "pages": [
+        42
+      ],
+      "challenge": "Original model cells retained after span repair",
+      "expected": true,
+      "observed": true,
+      "status": "pass",
+      "kind": "provenance",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A019",
+      "source_id": "M011",
+      "key": "philips_config",
+      "pages": [
+        42
+      ],
+      "challenge": "Adult profile value under nested header",
+      "expected": "100",
+      "observed": "100",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A020",
+      "source_id": "M011",
+      "key": "philips_config",
+      "pages": [
+        42
+      ],
+      "challenge": "Paediatric profile differs from adult",
+      "expected": "120",
+      "observed": "120",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A021",
+      "source_id": "M011",
+      "key": "philips_config",
+      "pages": [
+        42
+      ],
+      "challenge": "Neonatal profile differs from adult",
+      "expected": "150",
+      "observed": "150",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A022",
+      "source_id": "M012",
+      "key": "cryo_ifu",
+      "pages": [
+        4
+      ],
+      "challenge": "Needle length in a two-column IFU",
+      "expected": "175 mm",
+      "observed": "175 mm",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "source_sha256": "9004cd8a7c00c149ed949898990c71b9587a38215ba3743e992aaafe21f4da51",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A023",
+      "source_id": "M012",
+      "key": "cryo_ifu",
+      "pages": [
+        4
+      ],
+      "challenge": "Needle colour belongs to the same row",
+      "expected": "Black",
+      "observed": "Black",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "source_sha256": "9004cd8a7c00c149ed949898990c71b9587a38215ba3743e992aaafe21f4da51",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A024",
+      "source_id": "M012",
+      "key": "cryo_ifu",
+      "pages": [
+        4
+      ],
+      "challenge": "Left-column section precedes right-column section",
+      "expected": true,
+      "observed": true,
+      "status": "pass",
+      "kind": "reading_order",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "source_sha256": "9004cd8a7c00c149ed949898990c71b9587a38215ba3743e992aaafe21f4da51",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A025",
+      "source_id": "M014",
+      "key": "lisa_sscp",
+      "pages": [
+        4
+      ],
+      "challenge": "First key/value field remains data rather than a column heading",
+      "expected": "Backbone",
+      "observed": "Backbone",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A026",
+      "source_id": "M014",
+      "key": "lisa_sscp",
+      "pages": [
+        4,
+        5
+      ],
+      "challenge": "UDI table continuation assembled across pages",
+      "expected": true,
+      "observed": true,
+      "status": "pass",
+      "kind": "continuation",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A027",
+      "source_id": "M014",
+      "key": "lisa_sscp",
+      "pages": [
+        5
+      ],
+      "challenge": "Continued row retains its device identifier",
+      "expected": "376024863LISA106G5",
+      "observed": "376024863LISA106G5",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A028",
+      "source_id": "M014",
+      "key": "lisa_sscp",
+      "pages": [
+        5
+      ],
+      "challenge": "Joined cell still cites physical page 5",
+      "expected": [
+        5
+      ],
+      "observed": [
+        5
+      ],
+      "status": "pass",
+      "kind": "provenance",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A029",
+      "source_id": "M014",
+      "key": "lisa_sscp",
+      "pages": [
+        7,
+        8
+      ],
+      "challenge": "Paragraph continuation link retains both original blocks",
+      "expected": true,
+      "observed": true,
+      "status": "pass",
+      "kind": "continuation",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A030",
+      "source_id": "M017",
+      "key": "protocol_predict",
+      "pages": [
+        8,
+        9
+      ],
+      "challenge": "Subsection scope survives an eight-page parser batch boundary",
+      "expected": "1.4 Rational",
+      "observed": [
+        "PREDICT neurostimulator clinical protocol",
+        "1. INTRODUCTION AND RATIONALE",
+        "1.4 Rational"
+      ],
+      "status": "pass",
+      "kind": "hierarchy",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A031",
+      "source_id": "M017",
+      "key": "protocol_predict",
+      "pages": [
+        25
+      ],
+      "challenge": "Visible heading recovered through rendered OCR routing",
+      "expected": "11.3 Annual progress report",
+      "observed": [
+        "11.3 Annual progress report"
+      ],
+      "status": "pass",
+      "kind": "hierarchy",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A032",
+      "source_id": "M021",
+      "key": "iso_certificate",
+      "pages": [
+        1
+      ],
+      "challenge": "Certificate identifier",
+      "expected": "2090418",
+      "observed": "2090418",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A033",
+      "source_id": "M021",
+      "key": "iso_certificate",
+      "pages": [
+        1
+      ],
+      "challenge": "Certificate expiry date",
+      "expected": "1 July 2027",
+      "observed": "1 July 2027",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A034",
+      "source_id": "M021",
+      "key": "iso_certificate",
+      "pages": [
+        1
+      ],
+      "challenge": "Certificate effective date",
+      "expected": "16 March 2026",
+      "observed": "16 March 2026",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    },
+    {
+      "id": "A035",
+      "source_id": "M023",
+      "key": "powerpro2_doc",
+      "pages": [
+        1
+      ],
+      "challenge": "Scanned declaration document identifier",
+      "expected": "M0000004885",
+      "observed": "M0000004885",
+      "status": "pass",
+      "kind": "fact",
+      "source_url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf",
+      "source_sha256": "2447e0879cbc166d579fadc5f60afc0e343f4ef7b611b2577cbdb71cca0ccff1",
+      "method": "Expected fact read from original public page; assertion checks this selected fact only."
+    }
+  ],
+  "known_unresolved": [
+    {
+      "source_id": "M004",
+      "key": "darco",
+      "pages": [
+        2
+      ],
+      "issue": "Cover title text was detected as a small one-column table. This is a layout false positive, retained with an ambiguity finding.",
+      "status": "unresolved_false_positive",
+      "detector": "TABLE_OR_TITLE_AMBIGUOUS"
+    },
+    {
+      "source_id": "M005",
+      "key": "advanta",
+      "pages": [
+        21
+      ],
+      "issue": "Table 5 is not reconstructed as a structured table despite near-complete text coverage.",
+      "status": "unresolved_extraction_error",
+      "detector": "UNRESOLVED_TABLE_CAPTION"
+    },
+    {
+      "source_id": "M004",
+      "key": "darco",
+      "pages": [
+        4
+      ],
+      "issue": "Short/long screw alternatives are flattened inside cells; paired subrow semantics remain unverified.",
+      "status": "unresolved_relationship",
+      "detector": "TABLE_SUBROW_ALIGNMENT_UNVERIFIED"
+    },
+    {
+      "source_id": "M021",
+      "key": "iso_certificate",
+      "pages": [
+        1
+      ],
+      "issue": "Decorative background contributes extraneous OCR text. Selected certificate fields match; complete text precision is not established.",
+      "status": "unresolved_extra_text",
+      "detector": "OCR_TEXT_DISAGREEMENT"
+    },
+    {
+      "source_id": "M020",
+      "key": "knee_prices",
+      "pages": [
+        1,
+        2
+      ],
+      "issue": "Very dense price schedule disagrees with the native drawn grid; row and column associations require review.",
+      "status": "unresolved_table_structure",
+      "detector": "TABLE_VECTOR_GRID_DISAGREEMENT"
+    },
+    {
+      "source_id": "M036",
+      "key": "mdcg_work",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "issue": "Headerless continuation fragments and internal group headings remain candidates rather than one certified logical table.",
+      "status": "unresolved_continuation",
+      "detector": "POSSIBLE_TABLE_CONTINUATION"
+    }
+  ],
+  "facts_passed": 35,
+  "facts_total": 35
+}

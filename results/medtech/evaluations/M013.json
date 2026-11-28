@@ -1,0 +1,54 @@
+{
+  "id": "M013",
+  "key": "guardian_addendum",
+  "title": "IntelliVue GuardianSoftware IFU addendum",
+  "family": "ifu_addendum",
+  "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20250303/c5344bca7bc0458a8a9db29500cce127.pdf?feed=ifu_docs_feed",
+  "sha256": "ca9ff3c304ca5a273a50e3dfec5c10dfb3928d3a601bbebe16f0ca268d5975c9",
+  "source_pages": 2,
+  "selected_pages": [
+    1,
+    2
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/ca9ff3c304ca5a27",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 2,
+    "pages_processed": 2,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 44,
+    "sections": 14,
+    "table_fragments": 1,
+    "logical_tables": 1,
+    "images": 3,
+    "warnings": 6,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.031,
+    "chunks": 41,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 17,
+    "READING_ORDER_REPAIRED": 2,
+    "HEADING_LEVEL_GAP": 6,
+    "VISUAL_CONTENT_UNVERIFIED": 3
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.038,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

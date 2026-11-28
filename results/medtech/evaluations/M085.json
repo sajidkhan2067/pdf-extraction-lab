@@ -1,0 +1,54 @@
+{
+  "id": "M085",
+  "key": "discovered",
+  "title": "HCP",
+  "family": "hcp_fact_sheet",
+  "url": "https://www.fda.gov/media/169313/download?attachment",
+  "sha256": "d3de2131c7dbeac69b98967063bbac869189d1bf144f0c8e82f5eff1263780c4",
+  "source_pages": 3,
+  "selected_pages": [
+    1,
+    2,
+    3
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/d3de2131c7dbeac6",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 3,
+    "pages_processed": 3,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 71,
+    "sections": 12,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 0,
+    "warnings": 9,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.428,
+    "chunks": 62,
+    "chunks_blocked_for_qa": 0,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 48,
+    "READING_ORDER_REPAIRED": 2,
+    "HEADING_LEVEL_GAP": 9
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.439,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

@@ -1,0 +1,120 @@
+{
+  "source_id": "M013",
+  "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20250303/c5344bca7bc0458a8a9db29500cce127.pdf?feed=ifu_docs_feed",
+  "sha256": "ca9ff3c304ca5a273a50e3dfec5c10dfb3928d3a601bbebe16f0ca268d5975c9",
+  "source_pages": 2,
+  "ocr_enabled": false,
+  "states": {
+    "not_detected": 1,
+    "observed": 1
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": "1",
+      "printed_label": null,
+      "printed_status": "not_detected",
+      "printed_confidence": "none",
+      "display": "PDF page 1 (PDF label 1)",
+      "numbering": {
+        "status": "not_detected",
+        "selected": null,
+        "candidates": [],
+        "confidence": "none",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    },
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": "2",
+      "printed_label": "2",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 2 (PDF label 2; printed 2)",
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "2",
+          "raw_text": "2",
+          "scheme": "decimal",
+          "value": 2,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 2,
+            "bbox": [
+              70.80000305175781,
+              763.504150390625,
+              75.47124481201172,
+              774.69921875
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.64,
+          "evidence": [
+            "isolated_margin_label",
+            "pdf_label_agreement"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "2",
+            "raw_text": "2",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                70.80000305175781,
+                763.504150390625,
+                75.47124481201172,
+                774.69921875
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.64,
+            "evidence": [
+              "isolated_margin_label",
+              "pdf_label_agreement"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": true,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      }
+    }
+  ],
+  "segments": [
+    {
+      "scheme": "decimal",
+      "prefix": "",
+      "physical_pages": [
+        2
+      ],
+      "first_label": "2",
+      "last_label": "2",
+      "review_state": "unverified"
+    }
+  ],
+  "findings": []
+}

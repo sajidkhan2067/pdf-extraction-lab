@@ -1,0 +1,60 @@
+{
+  "id": "M061",
+  "key": "discovered",
+  "title": "Medical device problem report form for health care professionals",
+  "family": "device_report_form",
+  "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medeffect-canada/adverse-reaction-reporting/mandatory-reporting-hospital-device-eng.pdf",
+  "sha256": "c30eb6f04c721da827e1b8e119cb4460bd46b25bca0991877dc26de1a8e9dd47",
+  "source_pages": 7,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/c30eb6f04c721da8",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 7,
+    "pages_processed": 7,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 393,
+    "sections": 27,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 2,
+    "warnings": 7,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.883,
+    "chunks": 382,
+    "chunks_blocked_for_qa": 297,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "SOURCE_GLYPHS_RESTORED": 118,
+    "READING_ORDER_REPAIRED": 7,
+    "HEADING_LEVEL_GAP": 2,
+    "VISUAL_CONTENT_UNVERIFIED": 2,
+    "OCR_HEADING_UNCERTAIN": 5
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.913,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

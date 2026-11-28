@@ -1,0 +1,61 @@
+{
+  "id": "M021",
+  "key": "iso_certificate",
+  "title": "Medtronic EN ISO 13485 certificate",
+  "family": "qms_certificate",
+  "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+  "sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+  "source_pages": 8,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/3272e7fd8f1325b9",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 8,
+    "pages_processed": 8,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 206,
+    "sections": 10,
+    "table_fragments": 0,
+    "logical_tables": 0,
+    "images": 11,
+    "warnings": 9,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.284,
+    "chunks": 166,
+    "chunks_blocked_for_qa": 166,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "NATIVE_OCR_NUMERIC_DISAGREEMENT": 8,
+    "SOURCE_GLYPHS_RESTORED": 127,
+    "READING_ORDER_REPAIRED": 7,
+    "HEADING_LEVEL_GAP": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 11
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": null,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.307,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}

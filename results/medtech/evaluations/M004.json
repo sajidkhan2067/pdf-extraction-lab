@@ -1,0 +1,65 @@
+{
+  "id": "M004",
+  "key": "darco",
+  "title": "DARCO headed cannulated screw surgical technique",
+  "family": "surgical_technique",
+  "url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+  "sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+  "source_pages": 8,
+  "selected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "scope": "full_document",
+  "synthetic": false,
+  "output_path": "results/medtech/runs/357f7e6b1cfed782",
+  "outcome": "extracted_with_findings",
+  "summary": {
+    "pages_total": 8,
+    "pages_processed": 8,
+    "pages_excluded": 0,
+    "pages_failed": 0,
+    "pages_blank": 0,
+    "blocks": 64,
+    "sections": 14,
+    "table_fragments": 4,
+    "logical_tables": 4,
+    "images": 6,
+    "warnings": 10,
+    "errors": 0,
+    "review_state": "unverified",
+    "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+    "elapsed_seconds": 0.221,
+    "chunks": 76,
+    "chunks_blocked_for_qa": 1,
+    "versions": {
+      "docling": "2.151.1",
+      "pymupdf": "1.26.6",
+      "pdfplumber": "0.11.9"
+    }
+  },
+  "finding_codes": {
+    "OCR_LOW_QUALITY": 1,
+    "SOURCE_GLYPHS_RESTORED": 40,
+    "READING_ORDER_REPAIRED": 1,
+    "HEADING_LEVEL_GAP": 5,
+    "TABLE_HEADERS_UNKNOWN": 1,
+    "CONTENTS_HEADER_ROLES_REPAIRED": 1,
+    "VISUAL_CONTENT_UNVERIFIED": 6,
+    "TABLE_OR_TITLE_AMBIGUOUS": 1,
+    "TABLE_SUBROW_ALIGNMENT_UNVERIFIED": 2
+  },
+  "invariants": {
+    "unique_block_ids": true,
+    "assembly_cell_reference_coverage": 1.0,
+    "source_pages_accounted": true
+  },
+  "wall_seconds": 0.243,
+  "accuracy_claim": "Processing and assembly diagnostics only. Manual source spot checks are separate."
+}
