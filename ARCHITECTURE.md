@@ -24,13 +24,17 @@ flowchart TD
 
 This diagram shows the main PDF path. Native-only mode is an explicitly limited
 fallback. Embedded XFA XML is a separate partial recovery path. DOCX uses a native
-document adapter; legacy DOC first requires LibreOffice conversion.
+document adapter; legacy DOC uses local Anydoc as well. LibreOffice belongs only to the optional
+Docling legacy-Word path.
 
 ## Boundaries and contracts
 
 | Layer | Modules | Contract |
 | --- | --- | --- |
 | Entry points | `web`, `cli` | File, options, job directory and progress callback |
+| PDF boundary | `pdf_backend` | Serialized PDFium glyph/render calls and pypdf page/object access |
+| Office | `office`, `office_worker` | Local AST, explicit spans and native references without invented pages |
+| Visual alternatives | `vision`, `vision_worker`, `visual_review` | Offline child processes, raw candidates and reversible whole-page selection |
 | Inspection | `preflight` | Physical pages, native lines, fonts, geometry, form and layer hints |
 | Parser interface | `parsing` | Replaceable `Parser` protocol returning typed blocks and table fragments |
 | Relationship reconstruction | `layout`, `tables` | Ordered blocks, heading paths, section membership and logical tables |
@@ -109,7 +113,8 @@ certificate. Automated checks do not detect every wrong value or association.
   be reused after interruption. This is page-batch resume, not incremental
   extraction of arbitrary edits to a document.
 - Exports and metadata are written atomically. Raw model output and diagnostics
-  remain in the job directory; the portable ZIP omits those raw checkpoints.
+  remain in the job directory; the portable ZIP includes selected primary/alternative evidence and native Office
+  AST/assets, while other raw checkpoints remain local.
 - The web upload limit is 100 MB. There is no fixed total-page limit in the
   extraction loop, but CPU, memory, disk and time remain finite. Oversized table
   grids are retained as source cells with a finding instead of allocating an
@@ -137,3 +142,25 @@ Before shared access, implement authentication, tenant isolation, authorization,
 resource quotas and a policy for retaining originals. Before enabling clinical
 or other consequential Q/A, define source-grounded acceptance criteria and a
 review/release process using representative documents from the actual workflow.
+
+## Version 0.4 selection path
+
+```mermaid
+flowchart TD
+    A[Primary canonical evidence] --> B[Derived sections and tables]
+    B --> C{Detected uncertainty}
+    C -->|Optional worker| D[Local visual candidate]
+    C -->|Primary active| E[Review and exports]
+    D --> E
+    E --> F{Page selection}
+    F -->|Keep primary| B
+    F -->|Choose alternative| G[Restore raw input and replace page]
+    G --> B
+```
+
+`derivation.assemble` is shared by extraction and page-selection rebuilds. A vision
+model never silently replaces primary values. Native status marks, forms and
+annotations survive replacement. Candidate cell provenance is table-level. Raw
+primary snapshots and decision history make selection reversible. A new export
+regenerates chunk records after selection; downstream indexes must reindex the
+affected extraction generation. See [LOCAL_ENGINES.md](docs/LOCAL_ENGINES.md).

@@ -53,6 +53,9 @@
               on scans</label
             >
             <label class="check"><input id="page-number-ocr" type="checkbox" checked />Read printed page numbers on scans</label>
+            <label>Office parser<select id="office-engine"><option value="anydoc">Anydoc local</option><option value="docling">Docling</option></select></label>
+            <label class="check"><input id="vision-fallback" type="checkbox" />Create local vision alternatives for uncertain pages</label>
+            <p id="vision-status" class="muted">Vision alternatives require a configured local model.</p>
           </details>
           <button class="primary" id="extract-button" type="submit">
             Extract document
@@ -133,6 +136,7 @@
                   ><button data-tab="tables">Tables</button
                   ><button data-tab="findings">Findings</button
                   ><button data-tab="images">Images</button
+                  ><button data-tab="alternatives">Alternatives</button
                   ><button data-tab="exports">Exports</button>
                 </nav>
                 <div id="content" class="content"></div>

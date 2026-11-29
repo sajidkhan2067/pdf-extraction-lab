@@ -7,6 +7,7 @@ on changed source bytes rather than silently treating a revision as the same PDF
 import argparse
 import concurrent.futures
 import hashlib
+import io
 import json
 import re
 import urllib.parse
@@ -15,8 +16,8 @@ from collections import defaultdict
 from datetime import UTC, datetime
 from pathlib import Path
 
-import pymupdf as fitz
 from bs4 import BeautifulSoup
+from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
 SEEDS = [
@@ -380,10 +381,13 @@ def main():
             )
             if b"%PDF-" not in data[:1024]:
                 raise ValueError("not a PDF response")
-            with fitz.open(stream=data, filetype="pdf") as document:
-                if document.needs_pass or not len(document):
+            document = PdfReader(io.BytesIO(data))
+            if document:
+                if document.is_encrypted or not len(document.pages):
                     raise ValueError("locked or empty PDF")
-                first = " ".join(document[i].get_text() for i in range(min(3, len(document))))
+                first = " ".join(
+                    document.pages[i].extract_text() for i in range(min(3, len(document.pages)))
+                )
                 if len(first) > 300 and not re.search(
                     r"\b(the|and|for|device|clinical|medical|patient|instructions|please wait)\b",
                     first,

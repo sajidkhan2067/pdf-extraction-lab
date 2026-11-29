@@ -4,8 +4,7 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 
-import pymupdf as fitz
-
+from . import pdf_backend
 from .models import Block, Finding, Source
 
 
@@ -106,6 +105,16 @@ def order_blocks(blocks, pages):
         p = next((s.page for s in b.sources if s.page), None)
         (by_page[p] if p else native).append(b)
     repeated = Counter()
+    native_repeated = Counter()
+    for page in pages:
+        native_repeated.update(
+            {
+                canonical(line["text"]).casefold()
+                for line in page.native_lines
+                if line["text"].strip()
+                and (line["bbox"][1] < page.height * 0.1 or line["bbox"][3] > page.height * 0.9)
+            }
+        )
     for p, group in by_page.items():
         page = page_index[p]
         repeated.update(
@@ -118,11 +127,33 @@ def order_blocks(blocks, pages):
         )
     for p, group in sorted(by_page.items()):
         page = page_index[p]
+        header_images = [
+            bounds(b)
+            for b in group
+            if b.active
+            and b.kind == "picture"
+            and bounds(b)[3] < page.height * 0.15
+            and bounds(b)[2] - bounds(b)[0] < page.width * 0.4
+        ]
         for b in group:
+            if b.kind == "document_status":
+                b.furniture = False
+                continue
             box = bounds(b)
+            if b.kind == "text" and any(
+                image[0] - 2 <= box[0] <= box[2] <= image[2] + 2
+                and image[1] - 2 <= box[1] <= box[3] <= image[3] + 2
+                for image in header_images
+            ):
+                b.furniture = True
+                b.attributes["furniture_evidence"] = "text_inside_small_header_image"
             if b.kind in {"page_header", "page_footer", "page_number"} or (
-                len(by_page) >= 3
-                and repeated[canonical(b.raw_text).casefold()] >= 3
+                len(pages) >= 3
+                and max(
+                    repeated[canonical(b.raw_text).casefold()],
+                    native_repeated[canonical(b.raw_text).casefold()],
+                )
+                >= 3
                 and (box[1] < page.height * 0.1 or box[3] > page.height * 0.9)
             ):
                 b.furniture = True
@@ -156,8 +187,7 @@ def order_blocks(blocks, pages):
 
 
 def outline_hints(path, blocks):
-    with fitz.open(path) as document:
-        outline = document.get_toc()
+    outline = pdf_backend.outline(path)
     index = {(p, canonical(t).casefold()): level for level, t, p in outline}
     for b in blocks:
         for s in b.sources:

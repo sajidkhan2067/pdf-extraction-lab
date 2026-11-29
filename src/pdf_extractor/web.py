@@ -2,16 +2,17 @@
 
 import json
 import re
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Annotated, Literal
 
-import pymupdf as fitz
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
+from . import pdf_backend, vision, visual_review
 from .exports import atomic, write
 from .models import Options, Result
 from .pagination import resolve
@@ -24,10 +25,17 @@ class Review(BaseModel):
     note: str = ""
 
 
+class AlternativeReview(BaseModel):
+    status: Literal["pending", "accepted", "rejected"]
+    note: str = ""
+    header_rows: dict[str, int] | None = None
+
+
 def create_app(data_dir=Path("data"), max_upload_mb=100):
     app = FastAPI(title="PDF Extraction Lab")
     store = JobStore(data_dir)
     pool = ThreadPoolExecutor(max_workers=1)
+    review_lock = threading.RLock()
     static = Path(__file__).parent / "static"
     app.state.store = store
     for job in store.list():
@@ -73,7 +81,14 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
 
     @app.get("/api/health")
     def health():
-        return {"status": "ok", "processing": "local", "scope": "single_user"}
+        return {
+            "status": "ok",
+            "processing": "local",
+            "scope": "single_user",
+            "pdf_backend": "pdfium",
+            "office_backend": "anydoc",
+            "vision": vision.capability(),
+        }
 
     @app.get("/api/jobs")
     def jobs():
@@ -130,20 +145,21 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
 
     @app.get("/api/jobs/{identifier}/result")
     def result(identifier: str):
-        path = directory(identifier) / "document.json"
-        if not path.exists():
-            raise HTTPException(409, "Extraction is not complete")
-        review_path = path.parent / "review.json"
-        if review_path.exists():
-            payload = json.loads(path.read_text())
-            reviews = json.loads(review_path.read_text())
-            for finding in payload["findings"]:
-                saved = reviews.get(finding["id"])
-                if saved:
-                    finding["review_note"] = saved["note"]
-                    finding["status"] = saved["status"]
-            return payload
-        return FileResponse(path, media_type="application/json")
+        with review_lock:
+            path = directory(identifier) / "document.json"
+            if not path.exists():
+                raise HTTPException(409, "Extraction is not complete")
+            review_path = path.parent / "review.json"
+            if review_path.exists():
+                payload = json.loads(path.read_text())
+                reviews = json.loads(review_path.read_text())
+                for finding in payload["findings"]:
+                    saved = reviews.get(finding["id"])
+                    if saved:
+                        finding["review_note"] = saved["note"]
+                        finding["status"] = saved["status"]
+                return payload
+            return FileResponse(path, media_type="application/json")
 
     @app.get("/api/jobs/{identifier}/pagination")
     def pagination(identifier: str):
@@ -169,24 +185,25 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
 
     @app.post("/api/jobs/{identifier}/findings/{finding_id}")
     def review(identifier: str, finding_id: str, body: Review):
-        folder = directory(identifier)
-        path = folder / "document.json"
-        if not path.exists():
-            raise HTTPException(409, "Extraction is not complete")
-        if body.status not in {"open", "acknowledged", "confirmed_error", "false_positive"}:
-            raise HTTPException(400, "Unknown review status")
-        result = Result.model_validate_json(path.read_text())
-        finding = next((f for f in result.findings if f.id == finding_id), None)
-        if finding is None:
-            raise HTTPException(404, "Finding not found")
-        finding.status = body.status
-        finding.review_note = body.note[:5000]
-        review_path = folder / "review.json"
-        reviews = json.loads(review_path.read_text()) if review_path.exists() else {}
-        reviews[finding_id] = {"status": body.status, "note": body.note[:5000]}
-        atomic(review_path, json.dumps(reviews, indent=2))
-        write(result, folder)
-        return {"saved": True, "finding_id": finding_id, "status": body.status}
+        with review_lock:
+            folder = directory(identifier)
+            path = folder / "document.json"
+            if not path.exists():
+                raise HTTPException(409, "Extraction is not complete")
+            if body.status not in {"open", "acknowledged", "confirmed_error", "false_positive"}:
+                raise HTTPException(400, "Unknown review status")
+            result = Result.model_validate_json(path.read_text())
+            finding = next((f for f in result.findings if f.id == finding_id), None)
+            if finding is None:
+                raise HTTPException(404, "Finding not found")
+            finding.status = body.status
+            finding.review_note = body.note[:5000]
+            review_path = folder / "review.json"
+            reviews = json.loads(review_path.read_text()) if review_path.exists() else {}
+            reviews[finding_id] = {"status": body.status, "note": body.note[:5000]}
+            atomic(review_path, json.dumps(reviews, indent=2))
+            write(result, folder)
+            return {"saved": True, "finding_id": finding_id, "status": body.status}
 
     @app.get("/api/jobs/{identifier}/page/{page_number}.png")
     def page_image(identifier: str, page_number: int, element: str = "", finding: str = ""):
@@ -205,24 +222,28 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             for s in c.sources
         ]
         sources += [s for f in result.findings if f.id == finding for s in f.sources]
-        with fitz.open(path) as document:
-            if not 1 <= page_number <= len(document):
-                raise HTTPException(404, "Page outside document")
-            page = document[page_number - 1]
-            for source in sources:
-                if source.page == page_number and source.bbox:
-                    rect = fitz.Rect(source.bbox)
-                    if page.rotation:
-                        rect *= page.derotation_matrix
-                    page.draw_rect(
-                        rect,
-                        color=(0.95, 0.5, 0.05),
-                        fill=(1, 0.7, 0.15),
-                        fill_opacity=0.18,
-                        width=1.5,
-                        overlay=True,
-                    )
-            return Response(page.get_pixmap(dpi=110).tobytes("png"), media_type="image/png")
+        if not 1 <= page_number <= len(result.pages):
+            raise HTTPException(404, "Page outside document")
+        highlights = [s.bbox for s in sources if s.page == page_number and s.bbox]
+        image = pdf_backend.render(path, page_number, dpi=110, highlights=highlights)
+        return Response(pdf_backend.png_bytes(image), media_type="image/png")
+
+    @app.post("/api/jobs/{identifier}/alternatives/{candidate_id}")
+    def review_alternative(identifier: str, candidate_id: str, body: AlternativeReview):
+        folder = directory(identifier)
+        if store.read(identifier)["status"] != "complete":
+            raise HTTPException(409, "Extraction must complete before selecting an alternative")
+        with review_lock:
+            try:
+                result = visual_review.decide(
+                    folder, candidate_id, body.status, body.note, body.header_rows
+                )
+            except KeyError as exc:
+                raise HTTPException(404, "Alternative not found") from exc
+            except ValueError as exc:
+                raise HTTPException(400, str(exc)) from exc
+            store.update(identifier, summary=result.summary)
+        return {"saved": True, "candidate_id": candidate_id, "status": body.status}
 
     @app.get("/api/jobs/{identifier}/download/{name}")
     def download(identifier: str, name: str):
@@ -235,6 +256,7 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "review.json",
             "pagination.json",
             "page_map.csv",
+            "alternatives.json",
         }:
             raise HTTPException(404, "Unknown export")
         path = directory(identifier) / name

@@ -7,6 +7,11 @@ from pydantic import BaseModel, Field, computed_field
 
 class Options(BaseModel):
     engine: Literal["docling", "native"] = "docling"
+    office_engine: Literal["anydoc", "docling"] = "anydoc"
+    vision_fallback: bool = False
+    vision_max_pages: int = Field(default=2, ge=1, le=10)
+    vision_timeout_seconds: float = Field(default=600, ge=30, le=3600)
+    vision_max_new_tokens: int = Field(default=8192, ge=512, le=16384)
     pages: list[int] | None = None
     batch_pages: int = Field(default=8, ge=1, le=40)
     batch_timeout_seconds: float = Field(default=600, ge=30, le=3600)
@@ -73,6 +78,7 @@ class Page(BaseModel):
     width: float
     height: float
     rotation: int = 0
+    pdf_crop_box: tuple[float, float, float, float] | None = None
     label: str = ""
     native_text: str = ""
     native_lines: list[dict[str, Any]] = Field(default_factory=list)
@@ -198,7 +204,7 @@ class Chunk(BaseModel):
 
 
 class Result(BaseModel):
-    schema_version: str = "2.1"
+    schema_version: str = "2.2"
     document_id: str
     filename: str
     title: str
@@ -214,3 +220,21 @@ class Result(BaseModel):
     paragraph_links: list[dict[str, Any]] = Field(default_factory=list)
     pagination_segments: list[dict[str, Any]] = Field(default_factory=list)
     summary: dict[str, Any] = Field(default_factory=dict)
+    visual_candidates: list["VisualCandidate"] = Field(default_factory=list)
+
+
+class VisualCandidate(BaseModel):
+    id: str
+    source: Source
+    engine: str = "paddleocr-vl-1.6"
+    reasons: list[str] = Field(default_factory=list)
+    status: Literal["pending", "accepted", "rejected"] = "pending"
+    review_note: str = ""
+    blocks: list[Block] = Field(default_factory=list)
+    tables: list[Table] = Field(default_factory=list)
+    raw_file: str
+    settings: dict[str, Any] = Field(default_factory=dict)
+    header_rows: dict[str, int] = Field(default_factory=dict)
+
+
+Result.model_rebuild()

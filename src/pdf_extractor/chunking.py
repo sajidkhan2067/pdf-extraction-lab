@@ -106,4 +106,15 @@ def build(result, limit):
         if chunk.processing_mode != "content":
             risks.add("XFA_PARTIAL_NATIVE_RECOVERY")
         chunk.extraction_risks = sorted(risks)
+        marks = sorted(
+            {
+                b.raw_text
+                for b in result.blocks
+                if b.active
+                and b.kind == "document_status"
+                and any(s.page in pages for s in b.sources)
+            }
+        )
+        if marks:
+            chunk.context["observed_status_marks"] = "; ".join(marks)
     return chunks

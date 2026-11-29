@@ -1,0 +1,44 @@
+{
+  "scope": "Targeted checks after source inspection and test selection, not document-wide accuracy",
+  "checks": [
+    {
+      "case": "DARCO physical page 4",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "check": "Separate 6.5/7.5 mm Short/Long rows and ranges",
+      "passed": true,
+      "primary_limitation": "Alternative option subrows flatten without visual selection",
+      "selected_finding_codes": [
+        "VISUAL_MODEL_SELECTION"
+      ]
+    },
+    {
+      "case": "Advanta physical page 21",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "check": "Table 5 matrix and totals, native REVOKED mark retained",
+      "passed": true,
+      "primary_limitation": "Primary layout parser omits the Table 5 grid",
+      "qa_status": "Blocked pending document status review",
+      "selected_finding_codes": [
+        "DOCUMENT_STATUS_REVIEW",
+        "EMBEDDED_ATTACHMENTS",
+        "OPTIONAL_CONTENT_LAYERS",
+        "PRINTED_PAGE_NUMBER_AMBIGUOUS",
+        "VISUAL_MODEL_SELECTION"
+      ]
+    },
+    {
+      "case": "Philips physical page 42",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "check": "10 columns and Arrhythmia row associations remain correct",
+      "passed": true,
+      "method": "Primary Docling plus independently matched native ruled grid"
+    },
+    {
+      "case": "LISA physical pages 4 and 5",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "check": "UDI continuation joins while source cells remain on physical page 5",
+      "passed": true,
+      "remaining_limitations": "Vector comparator reports three disagreements; automatic join is unverified"
+    }
+  ]
+}

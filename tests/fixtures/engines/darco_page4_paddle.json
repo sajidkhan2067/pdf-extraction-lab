@@ -1,0 +1,37 @@
+{
+  "width": 1700,
+  "height": 2200,
+  "parsing_res_list": [
+    {
+      "block_label": "table",
+      "block_content": "<table><tr><td>DIAMETER</td><td>THREAD OPTIONS</td><td>SCREW LENGTHS</td></tr><tr><td>2.7mm</td><td>Full, Short</td><td>8mm-34mm</td></tr><tr><td>3.5mm</td><td>Full, Long, Short</td><td>8mm-60mm</td></tr><tr><td>4.0mm</td><td>Full, Long, Short</td><td>8mm-60mm</td></tr><tr><td>4.5mm</td><td>Full, Long, Short</td><td>8mm-60mm</td></tr><tr><td rowspan=\"2\">6.5mm</td><td>Short</td><td>35mm-120mm</td></tr><tr><td>Long</td><td>70mm-120mm</td></tr><tr><td rowspan=\"2\">7.5mm</td><td>Short</td><td>35mm-120mm</td></tr><tr><td>Long</td><td>70mm-120mm</td></tr></table>",
+      "block_bbox": [
+        625,
+        787,
+        1574,
+        1160
+      ],
+      "block_id": 5,
+      "block_order": null,
+      "group_id": 5,
+      "block_polygon_points": [
+        [
+          625.0,
+          787.0
+        ],
+        [
+          1574.0,
+          787.0
+        ],
+        [
+          1574.0,
+          1160.0
+        ],
+        [
+          625.0,
+          1160.0
+        ]
+      ]
+    }
+  ]
+}

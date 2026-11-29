@@ -460,6 +460,7 @@ function renderImages() {
 }
 function renderExports() {
   const exports = [
+    ["alternatives.json", "Visual alternatives", "Candidate tables, raw text, source regions and saved page selections."],
     [
       "extraction.zip",
       "Complete portable export",
@@ -516,6 +517,53 @@ function renderExports() {
     ),
   ];
 }
+function renderAlternatives() {
+  const candidates = state.result.visual_candidates || [];
+  return [
+    node("p", { className: "muted", text: "Alternatives stay outside retrieval until selected. Selecting an alternative replaces the extracted content of its entire page. Check all page content, table header rows and values. Original extraction is retained in the export." }),
+    ...candidates.map((candidate) => {
+      const choices = { ...candidate.header_rows };
+      const status = node("p", { className: "muted", text: `Physical page ${candidate.source.page} · ${candidate.status} · ${candidate.reasons.join(", ")}` });
+      const note = node("textarea", { placeholder: "Source-review note", "aria-label": "Alternative review note" });
+      note.value = candidate.review_note || "";
+      async function save(decision) {
+        try {
+          await api(`/api/jobs/${state.job.id}/alternatives/${encodeURIComponent(candidate.id)}`, {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ status: decision, note: note.value, header_rows: choices }),
+          });
+          state.result = await api(`/api/jobs/${state.job.id}/result`);
+          state.section = "all";
+          state.selection = null;
+          state.job.summary = state.result.summary;
+          renderResult();
+        } catch (e) { status.textContent = e.message; }
+      }
+      return node("article", { className: "table-card" }, [
+        node("h3", { text: "Local vision page alternative" }), status,
+        sourceButton([candidate.source]),
+        ...candidate.tables.map((table) => {
+          const grid = Array.from({length: table.num_rows}, () => Array(table.num_cols).fill(""));
+          for (const cell of table.cells) {
+            for (let r = cell.row; r < Math.min(table.num_rows, cell.row + cell.row_span); r++)
+              for (let c = cell.col; c < Math.min(table.num_cols, cell.col + cell.col_span); c++)
+                grid[r][c] = cell.raw_text;
+          }
+          const count = node("select", { "aria-label": "Number of header rows" },
+            Array.from({length: Math.min(10, table.num_rows) + 1}, (_, i) => node("option", {value: i, text: `${i} header rows`}))) ;
+          count.value = choices[table.id] ?? table.header_depth ?? 0;
+          count.addEventListener("change", () => { choices[table.id] = Number(count.value); });
+          const preview = node("table", {}, grid.slice(0, state.limit).map(row => node("tr", {}, row.map(v => node("td", {text: v})))));
+          return node("div", {}, [node("label", {text: "Table headers: "}, [count]), node("div", {className: "table-wrap"}, [preview])]);
+        }),
+        node("details", {}, [node("summary", {text: "Alternative page text"}), node("pre", {text: candidate.blocks.filter(b => b.raw_text).map(b => b.raw_text).join("\n\n")})]),
+        note,
+        node("button", {className: "button", text: "Use this page alternative", onclick: () => save("accepted")}),
+        node("button", {className: "button", text: "Keep primary page", onclick: () => save("rejected")}),
+      ]);
+    }),
+  ];
+}
 function renderContent() {
   if (!state.result) return;
   $("tabs")
@@ -527,6 +575,7 @@ function renderContent() {
     findings: renderFindings,
     images: renderImages,
     exports: renderExports,
+    alternatives: renderAlternatives,
   };
   const items = views[state.tab]();
   $("content").replaceChildren(...items);
@@ -569,6 +618,8 @@ $("upload-form").addEventListener("submit", async (e) => {
       "options",
       JSON.stringify({
         engine: $("engine").value,
+        office_engine: $("office-engine").value,
+        vision_fallback: $("vision-fallback").checked,
         pages,
         verify_scans: $("verify").checked,
         page_number_ocr: $("page-number-ocr").checked,
@@ -635,5 +686,10 @@ $("source-image").addEventListener("error", () => {
   $("source-status").textContent = "Source preview could not be loaded.";
 });
 refreshJobs();
+api("/api/health").then(health => {
+  $("vision-status").textContent = health.vision?.configured
+    ? "Local vision is configured. Up to two uncertain pages will receive reviewable alternatives."
+    : "Local vision is not configured. Configure the optional worker and cached model directories to enable alternatives.";
+}).catch(() => {});
 if (/^[0-9a-f]{32}$/.test(location.hash.slice(1)))
   openJob(location.hash.slice(1));

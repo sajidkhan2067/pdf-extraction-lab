@@ -8,7 +8,7 @@ import time
 from collections import Counter
 from pathlib import Path
 
-import pymupdf as fitz
+import pdfplumber
 
 from pdf_extractor.exports import atomic
 from pdf_extractor.models import Options
@@ -21,18 +21,11 @@ FULL_KEYS = {"protocol_predict", "lisa_sscp", "knee_prices", "pmcf_evaluation"}
 
 def plan(source, budget=6):
     features = []
-    with fitz.open(ROOT / source["path"]) as document:
-        for index, page in enumerate(document):
-            text = page.get_text()
-            images = page.get_image_info()
-            rules = sum(
-                1
-                for d in page.get_drawings()
-                for item in d.get("items", [])
-                if item[0] == "l"
-                and abs(item[1].y - item[2].y) < 2
-                and abs(item[1].x - item[2].x) > 30
-            )
+    with pdfplumber.open(ROOT / source["path"]) as document:
+        for index, page in enumerate(document.pages):
+            text = page.extract_text() or ""
+            images = page.images
+            rules = sum(1 for edge in page.horizontal_edges if edge["width"] > 30)
             features.append(
                 {
                     "page": index + 1,
@@ -42,8 +35,8 @@ def plan(source, budget=6):
                     "table_mentions": len(re.findall(r"\btable\s+[A-Z]?[-.]?\d", text, re.I)),
                     "continued_mentions": len(re.findall(r"continued", text, re.I)),
                     "rotation": page.rotation,
-                    "width": page.rect.width,
-                    "height": page.rect.height,
+                    "width": page.width,
+                    "height": page.height,
                     "english_hint": bool(
                         re.search(
                             r"\b(the|and|device|patient|for|clinical|instructions)\b", text, re.I

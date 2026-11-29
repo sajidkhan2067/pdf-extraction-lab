@@ -1,0 +1,172 @@
+[
+  {
+    "path": "corpus/office_public/hc_ita.docx",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/new-ITA-form_EN_Sept28.docx",
+    "sha256": "fc47de7b3ed6d263f55f1c1bc678b853d576cd1a41f826f521e033c3f1cff0af",
+    "bytes": 144677,
+    "status": "completed",
+    "summary": {
+      "pages_total": 0,
+      "pages_processed": 0,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 36,
+      "sections": 8,
+      "table_fragments": 13,
+      "logical_tables": 13,
+      "images": 1,
+      "warnings": 18,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 0.207,
+      "chunks": 293,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "title": "Application for New Investigational Testing Authorization (ITA)",
+    "heading_count": 7,
+    "native_sources_only": true,
+    "finding_codes": [
+      "OFFICE_HEADING_INFERRED",
+      "OFFICE_NATIVE_PROVENANCE",
+      "TABLE_HEADERS_UNKNOWN",
+      "VISUAL_CONTENT_UNVERIFIED"
+    ]
+  },
+  {
+    "path": "corpus/office_public/clinical_evaluation.docx",
+    "url": "https://openregulatory.com/document_templates/clinical-evaluation-report/download/word",
+    "sha256": "7269bb2e2c9551219247ddca347651a03004a07fc4766f5a9b287570d992f92c",
+    "bytes": 20656,
+    "status": "completed",
+    "summary": {
+      "pages_total": 0,
+      "pages_processed": 0,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 191,
+      "sections": 46,
+      "table_fragments": 10,
+      "logical_tables": 10,
+      "images": 0,
+      "warnings": 0,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 0.137,
+      "chunks": 218,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "title": "Clinical Evaluation Report",
+    "heading_count": 45,
+    "native_sources_only": true,
+    "finding_codes": [
+      "OFFICE_NATIVE_PROVENANCE"
+    ]
+  },
+  {
+    "path": "corpus/office_public/serious_breach.doc",
+    "url": "https://www.cuh.nhs.uk/documents/431/RD_FRM002_Serious_Breach_Assessment_Form_0.doc",
+    "sha256": "b685af503e01bfdefa37fba6c1cdcc4e36828837a233d8ab90d74da2128f1985",
+    "bytes": 79872,
+    "status": "completed",
+    "summary": {
+      "pages_total": 0,
+      "pages_processed": 0,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 3,
+      "sections": 0,
+      "table_fragments": 3,
+      "logical_tables": 3,
+      "images": 0,
+      "warnings": 3,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 0.141,
+      "chunks": 1172,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "title": "serious_breach",
+    "heading_count": 0,
+    "native_sources_only": true,
+    "finding_codes": [
+      "OFFICE_NATIVE_PROVENANCE",
+      "TABLE_HEADERS_UNKNOWN"
+    ]
+  },
+  {
+    "path": "corpus/office_public/device_reporting.docx",
+    "url": "https://www.cuh.nhs.uk/documents/429/RD_FRM004_Medical_Device_Reporting_Form_0.docx",
+    "sha256": "afbec4f8e94a6cfccd45ab5dd482dfa6aa808c3152f680f1de500ce733b0792d",
+    "bytes": 26127,
+    "status": "completed",
+    "summary": {
+      "pages_total": 0,
+      "pages_processed": 0,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 12,
+      "sections": 0,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 0,
+      "warnings": 1,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 0.075,
+      "chunks": 130,
+      "chunks_blocked_for_qa": 130,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "title": "device_reporting",
+    "heading_count": 0,
+    "native_sources_only": true,
+    "finding_codes": [
+      "OFFICE_COMPLEX_CONTENT",
+      "OFFICE_NATIVE_PROVENANCE",
+      "TABLE_HEADERS_UNKNOWN"
+    ]
+  }
+]

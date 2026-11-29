@@ -9,18 +9,16 @@ import time
 import zipfile
 from pathlib import Path
 
-import pymupdf as fitz
-
 from . import (
     chunking,
     exports,
-    layout,
     ocr,
+    office,
     pagination,
+    pdf_backend,
     preflight,
     quality,
-    source_grid,
-    tables,
+    vision,
     xfa,
 )
 from .models import Block, Finding, Options, Result, Source
@@ -30,30 +28,25 @@ from .parsing import DoclingParser, adapt, native_blocks
 def _figures(result, path, output):
     folder = output / "images"
     folder.mkdir(exist_ok=True)
-    with fitz.open(path) as document:
-        for i, block in enumerate(result.blocks):
-            if block.kind != "picture" or not block.active:
-                continue
-            source = next((s for s in block.sources if s.page and s.bbox), None)
-            if not source:
-                continue
-            try:
-                page = document[source.page - 1]
-                clip = fitz.Rect(source.bbox) & page.rect
-                if clip.is_empty:
-                    continue
-                name = f"images/figure_{i:05}.png"
-                page.get_pixmap(dpi=140, clip=clip).save(output / name)
-                block.attributes["image_file"] = name
-            except Exception as exc:
-                result.findings.append(
-                    Finding(
-                        code="FIGURE_EXPORT_FAILED",
-                        message=f"Source crop failed: {type(exc).__name__}.",
-                        element_ids=[block.id],
-                        sources=block.sources,
-                    )
+    for i, block in enumerate(result.blocks):
+        if block.kind != "picture" or not block.active:
+            continue
+        source = next((s for s in block.sources if s.page and s.bbox), None)
+        if not source:
+            continue
+        try:
+            name = f"images/figure_{i:05}.png"
+            pdf_backend.render(path, source.page, dpi=140, box=source.bbox).save(output / name)
+            block.attributes["image_file"] = name
+        except Exception as exc:
+            result.findings.append(
+                Finding(
+                    code="FIGURE_EXPORT_FAILED",
+                    message=f"Source crop failed: {type(exc).__name__}.",
+                    element_ids=[block.id],
+                    sources=block.sources,
                 )
+            )
 
 
 def extract(path: Path, output: Path, options: Options | None = None, progress=None, filename=None):
@@ -137,6 +130,11 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                                 "detect_printed_pages",
                                 "page_number_ocr",
                                 "page_number_margin",
+                                "office_engine",
+                                "vision_fallback",
+                                "vision_max_pages",
+                                "vision_timeout_seconds",
+                                "vision_max_new_tokens",
                             },
                         ),
                         "docling": importlib.metadata.version("docling"),
@@ -148,10 +146,7 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                     ):
                         bb, tt = adapt(json.loads(cache.read_text()), numbers)
                     else:
-                        with fitz.open(working) as original, fitz.open() as part:
-                            for n in numbers:
-                                part.insert_pdf(original, from_page=n - 1, to_page=n - 1)
-                            part.save(subset, garbage=3, deflate=True)
+                        pdf_backend.subset(working, numbers, subset)
                         bb, tt = parser.parse(subset, numbers, cache, force=force)
                         exports.atomic(meta, json.dumps(fingerprint))
                 result.blocks.extend(bb)
@@ -241,72 +236,75 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
         result.findings.extend(quality.recover_native_gaps(result))
     else:
         working = path
-        if path.suffix.lower() == ".doc":
-            if not shutil.which("libreoffice"):
-                raise ValueError(
-                    "LIBREOFFICE_REQUIRED: legacy DOC requires LibreOffice or a DOCX/PDF upload"
+        if options.office_engine == "anydoc":
+            result.blocks, result.table_fragments, ff = office.parse(path, output)
+            result.findings.extend(ff)
+        else:
+            if path.suffix.lower() == ".doc":
+                if not shutil.which("libreoffice"):
+                    raise ValueError(
+                        "LIBREOFFICE_REQUIRED: legacy DOC requires LibreOffice or a DOCX/PDF upload"
+                    )
+                subprocess.run(
+                    [
+                        "libreoffice",
+                        "--headless",
+                        "--convert-to",
+                        "docx",
+                        "--outdir",
+                        str(output),
+                        str(path),
+                    ],
+                    check=True,
+                    capture_output=True,
+                    timeout=120,
                 )
-            subprocess.run(
-                [
-                    "libreoffice",
-                    "--headless",
-                    "--convert-to",
-                    "docx",
-                    "--outdir",
-                    str(output),
-                    str(path),
-                ],
-                check=True,
-                capture_output=True,
-                timeout=120,
+                working = output / (path.stem + ".docx")
+            if working.suffix.lower() == ".docx":
+                try:
+                    with zipfile.ZipFile(working) as archive:
+                        if (
+                            sum(i.file_size for i in archive.infolist()) > 512 * 1024 * 1024
+                            or "word/document.xml" not in archive.namelist()
+                        ):
+                            raise ValueError("invalid or oversized DOCX package")
+                except zipfile.BadZipFile as exc:
+                    raise ValueError("INVALID_DOCX: not a valid Word package") from exc
+            result.blocks, result.table_fragments = parser.parse(
+                working, [], raw / "native_document.json"
             )
-            working = output / (path.stem + ".docx")
-        if working.suffix.lower() == ".docx":
-            try:
-                with zipfile.ZipFile(working) as archive:
-                    if (
-                        sum(i.file_size for i in archive.infolist()) > 512 * 1024 * 1024
-                        or "word/document.xml" not in archive.namelist()
-                    ):
-                        raise ValueError("invalid or oversized DOCX package")
-            except zipfile.BadZipFile as exc:
-                raise ValueError("INVALID_DOCX: not a valid Word package") from exc
-        result.blocks, result.table_fragments = parser.parse(
-            working, [], raw / "native_document.json"
-        )
     notify("Reconstructing headings, source grids and continuation links", 0, 1)
     if is_pdf:
         pagination.analyze(result, working, raw, set(chosen), options, notify)
         pagination.mark_furniture(result)
-    result.findings.extend(
-        layout.restore_native(result.blocks, result.table_fragments, result.pages)
-    )
-    if is_pdf:
-        result.findings.extend(source_grid.reconcile(working, result.table_fragments, result.pages))
-        layout.outline_hints(working, result.blocks)
-    result.blocks, ff = layout.order_blocks(result.blocks, result.pages)
-    result.findings.extend(ff)
-    title = next(
-        (b.raw_text for b in result.blocks if b.kind == "title" and b.active and b.raw_text), None
-    )
-    if title:
-        result.title = title
-    result.sections, ff = layout.assemble_sections(
-        result.blocks, result.title, {p.page for p in result.pages if p.status != "excluded"}
-    )
-    result.findings.extend(ff)
-    result.tables, ff = tables.assemble(result.table_fragments, result.blocks, result.pages)
-    result.findings.extend(ff)
-    result.paragraph_links = layout.paragraph_links(result.blocks)
+    # Keep the unassembled input and primary output for reversible page selection.
+    exports.atomic(raw / "primary_input.json", result.model_dump_json(indent=2))
+    from .derivation import assemble
+
+    assemble(result, working, options, is_pdf)
     if is_pdf:
         _figures(result, working, output)
-    quality.validate(result)
-    result.chunks = chunking.build(result, options.chunk_chars)
+    exports.atomic(raw / "primary_document.json", result.model_dump_json(indent=2))
+    if is_pdf:
+        vision.collect(result, working, output, options, notify)
+        for i, finding in enumerate(result.findings, 1):
+            if not finding.id:
+                finding.id = f"finding-{i:05}"
+        result.chunks = chunking.build(result, options.chunk_chars)
+    result.summary.update(
+        visual_candidates=len(result.visual_candidates),
+        visual_pending=sum(c.status == "pending" for c in result.visual_candidates),
+        errors=sum(f.severity == "error" for f in result.findings),
+        warnings=sum(f.severity == "warning" for f in result.findings),
+    )
     result.summary.update(
         elapsed_seconds=round(time.perf_counter() - start, 3),
         chunks=len(result.chunks),
         chunks_blocked_for_qa=sum(c.blocked_for_qa for c in result.chunks),
-        versions={p: importlib.metadata.version(p) for p in ["docling", "pymupdf", "pdfplumber"]},
+        versions={
+            p: importlib.metadata.version(p)
+            for p in ["docling", "pypdfium2", "pypdf", "pdfplumber", "firecrawl-anydoc"]
+        },
     )
     exports.write(result, output)
     notify("Extraction complete; inspect findings and sources", 1, 1)

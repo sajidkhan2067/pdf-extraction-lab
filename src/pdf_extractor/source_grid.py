@@ -4,6 +4,7 @@ import pdfplumber
 
 from .layout import canonical, tokens
 from .models import Cell, Finding, Source
+from .pdf_backend import display_box
 
 
 def overlap(a, b):
@@ -32,9 +33,18 @@ def reconcile(path, tables, pages):
     with pdfplumber.open(path) as document:
         for t in candidates:
             try:
+                page = document.pages[t.page - 1]
+                crop = index[t.page].pdf_crop_box
+
+                def mapped(box, crop=crop, page=page):
+                    if crop is None:
+                        return box
+                    x0, y0, x1, y1 = box
+                    return display_box((x0, page.height - y1, x1, page.height - y0), crop, 0)
+
                 if t.page not in cache:
-                    cache[t.page] = document.pages[t.page - 1].find_tables()
-                matches = [g for g in cache[t.page] if overlap(g.bbox, t.bbox) >= 0.8]
+                    cache[t.page] = page.find_tables()
+                matches = [g for g in cache[t.page] if overlap(mapped(g.bbox), t.bbox) >= 0.8]
                 if len(matches) != 1:
                     continue
                 grid = matches[0]
@@ -106,7 +116,7 @@ def reconcile(path, tables, pages):
                                 sources=[
                                     Source(
                                         page=t.page,
-                                        bbox=box,
+                                        bbox=mapped(box),
                                         native_ref=f"pdfplumber:ruled-grid:r{r}c{c}",
                                     )
                                 ],

@@ -115,6 +115,27 @@ def validate(result):
                     sources=[Source(page=page.page)],
                 )
             )
+        if (
+            page.engine == "paddleocr_vl_reviewed_selection"
+            and not page.invisible_text
+            and page.bad_character_fraction < 0.01
+        ):
+            pattern = re.compile(r"(?<!\w)[+-]?\d+(?:[.,]\d+)*(?:%?)(?!\w)")
+            native_numbers = set(pattern.findall(page.native_text))
+            visual_numbers = set(pattern.findall(content.get(page.page, "")))
+            if native_numbers != visual_numbers:
+                result.findings.append(
+                    Finding(
+                        code="VISUAL_NATIVE_NUMERIC_DISAGREEMENT",
+                        severity="error",
+                        message="The selected visual alternative and native-layer numbers differ. Neither is treated as ground truth; check each changed value against the visible source.",
+                        sources=[Source(page=page.page)],
+                        evidence={
+                            "native_only": sorted(native_numbers - visual_numbers)[:50],
+                            "visual_only": sorted(visual_numbers - native_numbers)[:50],
+                        },
+                    )
+                )
         if page.status not in {"blank", "failed"} and not content.get(page.page, "").strip():
             result.findings.append(
                 Finding(

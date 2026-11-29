@@ -1,0 +1,3415 @@
+{
+  "schema_version": "2.2",
+  "document_id": "6d8906f746cb04435161f9fe",
+  "filename": "254c6f7a57eeb068.pdf",
+  "title": "254c6f7a57eeb068",
+  "sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+  "options": {
+    "engine": "docling",
+    "office_engine": "anydoc",
+    "vision_fallback": false,
+    "vision_max_pages": 1,
+    "vision_timeout_seconds": 600.0,
+    "vision_max_new_tokens": 8192,
+    "pages": [
+      4,
+      5
+    ],
+    "batch_pages": 8,
+    "batch_timeout_seconds": 600.0,
+    "threads": 2,
+    "ocr_languages": [
+      "eng"
+    ],
+    "verify_scans": false,
+    "detect_printed_pages": true,
+    "page_number_ocr": false,
+    "page_number_margin": 0.13,
+    "chunk_chars": 3000
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.3200073242188,
+      "height": 841.9199829101562,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [],
+      "image_coverage": 0.010632914745974786,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "1",
+          "raw_text": "1/16",
+          "scheme": "decimal",
+          "value": 1,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 1,
+            "bbox": [
+              532.7584228515625,
+              780.6892623901367,
+              552.4556884765625,
+              790.1174240112305
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "1",
+            "raw_text": "1/16",
+            "scheme": "decimal",
+            "value": 1,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 1,
+              "bbox": [
+                532.7584228515625,
+                780.6892623901367,
+                552.4556884765625,
+                790.1174240112305
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null
+    },
+    {
+      "page": 2,
+      "width": 595.3200073242188,
+      "height": 841.9199829101562,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            368.96917724609375,
+            52.14141845703125,
+            552.0889892578125,
+            64.1812744140625
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            241.87640380859375,
+            778.1087799072266,
+            366.2784729003906,
+            787.5700607299805
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.01343526263751353,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "2",
+          "raw_text": "2/16",
+          "scheme": "decimal",
+          "value": 2,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 2,
+            "bbox": [
+              549.7182006835938,
+              782.3692626953125,
+              569.7357177734375,
+              791.7974243164062
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "2",
+            "raw_text": "2/16",
+            "scheme": "decimal",
+            "value": 2,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 2,
+              "bbox": [
+                549.7182006835938,
+                782.3692626953125,
+                569.7357177734375,
+                791.7974243164062
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          },
+          {
+            "label": "16",
+            "raw_text": "16",
+            "scheme": "decimal",
+            "value": 16,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 2,
+              "bbox": [
+                541.974853515625,
+                744.9172668457031,
+                552.0860595703125,
+                752.1263809204102
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.3,
+            "evidence": [
+              "isolated_margin_label"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null
+    },
+    {
+      "page": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "3",
+          "raw_text": "3/16",
+          "scheme": "decimal",
+          "value": 3,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 3,
+            "bbox": [
+              549.6519775390625,
+              738.2092819213867,
+              569.7357177734375,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "3",
+            "raw_text": "3/16",
+            "scheme": "decimal",
+            "value": 3,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 3,
+              "bbox": [
+                549.6519775390625,
+                738.2092819213867,
+                569.7357177734375,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 3,
+      "physical_index": 2,
+      "pdf_label": null
+    },
+    {
+      "page": 4,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "processed",
+      "engine": "docling",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "4",
+          "raw_text": "4/16",
+          "scheme": "decimal",
+          "value": 4,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 4,
+            "bbox": [
+              549.3538818359375,
+              738.2092819213867,
+              569.7357177734375,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "4",
+            "raw_text": "4/16",
+            "scheme": "decimal",
+            "value": 4,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 4,
+              "bbox": [
+                549.3538818359375,
+                738.2092819213867,
+                569.7357177734375,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 4,
+      "physical_index": 3,
+      "pdf_label": null
+    },
+    {
+      "page": 5,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "processed",
+      "engine": "docling",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "5",
+          "raw_text": "5/16",
+          "scheme": "decimal",
+          "value": 5,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 5,
+            "bbox": [
+              549.6409301757812,
+              738.2092819213867,
+              569.7357177734375,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "5",
+            "raw_text": "5/16",
+            "scheme": "decimal",
+            "value": 5,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 5,
+              "bbox": [
+                549.6409301757812,
+                738.2092819213867,
+                569.7357177734375,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 5,
+      "physical_index": 4,
+      "pdf_label": null
+    },
+    {
+      "page": 6,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "6",
+          "raw_text": "6/16",
+          "scheme": "decimal",
+          "value": 6,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 6,
+            "bbox": [
+              549.674072265625,
+              738.2092819213867,
+              569.7357177734375,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "6",
+            "raw_text": "6/16",
+            "scheme": "decimal",
+            "value": 6,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 6,
+              "bbox": [
+                549.674072265625,
+                738.2092819213867,
+                569.7357177734375,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 6,
+      "physical_index": 5,
+      "pdf_label": null
+    },
+    {
+      "page": 7,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "7",
+          "raw_text": "7/16",
+          "scheme": "decimal",
+          "value": 7,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 7,
+            "bbox": [
+              549.6298828125,
+              738.2092819213867,
+              569.7357177734375,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "7",
+            "raw_text": "7/16",
+            "scheme": "decimal",
+            "value": 7,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 7,
+              "bbox": [
+                549.6298828125,
+                738.2092819213867,
+                569.7357177734375,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null
+    },
+    {
+      "page": 8,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.18537233963007657,
+      "image_count": 3,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "8",
+          "raw_text": "8/16",
+          "scheme": "decimal",
+          "value": 8,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 8,
+            "bbox": [
+              549.5415649414062,
+              738.2092819213867,
+              569.7357177734375,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "8",
+            "raw_text": "8/16",
+            "scheme": "decimal",
+            "value": 8,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 8,
+              "bbox": [
+                549.5415649414062,
+                738.2092819213867,
+                569.7357177734375,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 8,
+      "physical_index": 7,
+      "pdf_label": null
+    },
+    {
+      "page": 9,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "9",
+          "raw_text": "9/16",
+          "scheme": "decimal",
+          "value": 9,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 9,
+            "bbox": [
+              549.5415649414062,
+              738.2092819213867,
+              569.7357177734375,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "9",
+            "raw_text": "9/16",
+            "scheme": "decimal",
+            "value": 9,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 9,
+              "bbox": [
+                549.5415649414062,
+                738.2092819213867,
+                569.7357177734375,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 9,
+      "physical_index": 8,
+      "pdf_label": null
+    },
+    {
+      "page": 10,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "10",
+          "raw_text": "10/16",
+          "scheme": "decimal",
+          "value": 10,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 10,
+            "bbox": [
+              550.0383911132812,
+              738.2092819213867,
+              575.2556762695312,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "10",
+            "raw_text": "10/16",
+            "scheme": "decimal",
+            "value": 10,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 10,
+              "bbox": [
+                550.0383911132812,
+                738.2092819213867,
+                575.2556762695312,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 10,
+      "physical_index": 9,
+      "pdf_label": null
+    },
+    {
+      "page": 11,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "11",
+          "raw_text": "11/16",
+          "scheme": "decimal",
+          "value": 11,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 11,
+            "bbox": [
+              550.0383911132812,
+              738.2092819213867,
+              575.2556762695312,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "11",
+            "raw_text": "11/16",
+            "scheme": "decimal",
+            "value": 11,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 11,
+              "bbox": [
+                550.0383911132812,
+                738.2092819213867,
+                575.2556762695312,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 11,
+      "physical_index": 10,
+      "pdf_label": null
+    },
+    {
+      "page": 12,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "12",
+          "raw_text": "12/16",
+          "scheme": "decimal",
+          "value": 12,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 12,
+            "bbox": [
+              550.0383911132812,
+              738.2092819213867,
+              575.2556762695312,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "12",
+            "raw_text": "12/16",
+            "scheme": "decimal",
+            "value": 12,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 12,
+              "bbox": [
+                550.0383911132812,
+                738.2092819213867,
+                575.2556762695312,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 12,
+      "physical_index": 11,
+      "pdf_label": null
+    },
+    {
+      "page": 13,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.02450194491239317,
+      "image_count": 4,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "13",
+          "raw_text": "13/16",
+          "scheme": "decimal",
+          "value": 13,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 13,
+            "bbox": [
+              550.0383911132812,
+              738.2092819213867,
+              575.2556762695312,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "13",
+            "raw_text": "13/16",
+            "scheme": "decimal",
+            "value": 13,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 13,
+              "bbox": [
+                550.0383911132812,
+                738.2092819213867,
+                575.2556762695312,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 13,
+      "physical_index": 12,
+      "pdf_label": null
+    },
+    {
+      "page": 14,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "14",
+          "raw_text": "14/16",
+          "scheme": "decimal",
+          "value": 14,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 14,
+            "bbox": [
+              550.0383911132812,
+              738.2092819213867,
+              575.2556762695312,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "14",
+            "raw_text": "14/16",
+            "scheme": "decimal",
+            "value": 14,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 14,
+              "bbox": [
+                550.0383911132812,
+                738.2092819213867,
+                575.2556762695312,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 14,
+      "physical_index": 13,
+      "pdf_label": null
+    },
+    {
+      "page": 15,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "15",
+          "raw_text": "15/16",
+          "scheme": "decimal",
+          "value": 15,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 15,
+            "bbox": [
+              550.0383911132812,
+              738.2092819213867,
+              575.2556762695312,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "15",
+            "raw_text": "15/16",
+            "scheme": "decimal",
+            "value": 15,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 15,
+              "bbox": [
+                550.0383911132812,
+                738.2092819213867,
+                575.2556762695312,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 15,
+      "physical_index": 14,
+      "pdf_label": null
+    },
+    {
+      "page": 16,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "label": "",
+      "native_text": "",
+      "native_lines": [
+        {
+          "text": "SSCP-111-V05 – LISA Implants",
+          "bbox": [
+            356.2491760253906,
+            45.54144287109375,
+            539.3389892578125,
+            57.581298828125
+          ],
+          "size": 12.960000038146973,
+          "bold": true
+        },
+        {
+          "text": "SSCP-111-V05 LISA Implants",
+          "bbox": [
+            244.99639892578125,
+            733.8287963867188,
+            369.3984680175781,
+            743.2900772094727
+          ],
+          "size": 11.039999961853027,
+          "bold": false
+        }
+      ],
+      "image_coverage": 0.013892832845636364,
+      "image_count": 2,
+      "invisible_text": false,
+      "bad_character_fraction": 0.0,
+      "status": "excluded",
+      "engine": "",
+      "native_token_recall": null,
+      "numbering": {
+        "status": "observed",
+        "selected": {
+          "label": "16",
+          "raw_text": "16/16",
+          "scheme": "decimal",
+          "value": 16,
+          "prefix": "",
+          "total": 16,
+          "source": {
+            "page": 16,
+            "bbox": [
+              550.0383911132812,
+              738.2092819213867,
+              575.2556762695312,
+              747.6374435424805
+            ],
+            "native_ref": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.72,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        },
+        "candidates": [
+          {
+            "label": "16",
+            "raw_text": "16/16",
+            "scheme": "decimal",
+            "value": 16,
+            "prefix": "",
+            "total": 16,
+            "source": {
+              "page": 16,
+              "bbox": [
+                550.0383911132812,
+                738.2092819213867,
+                575.2556762695312,
+                747.6374435424805
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "pdf_label_agrees": null,
+        "ocr_status": "not_needed",
+        "review_state": "unverified"
+      },
+      "physical_page": 16,
+      "physical_index": 15,
+      "pdf_label": null
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p4:#/pictures/0",
+      "kind": "picture",
+      "raw_text": "",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            52.90975570678711,
+            5.8138251304626465,
+            159.87408447265625,
+            63.83223342895508
+          ],
+          "native_ref": "#/pictures/0",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "",
+        "parser_ref": "#/pictures/0",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/1",
+      "kind": "text",
+      "raw_text": ">|",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            57.333333333333336,
+            19.33333333333337,
+            77.0,
+            38.33333333333337
+          ],
+          "native_ref": "#/texts/1",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": ">|",
+        "parser_ref": "#/texts/1",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/2",
+      "kind": "text",
+      "raw_text": "BACK",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            94.33333333333334,
+            14.666666666666629,
+            159.33333333333331,
+            36.66666666666663
+          ],
+          "native_ref": "#/texts/2",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "BACK",
+        "parser_ref": "#/texts/2",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/3",
+      "kind": "text",
+      "raw_text": ">|",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            73.0,
+            40.0,
+            77.0,
+            48.33333333333337
+          ],
+          "native_ref": "#/texts/3",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": ">|",
+        "parser_ref": "#/texts/3",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/4",
+      "kind": "text",
+      "raw_text": "BONE",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            94.33333333333334,
+            34.66666666666663,
+            159.66666666666669,
+            58.66666666666663
+          ],
+          "native_ref": "#/texts/4",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "BONE",
+        "parser_ref": "#/texts/4",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/9",
+      "kind": "section_header",
+      "raw_text": "1. Device identification and general information",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            72.024,
+            275.51,
+            447.07999999999987,
+            293.51
+          ],
+          "native_ref": "#/texts/9",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 1,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "1. Device identification and general information",
+        "parser_ref": "#/texts/9",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/10",
+      "kind": "section_header",
+      "raw_text": "1.1 Device trade name",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            107.42,
+            299.6,
+            245.75371999999996,
+            313.64
+          ],
+          "native_ref": "#/texts/10",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 2,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "1.1 Device trade name",
+        "parser_ref": "#/texts/10",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/12",
+      "kind": "section_header",
+      "raw_text": "1.2 Manufacturer; name and address",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            107.42,
+            365.84000000000003,
+            330.34472000000017,
+            379.88
+          ],
+          "native_ref": "#/texts/12",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 2,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "1.2 Manufacturer; name and address",
+        "parser_ref": "#/texts/12",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/tables/0",
+      "kind": "table",
+      "raw_text": "",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            71.37262725830078,
+            391.24224853515625,
+            540.1382446289062,
+            523.3358764648438
+          ],
+          "native_ref": "#/tables/0",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "",
+        "parser_ref": "#/tables/0",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/13",
+      "kind": "section_header",
+      "raw_text": "1.3 Basic UDI-DI",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            107.42,
+            548.5,
+            207.73388,
+            562.54
+          ],
+          "native_ref": "#/texts/13",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 2,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "1.3 Basic UDI-DI",
+        "parser_ref": "#/texts/13",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/tables/1",
+      "kind": "table",
+      "raw_text": "",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            92.0909194946289,
+            590.5084838867188,
+            519.6932373046875,
+            708.5678100585938
+          ],
+          "native_ref": "#/tables/1",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "",
+        "parser_ref": "#/tables/1",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p4:#/texts/14",
+      "kind": "section_header",
+      "raw_text": "SSCP-111-V05 LISA Implants",
+      "sources": [
+        {
+          "page": 4,
+          "bbox": [
+            244.61,
+            733.056,
+            369.84008,
+            744.096
+          ],
+          "native_ref": "#/texts/14",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 4,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "SSCP-111-V05 LISA Implants",
+        "parser_ref": "#/texts/14",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/pictures/1",
+      "kind": "picture",
+      "raw_text": "",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            52.77741622924805,
+            5.799911022186279,
+            159.9690704345703,
+            63.70826721191406
+          ],
+          "native_ref": "#/pictures/1",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "",
+        "parser_ref": "#/pictures/1",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/18",
+      "kind": "text",
+      "raw_text": ">|",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            57.333333333333336,
+            19.33333333333337,
+            77.0,
+            38.33333333333337
+          ],
+          "native_ref": "#/texts/18",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": ">|",
+        "parser_ref": "#/texts/18",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/19",
+      "kind": "text",
+      "raw_text": "BACK",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            94.33333333333334,
+            14.666666666666629,
+            159.33333333333331,
+            36.66666666666663
+          ],
+          "native_ref": "#/texts/19",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "BACK",
+        "parser_ref": "#/texts/19",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/20",
+      "kind": "text",
+      "raw_text": ">|",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            73.0,
+            40.0,
+            77.0,
+            48.33333333333337
+          ],
+          "native_ref": "#/texts/20",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": ">|",
+        "parser_ref": "#/texts/20",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/21",
+      "kind": "text",
+      "raw_text": "BONE",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            94.33333333333334,
+            34.66666666666663,
+            159.66666666666669,
+            58.66666666666663
+          ],
+          "native_ref": "#/texts/21",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "BONE",
+        "parser_ref": "#/texts/21",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/tables/2",
+      "kind": "table",
+      "raw_text": "",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            92.2519302368164,
+            79.30443572998047,
+            519.8448486328125,
+            174.4252166748047
+          ],
+          "native_ref": "#/tables/2",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": null,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "",
+        "parser_ref": "#/tables/2",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/22",
+      "kind": "section_header",
+      "raw_text": "1.4 Year when the device was first CE-marked",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            107.42,
+            205.73000000000002,
+            380.30872,
+            219.76999999999998
+          ],
+          "native_ref": "#/texts/22",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 2,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "1.4 Year when the device was first CE-marked",
+        "parser_ref": "#/texts/22",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/24",
+      "kind": "section_header",
+      "raw_text": "2. Intended use of the device",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            72.024,
+            269.39,
+            288.50999999999993,
+            287.39
+          ],
+          "native_ref": "#/texts/24",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 1,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "2. Intended use of the device",
+        "parser_ref": "#/texts/24",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/25",
+      "kind": "section_header",
+      "raw_text": "2.1 Intended purpose",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            107.42,
+            293.48,
+            239.94115999999997,
+            307.52
+          ],
+          "native_ref": "#/texts/25",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 2,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "2.1 Intended purpose",
+        "parser_ref": "#/texts/25",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/28",
+      "kind": "section_header",
+      "raw_text": "2.1.1 Intended users",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            72.024,
+            455.47,
+            182.32399999999996,
+            467.47
+          ],
+          "native_ref": "#/texts/28",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 3,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "2.1.1 Intended users",
+        "parser_ref": "#/texts/28",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/30",
+      "kind": "section_header",
+      "raw_text": "2.1.2 Intended target populations",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            72.024,
+            502.99,
+            248.34799999999987,
+            514.99
+          ],
+          "native_ref": "#/texts/30",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 3,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "2.1.2 Intended target populations",
+        "parser_ref": "#/texts/30",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/32",
+      "kind": "section_header",
+      "raw_text": "2.1.3 Indications",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            72.024,
+            571.15,
+            162.78799999999995,
+            583.15
+          ],
+          "native_ref": "#/texts/32",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 3,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "2.1.3 Indications",
+        "parser_ref": "#/texts/32",
+        "caption_refs": []
+      }
+    },
+    {
+      "id": "p5:#/texts/34",
+      "kind": "section_header",
+      "raw_text": "2.1.4 Contraindications",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            72.024,
+            639.22,
+            196.1239999999999,
+            651.22
+          ],
+          "native_ref": "#/texts/34",
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 3,
+      "section_id": "root",
+      "section_path": [],
+      "language": "und",
+      "attributes": {
+        "parser_text": "2.1.4 Contraindications",
+        "parser_ref": "#/texts/34",
+        "caption_refs": []
+      }
+    }
+  ],
+  "table_fragments": [
+    {
+      "id": "p4:#/tables/0",
+      "page": 4,
+      "bbox": [
+        71.37262725830078,
+        391.24224853515625,
+        540.1382446289062,
+        523.3358764648438
+      ],
+      "num_rows": 4,
+      "num_cols": 2,
+      "cells": [
+        {
+          "id": "p4:#/tables/0:cell:0",
+          "row": 0,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Manufacturer Name",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                77.664,
+                394.97,
+                177.15599999999995,
+                406.97
+              ],
+              "native_ref": "#/tables/0/cell/0",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/0:cell:1",
+          "row": 0,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Backbone",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                255.29,
+                394.97,
+                303.002,
+                406.97
+              ],
+              "native_ref": "#/tables/0/cell/1",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/0:cell:2",
+          "row": 1,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Address",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                77.664,
+                442.99,
+                116.892,
+                454.99
+              ],
+              "native_ref": "#/tables/0/cell/2",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/0:cell:3",
+          "row": 1,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "81 Boulevard Pierre 1er Le Bouscat 33110",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                255.29,
+                418.13000000000005,
+                361.06424000000004,
+                468.07
+              ],
+              "native_ref": "#/tables/0/cell/3",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/0:cell:4",
+          "row": 2,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Country",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                77.664,
+                490.99,
+                116.77199999999999,
+                502.99
+              ],
+              "native_ref": "#/tables/0/cell/4",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/0:cell:5",
+          "row": 2,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "France",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                255.29,
+                490.99,
+                288.122,
+                502.99
+              ],
+              "native_ref": "#/tables/0/cell/5",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/0:cell:6",
+          "row": 3,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Website",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                77.664,
+                508.39,
+                118.17599999999999,
+                520.39
+              ],
+              "native_ref": "#/tables/0/cell/6",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/0:cell:7",
+          "row": 3,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "https://www.backbone.pro/",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                255.29,
+                508.39,
+                393.83,
+                520.39
+              ],
+              "native_ref": "#/tables/0/cell/7",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        }
+      ],
+      "parser_cells": [],
+      "geometry_method": "layout_model",
+      "caption": "",
+      "identity": null,
+      "continued": false,
+      "section_id": "root",
+      "section_path": [],
+      "header_depth": 0,
+      "headers": [],
+      "rows": [],
+      "row_cell_ids": []
+    },
+    {
+      "id": "p4:#/tables/1",
+      "page": 4,
+      "bbox": [
+        92.0909194946289,
+        590.5084838867188,
+        519.6932373046875,
+        708.5678100585938
+      ],
+      "num_rows": 5,
+      "num_cols": 3,
+      "cells": [
+        {
+          "id": "p4:#/tables/1:cell:0",
+          "row": 0,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Product Code",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                98.424,
+                600.1,
+                165.59999999999997,
+                612.1
+              ],
+              "native_ref": "#/tables/1/cell/0",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:1",
+          "row": 0,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Device Name",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                222.53,
+                600.1,
+                288.062,
+                612.1
+              ],
+              "native_ref": "#/tables/1/cell/1",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:2",
+          "row": 0,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Basic UDI-DI",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                372.55,
+                600.1,
+                433.834,
+                612.1
+              ],
+              "native_ref": "#/tables/1/cell/2",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:3",
+          "row": 1,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 3,
+          "raw_text": "LISA Implants",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                272.21,
+                623.5,
+                339.782,
+                635.5
+              ],
+              "native_ref": "#/tables/1/cell/3",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:4",
+          "row": 2,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "BB-LISA-1-101",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                98.424,
+                646.9,
+                167.38400000000001,
+                658.9
+              ],
+              "native_ref": "#/tables/1/cell/4",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:5",
+          "row": 2,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Band",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                222.53,
+                646.9,
+                247.418,
+                658.9
+              ],
+              "native_ref": "#/tables/1/cell/5",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:6",
+          "row": 2,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "376024863LISA101FT",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                372.55,
+                646.9,
+                477.466,
+                658.9
+              ],
+              "native_ref": "#/tables/1/cell/6",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:7",
+          "row": 3,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "BB-LISA-1-104",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                98.424,
+                670.1800000000001,
+                167.38400000000001,
+                682.1800000000001
+              ],
+              "native_ref": "#/tables/1/cell/7",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:8",
+          "row": 3,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Blocker",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                222.53,
+                670.1800000000001,
+                258.734,
+                682.1800000000001
+              ],
+              "native_ref": "#/tables/1/cell/8",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:9",
+          "row": 3,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "376024863LISA104FZ",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                372.55,
+                670.1800000000001,
+                477.238,
+                682.1800000000001
+              ],
+              "native_ref": "#/tables/1/cell/9",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:10",
+          "row": 4,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "BB-LISA-1-106",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                98.424,
+                693.576,
+                167.38400000000001,
+                705.576
+              ],
+              "native_ref": "#/tables/1/cell/10",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:11",
+          "row": 4,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Spacer Size 6",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                222.53,
+                693.576,
+                285.818,
+                705.576
+              ],
+              "native_ref": "#/tables/1/cell/11",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p4:#/tables/1:cell:12",
+          "row": 4,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "376024863LISA106G5",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 4,
+              "bbox": [
+                372.55,
+                693.576,
+                479.73400000000004,
+                705.576
+              ],
+              "native_ref": "#/tables/1/cell/12",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        }
+      ],
+      "parser_cells": [],
+      "geometry_method": "layout_model",
+      "caption": "",
+      "identity": null,
+      "continued": false,
+      "section_id": "root",
+      "section_path": [],
+      "header_depth": 0,
+      "headers": [],
+      "rows": [],
+      "row_cell_ids": []
+    },
+    {
+      "id": "p5:#/tables/2",
+      "page": 5,
+      "bbox": [
+        92.2519302368164,
+        79.30443572998047,
+        519.8448486328125,
+        174.4252166748047
+      ],
+      "num_rows": 4,
+      "num_cols": 3,
+      "cells": [
+        {
+          "id": "p5:#/tables/2:cell:0",
+          "row": 0,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Product Code",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                98.424,
+                89.29999999999995,
+                165.59999999999997,
+                101.29999999999995
+              ],
+              "native_ref": "#/tables/2/cell/0",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:1",
+          "row": 0,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Device Name",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                222.53,
+                89.29999999999995,
+                288.062,
+                101.29999999999995
+              ],
+              "native_ref": "#/tables/2/cell/1",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:2",
+          "row": 0,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Basic UDI-DI",
+          "column_header": true,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                372.55,
+                89.29999999999995,
+                433.834,
+                101.29999999999995
+              ],
+              "native_ref": "#/tables/2/cell/2",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:3",
+          "row": 1,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "BB-LISA-1-108",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                98.424,
+                112.58000000000004,
+                167.38400000000001,
+                124.58000000000004
+              ],
+              "native_ref": "#/tables/2/cell/3",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:4",
+          "row": 1,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Spacer Size 8",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                222.53,
+                112.58000000000004,
+                285.818,
+                124.58000000000004
+              ],
+              "native_ref": "#/tables/2/cell/4",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:5",
+          "row": 1,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "376024863LISA106G5",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                372.55,
+                112.58000000000004,
+                479.73400000000004,
+                124.58000000000004
+              ],
+              "native_ref": "#/tables/2/cell/5",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:6",
+          "row": 2,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "BB-LISA-1-110",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                98.424,
+                135.98000000000002,
+                167.38400000000001,
+                147.98000000000002
+              ],
+              "native_ref": "#/tables/2/cell/6",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:7",
+          "row": 2,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Spacer Size 10",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                222.53,
+                135.98000000000002,
+                291.902,
+                147.98000000000002
+              ],
+              "native_ref": "#/tables/2/cell/7",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:8",
+          "row": 2,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "376024863LISA106G5",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                372.55,
+                135.98000000000002,
+                479.73400000000004,
+                147.98000000000002
+              ],
+              "native_ref": "#/tables/2/cell/8",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:9",
+          "row": 3,
+          "col": 0,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "BB-LISA-1-112",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                98.424,
+                159.38,
+                167.38400000000001,
+                171.38
+              ],
+              "native_ref": "#/tables/2/cell/9",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:10",
+          "row": 3,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "Spacer Size 12",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                222.53,
+                159.38,
+                291.902,
+                171.38
+              ],
+              "native_ref": "#/tables/2/cell/10",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        },
+        {
+          "id": "p5:#/tables/2:cell:11",
+          "row": 3,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1,
+          "raw_text": "376024863LISA106G5",
+          "column_header": false,
+          "row_header": false,
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                372.55,
+                159.38,
+                479.73400000000004,
+                171.38
+              ],
+              "native_ref": "#/tables/2/cell/11",
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ],
+          "parser_text": null
+        }
+      ],
+      "parser_cells": [],
+      "geometry_method": "layout_model",
+      "caption": "",
+      "identity": null,
+      "continued": false,
+      "section_id": "root",
+      "section_path": [],
+      "header_depth": 0,
+      "headers": [],
+      "rows": [],
+      "row_cell_ids": []
+    }
+  ],
+  "tables": [],
+  "sections": [],
+  "chunks": [],
+  "findings": [],
+  "paragraph_links": [],
+  "pagination_segments": [
+    {
+      "scheme": "decimal",
+      "prefix": "",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "first_label": "1",
+      "last_label": "16",
+      "review_state": "unverified"
+    }
+  ],
+  "summary": {
+    "page_numbering": {
+      "observed": 16
+    }
+  },
+  "visual_candidates": []
+}

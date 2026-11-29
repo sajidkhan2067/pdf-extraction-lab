@@ -1,32 +1,35 @@
 """Recover embedded form XML text without executing scripts or claiming layout."""
 
-import re
-
-import pymupdf as fitz
 from lxml import etree
+from pypdf.generic import ArrayObject
 
 from .models import Block, Finding, Source
+from .pdf_backend import reader
 
 
 def recover(path, raw_dir):
     blocks, findings = [], []
-    with fitz.open(path) as document:
-        kind, ref = document.xref_get_key(document.pdf_catalog(), "AcroForm")
-        if kind != "xref":
-            return blocks, findings
-        kind, value = document.xref_get_key(int(ref.split()[0]), "XFA")
-        if kind == "null":
-            return blocks, findings
-        packets = (
-            [("xdp", value.split()[0])]
-            if kind == "xref"
-            else re.findall(r"\(([^)]+)\)\s*(\d+)\s+0\s+R", value)
-        )
+    document = reader(path)
+    acro = document.root_object.get("/AcroForm")
+    if not acro:
+        return blocks, findings
+    value = acro.get_object().get("/XFA")
+    if value is None:
+        return blocks, findings
+    value = value.get_object()
+    packets = (
+        list(zip(value[::2], value[1::2], strict=True))
+        if isinstance(value, ArrayObject)
+        else [("xdp", value)]
+    )
+    if packets:
         for name, ref in packets:
+            name = str(name)
             if name not in {"template", "datasets", "xdp"}:
                 continue
             try:
-                data = document.xref_stream(int(ref))
+                stream = ref.get_object()
+                data = stream.get_data()
                 if not data or len(data) > 50 * 1024 * 1024:
                     raise ValueError("XML packet size limit")
                 root = etree.fromstring(
@@ -50,7 +53,7 @@ def recover(path, raw_dir):
                                     raw_text=text,
                                     sources=[
                                         Source(
-                                            native_ref=f"pdf:xref:{ref}:{tree.getpath(element)}",
+                                            native_ref=f"pdf:xref:{getattr(ref, 'idnum', 0)}:{tree.getpath(element)}",
                                             coordinate_space="xfa_xml",
                                         )
                                     ],
@@ -81,7 +84,7 @@ def recover(path, raw_dir):
                                 raw_text=element.text.strip(),
                                 sources=[
                                     Source(
-                                        native_ref=f"pdf:xref:{ref}:{tree.getpath(element)}",
+                                        native_ref=f"pdf:xref:{getattr(ref, 'idnum', 0)}:{tree.getpath(element)}",
                                         coordinate_space="xfa_xml",
                                     )
                                 ],

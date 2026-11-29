@@ -150,7 +150,7 @@ def run_paddle(args: argparse.Namespace, cases: dict) -> None:
     # Startup variables must precede runtime imports. CLI mode launches isolated
     # processes; this branch is run using the Paddle environment's Python.
     os.environ.update(safe_environment())
-    import fitz
+    import pypdfium2 as pdfium
     from paddleocr import PaddleOCRVL
 
     started = time.perf_counter()
@@ -214,10 +214,14 @@ def run_paddle(args: argparse.Namespace, cases: dict) -> None:
         }
         started = time.perf_counter()
         dump(record_path, {**record, "status": "running"})
-        with fitz.open(original) as pdf:
+        with pdfium.PdfDocument(original) as pdf:
             for physical in source["selected_pages"]:
                 image = folder / f"source_page_{physical}.png"
-                pdf[physical - 1].get_pixmap(dpi=args.dpi).save(image)
+                page = pdf[physical - 1]
+                bitmap = page.render(scale=args.dpi / 72)
+                bitmap.to_pil().save(image)
+                bitmap.close()
+                page.close()
                 page_started = time.perf_counter()
                 page_dir = folder / f"page_{physical}"
                 page_dir.mkdir(exist_ok=True)

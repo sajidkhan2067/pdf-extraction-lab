@@ -1,14 +1,14 @@
 """Replaceable parser interface and adapters for Docling and native evidence."""
 
 import json
-import threading
 from functools import lru_cache
 from pathlib import Path
 from typing import Protocol
 
 from .models import Block, Cell, Options, Page, Source, Table
+from .pdf_backend import PDF_LOCK
 
-CONVERTER_LOCK = threading.RLock()
+CONVERTER_LOCK = PDF_LOCK
 
 
 class Parser(Protocol):

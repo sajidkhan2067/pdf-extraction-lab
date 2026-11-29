@@ -1,0 +1,221 @@
+[
+  {
+    "source_id": "M004",
+    "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+    "pages": [
+      4
+    ],
+    "summary": {
+      "page_numbering": {
+        "not_detected": 3,
+        "observed": 5
+      },
+      "pages_total": 8,
+      "pages_processed": 1,
+      "pages_excluded": 7,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 9,
+      "sections": 2,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 1,
+      "warnings": 2,
+      "errors": 1,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 1,
+      "visual_pending": 1,
+      "elapsed_seconds": 60.441,
+      "chunks": 23,
+      "chunks_blocked_for_qa": 23,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "visual_candidates": [
+      {
+        "id": "visual:p4",
+        "tables": 1,
+        "settings": {
+          "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+          "physical_page": 4,
+          "dpi": 200,
+          "max_new_tokens": 8192,
+          "adapter_version": "1",
+          "engine": "paddleocr-vl-1.6",
+          "recognition": "transformers",
+          "dtype": "bfloat16",
+          "device": "cpu",
+          "models": {
+            "layout_model": {
+              "sha256": "488be06178b1e67a6fafd151dcdb0130c74cb4ad3c5ee7e0807df4f9f7e84ff3",
+              "file_count": 3
+            },
+            "vision_model": {
+              "sha256": "9a344b9473cd771a163a25fef82d2cda5e3506327c5183fb67c0bf38a6658a42",
+              "file_count": 10
+            }
+          },
+          "wall_seconds": 46.186,
+          "cell_provenance": "table_region_only"
+        }
+      }
+    ]
+  },
+  {
+    "source_id": "M005",
+    "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+    "pages": [
+      21
+    ],
+    "summary": {
+      "page_numbering": {
+        "candidate": 3,
+        "observed": 55,
+        "ambiguous": 1,
+        "not_detected": 5
+      },
+      "pages_total": 64,
+      "pages_processed": 1,
+      "pages_excluded": 63,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 38,
+      "sections": 1,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 2,
+      "warnings": 3,
+      "errors": 3,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 1,
+      "visual_pending": 1,
+      "elapsed_seconds": 81.752,
+      "chunks": 40,
+      "chunks_blocked_for_qa": 40,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "visual_candidates": [
+      {
+        "id": "visual:p21",
+        "tables": 2,
+        "settings": {
+          "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+          "physical_page": 21,
+          "dpi": 200,
+          "max_new_tokens": 8192,
+          "adapter_version": "1",
+          "engine": "paddleocr-vl-1.6",
+          "recognition": "transformers",
+          "dtype": "bfloat16",
+          "device": "cpu",
+          "models": {
+            "layout_model": {
+              "sha256": "488be06178b1e67a6fafd151dcdb0130c74cb4ad3c5ee7e0807df4f9f7e84ff3",
+              "file_count": 3
+            },
+            "vision_model": {
+              "sha256": "9a344b9473cd771a163a25fef82d2cda5e3506327c5183fb67c0bf38a6658a42",
+              "file_count": 10
+            }
+          },
+          "wall_seconds": 77.58,
+          "cell_provenance": "table_region_only"
+        }
+      }
+    ]
+  },
+  {
+    "source_id": "M011",
+    "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+    "pages": [
+      42
+    ],
+    "summary": {
+      "page_numbering": {
+        "candidate": 1,
+        "not_detected": 1,
+        "observed": 314
+      },
+      "pages_total": 316,
+      "pages_processed": 1,
+      "pages_excluded": 315,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 6,
+      "sections": 1,
+      "table_fragments": 1,
+      "logical_tables": 1,
+      "images": 0,
+      "warnings": 1,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 31.627,
+      "chunks": 312,
+      "chunks_blocked_for_qa": 0,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "visual_candidates": []
+  },
+  {
+    "source_id": "M014",
+    "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+    "pages": [
+      4,
+      5
+    ],
+    "summary": {
+      "page_numbering": {
+        "observed": 16
+      },
+      "pages_total": 16,
+      "pages_processed": 2,
+      "pages_excluded": 14,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 45,
+      "sections": 11,
+      "table_fragments": 3,
+      "logical_tables": 2,
+      "images": 2,
+      "warnings": 1,
+      "errors": 3,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 6.249,
+      "chunks": 52,
+      "chunks_blocked_for_qa": 52,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "visual_candidates": []
+  }
+]

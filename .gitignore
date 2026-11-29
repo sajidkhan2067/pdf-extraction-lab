@@ -21,3 +21,7 @@ node_modules/
 !.env.example
 extracted/
 results/open_source_comparison/
+
+models/
+results/office_validation/
+results/v040/

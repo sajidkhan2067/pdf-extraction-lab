@@ -91,6 +91,14 @@ def write(result, output):
     atomic(output / "page_map.csv", "\ufeff" + stream.getvalue())
     atomic(output / "document.json", result.model_dump_json(indent=2))
     atomic(
+        output / "alternatives.json",
+        json.dumps(
+            [c.model_dump(mode="json") for c in result.visual_candidates],
+            indent=2,
+            ensure_ascii=False,
+        ),
+    )
+    atomic(
         output / "issues.json",
         json.dumps(
             [f.model_dump(mode="json") for f in result.findings], indent=2, ensure_ascii=False
@@ -157,6 +165,7 @@ def write(result, output):
             "chunks.jsonl",
             "pagination.json",
             "page_map.csv",
+            "alternatives.json",
         ]:
             archive.write(output / name, name)
         for name in sorted(expected):
@@ -167,4 +176,25 @@ def write(result, output):
                 archive.write(output / image, image)
         if (output / "review.json").exists():
             archive.write(output / "review.json", "review.json")
+        retained = {
+            "raw/primary_input.json",
+            "raw/primary_document.json",
+            "raw/anydoc.json",
+            "visual_review.jsonl",
+        }
+        retained.update(c.raw_file for c in result.visual_candidates)
+        retained.update(
+            str(p.relative_to(output)) for p in (output / "raw" / "assets").glob("*.bin")
+        )
+        retained.update(
+            str(p.relative_to(output)) for p in (output / "raw" / "office_parts").glob("*.xml")
+        )
+        retained.update(
+            str(p.relative_to(output))
+            for p in (output / "raw").glob("review_before_selection_*.json")
+        )
+        for name in sorted(retained):
+            path = output / name
+            if path.is_file() and path.resolve().is_relative_to(output.resolve()):
+                archive.write(path, name)
     temporary.replace(output / "extraction.zip")

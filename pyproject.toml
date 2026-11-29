@@ -4,10 +4,23 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pdf-extraction-lab"
-version = "0.3.0"
+version = "0.4.0"
 description = "Local, source-linked document extraction and public MedTech validation"
 requires-python = ">=3.11,<3.14"
-dependencies = ["docling==2.151.1", "pymupdf>=1.26.6,<1.27", "pypdf>=6.21.4,<8", "pdfplumber>=0.11.9,<0.12", "fastapi>=0.115,<1", "uvicorn>=0.34,<1", "python-multipart>=0.0.20,<1", "pydantic>=2.10,<3", "Pillow>=11,<14", "lxml>=5,<7", "numpy>=1.26,<3"]
+dependencies = [
+  "docling==2.151.1",
+  "pypdfium2>=5.15.2,<6",
+  "firecrawl-anydoc==0.2.5",
+  "pypdf>=6.21.4,<8",
+  "pdfplumber>=0.11.9,<0.12",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "python-multipart>=0.0.20,<1",
+  "pydantic>=2.10,<3",
+  "Pillow>=11,<14",
+  "lxml>=5,<7",
+  "numpy>=1.26,<3",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "httpx>=0.28,<1", "ruff>=0.9,<1", "beautifulsoup4>=4.12,<5"]

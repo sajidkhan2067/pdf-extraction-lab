@@ -1,6 +1,6 @@
 # PDF Extraction Lab
 
-A modular Python extraction and review application. Upload a PDF, inspect text,
+Version 0.4.0. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.
 
@@ -16,7 +16,10 @@ See [dynamic layouts and validation limits](docs/DYNAMIC_LAYOUTS.md),
 The [page-numbering standard](docs/PAGE_NUMBERING.md) defines physical pages,
 PDF labels, observed printed numbers, ambiguity and source-reference lookup.
 The [repository follow-up](docs/REPOSITORY_VALIDATION.md) records the current
-175-test software run separately from the original public benchmark.
+earlier software run separately from the original public benchmark.
+The current [local-engine guide](docs/LOCAL_ENGINES.md) and
+[version 0.4 validation](docs/ENGINE_UPDATE_VALIDATION.md) describe the PDFium,
+Anydoc and optional local vision update.
 
 ## Run locally on Linux
 
@@ -44,9 +47,9 @@ docker compose up --build
 Docker files are provided but were not built in this environment. The Python
 service, browser interface and API were exercised directly.
 
-DOCX is supported through the native document adapter. Legacy DOC requires
-LibreOffice. Neither Word format has end-to-end public-document validation in
-this PDF-only round. English OCR is the default. Other scans need the matching
+DOC and DOCX use Anydoc locally by default. Four original public Office files,
+including one legacy DOC, have end-to-end checks. The optional Docling legacy-DOC
+path still requires LibreOffice. English OCR is the default. Other scans need the matching
 Tesseract language packs. Original non-English text is retained without translation;
 language hints are approximate and are not a complete language classifier.
 
@@ -88,9 +91,10 @@ are not redistributed in this source archive.
   labels and observed printed labels, with evidence and unresolved states.
 - `images/`: source figure crops. Chart, signature, handwriting and formula
   meaning are not certified.
+- `alternatives.json`: optional local visual candidates and review selections.
 - `raw/`: parser checkpoints, raw model output, XFA packets and OCR diagnostics
-  retained in the local job directory. Raw checkpoints are not in the portable
-  export ZIP by default.
+  retained locally. Selected primary/alternative evidence and native Office
+  AST/assets/parts are also included in the ZIP.
 
 Every chunk starts with `review_state="unverified"`. `blocked_for_qa=true`
 marks a known severe risk, such as contradictory table structure, missing table
@@ -108,6 +112,9 @@ from zero. Ranges, inequalities, units and ambiguous spacing remain raw strings.
 | Module | Responsibility |
 | --- | --- |
 | `models` | Typed options, blocks, cells, sections, findings and result contracts |
+| `pdf_backend` | PDFium rendering and glyph evidence, pypdf objects and canonical boxes |
+| `office`, `office_worker` | Local Anydoc Office AST and native package evidence |
+| `vision`, `vision_worker`, `visual_review` | Bounded local visual alternatives and reversible page selection |
 | `preflight` | All-page native inspection, form/layer hints, geometry, visible dark bands |
 | `parsing` | Replaceable parser protocol, Docling adapter, native fallback |
 | `layout` | Native glyph restoration, column ordering, furniture, heading state |
@@ -175,8 +182,9 @@ engine's errors and is not independent ground truth.
 
 ## Remaining boundaries
 
-The corpus still exposes failures: a watermarked table has no structured grid,
-some subrow relationships flatten, decorative backgrounds add OCR noise, a dense
+The primary parser still misses a watermarked table and flattens some subrow
+relationships. Optional visual selection corrected those specific cases in the
+version 0.4 checks. Decorative backgrounds can add OCR noise, a dense
 price schedule has structural disagreement, and some headerless continuations
 remain separate. Rendered OCR corrected one incomplete visible heading on a
 page without usable native text. The report
@@ -207,6 +215,6 @@ contains pinned candidate versions, source hashes and reproducible checks.
   evaluates text, tables, formulas and reading order separately. It was reviewed
   for evaluation design; this app was not run on the full OmniDocBench benchmark.
 
-No AWS service, hosted LLM or alternative OCR model is claimed as benchmarked by
-this local implementation. Third-party packages, models and public documents
+No AWS service or hosted LLM is claimed as benchmarked by this local implementation.
+The optional local PaddleOCR-VL update is covered separately in the version 0.4 report. Third-party packages, models and public documents
 retain their own licenses. The included MIT license covers this app's original code.

@@ -7,8 +7,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-import pymupdf as fitz
-
+from . import pdf_backend
 from .layout import tokens
 from .models import Finding, Source
 
@@ -18,10 +17,8 @@ def recognize_page_bands(path, page, languages, margin=0.13):
     lines = []
     scale = 200 / 72
     with tempfile.TemporaryDirectory(prefix="pdf_lab_page_number_") as folder:
-        with fitz.open(path) as document:
-            source = document[page - 1]
-            # Render the displayed page before cropping to keep rotation coordinates consistent.
-            image = source.get_pixmap(dpi=200).pil_image()
+        image = pdf_backend.render(path, page, dpi=200)
+        if image:
             for index, (start, end) in enumerate([(0, margin), (1 - margin, 1)]):
                 top, bottom = int(image.height * start), int(image.height * end)
                 crop = image.crop((0, top, image.width, bottom))
@@ -70,8 +67,7 @@ def recognize_page_bands(path, page, languages, margin=0.13):
 def recognize(path, page, languages):
     with tempfile.TemporaryDirectory(prefix="pdf_lab_ocr_") as folder:
         image = Path(folder) / "page.png"
-        with fitz.open(path) as document:
-            document[page - 1].get_pixmap(dpi=160).save(image)
+        pdf_backend.render(path, page, dpi=160).save(image)
         result = subprocess.run(
             ["tesseract", str(image), "stdout", "-l", "+".join(languages), "--psm", "3", "tsv"],
             capture_output=True,
