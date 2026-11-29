@@ -1,0 +1,44 @@
+[
+  {
+    "attempt": "bos_interpreter_setup",
+    "source_key": "advanta",
+    "status": "failed",
+    "error": null,
+    "scope": "Setup/launcher failure; excluded from extraction scores"
+  },
+  {
+    "attempt": "bos_interpreter_setup",
+    "source_key": "darco",
+    "status": "failed",
+    "error": null,
+    "scope": "Setup/launcher failure; excluded from extraction scores"
+  },
+  {
+    "attempt": "bos_worker_setup",
+    "source_key": "advanta",
+    "status": "failed",
+    "error": null,
+    "scope": "Setup/launcher failure; excluded from extraction scores"
+  },
+  {
+    "attempt": "bos_worker_setup",
+    "source_key": "darco",
+    "status": "failed",
+    "error": null,
+    "scope": "Setup/launcher failure; excluded from extraction scores"
+  },
+  {
+    "attempt": "cpu_no_mkldnn",
+    "source_key": "darco",
+    "status": "failed",
+    "error": "MemoryError: In user code:\n\n\n    ResourceExhaustedError: Fail to alloc memory of 19412877312 size, error code is 12.\n      [Hint: Expected error == 0, but received error:12 != 0:0.] (at /paddle/paddle/phi/core/memory/allocation/cpu_allocator.cc:44)\n      [operator < pd_kernel.phi_kernel > error]",
+    "scope": "Setup/launcher failure; excluded from extraction scores"
+  },
+  {
+    "attempt": "paddle_331_mkldnn",
+    "source_key": "darco",
+    "status": "failed",
+    "error": "NotImplementedError: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at /paddle/paddle/fluid/framework/new_executor/instruction/onednn/onednn_instruction.cc:116)\n",
+    "scope": "Setup/launcher failure; excluded from extraction scores"
+  }
+]

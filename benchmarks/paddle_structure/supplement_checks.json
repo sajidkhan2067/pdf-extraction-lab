@@ -1,0 +1,55 @@
+{
+  "scope": "Separate source-reviewed two-column IFU supplement; not added to the historical 23-check totals",
+  "gold_method": "Visual reading of unchanged original Boston Scientific PDF physical pages 3 and 4, cross-checked against native glyphs",
+  "gold_correction": "S06 capitalization corrected from Double-Thick to the source's Double-thick after native-glyph verification; no historical assertion changed",
+  "checks": [
+    {
+      "id": "S01",
+      "source": "cryo_ifu",
+      "page": 3,
+      "name": "Left-column headings precede right-column Scan Card in reading order",
+      "kind": "ordered_text",
+      "anchors": ["REUSE WARNING", "DEVICE DESCRIPTION", "Scan Card"]
+    },
+    {
+      "id": "S02",
+      "source": "cryo_ifu",
+      "page": 3,
+      "name": "Needle component 1 keeps its label",
+      "kind": "row",
+      "row": ["1", "Cutting Tip"]
+    },
+    {
+      "id": "S03",
+      "source": "cryo_ifu",
+      "page": 3,
+      "name": "Needle component 5 keeps its label",
+      "kind": "row",
+      "row": ["5", "Gas Connector"]
+    },
+    {
+      "id": "S04",
+      "source": "cryo_ifu",
+      "page": 4,
+      "name": "Left-column Materials precedes right-column Operating Principle",
+      "kind": "ordered_text",
+      "anchors": ["Materials", "Operating Principle", "Needle Performance"]
+    },
+    {
+      "id": "S05",
+      "source": "cryo_ifu",
+      "page": 4,
+      "name": "IceRod PLUS angled needle keeps length and handle color",
+      "kind": "row",
+      "row": ["IceRod Cryoablation Needle 1.5 PLUS", "Angled 90°", "175 mm", "Red"]
+    },
+    {
+      "id": "S06",
+      "source": "cryo_ifu",
+      "page": 4,
+      "name": "Figure shaft mark 4 is located at 100 mm",
+      "kind": "row",
+      "row": ["4", "Double-thick Mark", "Located 100 mm from tip"]
+    }
+  ]
+}

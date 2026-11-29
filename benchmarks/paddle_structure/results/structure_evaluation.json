@@ -1,0 +1,1325 @@
+{
+  "engine": "PP-StructureV3, PaddleOCR 3.7.0, CPU",
+  "scope": "Frozen 23 selected assertions; purposive failures and positive controls",
+  "accuracy_claim": false,
+  "original_source_pages_only": true,
+  "totals": {
+    "pass": 11,
+    "fail": 12,
+    "untested": 0
+  },
+  "checks": [
+    {
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "fail",
+      "observed": [
+        "p2:0"
+      ]
+    },
+    {
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Total",
+          "115.2"
+        ],
+        [
+          "Total",
+          "24.0 24.0",
+          "24.0 24.0",
+          "24.0 24.0"
+        ]
+      ]
+    },
+    {
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "pass",
+      "observed": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ]
+    },
+    {
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "fail",
+      "observed": [
+        [
+          "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+          "2.4",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "fail",
+      "observed": [
+        [
+          "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+          "\u4e00",
+          "2.4",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "fail",
+      "observed": [
+        [
+          "RNase P Primer-Probe Mix (102-1468) * Includes 0",
+          "",
+          "",
+          "4.8 48.0"
+        ]
+      ]
+    },
+    {
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "On",
+          "X X",
+          "Asystol. Threshold Pause Threshold VTach HR"
+        ]
+      ]
+    },
+    {
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "On",
+          "X X",
+          "Asystol. Threshold Pause Threshold VTach HR"
+        ]
+      ]
+    },
+    {
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "fail",
+      "observed": [
+        {
+          "kind": "figure_title",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "fail",
+      "observed": [
+        [
+          "(1) 1 2 3 4",
+          "(2) IMP/MD/2020/000070 IMP/MD/2020/000070 IMP/MD/2020/000070",
+          "(3) Orthopeadic Implants Orthopeadic Implants",
+          "(4) Implant Implant",
+          "(5) 5510F101 5510F102 5510F201 5510F202",
+          "(8) 30,556.0 30,556.0",
+          "(10) (11) 5% 36,130 5% 36,130 5% 36,130",
+          "(12) NA NA",
+          "(13) 32,850 32,850",
+          "TRIATHLON-CR FEM CEMENT #1 LT TRIATHLON-CR FEM CEMENT #1 RT TRIATHLON-CR FEM CEMENT #2 LT TRIATHLON-CR FEM CEMENT #2 RT",
+          "1 1 1 1",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "two_column_supplement": {
+    "totals": {
+      "pass": 5,
+      "fail": 1,
+      "untested": 0
+    },
+    "checks": [
+      {
+        "id": "S01",
+        "source": "cryo_ifu",
+        "page": 3,
+        "name": "Left-column headings precede right-column Scan Card in reading order",
+        "kind": "ordered_text",
+        "anchors": [
+          "REUSE WARNING",
+          "DEVICE DESCRIPTION",
+          "Scan Card"
+        ],
+        "status": "pass",
+        "observed": {
+          "REUSE WARNING": 261,
+          "DEVICE DESCRIPTION": 735,
+          "Scan Card": 1622
+        }
+      },
+      {
+        "id": "S02",
+        "source": "cryo_ifu",
+        "page": 3,
+        "name": "Needle component 1 keeps its label",
+        "kind": "row",
+        "row": [
+          "1",
+          "Cutting Tip"
+        ],
+        "status": "fail",
+        "observed": [
+          [
+            "2",
+            "Needle Shaft (diameter 1.5 mm)"
+          ],
+          [
+            "6",
+            "Electrical Connector(1.5Straight i-ThawFunctionNeedleOnly)"
+          ]
+        ]
+      },
+      {
+        "id": "S03",
+        "source": "cryo_ifu",
+        "page": 3,
+        "name": "Needle component 5 keeps its label",
+        "kind": "row",
+        "row": [
+          "5",
+          "Gas Connector"
+        ],
+        "status": "pass",
+        "observed": [
+          "5",
+          "Gas Connector"
+        ]
+      },
+      {
+        "id": "S04",
+        "source": "cryo_ifu",
+        "page": 4,
+        "name": "Left-column Materials precedes right-column Operating Principle",
+        "kind": "ordered_text",
+        "anchors": [
+          "Materials",
+          "Operating Principle",
+          "Needle Performance"
+        ],
+        "status": "pass",
+        "observed": {
+          "Materials": 1011,
+          "Operating Principle": 1205,
+          "Needle Performance": 2089
+        }
+      },
+      {
+        "id": "S05",
+        "source": "cryo_ifu",
+        "page": 4,
+        "name": "IceRod PLUS angled needle keeps length and handle color",
+        "kind": "row",
+        "row": [
+          "IceRod Cryoablation Needle 1.5 PLUS",
+          "Angled 90\u00b0",
+          "175 mm",
+          "Red"
+        ],
+        "status": "pass",
+        "observed": [
+          "IceRod Cryoablation Needle 1.5 PLUS",
+          "Angled 90\u00b0",
+          "175 mm",
+          "Red"
+        ]
+      },
+      {
+        "id": "S06",
+        "source": "cryo_ifu",
+        "page": 4,
+        "name": "Figure shaft mark 4 is located at 100 mm",
+        "kind": "row",
+        "row": [
+          "4",
+          "Double-thick Mark",
+          "Located 100 mm from tip"
+        ],
+        "status": "pass",
+        "observed": [
+          "4",
+          "Double-thick Mark",
+          "Located 100 mm from tip"
+        ]
+      }
+    ]
+  },
+  "historical_comparators": {
+    "warning": "Different runtimes and retained output; not controlled latency or current-app parity",
+    "application_v030": {
+      "pass": 12,
+      "fail": 11,
+      "untested": 0
+    },
+    "paddleocr_vl_16": {
+      "pass": 18,
+      "fail": 4,
+      "untested": 1
+    }
+  },
+  "row_coverage": [
+    {
+      "physical_page": 1,
+      "expected_count": 52,
+      "status": "fail",
+      "observed_unique_count": 1,
+      "missing": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "unexpected": [
+        180413
+      ],
+      "duplicate": [],
+      "table_columns": [
+        14
+      ]
+    },
+    {
+      "physical_page": 2,
+      "expected_count": 78,
+      "status": "fail",
+      "observed_unique_count": 1,
+      "missing": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "unexpected": [
+        1
+      ],
+      "duplicate": [],
+      "table_columns": [
+        14
+      ]
+    }
+  ],
+  "advanta_revoked_word_retained": false,
+  "execution": [
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:09:28.582331+00:00",
+      "source_key": "darco",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages_1_based": [
+        2,
+        4
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 2,
+          "wall_seconds": 11.405
+        },
+        {
+          "physical_page": 4,
+          "wall_seconds": 11.2
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 9.285,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 32.09,
+      "process_wall_seconds": 37.189
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:10:15.240750+00:00",
+      "source_key": "advanta",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages_1_based": [
+        21
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 21,
+          "wall_seconds": 17.279
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 7.858,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 25.286,
+      "peak_process_rss_kib": 4631796,
+      "process_wall_seconds": 31.281
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:10:46.053494+00:00",
+      "source_key": "philips_config",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "physical_pages_1_based": [
+        42
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 42,
+          "wall_seconds": 25.829
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 8.197,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 34.152,
+      "peak_process_rss_kib": 4666104,
+      "process_wall_seconds": 39.751
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:11:25.600825+00:00",
+      "source_key": "lisa_sscp",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "physical_pages_1_based": [
+        4,
+        5
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 4,
+          "wall_seconds": 16.17
+        },
+        {
+          "physical_page": 5,
+          "wall_seconds": 18.069
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 8.541,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 43.021,
+      "peak_process_rss_kib": 5867744,
+      "process_wall_seconds": 48.337
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:12:14.584978+00:00",
+      "source_key": "protocol_predict",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "physical_pages_1_based": [
+        25
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 25,
+          "wall_seconds": 16.42
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 8.697,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 25.295,
+      "peak_process_rss_kib": 4634132,
+      "process_wall_seconds": 31.159
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:12:45.244791+00:00",
+      "source_key": "knee_prices",
+      "source_url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "physical_pages_1_based": [
+        1,
+        2
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true,
+        "table_mode": "standard"
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 1,
+          "wall_seconds": 56.522
+        },
+        {
+          "physical_page": 2,
+          "wall_seconds": 69.404
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 9.379,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 135.615,
+      "peak_process_rss_kib": 5835560,
+      "process_wall_seconds": 141.228
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:15:07.131872+00:00",
+      "source_key": "iso_certificate",
+      "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "physical_pages_1_based": [
+        1
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true,
+        "table_mode": "standard"
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 1,
+          "wall_seconds": 19.708
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 9.828,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 30.157,
+      "peak_process_rss_kib": 4723060,
+      "process_wall_seconds": 36.307
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:15:42.937209+00:00",
+      "source_key": "mdcg_work",
+      "source_url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+      "source_sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "physical_pages_1_based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true,
+        "table_mode": "standard"
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 1,
+          "wall_seconds": 24.504
+        },
+        {
+          "physical_page": 2,
+          "wall_seconds": 21.199
+        },
+        {
+          "physical_page": 3,
+          "wall_seconds": 17.262
+        },
+        {
+          "physical_page": 4,
+          "wall_seconds": 18.219
+        },
+        {
+          "physical_page": 5,
+          "wall_seconds": 20.121
+        },
+        {
+          "physical_page": 6,
+          "wall_seconds": 14.779
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 9.356,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 126.072,
+      "peak_process_rss_kib": 6978888,
+      "process_wall_seconds": 132.209
+    },
+    {
+      "engine": "PP-StructureV3",
+      "started_at": "2026-11-29T23:20:10.778550+00:00",
+      "source_key": "cryo_ifu",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "source_sha256": "9004cd8a7c00c149ed949898990c71b9587a38215ba3743e992aaafe21f4da51",
+      "physical_pages_1_based": [
+        3,
+        4
+      ],
+      "render_dpi": 200,
+      "configuration": {
+        "cpu_threads": 4,
+        "enable_mkldnn": true,
+        "table_mode": "standard"
+      },
+      "versions": {
+        "paddleocr": "3.7.0",
+        "paddlex": "3.7.2",
+        "paddlepaddle": "3.2.2",
+        "pypdfium2": "5.15.2"
+      },
+      "models": {
+        "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+      },
+      "model_source": "Official Paddle BOS archives, explicit local paths",
+      "scope_exclusions": [
+        "formula recognition",
+        "chart interpretation",
+        "seal recognition",
+        "document dewarping"
+      ],
+      "network_guard": "Python TCP/UDP socket guard; not a container firewall",
+      "network_attempts": [],
+      "pages": [
+        {
+          "physical_page": 3,
+          "wall_seconds": 23.785
+        },
+        {
+          "physical_page": 4,
+          "wall_seconds": 34.045
+        }
+      ],
+      "status": "completed",
+      "load_seconds": 9.444,
+      "restructure_status": "not run; document-level joins are not fabricated",
+      "wall_seconds": 67.547,
+      "peak_process_rss_kib": 5214980,
+      "process_wall_seconds": 73.61
+    }
+  ],
+  "unvalidated": [
+    "All cell values and source words beyond the selected assertions",
+    "Confidence calibration and production error rate",
+    "Complete heading depth, multicolumn reading order and section attachment",
+    "Automatic cross-page table joining with the application adapter",
+    "Formulas, charts, seals, handwriting and dewarping",
+    "User's private production corpus and internal company approval"
+  ]
+}

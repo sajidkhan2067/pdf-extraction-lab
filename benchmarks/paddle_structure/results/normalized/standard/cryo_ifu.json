@@ -1,0 +1,863 @@
+{
+  "tables": [
+    {
+      "id": "p3:28",
+      "page": 3,
+      "bbox": [
+        890,
+        1117,
+        1611,
+        1342
+      ],
+      "grid": [
+        [
+          "L",
+          "ae ie"
+        ],
+        [
+          "2",
+          "Needle Shaft (diameter 1.5 mm)"
+        ],
+        [
+          "3",
+          "Needle Handle (color coded)"
+        ],
+        [
+          "4",
+          "Gas Tubing (length ~2.5 m)"
+        ],
+        [
+          "5",
+          "Gas Connector"
+        ],
+        [
+          "6",
+          "Electrical Connector(1.5Straight i-ThawFunctionNeedleOnly)"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p4:2",
+      "page": 4,
+      "bbox": [
+        120,
+        458,
+        839,
+        683
+      ],
+      "grid": [
+        [
+          "#",
+          "Shaft Marks",
+          "Description"
+        ],
+        [
+          "1",
+          "Thick Marks",
+          "Start 20 mm from tip in 10 mm intervals"
+        ],
+        [
+          "2",
+          "Thick Marks",
+          "Start 25 mm from tip in 5 mm intervals"
+        ],
+        [
+          "3",
+          "Single-thick Mark",
+          "Located 50 mm from tip"
+        ],
+        [
+          "4",
+          "Double-thick Mark",
+          "Located 100 mm from tip"
+        ],
+        [
+          "5",
+          "Triple-thick Mark",
+          "Located 150 mm from tip"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p4:5",
+      "page": 4,
+      "bbox": [
+        120,
+        775,
+        838,
+        1169
+      ],
+      "grid": [
+        [
+          "Needle Brand Name",
+          "Confi guration",
+          "Needle Shaft Length",
+          "Handle Color"
+        ],
+        [
+          "IceSeed Cryoablation Needle 1.5",
+          "Straight",
+          "175 mm",
+          "Black"
+        ],
+        [
+          "IceSeed Cryoablation Needle 1.5",
+          "Angled 90{}",
+          "175 mm",
+          "Black"
+        ],
+        [
+          "IceSphere Cryoablation Needle 1.5",
+          "Straight",
+          "175 mm",
+          "Yellow"
+        ],
+        [
+          "IceSphere Cryoablation Needle 1.5",
+          "Angled 90{",
+          "175 mm",
+          "Yellow"
+        ],
+        [
+          "IceSphere Cryoablation Needle 1.5 S",
+          "Angled 90c",
+          "100mm",
+          "Yellow"
+        ],
+        [
+          "IceRod Cryoablation Needle 1.5",
+          "Straight",
+          "175 mm",
+          "Red"
+        ],
+        [
+          "IceRod Cryoablation Needle 1.5 PLUS",
+          "Straight",
+          "175 mm",
+          "Red"
+        ],
+        [
+          "IceRod Cryoablation Needle 1.5 PLUS",
+          "Angled 90\u00b0",
+          "175 mm",
+          "Red"
+        ],
+        [
+          "IceRod Cryoablation Needle 1.5 i-Thaw Function",
+          "Straight",
+          "175 mm",
+          "Red"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p4:7",
+      "page": 4,
+      "bbox": [
+        121,
+        1221,
+        840,
+        1415
+      ],
+      "grid": [
+        [
+          "Materials",
+          "Needle Shaft",
+          "Stainless steel"
+        ],
+        [
+          "Materials",
+          "Needle Handle",
+          "Brass (coated with heat shrink tubing)"
+        ],
+        [
+          "Materials",
+          "Gas Tubing",
+          "Polyurethane"
+        ],
+        [
+          "Materials",
+          "Connector",
+          "Polyoxymethylene"
+        ],
+        [
+          "Sterilization Method",
+          "Ethylene Oxide (EO)",
+          "Ethylene Oxide (EO)"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p3:0",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "IceRod TM",
+      "bbox": [
+        116,
+        133,
+        392,
+        201
+      ]
+    },
+    {
+      "id": "p3:1",
+      "page": 3,
+      "kind": "text",
+      "text": "1.5STRAIGHT 1.5P L US STRAIGHT 1.5PLUS90\u00b0 1.5STRAIGHTI -THAW FUNCTION",
+      "bbox": [
+        136,
+        219,
+        829,
+        354
+      ]
+    },
+    {
+      "id": "p3:2",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "IceSeed TM",
+      "bbox": [
+        116,
+        381,
+        424,
+        448
+      ]
+    },
+    {
+      "id": "p3:3",
+      "page": 3,
+      "kind": "text",
+      "text": "1.5STRAIGHT1.59.0",
+      "bbox": [
+        139,
+        469,
+        416,
+        532
+      ]
+    },
+    {
+      "id": "p3:4",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "IceSphere TM",
+      "bbox": [
+        115,
+        562,
+        505,
+        642
+      ]
+    },
+    {
+      "id": "p3:5",
+      "page": 3,
+      "kind": "image",
+      "text": "1.5STRAIGHT 1.5900 1.5 S 90\u00b0",
+      "bbox": [
+        122,
+        654,
+        839,
+        766
+      ]
+    },
+    {
+      "id": "p3:6",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "Cryoablation Needle",
+      "bbox": [
+        116,
+        810,
+        457,
+        851
+      ]
+    },
+    {
+      "id": "p3:7",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "R ONLY",
+      "bbox": [
+        115,
+        905,
+        213,
+        933
+      ]
+    },
+    {
+      "id": "p3:8",
+      "page": 3,
+      "kind": "text",
+      "text": "Caution:Federal Law(USA)restricts this device to sale byorontheorderofa physician.",
+      "bbox": [
+        116,
+        951,
+        839,
+        974
+      ]
+    },
+    {
+      "id": "p3:9",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "REUSE WARNING",
+      "bbox": [
+        117,
+        1002,
+        268,
+        1022
+      ]
+    },
+    {
+      "id": "p3:10",
+      "page": 3,
+      "kind": "text",
+      "text": "The Boston Scientific IceRod Cryoablation Needle, IceSeed Cryoablation Needle, and ere earree ao re eerarererrare reere r rrereee ere crree r rreeee eraerrre arrerrerrareraee a r oa rrrrerrrr ee rcrrarer rrree eao the device and/or cause patient infection or cross-infection, including, but not limited to, the transmission of infectious disease(s) from one patient to another. Contamination of the device may lead to injury, illness, or death of the patient.",
+      "bbox": [
+        115,
+        1037,
+        840,
+        1247
+      ]
+    },
+    {
+      "id": "p3:11",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "DEVICE DESCRIPTION",
+      "bbox": [
+        118,
+        1283,
+        302,
+        1304
+      ]
+    },
+    {
+      "id": "p3:12",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "Contents",
+      "bbox": [
+        117,
+        1324,
+        200,
+        1344
+      ]
+    },
+    {
+      "id": "p3:13",
+      "page": 3,
+      "kind": "text",
+      "text": "One (1) of the following Classic Needles:",
+      "bbox": [
+        117,
+        1356,
+        455,
+        1379
+      ]
+    },
+    {
+      "id": "p3:14",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceRod Cryoablation Needle, 1.5 Straight",
+      "bbox": [
+        117,
+        1390,
+        481,
+        1411
+      ]
+    },
+    {
+      "id": "p3:15",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceRod Cryoablation Needle, 1.5 PLUS Straight",
+      "bbox": [
+        117,
+        1423,
+        526,
+        1444
+      ]
+    },
+    {
+      "id": "p3:16",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceRod Cryoablation Needle,1.5 PLUS 90",
+      "bbox": [
+        117,
+        1455,
+        490,
+        1477
+      ]
+    },
+    {
+      "id": "p3:17",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceRod Cryoablation Needle,1.5 Straight i-Thaw Function",
+      "bbox": [
+        887,
+        138,
+        1385,
+        159
+      ]
+    },
+    {
+      "id": "p3:18",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceSeed Cryoablation Needle,1.5 Straight",
+      "bbox": [
+        887,
+        170,
+        1259,
+        192
+      ]
+    },
+    {
+      "id": "p3:19",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022 IceSeed Cryoablation Needle, 1.5 90\u00b0",
+      "bbox": [
+        887,
+        203,
+        1223,
+        225
+      ]
+    },
+    {
+      "id": "p3:20",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceSphere CryoablationNeedle,1.5 Straight",
+      "bbox": [
+        887,
+        237,
+        1276,
+        258
+      ]
+    },
+    {
+      "id": "p3:21",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceSphere Cryoablation Needle, 1.5 90\u00b0",
+      "bbox": [
+        887,
+        270,
+        1240,
+        290
+      ]
+    },
+    {
+      "id": "p3:22",
+      "page": 3,
+      "kind": "text",
+      "text": "\u2022IceSphere Cryoablation Needle,1.5 S 90\u00b0",
+      "bbox": [
+        887,
+        302,
+        1254,
+        323
+      ]
+    },
+    {
+      "id": "p3:23",
+      "page": 3,
+      "kind": "text",
+      "text": "The Boston Scientific Classic Needles (straight or angled90\u00b0)have a sharpcutting tip,a shaft with circumferential marks, a color-coded handle, gas tubing, and a connector.All components are illustrated in Figure 1. Needle shaft marks are shown in Figure 2.Needle handle colors are listed in Table 1.",
+      "bbox": [
+        884,
+        334,
+        1609,
+        435
+      ]
+    },
+    {
+      "id": "p3:24",
+      "page": 3,
+      "kind": "text",
+      "text": "Note:Not all needleconfigurationsareavailable inall rgions.Contact your Boston Scientific representative for further details.",
+      "bbox": [
+        885,
+        466,
+        1583,
+        515
+      ]
+    },
+    {
+      "id": "p3:25",
+      "page": 3,
+      "kind": "paragraph_title",
+      "text": "Scan Card",
+      "bbox": [
+        886,
+        550,
+        977,
+        570
+      ]
+    },
+    {
+      "id": "p3:26",
+      "page": 3,
+      "kind": "text",
+      "text": "For use withthe\"Other Procedure Barcode Card\"and\"Prostate Procedure Barcode Card\"refer to the SeedNet Gold Cryoablation User Manual.",
+      "bbox": [
+        883,
+        582,
+        1609,
+        630
+      ]
+    },
+    {
+      "id": "p3:27",
+      "page": 3,
+      "kind": "image",
+      "text": "1212 3 Angled 90\u00b0 Needle 1 ra{ 123454Straight Needle 6 S",
+      "bbox": [
+        894,
+        651,
+        1609,
+        1103
+      ]
+    },
+    {
+      "id": "p3:28",
+      "page": 3,
+      "kind": "table",
+      "text": "L ae ie 2 Needle Shaft (diameter 1.5 mm) 3 Needle Handle (color coded) 4 Gas Tubing (length ~2.5 m) 5 Gas Connector 6 Electrical Connector(1.5Straight i-ThawFunctionNeedleOnly)",
+      "bbox": [
+        890,
+        1117,
+        1611,
+        1342
+      ]
+    },
+    {
+      "id": "p3:29",
+      "page": 3,
+      "kind": "figure_title",
+      "text": "Figure 1. 1.5 Classic Cryoablation Needle \u2013 Components",
+      "bbox": [
+        886,
+        1351,
+        1377,
+        1374
+      ]
+    },
+    {
+      "id": "p3:30",
+      "page": 3,
+      "kind": "number",
+      "text": "3",
+      "bbox": [
+        862,
+        1601,
+        872,
+        1617
+      ]
+    },
+    {
+      "id": "p3:31",
+      "page": 3,
+      "kind": "aside_text",
+      "text": "BSC(MB IFU Template8\u00d78Global,92310048M), IFU,MB,Classic Neede,OUS,51441618-01B",
+      "bbox": [
+        1691,
+        1031,
+        1715,
+        1632
+      ]
+    },
+    {
+      "id": "p3:32",
+      "page": 3,
+      "kind": "footer",
+      "text": "MB Drawing 50573139",
+      "bbox": [
+        121,
+        1693,
+        266,
+        1710
+      ]
+    },
+    {
+      "id": "p3:33",
+      "page": 3,
+      "kind": "footer",
+      "text": "Black (K) \u2206E \u22645.0",
+      "bbox": [
+        1511,
+        1694,
+        1621,
+        1710
+      ]
+    },
+    {
+      "id": "p4:0",
+      "page": 4,
+      "kind": "aside_text",
+      "text": "eos sseeeeese. e e .",
+      "bbox": [
+        16,
+        1031,
+        40,
+        1632
+      ]
+    },
+    {
+      "id": "p4:1",
+      "page": 4,
+      "kind": "image",
+      "text": "2 w0w0wwool w 5 1345",
+      "bbox": [
+        124,
+        141,
+        834,
+        444
+      ]
+    },
+    {
+      "id": "p4:2",
+      "page": 4,
+      "kind": "table",
+      "text": "# Shaft Marks Description 1 Thick Marks Start 20 mm from tip in 10 mm intervals 2 Thick Marks Start 25 mm from tip in 5 mm intervals 3 Single-thick Mark Located 50 mm from tip 4 Double-thick Mark Located 100 mm from tip 5 Triple-thick Mark Located 150 mm from tip",
+      "bbox": [
+        120,
+        458,
+        839,
+        683
+      ]
+    },
+    {
+      "id": "p4:3",
+      "page": 4,
+      "kind": "figure_title",
+      "text": "Figure 2. 1.5 Classic Cryoablation Needle \u2013 Needle Shaft Marks",
+      "bbox": [
+        116,
+        693,
+        670,
+        715
+      ]
+    },
+    {
+      "id": "p4:4",
+      "page": 4,
+      "kind": "figure_title",
+      "text": "Table 1. 1.5 Classic Cryoablation Needle \u2013 Handle Colors",
+      "bbox": [
+        116,
+        745,
+        609,
+        766
+      ]
+    },
+    {
+      "id": "p4:5",
+      "page": 4,
+      "kind": "table",
+      "text": "Needle Brand Name Confi guration Needle Shaft Length Handle Color IceSeed Cryoablation Needle 1.5 Straight 175 mm Black IceSeed Cryoablation Needle 1.5 Angled 90{} 175 mm Black IceSphere Cryoablation Needle 1.5 Straight 175 mm Yellow IceSphere Cryoablation Needle 1.5 Angled 90{ 175 mm Yellow IceSphere Cryoablation Needle 1.5 S Angled 90c 100mm Yellow IceRod Cryoablation Needle 1.5 Straight 175 mm Red IceRod Cryoablation Needle 1.5 PLUS Straight 175 mm Red IceRod Cryoablation Needle 1.5 PLUS Angled 90\u00b0 175 mm Red IceRod Cryoablation Needle 1.5 i-Thaw Function Straight 175 mm Red",
+      "bbox": [
+        120,
+        775,
+        838,
+        1169
+      ]
+    },
+    {
+      "id": "p4:6",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "Materials",
+      "bbox": [
+        119,
+        1192,
+        206,
+        1213
+      ]
+    },
+    {
+      "id": "p4:7",
+      "page": 4,
+      "kind": "table",
+      "text": "Materials Needle Shaft Stainless steel Needle Handle Brass (coated with heat shrink tubing) Gas Tubing Polyurethane Connector Polyoxymethylene Sterilization Method Ethylene Oxide (EO)",
+      "bbox": [
+        121,
+        1221,
+        840,
+        1415
+      ]
+    },
+    {
+      "id": "p4:8",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "Operating Principle",
+      "bbox": [
+        886,
+        138,
+        1066,
+        160
+      ]
+    },
+    {
+      "id": "p4:9",
+      "page": 4,
+      "kind": "text",
+      "text": "The Boston Scientific ICEfx Cryoablation System or Visual-ICE Cryoablation System are intended for cryoablative tissue destruction using a minimally invasive procedure. The cryoablation system is controlled with a touch screen user interface that allows the usr to control and monitor the procedure. The therapy delivered by the system is based on the Joule-Thomson effect displayed by compressed gases.The Joule-Thomson effect is a change in the temperature of a compressed gas as it flows through a narrow orifie and expands to a lower pressure. The cryoablation system uses high-pressure argon gas that circulates through closed-tip cryoablation needles to induce tissue freezing.Freezing is due to the Joule-Thomson effect augmented by a recuperative heat exchanger within the cryoablation needle.",
+      "bbox": [
+        882,
+        170,
+        1610,
+        433
+      ]
+    },
+    {
+      "id": "p4:10",
+      "page": 4,
+      "kind": "text",
+      "text": "Details on how tissue thawing is achieved can be found in the Needle Performance Active Thaw section.",
+      "bbox": [
+        883,
+        444,
+        1608,
+        491
+      ]
+    },
+    {
+      "id": "p4:11",
+      "page": 4,
+      "kind": "text",
+      "text": "Cryoablative treatments are performed using a small-diameter cryoablation needle(s)inserted into the target lesion, usually under CT image guidance. When cryoablation needle(s) are placed into or near the target tissue and freezing is initiated, an iceball grows around the distal end of the needle shafts. In time, the iceball completely engulfs and dstysthetaettisue.Theshapeoftheiballllipsoidalorshica)depends on the type of needle used.",
+      "bbox": [
+        882,
+        502,
+        1610,
+        659
+      ]
+    },
+    {
+      "id": "p4:12",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "Needle Performance - Cryoablation",
+      "bbox": [
+        885,
+        676,
+        1206,
+        697
+      ]
+    },
+    {
+      "id": "p4:13",
+      "page": 4,
+      "kind": "text",
+      "text": "In vivo iceball dimensions and resulting ablation zone are determined by the selected cryoablation needle, number of needles placed, tissue and tumor characteristics,thermal heat sink from surrounding vasculature, and treatment duration. Monitoring iceball formation provides direct control throughout the procedure and is key to cryoablation success.",
+      "bbox": [
+        883,
+        708,
+        1609,
+        838
+      ]
+    },
+    {
+      "id": "p4:14",
+      "page": 4,
+      "kind": "text",
+      "text": "Note:Using ultrasound or CT visualization,monitor iceball formationthroughout the cryoablation procedure.",
+      "bbox": [
+        885,
+        866,
+        1598,
+        916
+      ]
+    },
+    {
+      "id": "p4:15",
+      "page": 4,
+      "kind": "text",
+      "text": "Iceball shapes and dimensions are specific tothe needle brand.The following laoratory model of iceball dimensions is provided to assist users in selecting the cryoablation needl)pllviv dimensions are smaller than the dimensions generated in the laboratory. Laboratory testing was performed in room temperature (21C) gel; measurements were made after two (10 minute) Freeze cycles separated by a 5 minute passive Thaw cycle.Accuracy is \u00b13 mm width, \u00b14 mm length.",
+      "bbox": [
+        883,
+        943,
+        1610,
+        1126
+      ]
+    },
+    {
+      "id": "p4:16",
+      "page": 4,
+      "kind": "image",
+      "text": "ISOTHERM IceSeed IceSphere IceRod DATA Cryoablation Needle 1.5Cryoablation Needle 1.5Cryoablation Needle 1.5$0^{cc 33 mm \u00d7 38 mm 39 mm \u00d7 45 mm 43mm \u00d7 60 mm -20^{ccC 20 mm x 27 mm 26 mmx 32 mm 28 mm\u00d7 47 mm -40^{\\cc 11 mmx 20 mm 16mm \u00d7 24 mm 17 mm\u00d741 mm 20 10 cei 2010300 4050",
+      "bbox": [
+        894,
+        1148,
+        1609,
+        1500
+      ]
+    },
+    {
+      "id": "p4:17",
+      "page": 4,
+      "kind": "figure_title",
+      "text": "Figure 3. 1.5 Classic Cryoablation Needle Isotherm Data",
+      "bbox": [
+        886,
+        1510,
+        1378,
+        1532
+      ]
+    },
+    {
+      "id": "p4:18",
+      "page": 4,
+      "kind": "number",
+      "text": "4",
+      "bbox": [
+        861,
+        1601,
+        872,
+        1615
+      ]
+    },
+    {
+      "id": "p4:19",
+      "page": 4,
+      "kind": "footer",
+      "text": "Black (K) E \u22645.0",
+      "bbox": [
+        116,
+        1694,
+        226,
+        1710
+      ]
+    },
+    {
+      "id": "p4:20",
+      "page": 4,
+      "kind": "footer",
+      "text": "MB Drawing 50573139",
+      "bbox": [
+        1463,
+        1694,
+        1607,
+        1710
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

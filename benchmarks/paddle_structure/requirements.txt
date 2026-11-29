@@ -1,0 +1,6 @@
+# Separate evaluation environment. Does not replace the application's vision worker.
+paddleocr[doc-parser]==3.7.0
+paddlex==3.7.2
+paddlepaddle==3.2.2
+pypdfium2>=5.15.2,<6
+beautifulsoup4>=4.12,<5

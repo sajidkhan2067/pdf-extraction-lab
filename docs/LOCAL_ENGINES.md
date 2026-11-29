@@ -1,4 +1,4 @@
-# Local extraction engines in version 0.4.0
+# Local extraction engines in version 0.4.2
 
 The PDF application now uses PDFium for native glyph evidence, rendering, source
 crops and highlights, with pypdf for PDF objects and page copying. Docling remains
@@ -29,7 +29,7 @@ uses BF16 and four threads; CPU support and performance vary by host.
 ```bash
 python3 -m venv --system-site-packages .venv-vision
 .venv-vision/bin/pip install -r requirements/vision-cpu.txt
-.venv/bin/python scripts/prefetch_vision_models.py --directory models
+.venv/bin/python scripts/prefetch_vision_models_bos.py --directory models
 export PDF_LAB_VISION_PYTHON="$PWD/.venv-vision/bin/python"
 export PDF_LAB_LAYOUT_MODEL="$PWD/models/PP-DocLayoutV3"
 export PDF_LAB_VISION_MODEL="$PWD/models/PaddleOCR-VL-1.6"
@@ -43,7 +43,22 @@ base installation's PyTorch, install the same CPU versions there first:
 .venv-vision/bin/pip install torch==2.9.1+cpu torchvision==0.24.1+cpu --index-url https://download.pytorch.org/whl/cpu
 ```
 
-The setup script pins official model revisions in `config/vision_models.json`.
+The recommended setup script downloads official Paddle BOS archives directly,
+using archive and individual-file SHA-256 values in `config/vision_models_bos.json`.
+It does not import a model-hub client, and redirects outside that official host
+are rejected. Only listed model-data files and the bundled license are copied;
+archive Python implementations and model-hub cache metadata are excluded. Run
+`scripts/prefetch_vision_models_bos.py --directory models --verify-only` to check
+the files offline. A changed upstream archive or local model fails for review.
+The legacy `prefetch_vision_models.py` remains an explicit Hugging Face download
+alternative, with revisions pinned in `config/vision_models.json`.
+
+The 15 runtime data files in the evaluated BOS packages matched the previously
+tested model assets byte for byte. Acquisition host does not establish company
+approval; the model identity and licenses still require the company's review.
+Docling's separate layout/table models must also be supplied as an approved
+bundle. This change does not make an unconfigured primary Docling path offline.
+
 Models are downloaded during setup, then reused. Inference uses explicit local
 model directories and offline Hugging Face settings. It does not download a new
 model for each page or each container invocation. Persist the directories or bake
@@ -135,9 +150,9 @@ The base Dockerfile uses the same local application. An optional model-baked
 image recipe is provided:
 
 ```bash
-docker build -t pdf-extraction-lab:0.4.1 .
-docker build -f Dockerfile.vision -t pdf-extraction-lab:0.4.1-vision .
-docker run --rm -p 127.0.0.1:8000:8000 -v "$PWD/data:/data" pdf-extraction-lab:0.4.1-vision
+docker build -t pdf-extraction-lab:0.4.2 .
+docker build -f Dockerfile.vision -t pdf-extraction-lab:0.4.2-vision .
+docker run --rm -p 127.0.0.1:8000:8000 -v "$PWD/data:/data" pdf-extraction-lab:0.4.2-vision
 ```
 
 These Docker recipes were not built here. Local Python, real inference, HTTP API

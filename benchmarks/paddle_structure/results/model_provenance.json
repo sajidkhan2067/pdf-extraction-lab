@@ -1,0 +1,652 @@
+[
+  {
+    "bundle": "paddle_structure",
+    "pipeline": "PP-StructureV3",
+    "paddleocr": "3.7.0",
+    "paddlex": "3.7.2",
+    "paddlepaddle": "3.2.2",
+    "source": "Official Paddle BOS inference archives; no Hugging Face downloads",
+    "models": {
+      "layout_detection_model_dir": "PP-DocLayout_plus-L",
+      "region_detection_model_dir": "PP-DocBlockLayout",
+      "text_detection_model_dir": "PP-OCRv5_server_det",
+      "text_recognition_model_dir": "PP-OCRv5_server_rec",
+      "textline_orientation_model_dir": "PP-LCNet_x1_0_textline_ori",
+      "table_classification_model_dir": "PP-LCNet_x1_0_table_cls",
+      "wired_table_structure_recognition_model_dir": "SLANeXt_wired",
+      "wireless_table_structure_recognition_model_dir": "SLANet_plus",
+      "wired_table_cells_detection_model_dir": "RT-DETR-L_wired_table_cell_det",
+      "wireless_table_cells_detection_model_dir": "RT-DETR-L_wireless_table_cell_det",
+      "table_orientation_classify_model_dir": "PP-LCNet_x1_0_doc_ori"
+    },
+    "scope_exclusions": [
+      "formula recognition",
+      "chart interpretation",
+      "seal recognition",
+      "document dewarping"
+    ],
+    "artifacts": [
+      {
+        "name": "PP-DocBlockLayout",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocBlockLayout_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:28.056714+00:00",
+        "archive_sha256": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+        "directory": "PP-DocBlockLayout/PP-DocBlockLayout_infer",
+        "files": [
+          {
+            "path": "PP-DocBlockLayout/PP-DocBlockLayout_infer/inference.json",
+            "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8",
+            "bytes": 1081363
+          },
+          {
+            "path": "PP-DocBlockLayout/PP-DocBlockLayout_infer/inference.pdiparams",
+            "sha256": "0ab733dcabfee41517b68b37fde4c696129b88096a93f8b9d8feaa43c27c8942",
+            "bytes": 128841073
+          },
+          {
+            "path": "PP-DocBlockLayout/PP-DocBlockLayout_infer/inference.yml",
+            "sha256": "3d3d5035825b1a2de3348c646e463798d85b9f8c7c5155a81757172261036e1b",
+            "bytes": 1619
+          }
+        ]
+      },
+      {
+        "name": "PP-DocLayout_plus-L",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocLayout_plus-L_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:27.400979+00:00",
+        "archive_sha256": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+        "directory": "PP-DocLayout_plus-L/PP-DocLayout_plus-L_infer",
+        "files": [
+          {
+            "path": "PP-DocLayout_plus-L/PP-DocLayout_plus-L_infer/inference.json",
+            "sha256": "99bd09c0a1b9e88d35c65c305b91711d98055fc94b4a6eecd50da02e04729384",
+            "bytes": 1081621
+          },
+          {
+            "path": "PP-DocLayout_plus-L/PP-DocLayout_plus-L_infer/inference.pdiparams",
+            "sha256": "24ca3e2e442164505e250deef59f7ee9a54ea12dd32875c9cd6155d959dc97da",
+            "bytes": 129307978
+          },
+          {
+            "path": "PP-DocLayout_plus-L/PP-DocLayout_plus-L_infer/inference.yml",
+            "sha256": "d60f782a16f96afb27e8280399899a94c3e9ffc694ffb2f913ea00af1c522f1e",
+            "bytes": 1838
+          }
+        ]
+      },
+      {
+        "name": "PP-LCNet_x1_0_doc_ori",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-LCNet_x1_0_doc_ori_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:24.089610+00:00",
+        "archive_sha256": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+        "directory": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer",
+        "files": [
+          {
+            "path": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer/.msc",
+            "sha256": "97b5d9da39f10237c3301604c38259e68ef2a8ba895fb3a28b518acb8d56a9fe",
+            "bytes": 366
+          },
+          {
+            "path": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer/.mv",
+            "sha256": "8a35518fb5db926ff6d4a2df6f3fc833a5c528c750805e448e98d431aba1798d",
+            "bytes": 67
+          },
+          {
+            "path": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer/README.md",
+            "sha256": "1575198e849fd659e26a670b877bd2b3f3e89ba98d0cfb60360f4dd40ff9c864",
+            "bytes": 6831
+          },
+          {
+            "path": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer/config.json",
+            "sha256": "e49f6be2fe4034232b05fb80d983a7b9bde4592d4a52812129c9a348057d3147",
+            "bytes": 2561
+          },
+          {
+            "path": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer/inference.json",
+            "sha256": "3580978602f309c3554508dd85d4fe09b73a7e0d80d7f9e63258f5b72c390c69",
+            "bytes": 104441
+          },
+          {
+            "path": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer/inference.pdiparams",
+            "sha256": "e8d6e7c5d264507e40e58a655779059d616b20d7441ea22047d829eb3931989c",
+            "bytes": 6754166
+          },
+          {
+            "path": "PP-LCNet_x1_0_doc_ori/PP-LCNet_x1_0_doc_ori_infer/inference.yml",
+            "sha256": "9e195eb729a8173588cd0e8a852c8b373aa606e79e77b4ac7d8346f5426caf26",
+            "bytes": 766
+          }
+        ]
+      },
+      {
+        "name": "PP-LCNet_x1_0_table_cls",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-LCNet_x1_0_table_cls_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:28.325069+00:00",
+        "archive_sha256": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+        "directory": "PP-LCNet_x1_0_table_cls/PP-LCNet_x1_0_table_cls_infer",
+        "files": [
+          {
+            "path": "PP-LCNet_x1_0_table_cls/PP-LCNet_x1_0_table_cls_infer/inference.json",
+            "sha256": "43401e76ed7b0e34787533016ea4ec9193d5b5964c3f948991fc5b531651ef33",
+            "bytes": 104441
+          },
+          {
+            "path": "PP-LCNet_x1_0_table_cls/PP-LCNet_x1_0_table_cls_infer/inference.pdiparams",
+            "sha256": "d0224afd9cfddf22da17407c6c78491baaa1f25922fbb312c9b0d2037c802db0",
+            "bytes": 6743918
+          },
+          {
+            "path": "PP-LCNet_x1_0_table_cls/PP-LCNet_x1_0_table_cls_infer/inference.yml",
+            "sha256": "891b1f4b0ccddaf6aca0fce8c8a38e5ab5da9f62fb9adaa7c75e161ee03bb787",
+            "bytes": 762
+          }
+        ]
+      },
+      {
+        "name": "PP-LCNet_x1_0_textline_ori",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-LCNet_x1_0_textline_ori_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:30.929500+00:00",
+        "archive_sha256": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+        "directory": "PP-LCNet_x1_0_textline_ori/PP-LCNet_x1_0_textline_ori_infer",
+        "files": [
+          {
+            "path": "PP-LCNet_x1_0_textline_ori/PP-LCNet_x1_0_textline_ori_infer/img_textline180_demo_res.jpg",
+            "sha256": "69aa9e920a574c44b625e3929155e7193c488447612be04dd95feed74d4e231b",
+            "bytes": 6897
+          },
+          {
+            "path": "PP-LCNet_x1_0_textline_ori/PP-LCNet_x1_0_textline_ori_infer/img_textline180_demo_res.json",
+            "sha256": "b5da01345cee9639e44572607d0afa5292afc3d93fd7b0a2b27f60cfb8d32650",
+            "bytes": 236
+          },
+          {
+            "path": "PP-LCNet_x1_0_textline_ori/PP-LCNet_x1_0_textline_ori_infer/inference.json",
+            "sha256": "b81929eeaff8e52db0fafb49c9fbfc5bc0572f81641fe0179cc52096323fb4d4",
+            "bytes": 104399
+          },
+          {
+            "path": "PP-LCNet_x1_0_textline_ori/PP-LCNet_x1_0_textline_ori_infer/inference.pdiparams",
+            "sha256": "0de2bcf996cf553e2b848dd7b1769dafffc6917b1ccdf55c1d8efe7909fbf743",
+            "bytes": 6743918
+          },
+          {
+            "path": "PP-LCNet_x1_0_textline_ori/PP-LCNet_x1_0_textline_ori_infer/inference.yml",
+            "sha256": "8d5120d0e1a30a9df7ed46aa9119da3796ed066777089d1c1d705f132d5e90f9",
+            "bytes": 735
+          }
+        ]
+      },
+      {
+        "name": "PP-OCRv5_server_det",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_server_det_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:35.888634+00:00",
+        "archive_sha256": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+        "directory": "PP-OCRv5_server_det/PP-OCRv5_server_det_infer",
+        "files": [
+          {
+            "path": "PP-OCRv5_server_det/PP-OCRv5_server_det_infer/inference.json",
+            "sha256": "af5876933d8806a1b50d895867e0781e135cd92ff37381992828fc8d1b842d28",
+            "bytes": 402480
+          },
+          {
+            "path": "PP-OCRv5_server_det/PP-OCRv5_server_det_infer/inference.pdiparams",
+            "sha256": "183146fe9d9910352f68482f623bcbbb9fa7b9e8fa1463b9ad288cef00524d2d",
+            "bytes": 87932887
+          },
+          {
+            "path": "PP-OCRv5_server_det/PP-OCRv5_server_det_infer/inference.yml",
+            "sha256": "28fb721efc3634fc8aa677e474b9602cb815a91cf569ef357a7a553d7b3ce685",
+            "bytes": 903
+          }
+        ]
+      },
+      {
+        "name": "PP-OCRv5_server_rec",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_server_rec_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:34.166921+00:00",
+        "archive_sha256": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+        "directory": "PP-OCRv5_server_rec/PP-OCRv5_server_rec_infer",
+        "files": [
+          {
+            "path": "PP-OCRv5_server_rec/PP-OCRv5_server_rec_infer/inference.json",
+            "sha256": "8e6e12e5d42531840310977fffb58165bf889fc5061408c5a8afdb6985f47fcb",
+            "bytes": 325204
+          },
+          {
+            "path": "PP-OCRv5_server_rec/PP-OCRv5_server_rec_infer/inference.pdiparams",
+            "sha256": "63853f062a5f4089befc16f565a68277618e0da5cb45468b49d11079de0ada77",
+            "bytes": 84390117
+          },
+          {
+            "path": "PP-OCRv5_server_rec/PP-OCRv5_server_rec_infer/inference.yml",
+            "sha256": "2c719dba044c4e2228aef8ff92f5f575394d75d24c16de096a33b7cfd902f66d",
+            "bytes": 148345
+          }
+        ]
+      },
+      {
+        "name": "RT-DETR-L_wired_table_cell_det",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/RT-DETR-L_wired_table_cell_det_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:40.131788+00:00",
+        "archive_sha256": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+        "directory": "RT-DETR-L_wired_table_cell_det/RT-DETR-L_wired_table_cell_det_infer",
+        "files": [
+          {
+            "path": "RT-DETR-L_wired_table_cell_det/RT-DETR-L_wired_table_cell_det_infer/inference.json",
+            "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8",
+            "bytes": 1081363
+          },
+          {
+            "path": "RT-DETR-L_wired_table_cell_det/RT-DETR-L_wired_table_cell_det_infer/inference.pdiparams",
+            "sha256": "357321c2845f0a035e8d118622649685a3cdb89d28b09a64e45a5a3df7a9fedc",
+            "bytes": 128841073
+          },
+          {
+            "path": "RT-DETR-L_wired_table_cell_det/RT-DETR-L_wired_table_cell_det_infer/inference.yml",
+            "sha256": "edf6d6180f2b9e3e666c744ee5ded38a72c6ef9056cd193250e3e55ba268acef",
+            "bytes": 1630
+          }
+        ]
+      },
+      {
+        "name": "RT-DETR-L_wireless_table_cell_det",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/RT-DETR-L_wireless_table_cell_det_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:43.037485+00:00",
+        "archive_sha256": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+        "directory": "RT-DETR-L_wireless_table_cell_det/RT-DETR-L_wireless_table_cell_det_infer",
+        "files": [
+          {
+            "path": "RT-DETR-L_wireless_table_cell_det/RT-DETR-L_wireless_table_cell_det_infer/inference.json",
+            "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8",
+            "bytes": 1081363
+          },
+          {
+            "path": "RT-DETR-L_wireless_table_cell_det/RT-DETR-L_wireless_table_cell_det_infer/inference.pdiparams",
+            "sha256": "c0f8c9ea07be8916ece73a8acf807bd21aed3ef11969b319c2dccb2406774c34",
+            "bytes": 128841073
+          },
+          {
+            "path": "RT-DETR-L_wireless_table_cell_det/RT-DETR-L_wireless_table_cell_det_infer/inference.yml",
+            "sha256": "f2d0f00ea42aacc162f72a35cf54330e392a7d669e9a1b43896d3bd77a512621",
+            "bytes": 1633
+          }
+        ]
+      },
+      {
+        "name": "SLANeXt_wired",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/SLANeXt_wired_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:59.614691+00:00",
+        "archive_sha256": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+        "directory": "SLANeXt_wired/SLANeXt_wired_infer",
+        "files": [
+          {
+            "path": "SLANeXt_wired/SLANeXt_wired_infer/inference.json",
+            "sha256": "5b872f08e74f628ca1db8405db147e82e6e0c7cb358e101fd01cdafc946632d8",
+            "bytes": 959302
+          },
+          {
+            "path": "SLANeXt_wired/SLANeXt_wired_infer/inference.pdiparams",
+            "sha256": "ff0362a30f707fa7d27d8453c4396b992fca287377a42d01515bca6eeb3908f5",
+            "bytes": 364771513
+          },
+          {
+            "path": "SLANeXt_wired/SLANeXt_wired_infer/inference.yml",
+            "sha256": "abbbd1b4dc6b1a2e9cd34c035514da53a1a6b1ec267292b0b8802025650a33bf",
+            "bytes": 2066
+          }
+        ]
+      },
+      {
+        "name": "SLANet_plus",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/SLANet_plus_infer.tar",
+        "downloaded_at": "2026-11-29T23:05:46.034190+00:00",
+        "archive_sha256": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318",
+        "directory": "SLANet_plus/SLANet_plus_infer",
+        "files": [
+          {
+            "path": "SLANet_plus/SLANet_plus_infer/inference.json",
+            "sha256": "aba91cd956f4a1648b0f89df94c3cf8acaa066b47e2b689d109843b40d8545a2",
+            "bytes": 315660
+          },
+          {
+            "path": "SLANet_plus/SLANet_plus_infer/inference.pdiparams",
+            "sha256": "012986b0e2bfe90410618bfb4b7cf4fcb6c978caefd84c63c2934f8387b09ab8",
+            "bytes": 7666515
+          },
+          {
+            "path": "SLANet_plus/SLANet_plus_infer/inference.yml",
+            "sha256": "8a6372d3269a6f112fe13a2da7952a84da6e112c10a3146cbb43de5bd01d19fa",
+            "bytes": 2035
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "bundle": "paddle_vision_bos",
+    "source": "Official Paddle BOS archives, research acquisition",
+    "artifacts": [
+      {
+        "name": "PP-DocLayoutV3",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocLayoutV3_infer.tar",
+        "archive_sha256": "98b9bac88c80f6bc0fda7e0bfc2cae180020371c0b2edbb1eb498a70ace751b1",
+        "downloaded_at": "2026-11-29T23:14:57.731519+00:00",
+        "files": [
+          {
+            "path": "PP-DocLayoutV3_infer/inference.json",
+            "sha256": "2b68367c5b312a03de5a6e1642c597c8f95165a7e40cd59c6700cf4a5042f4fd",
+            "bytes": 1196890
+          },
+          {
+            "path": "PP-DocLayoutV3_infer/inference.pdiparams",
+            "sha256": "70bd316b0582769ec968829fd1feb1a6a58b7c941b938327e551b6b12b45c137",
+            "bytes": 130806572
+          },
+          {
+            "path": "PP-DocLayoutV3_infer/inference.yml",
+            "sha256": "506fcfac13b3b546ae40d7886b44126420f392adb694e3f8bb6a6286a1f90fdc",
+            "bytes": 1482
+          }
+        ]
+      },
+      {
+        "name": "PaddleOCR-VL-1.6",
+        "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PaddleOCR-VL-1.6_infer.tar",
+        "archive_sha256": "be3fdf23eb9c6e3e31f467b6405f8c686c21f997f27c25d242ff833eb8124f38",
+        "downloaded_at": "2026-11-29T23:16:03.773036+00:00",
+        "files": [
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/.gitignore",
+            "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+            "bytes": 1
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/.gitattributes.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/.gitattributes.metadata",
+            "sha256": "ea63379baea78fe08bf5b1992ea070498930718ecacf0e0e3962f6ba8b4b773e",
+            "bytes": 100
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/LICENSE.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/LICENSE.metadata",
+            "sha256": "d6170a3cb07b33c6c97916221656c7ffa9474f811fdbbcba0d1b25aeadc9cc7a",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/README.md.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/README.md.metadata",
+            "sha256": "16ba1bb6d3776a61793fc60256a127781ca3e845db50d37dd376cb2eba3e33ae",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/added_tokens.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/added_tokens.json.metadata",
+            "sha256": "4c3be026b48df21e1d33cd952a88ab64be7f3a3e865863958df90db3d44b8407",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/chat_template.jinja.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/chat_template.jinja.metadata",
+            "sha256": "3afdcf28cdbfd67139f01318f389746caa29f2f6ae57b1e2d3fd981738dc91dc",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/config.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/config.json.metadata",
+            "sha256": "dcf345f273b5728f9e6803aa26ee2f5a39f3cea770dc6771da1773c344eb30a5",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/configuration_paddleocr_vl.py.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/configuration_paddleocr_vl.py.metadata",
+            "sha256": "2326c2277f6a18c249f727c862f66edbc24a7e5860e64cce721ac6961f4c1827",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/generation_config.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/generation_config.json.metadata",
+            "sha256": "acfce2389cb82ea011ec160484ca8dbcd2f3ea735ef1a594f70ac74d787b3325",
+            "bytes": 100
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/image_processing_paddleocr_vl.py.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/image_processing_paddleocr_vl.py.metadata",
+            "sha256": "ea50a521d4a42cef0abf6672649a0c206a9d059542365cf1d197a9c5ebcf5ad2",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/inference.yml.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/inference.yml.metadata",
+            "sha256": "b65f88d8cf02383e1e952c7d33cb8845f27918c0cb4585168f0e2c4a91c86c66",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/model.safetensors.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/model.safetensors.metadata",
+            "sha256": "ca464da736d71d28046ecfccfcb7287726d981ee151e7c9be77d707a5e57c10e",
+            "bytes": 125
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/modeling_paddleocr_vl.py.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/modeling_paddleocr_vl.py.metadata",
+            "sha256": "73bee9cc6b9506bcf154c1cd6881427553f91e18c8aa5cb56caf5cf87b17addf",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/preprocessor_config.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/preprocessor_config.json.metadata",
+            "sha256": "ad995ef44b282058ccd2970417e1b3fa1637088a32bb6e38e3978a8e33501cbd",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/processing_paddleocr_vl.py.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/processing_paddleocr_vl.py.metadata",
+            "sha256": "29a0049036c313ee2bb05d67ca783194e612e1b364fe1c192078300ee513932e",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/processor_config.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/processor_config.json.metadata",
+            "sha256": "951feabd38695886ef3228352744835cbe269257f22302870a0d8deea66ec4a7",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/special_tokens_map.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/special_tokens_map.json.metadata",
+            "sha256": "84c612f7b8b94cc2f0756d7610b173b3cfbf8fa3c3a21bfb539180264097032e",
+            "bytes": 101
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/tokenizer.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/tokenizer.json.metadata",
+            "sha256": "59e7fd96fe08a101c1c3e36a3cfd6c51f8be64d0a89c9d7e75519bcd9b0b22e9",
+            "bytes": 125
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/tokenizer.model.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/tokenizer.model.metadata",
+            "sha256": "50fa799da8e29c2854cd0af8aa49e7700e9f8205b7534050ee6a290d6ed1554e",
+            "bytes": 125
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/tokenizer_config.json.lock",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.cache/huggingface/download/tokenizer_config.json.metadata",
+            "sha256": "e79c34218ae565cc4ffe39bc7d6a64da398060a20b6f770b919d6504d882ec1d",
+            "bytes": 100
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/.gitattributes",
+            "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+            "bytes": 1570
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/LICENSE",
+            "sha256": "b8c4d7deccd236af023af1c88c4d4e8f0fc2f41914e0fb23a3ec9678fb5a8456",
+            "bytes": 11376
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/README.md",
+            "sha256": "3e0e15fa0c5cc81675bd69af8eb469d128a725c1a7bfc71f03b7877b7b650567",
+            "bytes": 21
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/added_tokens.json",
+            "sha256": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+            "bytes": 25381
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/chat_template.jinja",
+            "sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+            "bytes": 1474
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/config.json",
+            "sha256": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+            "bytes": 2059
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/configuration_paddleocr_vl.py",
+            "sha256": "753dd93654c3a9c8c85a3eaee1e3092dd12591b0f2dce0305e1abfb7a41ff160",
+            "bytes": 8104
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/generation_config.json",
+            "sha256": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+            "bytes": 133
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/image_processing_paddleocr_vl.py",
+            "sha256": "a4fa521b9cb16e207f94b7f2d16427771776dfc634420d319fc4916ee58049ec",
+            "bytes": 25032
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/inference.yml",
+            "sha256": "1587aece2d6442366efce34161d5f7d5f67f09ebfbf043168e5fade892c2780e",
+            "bytes": 43
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/model.safetensors",
+            "sha256": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+            "bytes": 1917255968
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/modeling_paddleocr_vl.py",
+            "sha256": "c5013dff57ca8b87dc1de64d0fd839a44313de09d230a4fb2d08289d2cad5111",
+            "bytes": 103889
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/preprocessor_config.json",
+            "sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+            "bytes": 641
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/processing_paddleocr_vl.py",
+            "sha256": "e29cb1e5f275f2bd3ce051bd5c9983a33894e693b2823a0e13d4c07c8c4f9e13",
+            "bytes": 12253
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/processor_config.json",
+            "sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+            "bytes": 137
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/special_tokens_map.json",
+            "sha256": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+            "bytes": 1151
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/tokenizer.json",
+            "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+            "bytes": 11189060
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/tokenizer.model",
+            "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+            "bytes": 1614363
+          },
+          {
+            "path": "PaddleOCR-VL-1.6_infer/tokenizer_config.json",
+            "sha256": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
+            "bytes": 186947
+          }
+        ]
+      }
+    ]
+  }
+]

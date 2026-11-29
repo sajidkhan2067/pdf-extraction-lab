@@ -1,0 +1,139 @@
+{
+  "tables": [],
+  "blocks": [
+    {
+      "id": "p25:0",
+      "page": 25,
+      "kind": "header",
+      "text": "08-SMI-2012",
+      "bbox": [
+        252,
+        98,
+        406,
+        120
+      ]
+    },
+    {
+      "id": "p25:1",
+      "page": 25,
+      "kind": "header",
+      "text": "DRG Stimulation",
+      "bbox": [
+        1231,
+        98,
+        1438,
+        120
+      ]
+    },
+    {
+      "id": "p25:2",
+      "page": 25,
+      "kind": "paragraph_title",
+      "text": "11. ADMINISTRATIVE ASPECTS AND PUBLICATION",
+      "bbox": [
+        251,
+        191,
+        988,
+        218
+      ]
+    },
+    {
+      "id": "p25:3",
+      "page": 25,
+      "kind": "paragraph_title",
+      "text": "11.1 Handling and storage of data and documents",
+      "bbox": [
+        293,
+        250,
+        990,
+        278
+      ]
+    },
+    {
+      "id": "p25:4",
+      "page": 25,
+      "kind": "text",
+      "text": "The Sponsor and their designated representatives will make every reasonable effort to protect the confidentiality of the subjects participating in the trial. Except as required by law,subjects will not be identified by name, social security number, address, telephone number,or any other direct personal identifier. A unique identification code will be assigned to each subject participating in this trial. Information about the code will be kept in a secure location.All subject data will be stored in locked offices. All electronic data will be password-protected on computers stored in locked offices. Access to subject information will be limited to study personnel only. Any data, including photographs, videos, and interviews with the subject that may be published in abstracts, scientific journals, marketing material or presented at medical meetings will reference a unique subject code and will not reveal the subject's identity without the express approval of the subject. Subjects will be asked for approval at the start of the trial as part of the patient informed consent. It is possible that subject personal health records may be disclosed to other agencies such as regulatory bodies as per country regulations.",
+      "bbox": [
+        249,
+        283,
+        1434,
+        960
+      ]
+    },
+    {
+      "id": "p25:5",
+      "page": 25,
+      "kind": "image",
+      "text": "",
+      "bbox": [
+        251,
+        1022,
+        1421,
+        1212
+      ]
+    },
+    {
+      "id": "p25:6",
+      "page": 25,
+      "kind": "paragraph_title",
+      "text": "11.2 Amendments",
+      "bbox": [
+        296,
+        1300,
+        553,
+        1325
+      ]
+    },
+    {
+      "id": "p25:7",
+      "page": 25,
+      "kind": "text",
+      "text": "Amendments are changes made to the prospective trial after approval by the accredited REC. The REC will be notified of all substantial amendments to the protocol. The REC wil not be notified of non-substantial amendments.",
+      "bbox": [
+        248,
+        1332,
+        1398,
+        1461
+      ]
+    },
+    {
+      "id": "p25:8",
+      "page": 25,
+      "kind": "figure_title",
+      "text": "11.3 Annual progress report",
+      "bbox": [
+        296,
+        1555,
+        688,
+        1583
+      ]
+    },
+    {
+      "id": "p25:9",
+      "page": 25,
+      "kind": "footer",
+      "text": "Version 4.0 13Mar2014",
+      "bbox": [
+        252,
+        2076,
+        525,
+        2099
+      ]
+    },
+    {
+      "id": "p25:10",
+      "page": 25,
+      "kind": "number",
+      "text": "25 of 29",
+      "bbox": [
+        1344,
+        2076,
+        1439,
+        2099
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

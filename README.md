@@ -1,6 +1,6 @@
 # PDF Extraction Lab
 
-Version 0.4.1. A modular Python extraction and review application. Upload a PDF, inspect text,
+Version 0.4.2. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.
 
@@ -76,6 +76,16 @@ The public examples loader reuses real completed corpus runs:
 Examples are not bundled as generated PDFs. Fetch and evaluate their public
 sources first. Original public documents retain their publishers' terms and
 are not redistributed in this source archive.
+
+## Paddle model acquisition without Hugging Face
+
+The optional PaddleOCR-VL worker now has a pinned official Paddle BOS download
+path. Model data is hash-verified, remote Python implementations are excluded,
+and setup files are reused offline. This changes Paddle model acquisition, not
+the production PDF parser. Docling still needs its own approved model bundle.
+The separate PP-StructureV3 comparison does not establish replacement parity.
+See [the measured Paddle comparison](docs/PADDLE_STRUCTURE_COMPARISON.md) and
+[local setup](docs/LOCAL_ENGINES.md).
 
 ## Output and provenance
 

@@ -1,10 +1,10 @@
-# Build the base image first: docker build -t pdf-extraction-lab:0.4.1 .
-FROM pdf-extraction-lab:0.4.1
+# Build the base image first: docker build -t pdf-extraction-lab:0.4.2 .
+FROM pdf-extraction-lab:0.4.2
 COPY requirements/vision-cpu.txt /app/requirements/vision-cpu.txt
 RUN python -m venv --system-site-packages /opt/vision && /opt/vision/bin/pip install --no-cache-dir -r /app/requirements/vision-cpu.txt
-COPY config/vision_models.json /app/config/vision_models.json
-COPY scripts/prefetch_vision_models.py /app/scripts/prefetch_vision_models.py
-RUN python /app/scripts/prefetch_vision_models.py --directory /models
+COPY config/vision_models_bos.json /app/config/vision_models_bos.json
+COPY scripts/prefetch_vision_models_bos.py /app/scripts/prefetch_vision_models_bos.py
+RUN python /app/scripts/prefetch_vision_models_bos.py --directory /models
 ENV PDF_LAB_VISION_PYTHON=/opt/vision/bin/python \
     PDF_LAB_LAYOUT_MODEL=/models/PP-DocLayoutV3 \
     PDF_LAB_VISION_MODEL=/models/PaddleOCR-VL-1.6

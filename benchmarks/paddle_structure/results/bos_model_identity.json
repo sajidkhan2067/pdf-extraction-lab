@@ -1,0 +1,112 @@
+{
+  "scope": "Byte identity of 15 runtime files, not a complete production quality or compliance claim",
+  "runtime_files": 15,
+  "all_identical": true,
+  "checks": [
+    {
+      "model": "PP-DocLayoutV3",
+      "file": "inference.json",
+      "bos_sha256": "2b68367c5b312a03de5a6e1642c597c8f95165a7e40cd59c6700cf4a5042f4fd",
+      "tested_reference_sha256": "2b68367c5b312a03de5a6e1642c597c8f95165a7e40cd59c6700cf4a5042f4fd",
+      "identical": true
+    },
+    {
+      "model": "PP-DocLayoutV3",
+      "file": "inference.pdiparams",
+      "bos_sha256": "70bd316b0582769ec968829fd1feb1a6a58b7c941b938327e551b6b12b45c137",
+      "tested_reference_sha256": "70bd316b0582769ec968829fd1feb1a6a58b7c941b938327e551b6b12b45c137",
+      "identical": true
+    },
+    {
+      "model": "PP-DocLayoutV3",
+      "file": "inference.yml",
+      "bos_sha256": "506fcfac13b3b546ae40d7886b44126420f392adb694e3f8bb6a6286a1f90fdc",
+      "tested_reference_sha256": "506fcfac13b3b546ae40d7886b44126420f392adb694e3f8bb6a6286a1f90fdc",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "added_tokens.json",
+      "bos_sha256": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+      "tested_reference_sha256": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "chat_template.jinja",
+      "bos_sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+      "tested_reference_sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "config.json",
+      "bos_sha256": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+      "tested_reference_sha256": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "generation_config.json",
+      "bos_sha256": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+      "tested_reference_sha256": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "inference.yml",
+      "bos_sha256": "1587aece2d6442366efce34161d5f7d5f67f09ebfbf043168e5fade892c2780e",
+      "tested_reference_sha256": "1587aece2d6442366efce34161d5f7d5f67f09ebfbf043168e5fade892c2780e",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "model.safetensors",
+      "bos_sha256": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+      "tested_reference_sha256": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "preprocessor_config.json",
+      "bos_sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+      "tested_reference_sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "processor_config.json",
+      "bos_sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+      "tested_reference_sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "special_tokens_map.json",
+      "bos_sha256": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+      "tested_reference_sha256": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "tokenizer.json",
+      "bos_sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+      "tested_reference_sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "tokenizer.model",
+      "bos_sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+      "tested_reference_sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+      "identical": true
+    },
+    {
+      "model": "PaddleOCR-VL-1.6",
+      "file": "tokenizer_config.json",
+      "bos_sha256": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
+      "tested_reference_sha256": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
+      "identical": true
+    }
+  ]
+}

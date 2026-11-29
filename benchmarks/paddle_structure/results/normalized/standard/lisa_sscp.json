@@ -1,0 +1,543 @@
+{
+  "tables": [
+    {
+      "id": "p4:10",
+      "page": 4,
+      "bbox": [
+        197,
+        1085,
+        1498,
+        1451
+      ],
+      "grid": [
+        [
+          "Manufacturer Name",
+          "Backbone"
+        ],
+        [
+          "Address",
+          "81 Boulevard Pierre 1er Le Bouscat 33110"
+        ],
+        [
+          "Country",
+          "France"
+        ],
+        [
+          "Website",
+          "https://www.backbone.pro/"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p4:12",
+      "page": 4,
+      "bbox": [
+        256,
+        1637,
+        1440,
+        1965
+      ],
+      "grid": [
+        [
+          "Product Code",
+          "Device Name",
+          "Basic UDI-DI"
+        ],
+        [
+          "LISA Implants",
+          "LISA Implants",
+          "LISA Implants"
+        ],
+        [
+          "BB-LISA-1-101",
+          "Band",
+          "376024863LISA101FT"
+        ],
+        [
+          "BB-LISA-1-104",
+          "Blocker",
+          "376024863LISA104FZ"
+        ],
+        [
+          "BB-LISA-1-106",
+          "Spacer Size 6",
+          "376024863LISA106G5"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p5:2",
+      "page": 5,
+      "bbox": [
+        256,
+        220,
+        1440,
+        480
+      ],
+      "grid": [
+        [
+          "e eee",
+          "eoe re",
+          "- e"
+        ],
+        [
+          "100-0-11-",
+          "Spacer Size 8",
+          "376024863LISA106G5"
+        ],
+        [
+          "BB-LISA-1-110",
+          "Spacer Size 10",
+          "376024863LISA106G5"
+        ],
+        [
+          "BB-LISA-1-112",
+          "Spacer Size 12",
+          "376024863LISA106G5"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p4:0",
+      "page": 4,
+      "kind": "header",
+      "text": "BACK BONE",
+      "bbox": [
+        145,
+        16,
+        444,
+        175
+      ]
+    },
+    {
+      "id": "p4:1",
+      "page": 4,
+      "kind": "header",
+      "text": "SSCP-111-V05 - LISA Implants",
+      "bbox": [
+        985,
+        120,
+        1494,
+        153
+      ]
+    },
+    {
+      "id": "p4:2",
+      "page": 4,
+      "kind": "text",
+      "text": "Document revision: V05",
+      "bbox": [
+        194,
+        227,
+        524,
+        255
+      ]
+    },
+    {
+      "id": "p4:3",
+      "page": 4,
+      "kind": "text",
+      "text": "Date issued: November 21th, 2023",
+      "bbox": [
+        193,
+        290,
+        667,
+        318
+      ]
+    },
+    {
+      "id": "p4:4",
+      "page": 4,
+      "kind": "text",
+      "text": "This paper is a \"Summary of Safety and Clinical Performance (SSCP)\". It is about the Lumbar Implant for Stiffness Augmentation (LISA) device. It aims to give public access to safety and performance data for the device.",
+      "bbox": [
+        190,
+        416,
+        1497,
+        540
+      ]
+    },
+    {
+      "id": "p4:5",
+      "page": 4,
+      "kind": "text",
+      "text": "The aim is to give general information on the treatment. Please contact your doctor if you have questions about your health or the LiSA. This paper is not an implant card nor the Instructions For Use.",
+      "bbox": [
+        191,
+        573,
+        1496,
+        683
+      ]
+    },
+    {
+      "id": "p4:6",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "1.Device identification and general information",
+      "bbox": [
+        193,
+        764,
+        1238,
+        805
+      ]
+    },
+    {
+      "id": "p4:7",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "1.1Device trade name",
+      "bbox": [
+        293,
+        831,
+        682,
+        862
+      ]
+    },
+    {
+      "id": "p4:8",
+      "page": 4,
+      "kind": "text",
+      "text": "The device trade name is LISA (Lumbar Implant for Stiffness Augmentation)",
+      "bbox": [
+        193,
+        908,
+        1214,
+        940
+      ]
+    },
+    {
+      "id": "p4:9",
+      "page": 4,
+      "kind": "figure_title",
+      "text": "1.2Manufacturer; name and address",
+      "bbox": [
+        292,
+        1014,
+        916,
+        1046
+      ]
+    },
+    {
+      "id": "p4:10",
+      "page": 4,
+      "kind": "table",
+      "text": "Manufacturer Name Backbone Address 81 Boulevard Pierre 1er Le Bouscat 33110 Country France Website https://www.backbone.pro/",
+      "bbox": [
+        197,
+        1085,
+        1498,
+        1451
+      ]
+    },
+    {
+      "id": "p4:11",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "1.3Basic UDI-DI",
+      "bbox": [
+        293,
+        1522,
+        575,
+        1553
+      ]
+    },
+    {
+      "id": "p4:12",
+      "page": 4,
+      "kind": "table",
+      "text": "Product Code Device Name Basic UDI-DI LISA Implants BB-LISA-1-101 Band 376024863LISA101FT BB-LISA-1-104 Blocker 376024863LISA104FZ BB-LISA-1-106 Spacer Size 6 376024863LISA106G5",
+      "bbox": [
+        256,
+        1637,
+        1440,
+        1965
+      ]
+    },
+    {
+      "id": "p4:13",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "SSCP-111-V05 LISA Implants",
+      "bbox": [
+        673,
+        2033,
+        1027,
+        2059
+      ]
+    },
+    {
+      "id": "p4:14",
+      "page": 4,
+      "kind": "text",
+      "text": "This document is property of Backbone\u2013 the duplication is forbidden and all rights reserved Photocopy forbidden, the electronic version is authentic",
+      "bbox": [
+        268,
+        2086,
+        1404,
+        2155
+      ]
+    },
+    {
+      "id": "p4:15",
+      "page": 4,
+      "kind": "number",
+      "text": "4/16",
+      "bbox": [
+        1521,
+        2047,
+        1581,
+        2073
+      ]
+    },
+    {
+      "id": "p5:0",
+      "page": 5,
+      "kind": "header",
+      "text": "000CAAE NNE",
+      "bbox": [
+        146,
+        16,
+        444,
+        175
+      ]
+    },
+    {
+      "id": "p5:1",
+      "page": 5,
+      "kind": "header",
+      "text": "siise",
+      "bbox": [
+        985,
+        121,
+        1495,
+        153
+      ]
+    },
+    {
+      "id": "p5:2",
+      "page": 5,
+      "kind": "table",
+      "text": "e eee eoe re - e 100-0-11- Spacer Size 8 376024863LISA106G5 BB-LISA-1-110 Spacer Size 10 376024863LISA106G5 BB-LISA-1-112 Spacer Size 12 376024863LISA106G5",
+      "bbox": [
+        256,
+        220,
+        1440,
+        480
+      ]
+    },
+    {
+      "id": "p5:3",
+      "page": 5,
+      "kind": "paragraph_title",
+      "text": "1.4Year when the device was first CE-marked",
+      "bbox": [
+        292,
+        570,
+        1054,
+        603
+      ]
+    },
+    {
+      "id": "p5:4",
+      "page": 5,
+      "kind": "text",
+      "text": "2018",
+      "bbox": [
+        194,
+        646,
+        261,
+        672
+      ]
+    },
+    {
+      "id": "p5:5",
+      "page": 5,
+      "kind": "paragraph_title",
+      "text": "2. Intended use of the device",
+      "bbox": [
+        192,
+        747,
+        798,
+        786
+      ]
+    },
+    {
+      "id": "p5:6",
+      "page": 5,
+      "kind": "paragraph_title",
+      "text": "2.1Intended purpose",
+      "bbox": [
+        292,
+        813,
+        666,
+        846
+      ]
+    },
+    {
+      "id": "p5:7",
+      "page": 5,
+      "kind": "text",
+      "text": "The LISA implant aims to treat patients with low-back pain. From a scanner image, doctors evaluate if the LISA is right or not for treating the pain.",
+      "bbox": [
+        190,
+        892,
+        1496,
+        961
+      ]
+    },
+    {
+      "id": "p5:8",
+      "page": 5,
+      "kind": "text",
+      "text": "Between two vertebrae in the spinal column, there is a disc that acts as a schok absorber between the vertebrae. With aging, the disc may decline. The Pfirrmann grading enables to grade the disc decline from Ito V. This evaluation is made by doctors from a scanner image. A grade\u300al \" means the disc is intact (no decline). A grade \"V\" means the disc is collapsed (maximal decline). At that grade, the status of the disc can no longer be improved. The LiSA aims to treat patients in grades II, III, IV. At those grades, the disc decline is still reversible.",
+      "bbox": [
+        189,
+        990,
+        1497,
+        1223
+      ]
+    },
+    {
+      "id": "p5:9",
+      "page": 5,
+      "kind": "paragraph_title",
+      "text": "2.1.1 Intended users",
+      "bbox": [
+        193,
+        1262,
+        505,
+        1289
+      ]
+    },
+    {
+      "id": "p5:10",
+      "page": 5,
+      "kind": "text",
+      "text": "Please refer to section 2.2.",
+      "bbox": [
+        193,
+        1326,
+        558,
+        1353
+      ]
+    },
+    {
+      "id": "p5:11",
+      "page": 5,
+      "kind": "paragraph_title",
+      "text": "2.1.2Intended target populations",
+      "bbox": [
+        193,
+        1394,
+        687,
+        1424
+      ]
+    },
+    {
+      "id": "p5:12",
+      "page": 5,
+      "kind": "text",
+      "text": "Please refer to section 2.2.",
+      "bbox": [
+        194,
+        1458,
+        557,
+        1484
+      ]
+    },
+    {
+      "id": "p5:13",
+      "page": 5,
+      "kind": "paragraph_title",
+      "text": "2.1.3Indications",
+      "bbox": [
+        193,
+        1584,
+        450,
+        1611
+      ]
+    },
+    {
+      "id": "p5:14",
+      "page": 5,
+      "kind": "text",
+      "text": "Please refer to section 2.2.",
+      "bbox": [
+        194,
+        1647,
+        557,
+        1675
+      ]
+    },
+    {
+      "id": "p5:15",
+      "page": 5,
+      "kind": "paragraph_title",
+      "text": "2.1.4 Contraindications",
+      "bbox": [
+        193,
+        1773,
+        543,
+        1801
+      ]
+    },
+    {
+      "id": "p5:16",
+      "page": 5,
+      "kind": "text",
+      "text": "Please refer to section 2.3.",
+      "bbox": [
+        194,
+        1836,
+        557,
+        1864
+      ]
+    },
+    {
+      "id": "p5:17",
+      "page": 5,
+      "kind": "text",
+      "text": "This document is property of Backbone\u2013 the duplication is forbidden and all rights reserved Photocopy forbidden, the electronic version is authentic",
+      "bbox": [
+        267,
+        2086,
+        1404,
+        2155
+      ]
+    },
+    {
+      "id": "p5:18",
+      "page": 5,
+      "kind": "footer",
+      "text": "SSCP-111-V05 LISA Implants",
+      "bbox": [
+        673,
+        2033,
+        1025,
+        2059
+      ]
+    },
+    {
+      "id": "p5:19",
+      "page": 5,
+      "kind": "number",
+      "text": "5/16",
+      "bbox": [
+        1521,
+        2047,
+        1581,
+        2073
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

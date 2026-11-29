@@ -1,0 +1,424 @@
+{
+  "tables": [
+    {
+      "id": "p42:4",
+      "page": 42,
+      "bbox": [
+        306,
+        326,
+        1506,
+        1975
+      ],
+      "grid": [
+        [
+          "Factory Defaults",
+          "Factory Defaults",
+          "Factory Defaults",
+          "Factory Defaults",
+          "Factory Defaults",
+          "Factory Defaults",
+          "Factory Defaults",
+          "Factory Defaults"
+        ],
+        [
+          "Item Name",
+          "Oper. Mode",
+          "MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2",
+          "MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2",
+          "MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2",
+          "MX800, MP5 - MP90 (H30)",
+          "MX800, MP5 - MP90 (H30)",
+          "MP2/X2"
+        ],
+        [
+          "C M",
+          "Profile Adult",
+          "Profile Pedi",
+          "Profile Neo",
+          "Profile Adult",
+          "Profile Pedi",
+          "Profile Neo",
+          "Profile Outdoor"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Arrhythmia",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "On",
+          "X X",
+          "Asystol. Threshold Pause Threshold VTach HR"
+        ],
+        [
+          "X",
+          "2.0 sec",
+          "1.5 sec 150",
+          "1.5 sec 150",
+          "",
+          "",
+          "2.0 sec 100",
+          "X"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "X",
+          "100",
+          "120",
+          "120",
+          "120",
+          "120",
+          "120",
+          "120"
+        ],
+        [
+          "(cd:) x",
+          "X",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ],
+        [
+          "e",
+          "X X",
+          "FI",
+          "FI",
+          "FI",
+          "FI",
+          "FI",
+          "FI"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "SH LAS",
+          "X",
+          "081",
+          "081",
+          "081",
+          "081",
+          "081",
+          "081"
+        ],
+        [
+          "X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "TA",
+          "X",
+          "S",
+          "S",
+          "S",
+          "X X X X",
+          "X X X X",
+          ""
+        ],
+        [
+          "s Non-Sustain",
+          "OI",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          ""
+        ],
+        [
+          "X X",
+          "On",
+          "Vent Rhythm",
+          "Vent Rhythm",
+          "Vent Rhythm",
+          "X X",
+          "X X",
+          "On"
+        ],
+        [
+          "Run PVCs Pair PVCs",
+          "X X",
+          "On",
+          "On",
+          "On",
+          "",
+          "",
+          ""
+        ],
+        [
+          "X",
+          "On On On",
+          "Off",
+          "Off",
+          "Off",
+          "On",
+          "X",
+          "R-On-T PVCs V.Bigeminy"
+        ],
+        [
+          "X X",
+          "(O:On",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "(cd:) cx c x",
+          "X X X X",
+          "uO",
+          "uO",
+          "uO",
+          "uO",
+          "uO",
+          "uO"
+        ],
+        [
+          "e",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "Off",
+          "Off",
+          "Off"
+        ],
+        [
+          "Multif.PVCs",
+          "X X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "(O:On",
+          ""
+        ],
+        [
+          "c (cid:12) x (cd:no Pacer N.Pac",
+          "On On",
+          "X X",
+          "X X",
+          "X X",
+          "X X",
+          "",
+          ""
+        ],
+        [
+          "Pause",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "(c:On uO",
+          "(c:On uO",
+          "X X"
+        ],
+        [
+          "X X",
+          "LAS",
+          "On",
+          "On",
+          "On",
+          "X X",
+          "X X",
+          ""
+        ],
+        [
+          "Afib",
+          "X",
+          "X",
+          "X",
+          "X",
+          "On",
+          "On",
+          "Off"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "IrregularHR Analysis Mode",
+          "X X",
+          "X",
+          "X",
+          "X",
+          "uO",
+          "uO",
+          "HO"
+        ],
+        [
+          "TimeOut 1st TimeOut 2nd",
+          "X",
+          "3 min",
+          "3 min",
+          "3 min",
+          "3 min",
+          "3 min",
+          "3 min"
+        ],
+        [
+          "X",
+          "m",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "e e",
+          "X",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee"
+        ],
+        [
+          "FO SO TE",
+          "uO",
+          "HO",
+          "HO",
+          "HO",
+          "HO",
+          "HO",
+          "HO"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p42:0",
+      "page": 42,
+      "kind": "header",
+      "text": "4 Configuration Settings Appendix",
+      "bbox": [
+        164,
+        94,
+        628,
+        120
+      ]
+    },
+    {
+      "id": "p42:1",
+      "page": 42,
+      "kind": "header",
+      "text": "Measurement Settings",
+      "bbox": [
+        1243,
+        95,
+        1491,
+        118
+      ]
+    },
+    {
+      "id": "p42:2",
+      "page": 42,
+      "kind": "paragraph_title",
+      "text": "Configuring Arrhythmia",
+      "bbox": [
+        159,
+        191,
+        632,
+        232
+      ]
+    },
+    {
+      "id": "p42:3",
+      "page": 42,
+      "kind": "text",
+      "text": "Measurement Settings: Main Setup -> Measurements -> Arrhythmia",
+      "bbox": [
+        303,
+        249,
+        1393,
+        275
+      ]
+    },
+    {
+      "id": "p42:4",
+      "page": 42,
+      "kind": "table",
+      "text": "Factory Defaults Item Name Oper. Mode MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2 MX800, MP5 - MP90 (H30) MP2/X2 C M Profile Adult Profile Pedi Profile Neo Profile Adult Profile Pedi Profile Neo Profile Outdoor Arrhythmia On Off Off On X X Asystol. Threshold Pause Threshold VTach HR X 2.0 sec 1.5 sec 150 2.0 sec 100 X X 100 120 (cd:) x X S e X X FI SH LAS X 081 X TA X S X X X X s Non-Sustain OI S S X X On Vent Rhythm X X On Run PVCs Pair PVCs X X On X On On On Off On X R-On-T PVCs V.Bigeminy X X (O:On (cd:) cx c x X X X X uO e On Off Multif.PVCs X X On Off (O:On c (cid:12) x (cd:no Pacer N.Pac On On X X X X Pause On Off (c:On uO X X X X LAS On X X Afib X X On Off IrregularHR Analysis Mode X X X uO HO TimeOut 1st TimeOut 2nd X 3 min X m e e X e oe rer e e re e eee ere ee e ee r eee FO SO TE uO HO",
+      "bbox": [
+        306,
+        326,
+        1506,
+        1975
+      ]
+    },
+    {
+      "id": "p42:5",
+      "page": 42,
+      "kind": "number",
+      "text": "4",
+      "bbox": [
+        162,
+        2044,
+        190,
+        2063
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

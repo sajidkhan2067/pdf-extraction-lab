@@ -1,0 +1,302 @@
+{
+  "scope": "Two source pages, 14 selected assertions; not whole-document accuracy",
+  "records": [
+    {
+      "source_key": "darco",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages_1_based": [
+        4
+      ],
+      "engine": "Existing production PaddleOCR-VL 1.6 worker, BOS model files",
+      "model_archives": {
+        "PP-DocLayoutV3": "98b9bac88c80f6bc0fda7e0bfc2cae180020371c0b2edbb1eb498a70ace751b1",
+        "PaddleOCR-VL-1.6": "be3fdf23eb9c6e3e31f467b6405f8c686c21f997f27c25d242ff833eb8124f38"
+      },
+      "status": "completed",
+      "wall_seconds": 48.793,
+      "network_attempts": []
+    },
+    {
+      "source_key": "advanta",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages_1_based": [
+        21
+      ],
+      "engine": "Existing production PaddleOCR-VL 1.6 worker, BOS model files",
+      "model_archives": {
+        "PP-DocLayoutV3": "98b9bac88c80f6bc0fda7e0bfc2cae180020371c0b2edbb1eb498a70ace751b1",
+        "PaddleOCR-VL-1.6": "be3fdf23eb9c6e3e31f467b6405f8c686c21f997f27c25d242ff833eb8124f38"
+      },
+      "status": "completed",
+      "wall_seconds": 78.864,
+      "network_attempts": []
+    }
+  ],
+  "checks": [
+    {
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ]
+    },
+    {
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "pass",
+      "observed": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ]
+    },
+    {
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ]
+    },
+    {
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ]
+    },
+    {
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "pass",
+      "observed": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 14,
+    "fail": 0,
+    "untested": 0
+  }
+}

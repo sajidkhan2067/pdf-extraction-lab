@@ -1,0 +1,667 @@
+{
+  "tables": [
+    {
+      "id": "p1:2",
+      "page": 1,
+      "bbox": [
+        153,
+        320,
+        2068,
+        1350
+      ],
+      "grid": [
+        [
+          "Scope **",
+          "Group Deliverables",
+          "Consult prior to MDCG**",
+          "Planned MDCG Endorsement",
+          "Status"
+        ],
+        [
+          "** Stakeholders are observers in 11 MDcG subgroups and are consulted on a regular basis; further to that other MDcG subgroups are consulted as indicated Notified Bodies Oversight (NBO)1 1.",
+          "** Stakeholders are observers in 11 MDcG subgroups and are consulted on a regular basis; further to that other MDcG subgroups are consulted as indicated Notified Bodies Oversight (NBO)1 1.",
+          "** Stakeholders are observers in 11 MDcG subgroups and are consulted on a regular basis; further to that other MDcG subgroups are consulted as indicated Notified Bodies Oversight (NBO)1 1.",
+          "** Stakeholders are observers in 11 MDcG subgroups and are consulted on a regular basis; further to that other MDcG subgroups are consulted as indicated Notified Bodies Oversight (NBO)1 1.",
+          "** Stakeholders are observers in 11 MDcG subgroups and are consulted on a regular basis; further to that other MDcG subgroups are consulted as indicated Notified Bodies Oversight (NBO)1 1."
+        ],
+        [
+          "MDR+IVDR",
+          "Q&A on requirements notified bodies -update of MDCG 2019-6",
+          "NBCG-Medand all MDCG stakeholders as needed",
+          "Q1 2025",
+          "Permanent NBo Work Item - ongoing"
+        ],
+        [
+          "MDR + IVDR",
+          "Clarification on thedesignation process of notified bodies according to Regulation (EU) 2024/1689 (A1Act)",
+          "NBCG-Med",
+          "Q3 2025",
+          "Work to start in January 2025 It might require revision of existing guidance such us MDCG 2022-13, MDCG 2019-14andMDCG2021-14."
+        ],
+        [
+          "MDR+IVDR",
+          "Clarification on theuse codes according to Commission Implementing Regulation (EU) 2017/2185, includingminor revisionofMDCG 2021-14",
+          "NBCG-Med,IVD WG and all MDCG stakeholders as needed",
+          "2025",
+          "Work on minor revision of MDCG 2021-14 ongoing. Work on other clarification to start. It might require revision of other existing guidance such us MdcG 2022-13 andMDCG 2019-14"
+        ],
+        [
+          "MDR + IVDR",
+          "Update of best practice guidance on the information required for the conformity assessment bodies' personnel involved in conformity assessment activities (NBOG BPG 2017-2)",
+          "NBCG-Med",
+          "2025",
+          "Ongoing"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p2:0",
+      "page": 2,
+      "bbox": [
+        153,
+        154,
+        2069,
+        1350
+      ],
+      "grid": [
+        [
+          "MDR",
+          "Notified Body Technical Documentation Assessment Report",
+          "Notified bodies and relevant MDCG Subgroups",
+          "2025 PSUR section to be delivered as a first step",
+          "Ongoing"
+        ],
+        [
+          "MDR + IVDR",
+          "Revision of MDCG 2019-13 Guidance on sampling of devices for the assessment of the technicaldocumentation",
+          "MDCG Stakeholders and relevant MDCG subgroups",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Guidance on \"appropriate surveillance\" according to Article 110 (3) IVDR",
+          "IVD WG and NBCG-Med",
+          "Q2 2025",
+          "Ongoing"
+        ],
+        [
+          "MDR+ IVDR",
+          "Model assessment plan for joint assessments",
+          "NBCG-Med",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "2. Standards",
+          "2. Standards",
+          "2. Standards",
+          "2. Standards",
+          "2. Standards"
+        ],
+        [
+          "",
+          "N/A",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3. Clinical Investigations and Evaluation (ClE)",
+          "3. Clinical Investigations and Evaluation (ClE)",
+          "3. Clinical Investigations and Evaluation (ClE)",
+          "3. Clinical Investigations and Evaluation (ClE)",
+          "3. Clinical Investigations and Evaluation (ClE)"
+        ],
+        [
+          "MDR",
+          "Clinical investigation -Q&A document",
+          "N/A",
+          "Q3 2025",
+          "Ongoing"
+        ],
+        [
+          "MDR",
+          "Update of the clinical evaluation guidance",
+          "N/A",
+          "Q3 2025",
+          "Ongoing"
+        ],
+        [
+          "MDR",
+          "Update of the MDCG 2019-9 - Rev.1 Summary of safety and clinical performance",
+          "N/A",
+          "Q2 2025",
+          "Ongoing"
+        ],
+        [
+          "MDR",
+          "Targeted update of CleE documents to ensure consistency",
+          "NT",
+          "Q2/2025",
+          "Ongoing"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p3:0",
+      "page": 3,
+      "bbox": [
+        153,
+        156,
+        2068,
+        1338
+      ],
+      "grid": [
+        [
+          "Post-Market Surveillance and Vigilance (PMSV)",
+          "Post-Market Surveillance and Vigilance (PMSV)",
+          "Post-Market Surveillance and Vigilance (PMSV)",
+          ""
+        ],
+        [
+          "4.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MDR + IVDR",
+          "UpdateMIRform, MIRPDFfile,MIRHelptextand related documents",
+          "IVD",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MDR + IVDR",
+          "Revision of MIR Q&A document Revision of Field Safety Corrective Action form",
+          "IVD",
+          ""
+        ],
+        [
+          "MDR+IVDR IVDR MDR +IVDR",
+          "IVD IVD, MS, NBO MS/IVD",
+          "Extension of PSUR guidance IVDR Guidance on Post-Market Surveillance MDR Vigilance guidance on implementation of Articles 87 and 89 MDR",
+          ""
+        ],
+        [
+          "Ongoing",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MDR MDR +IVDR",
+          "MS /IVD MS/IVD",
+          "Ongoing Ongoing",
+          ""
+        ],
+        [
+          "Market Surveillance (MS)2 made & adaptable devices",
+          "Market Surveillance (MS)2 made & adaptable devices",
+          "Market Surveillance (MS)2 made & adaptable devices",
+          "Market Surveillance (MS)2 made & adaptable devices"
+        ],
+        [
+          "5. MDR + IVDR",
+          "NTE",
+          "TBD",
+          "Postponed"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p4:0",
+      "page": 4,
+      "bbox": [
+        153,
+        156,
+        2067,
+        1375
+      ],
+      "grid": [
+        [
+          "Borderline & Classification (B&C) 6.",
+          "Borderline & Classification (B&C) 6.",
+          "Borderline & Classification (B&C) 6.",
+          "Borderline & Classification (B&C) 6.",
+          "Borderline & Classification (B&C) 6."
+        ],
+        [
+          "MDR",
+          "Minor revision of classification guidance MDcG 2021-24",
+          "N/A",
+          "Q3 2025",
+          "Ongoing"
+        ],
+        [
+          "MDR +IVDR",
+          "Participate in Helsinki procedure and publish the B&C manual",
+          "IVD, NT",
+          "Continuous",
+          "Ongoing"
+        ],
+        [
+          "MDR +IVDR",
+          "Procedures for notification of decision on dispute",
+          "IVD",
+          "Q3 2025",
+          "Ongoing"
+        ],
+        [
+          "New Technologies 7.",
+          "New Technologies 7.",
+          "New Technologies 7.",
+          "New Technologies 7.",
+          "New Technologies 7."
+        ],
+        [
+          "MDR +IVDR",
+          "Legal status of app providers",
+          "MS",
+          "Q2 2025",
+          "Ongoing,feedback from DSA colleagues received and engagement with market players ongoing."
+        ],
+        [
+          "MDR +IVDR",
+          "Targeted revision of MDcG 2019-11",
+          "B&C",
+          "Q1 2025",
+          "Ongoing"
+        ],
+        [
+          "MDR +IVDR",
+          "FAQ on Interplay betweenMDR/IVDR and AIA",
+          "As relevant",
+          "Q2 2025",
+          "First meeting with Al Board subgroup on interplay took place in December 2024."
+        ],
+        [
+          "8. Eudamed",
+          "8. Eudamed",
+          "8. Eudamed",
+          "8. Eudamed",
+          "8. Eudamed"
+        ],
+        [
+          "",
+          "N/A",
+          "",
+          "",
+          ""
+        ],
+        [
+          "9. Unique Device ldentification (UDI)",
+          "9. Unique Device ldentification (UDI)",
+          "9. Unique Device ldentification (UDI)",
+          "9. Unique Device ldentification (UDI)",
+          "9. Unique Device ldentification (UDI)"
+        ],
+        [
+          "MDR",
+          "Guidance on Master UDl-DI for spectacle frames, spectacle lenses and ready-to-wear reading spectacles",
+          "N/A",
+          "Q2 2025",
+          "To be launched"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p5:0",
+      "page": 5,
+      "bbox": [
+        153,
+        156,
+        2069,
+        1364
+      ],
+      "grid": [
+        [
+          "10. International Matters",
+          "10. International Matters",
+          "10. International Matters",
+          "10. International Matters",
+          "10. International Matters"
+        ],
+        [
+          "",
+          "N/A",
+          "",
+          "",
+          ""
+        ],
+        [
+          "11. In Vitro Diagnostic Medical Devices (IVD)",
+          "11. In Vitro Diagnostic Medical Devices (IVD)",
+          "11. In Vitro Diagnostic Medical Devices (IVD)",
+          "11. In Vitro Diagnostic Medical Devices (IVD)",
+          "11. In Vitro Diagnostic Medical Devices (IVD)"
+        ],
+        [
+          "IVDR",
+          "Common specifications for hepatitis E, Plasmodium, Toxoplasma and arboviruses",
+          "N/A",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Questions and Answers document on performance studies",
+          "CIE",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Guidance on Research Use Only devices",
+          "N/A",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Analysis of IVDR in context of hypothetical scenarios of an urgent response to a health crisis",
+          "N/A",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Minor revision of MDCG 2021-14 \u2013 Explanatory note on IVDR codes",
+          "NBO",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Q&A/guidance on distance sales",
+          "Jointwith MSWG",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Minor revision of MDCG 2023-1 \u2013 Health institution exemption (definition of 'health institution')",
+          "MSWG",
+          "2025",
+          "Ongoing"
+        ],
+        [
+          "IVDR",
+          "Guidance on orphan IVDs",
+          "IVD, CIE, NBO",
+          "Q4 2025",
+          "Ongoing (MDCG orphan device TF)"
+        ],
+        [
+          "IVDR",
+          "Revision nofMDCG2022-6(sigiianchangs under Art.110 IVDR) and MDCG 2022-8 (legacy IVDs) toalign with IVDR asamended byReg. 2024/1860",
+          "NBO",
+          "Q3 2025",
+          "To be launched"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p6:0",
+      "page": 6,
+      "bbox": [
+        154,
+        156,
+        2067,
+        691
+      ],
+      "grid": [
+        [
+          "12. Nomenclature",
+          "12. Nomenclature",
+          "12. Nomenclature",
+          "12. Nomenclature"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MDR + IVDR",
+          "MDR + IVDR",
+          "MDR + IVDR",
+          "MDR + IVDR"
+        ],
+        [
+          "13. Annex XVI",
+          "MDR",
+          "N/A",
+          "Other"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MDR",
+          "Guidance on certificates under conditions",
+          "NBO and CIE",
+          "Q2 2025"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p1:0",
+      "page": 1,
+      "kind": "paragraph_title",
+      "text": "Ongoing/plannedguidance development and deliverables of MDCG Subgroups \u2014 January 2025*",
+      "bbox": [
+        222,
+        163,
+        1932,
+        209
+      ]
+    },
+    {
+      "id": "p1:1",
+      "page": 1,
+      "kind": "text",
+      "text": "*This reflects the MDcG subgroups' Annual Work Programmes but it is not an exhaustive list of ongoing work performed by MDcG Subgroups",
+      "bbox": [
+        293,
+        226,
+        1868,
+        255
+      ]
+    },
+    {
+      "id": "p1:2",
+      "page": 1,
+      "kind": "table",
+      "text": "Scope ** Group Deliverables Consult prior to MDCG** Planned MDCG Endorsement Status ** Stakeholders are observers in 11 MDcG subgroups and are consulted on a regular basis; further to that other MDcG subgroups are consulted as indicated Notified Bodies Oversight (NBO)1 1. MDR+IVDR Q&A on requirements notified bodies -update of MDCG 2019-6 NBCG-Medand all MDCG stakeholders as needed Q1 2025 Permanent NBo Work Item - ongoing MDR + IVDR Clarification on thedesignation process of notified bodies according to Regulation (EU) 2024/1689 (A1Act) NBCG-Med Q3 2025 Work to start in January 2025 It might require revision of existing guidance such us MDCG 2022-13, MDCG 2019-14andMDCG2021-14. MDR+IVDR Clarification on theuse codes according to Commission Implementing Regulation (EU) 2017/2185, includingminor revisionofMDCG 2021-14 NBCG-Med,IVD WG and all MDCG stakeholders as needed 2025 Work on minor revision of MDCG 2021-14 ongoing. Work on other clarification to start. It might require revision of other existing guidance such us MdcG 2022-13 andMDCG 2019-14 MDR + IVDR Update of best practice guidance on the information required for the conformity assessment bodies' personnel involved in conformity assessment activities (NBOG BPG 2017-2) NBCG-Med 2025 Ongoing",
+      "bbox": [
+        153,
+        320,
+        2068,
+        1350
+      ]
+    },
+    {
+      "id": "p1:3",
+      "page": 1,
+      "kind": "footnote",
+      "text": "1Stakeholders are not part of this group as it covers requirements set out by designating authorities specifically for notified bodies; stakeholders are consulted on mature and final drafts.",
+      "bbox": [
+        148,
+        1393,
+        2069,
+        1458
+      ]
+    },
+    {
+      "id": "p1:4",
+      "page": 1,
+      "kind": "number",
+      "text": "1",
+      "bbox": [
+        1072,
+        1546,
+        1088,
+        1567
+      ]
+    },
+    {
+      "id": "p2:0",
+      "page": 2,
+      "kind": "table",
+      "text": "MDR Notified Body Technical Documentation Assessment Report Notified bodies and relevant MDCG Subgroups 2025 PSUR section to be delivered as a first step Ongoing MDR + IVDR Revision of MDCG 2019-13 Guidance on sampling of devices for the assessment of the technicaldocumentation MDCG Stakeholders and relevant MDCG subgroups 2025 Ongoing IVDR Guidance on \"appropriate surveillance\" according to Article 110 (3) IVDR IVD WG and NBCG-Med Q2 2025 Ongoing MDR+ IVDR Model assessment plan for joint assessments NBCG-Med 2025 Ongoing 2. Standards N/A 3. Clinical Investigations and Evaluation (ClE) MDR Clinical investigation -Q&A document N/A Q3 2025 Ongoing MDR Update of the clinical evaluation guidance N/A Q3 2025 Ongoing MDR Update of the MDCG 2019-9 - Rev.1 Summary of safety and clinical performance N/A Q2 2025 Ongoing MDR Targeted update of CleE documents to ensure consistency NT Q2/2025 Ongoing",
+      "bbox": [
+        153,
+        154,
+        2069,
+        1350
+      ]
+    },
+    {
+      "id": "p2:1",
+      "page": 2,
+      "kind": "number",
+      "text": "2",
+      "bbox": [
+        1072,
+        1546,
+        1089,
+        1567
+      ]
+    },
+    {
+      "id": "p3:0",
+      "page": 3,
+      "kind": "table",
+      "text": "Post-Market Surveillance and Vigilance (PMSV) 4. MDR + IVDR UpdateMIRform, MIRPDFfile,MIRHelptextand related documents IVD MDR + IVDR Revision of MIR Q&A document Revision of Field Safety Corrective Action form IVD MDR+IVDR IVDR MDR +IVDR IVD IVD, MS, NBO MS/IVD Extension of PSUR guidance IVDR Guidance on Post-Market Surveillance MDR Vigilance guidance on implementation of Articles 87 and 89 MDR Ongoing MDR MDR +IVDR MS /IVD MS/IVD Ongoing Ongoing Market Surveillance (MS)2 made & adaptable devices 5. MDR + IVDR NTE TBD Postponed",
+      "bbox": [
+        153,
+        156,
+        2068,
+        1338
+      ]
+    },
+    {
+      "id": "p3:1",
+      "page": 3,
+      "kind": "footnote",
+      "text": "2Stakeholders are not part of this group as it covers requirements set out by competent authorities; stakeholders are consulted on mature and final drafts.",
+      "bbox": [
+        148,
+        1427,
+        1903,
+        1459
+      ]
+    },
+    {
+      "id": "p3:2",
+      "page": 3,
+      "kind": "number",
+      "text": "3",
+      "bbox": [
+        1072,
+        1546,
+        1088,
+        1567
+      ]
+    },
+    {
+      "id": "p4:0",
+      "page": 4,
+      "kind": "table",
+      "text": "Borderline & Classification (B&C) 6. MDR Minor revision of classification guidance MDcG 2021-24 N/A Q3 2025 Ongoing MDR +IVDR Participate in Helsinki procedure and publish the B&C manual IVD, NT Continuous Ongoing MDR +IVDR Procedures for notification of decision on dispute IVD Q3 2025 Ongoing New Technologies 7. MDR +IVDR Legal status of app providers MS Q2 2025 Ongoing,feedback from DSA colleagues received and engagement with market players ongoing. MDR +IVDR Targeted revision of MDcG 2019-11 B&C Q1 2025 Ongoing MDR +IVDR FAQ on Interplay betweenMDR/IVDR and AIA As relevant Q2 2025 First meeting with Al Board subgroup on interplay took place in December 2024. 8. Eudamed N/A 9. Unique Device ldentification (UDI) MDR Guidance on Master UDl-DI for spectacle frames, spectacle lenses and ready-to-wear reading spectacles N/A Q2 2025 To be launched",
+      "bbox": [
+        153,
+        156,
+        2067,
+        1375
+      ]
+    },
+    {
+      "id": "p4:1",
+      "page": 4,
+      "kind": "number",
+      "text": "4",
+      "bbox": [
+        1072,
+        1546,
+        1088,
+        1566
+      ]
+    },
+    {
+      "id": "p5:0",
+      "page": 5,
+      "kind": "table",
+      "text": "10. International Matters N/A 11. In Vitro Diagnostic Medical Devices (IVD) IVDR Common specifications for hepatitis E, Plasmodium, Toxoplasma and arboviruses N/A 2025 Ongoing IVDR Questions and Answers document on performance studies CIE 2025 Ongoing IVDR Guidance on Research Use Only devices N/A 2025 Ongoing IVDR Analysis of IVDR in context of hypothetical scenarios of an urgent response to a health crisis N/A 2025 Ongoing IVDR Minor revision of MDCG 2021-14 \u2013 Explanatory note on IVDR codes NBO 2025 Ongoing IVDR Q&A/guidance on distance sales Jointwith MSWG 2025 Ongoing IVDR Minor revision of MDCG 2023-1 \u2013 Health institution exemption (definition of 'health institution') MSWG 2025 Ongoing IVDR Guidance on orphan IVDs IVD, CIE, NBO Q4 2025 Ongoing (MDCG orphan device TF) IVDR Revision nofMDCG2022-6(sigiianchangs under Art.110 IVDR) and MDCG 2022-8 (legacy IVDs) toalign with IVDR asamended byReg. 2024/1860 NBO Q3 2025 To be launched",
+      "bbox": [
+        153,
+        156,
+        2069,
+        1364
+      ]
+    },
+    {
+      "id": "p5:1",
+      "page": 5,
+      "kind": "number",
+      "text": "5",
+      "bbox": [
+        1072,
+        1546,
+        1088,
+        1567
+      ]
+    },
+    {
+      "id": "p6:0",
+      "page": 6,
+      "kind": "table",
+      "text": "12. Nomenclature MDR + IVDR 13. Annex XVI MDR N/A Other MDR Guidance on certificates under conditions NBO and CIE Q2 2025",
+      "bbox": [
+        154,
+        156,
+        2067,
+        691
+      ]
+    },
+    {
+      "id": "p6:1",
+      "page": 6,
+      "kind": "number",
+      "text": "6",
+      "bbox": [
+        1074,
+        1546,
+        1090,
+        1567
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

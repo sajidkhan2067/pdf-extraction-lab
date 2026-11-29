@@ -1,0 +1,39 @@
+{
+  "pipeline": "PP-StructureV3",
+  "paddleocr": "3.7.0",
+  "paddlex": "3.7.2",
+  "paddlepaddle": "3.2.2",
+  "source": "Official Paddle BOS inference archives; no Hugging Face downloads",
+  "models": {
+    "layout_detection_model_dir": "PP-DocLayout_plus-L",
+    "region_detection_model_dir": "PP-DocBlockLayout",
+    "text_detection_model_dir": "PP-OCRv5_server_det",
+    "text_recognition_model_dir": "PP-OCRv5_server_rec",
+    "textline_orientation_model_dir": "PP-LCNet_x1_0_textline_ori",
+    "table_classification_model_dir": "PP-LCNet_x1_0_table_cls",
+    "wired_table_structure_recognition_model_dir": "SLANeXt_wired",
+    "wireless_table_structure_recognition_model_dir": "SLANet_plus",
+    "wired_table_cells_detection_model_dir": "RT-DETR-L_wired_table_cell_det",
+    "wireless_table_cells_detection_model_dir": "RT-DETR-L_wireless_table_cell_det",
+    "table_orientation_classify_model_dir": "PP-LCNet_x1_0_doc_ori"
+  },
+  "scope_exclusions": [
+    "formula recognition",
+    "chart interpretation",
+    "seal recognition",
+    "document dewarping"
+  ],
+  "archive_sha256": {
+    "PP-DocBlockLayout": "b31a30c65d289e4a550e46d69edf2d8bbb13263c5331289ab21f9af487205e1f",
+    "PP-DocLayout_plus-L": "80fff9c2fb598ca27380a48e733ac47ba022aaf06706ea9c39273ae63d7940dc",
+    "PP-LCNet_x1_0_doc_ori": "282337df5c41f7cdf8dacd5acf71fddfdc10218399f4b318463c17f4eae96c97",
+    "PP-LCNet_x1_0_table_cls": "d00942b82838dd00b8a04f4db4f5cc0c146d27f4a56eb2fd3986de86e3e844bf",
+    "PP-LCNet_x1_0_textline_ori": "6171f69605215a85624d650e9079fa45f7c3eaf944296181bcc5395bf3ddc7f6",
+    "PP-OCRv5_server_det": "22a33e0ba6a21425ea4192da03bf4395c9a0c67902bd924b7328fc859073045d",
+    "PP-OCRv5_server_rec": "d99be2ffd348943ab52876179168be4fb5b14f5f0812f2ae4c76d89ec2ea750a",
+    "RT-DETR-L_wired_table_cell_det": "da4a5ec40f1d86fd00aa6dc739e8e9d18a575b9960c0798be3ec93c47025074d",
+    "RT-DETR-L_wireless_table_cell_det": "6f0a78b0444fb0e50f7762a78c15ca38df6402b814558ef00dbcb1f5fc2a5a3d",
+    "SLANeXt_wired": "9803e7fb73f895846184ce18208503ca041b57f7d2cac6145bb302c76476f609",
+    "SLANet_plus": "68526c5c6573a8a17cdc14805e026f11c2545e42d89a1317bb58d3e1e4b58318"
+  }
+}

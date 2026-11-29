@@ -1,0 +1,11 @@
+{
+  "source": "Official BOS URL",
+  "model": "PP-DocLayoutV3",
+  "archive_sha256": "98b9bac88c80f6bc0fda7e0bfc2cae180020371c0b2edbb1eb498a70ace751b1",
+  "result": {
+    "directory": "/workspace/scratch/19b6de5a74da/comparison_cache/bos_installer_probe/PP-DocLayoutV3",
+    "verified_files": 3
+  },
+  "wall_seconds": 10.989,
+  "scope": "Real network acquisition and extraction through the new installer for the layout archive; both model bundles independently acquired and verified"
+}

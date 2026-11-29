@@ -1,0 +1,302 @@
+{
+  "tables": [
+    {
+      "id": "p21:5",
+      "page": 21,
+      "bbox": [
+        278,
+        434,
+        956,
+        697
+      ],
+      "grid": [
+        [
+          "Component",
+          "Vol for 1 IFC (\u03bcL)*"
+        ],
+        [
+          "Advanta Dx PCR MM (102-1458)",
+          "57.6"
+        ],
+        [
+          "Advanta Dx FLR (102-1457)",
+          "5.8"
+        ],
+        [
+          "Advanta Dx PCR Water (102-0369)",
+          "51.8"
+        ],
+        [
+          "Total",
+          "115.2"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p21:14",
+      "page": 21,
+      "bbox": [
+        232,
+        1323,
+        1340,
+        1703
+      ],
+      "grid": [
+        [
+          "Component",
+          "Vol for 1 IFC (\u03bcL)*",
+          "Vol for 1 IFC (\u03bcL)*",
+          "Vol for 1 IFC (\u03bcL)*"
+        ],
+        [
+          "Component",
+          "N1 Mix",
+          "N2 Mix",
+          "RNase P Mix"
+        ],
+        [
+          "PCR premix (see Table 4)",
+          "21.6",
+          "21.6",
+          "43.2"
+        ],
+        [
+          "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+          "2.4",
+          "",
+          ""
+        ],
+        [
+          "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+          "\u4e00",
+          "2.4",
+          ""
+        ],
+        [
+          "RNase P Primer-Probe Mix (102-1468) * Includes 0",
+          "",
+          "",
+          "4.8 48.0"
+        ],
+        [
+          "Total",
+          "24.0 24.0",
+          "24.0 24.0",
+          "24.0 24.0"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p21:0",
+      "page": 21,
+      "kind": "header",
+      "text": "Prepare the PCR Mixes",
+      "bbox": [
+        1245,
+        91,
+        1496,
+        115
+      ]
+    },
+    {
+      "id": "p21:1",
+      "page": 21,
+      "kind": "paragraph_title",
+      "text": "Prepare the PCR Mixes",
+      "bbox": [
+        195,
+        185,
+        769,
+        232
+      ]
+    },
+    {
+      "id": "p21:2",
+      "page": 21,
+      "kind": "paragraph_title",
+      "text": "1Prepare the PCR pre-mix:",
+      "bbox": [
+        194,
+        274,
+        561,
+        301
+      ]
+    },
+    {
+      "id": "p21:3",
+      "page": 21,
+      "kind": "text",
+      "text": "a Combine the components in Table 4 in a new, labeled 0.5 mL tube.",
+      "bbox": [
+        242,
+        329,
+        1111,
+        357
+      ]
+    },
+    {
+      "id": "p21:4",
+      "page": 21,
+      "kind": "figure_title",
+      "text": "Table 4. PCR pre-mix",
+      "bbox": [
+        283,
+        390,
+        524,
+        415
+      ]
+    },
+    {
+      "id": "p21:5",
+      "page": 21,
+      "kind": "table",
+      "text": "Component Vol for 1 IFC (\u03bcL)* Advanta Dx PCR MM (102-1458) 57.6 Advanta Dx FLR (102-1457) 5.8 Advanta Dx PCR Water (102-0369) 51.8 Total 115.2",
+      "bbox": [
+        278,
+        434,
+        956,
+        697
+      ]
+    },
+    {
+      "id": "p21:6",
+      "page": 21,
+      "kind": "vision_footnote",
+      "text": "* Includes overage",
+      "bbox": [
+        283,
+        710,
+        478,
+        735
+      ]
+    },
+    {
+      "id": "p21:7",
+      "page": 21,
+      "kind": "text",
+      "text": "bCap the tube, vortex, and centrifuge the PCR pre-mix.",
+      "bbox": [
+        241,
+        761,
+        949,
+        791
+      ]
+    },
+    {
+      "id": "p21:8",
+      "page": 21,
+      "kind": "text",
+      "text": "2Prepare the PCR mixes as shown in Table 5:",
+      "bbox": [
+        193,
+        823,
+        792,
+        850
+      ]
+    },
+    {
+      "id": "p21:9",
+      "page": 21,
+      "kind": "text",
+      "text": "a Prepare the N1 mix: Combine 21.6 \u03bcL of PCR pre-mix nCoV_N1 Primer-Probe Mix (102-1466) in a new, labeled 0.5 mL tube. Vortex thoroughly and store on ice or in a cold block.",
+      "bbox": [
+        243,
+        878,
+        977,
+        984
+      ]
+    },
+    {
+      "id": "p21:10",
+      "page": 21,
+      "kind": "image",
+      "text": ".",
+      "bbox": [
+        1002,
+        483,
+        1430,
+        888
+      ]
+    },
+    {
+      "id": "p21:11",
+      "page": 21,
+      "kind": "text",
+      "text": "b Prepare the N2 mix: Combine 21.6 \u03bcL of PCR pre-mix with 2.4 \u03bcL of 2019nCoV_N2 Primer-Probe Mix (102-1467) in a new, labeled 0.5 mL tube. Vortex thoroughly and store on ice or in a cold block.",
+      "bbox": [
+        242,
+        1010,
+        1237,
+        1119
+      ]
+    },
+    {
+      "id": "p21:12",
+      "page": 21,
+      "kind": "text",
+      "text": "c Prepare the RNase P mix: Combine 43.2 \u03bcL of PCR pre-mix with 4.8 \u03bcL of RNase P Primer-Probe Mix (102-1468) in a new, labeled 0.5 mL tube. Vortex thoroughly and store on ice or in a cold block",
+      "bbox": [
+        242,
+        1145,
+        1318,
+        1251
+      ]
+    },
+    {
+      "id": "p21:13",
+      "page": 21,
+      "kind": "figure_title",
+      "text": "Table 5. PCR mixes",
+      "bbox": [
+        244,
+        1283,
+        465,
+        1310
+      ]
+    },
+    {
+      "id": "p21:14",
+      "page": 21,
+      "kind": "table",
+      "text": "Component Vol for 1 IFC (\u03bcL)* N1 Mix N2 Mix RNase P Mix PCR premix (see Table 4) 21.6 21.6 43.2 2019 nCoV_N1 Primer-Probe Mix (102-1466) 2.4 2019 nCoV_N2 Primer-Probe Mix (102-1467) \u4e00 2.4 RNase P Primer-Probe Mix (102-1468) * Includes 0 4.8 48.0 Total 24.0 24.0",
+      "bbox": [
+        232,
+        1323,
+        1340,
+        1703
+      ]
+    },
+    {
+      "id": "p21:15",
+      "page": 21,
+      "kind": "footer",
+      "text": "Advanta Dx COVID-19 EASE Assay Instructions for Use",
+      "bbox": [
+        195,
+        2079,
+        734,
+        2102
+      ]
+    },
+    {
+      "id": "p21:16",
+      "page": 21,
+      "kind": "number",
+      "text": "21",
+      "bbox": [
+        1466,
+        2077,
+        1494,
+        2099
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

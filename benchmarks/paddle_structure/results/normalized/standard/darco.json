@@ -1,0 +1,213 @@
+{
+  "tables": [
+    {
+      "id": "p2:0",
+      "page": 2,
+      "bbox": [
+        0,
+        1094,
+        782,
+        1844
+      ],
+      "grid": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          "DARCO\u00ae Headed Screw"
+        ],
+        [
+          "",
+          "SURGICAL TECHNIQUE"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    },
+    {
+      "id": "p4:4",
+      "page": 4,
+      "bbox": [
+        625,
+        785,
+        1566,
+        1159
+      ],
+      "grid": [
+        [
+          "DIAMETER",
+          "THREAD OPTIONS",
+          "SCREW LENGTHS"
+        ],
+        [
+          "2.7mm",
+          "Full, Short",
+          "8mm-34mm"
+        ],
+        [
+          "3.5mm",
+          "Full, Long, Short",
+          "8mm-60mm"
+        ],
+        [
+          "4.0mm",
+          "Full, Long, Short",
+          "8mm-60mm"
+        ],
+        [
+          "4.5mm",
+          "Full, Long, Short",
+          "8mm-60mm"
+        ],
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ],
+        [
+          "7.5mm",
+          "Long",
+          "70mm-120mm"
+        ],
+        [
+          "7.5mm",
+          "Short",
+          "35mm-120mm"
+        ],
+        [
+          "7.5mm",
+          "Long",
+          "70mm-120mm"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p2:0",
+      "page": 2,
+      "kind": "table",
+      "text": "DARCO\u00ae Headed Screw SURGICAL TECHNIQUE",
+      "bbox": [
+        0,
+        1094,
+        782,
+        1844
+      ]
+    },
+    {
+      "id": "p4:0",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "ci",
+      "bbox": [
+        620,
+        229,
+        925,
+        276
+      ]
+    },
+    {
+      "id": "p4:1",
+      "page": 4,
+      "kind": "text",
+      "text": "eeee r e cere ae e aere e aoere reereoe eoereeee re eee eeee rrae rrreerae e e e er eeat rr c e ereeroee are e ee rrr er eeee e e aeie eecee e cee e re eere e ee e",
+      "bbox": [
+        617,
+        475,
+        1546,
+        670
+      ]
+    },
+    {
+      "id": "p4:2",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "SYSTEMBASICS",
+      "bbox": [
+        620,
+        703,
+        877,
+        732
+      ]
+    },
+    {
+      "id": "p4:3",
+      "page": 4,
+      "kind": "figure_title",
+      "text": "SCREW OPTIONS",
+      "bbox": [
+        621,
+        748,
+        800,
+        772
+      ]
+    },
+    {
+      "id": "p4:4",
+      "page": 4,
+      "kind": "table",
+      "text": "DIAMETER THREAD OPTIONS SCREW LENGTHS 2.7mm Full, Short 8mm-34mm 3.5mm Full, Long, Short 8mm-60mm 4.0mm Full, Long, Short 8mm-60mm 4.5mm Full, Long, Short 8mm-60mm 6.5mm Short 35mm-120mm 7.5mm Long 70mm-120mm Short 35mm-120mm Long 70mm-120mm",
+      "bbox": [
+        625,
+        785,
+        1566,
+        1159
+      ]
+    },
+    {
+      "id": "p4:5",
+      "page": 4,
+      "kind": "image",
+      "text": "E",
+      "bbox": [
+        649,
+        1203,
+        1149,
+        1985
+      ]
+    },
+    {
+      "id": "p4:6",
+      "page": 4,
+      "kind": "aside_text",
+      "text": "Preface",
+      "bbox": [
+        1571,
+        184,
+        1597,
+        278
+      ]
+    },
+    {
+      "id": "p4:7",
+      "page": 4,
+      "kind": "number",
+      "text": "4",
+      "bbox": [
+        108,
+        2057,
+        122,
+        2078
+      ]
+    },
+    {
+      "id": "p4:8",
+      "page": 4,
+      "kind": "footer",
+      "text": "Preface Introduction",
+      "bbox": [
+        604,
+        2053,
+        843,
+        2077
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

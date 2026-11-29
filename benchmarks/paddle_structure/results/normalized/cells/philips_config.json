@@ -1,0 +1,502 @@
+{
+  "tables": [
+    {
+      "id": "p42:4",
+      "page": 42,
+      "bbox": [
+        306,
+        326,
+        1506,
+        1975
+      ],
+      "grid": [
+        [
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c",
+          "cd: ( (c"
+        ],
+        [
+          "Item Name",
+          "Oper. Mode",
+          "Oper. Mode",
+          "MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2",
+          "MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2",
+          "MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2",
+          "MX800, MP5 - MP90 (H30)",
+          "MX800, MP5 - MP90 (H30)",
+          "MX800, MP5 - MP90 (H30)",
+          "MP2/X2"
+        ],
+        [
+          "Item Name",
+          "C",
+          "M",
+          "Profile Adult",
+          "Profile Pedi",
+          "Profile Neo",
+          "Profile Adult",
+          "Profile Pedi",
+          "Profile Neo",
+          "Profile Outdoor"
+        ],
+        [
+          "c x x (c:1",
+          "X",
+          "X",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "Off",
+          "On"
+        ],
+        [
+          "cd) c:",
+          "X",
+          "X",
+          "not applicable, see \"Configuring ECG\" on page 34.",
+          "not applicable, see \"Configuring ECG\" on page 34.",
+          "not applicable, see \"Configuring ECG\" on page 34.",
+          "not applicable, see \"Configuring ECG\" on page 34.",
+          "not applicable, see \"Configuring ECG\" on page 34.",
+          "not applicable, see \"Configuring ECG\" on page 34.",
+          "not applicable, see \"Configuring ECG\" on page 34."
+        ],
+        [
+          "id:) x On",
+          "X",
+          "X",
+          "2.0 sec",
+          "2.0 sec",
+          "1.5 sec",
+          "",
+          "",
+          "",
+          "2.0 sec"
+        ],
+        [
+          "c x (cid:1",
+          "X",
+          "X",
+          "100",
+          "120",
+          "150",
+          "",
+          "",
+          "",
+          "100"
+        ],
+        [
+          "x (c",
+          "X",
+          "X",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ],
+        [
+          "i x x cn",
+          "X",
+          "X",
+          "FI",
+          "FI",
+          "FI",
+          "FI",
+          "FI",
+          "FI",
+          "FI"
+        ],
+        [
+          "c x",
+          "X",
+          "X",
+          "081",
+          "000",
+          "000",
+          "",
+          "",
+          "",
+          "081"
+        ],
+        [
+          "x (cid:12)",
+          "X",
+          "X",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ],
+        [
+          "c) (ci:x x (cid:1)",
+          "X",
+          "X",
+          "OI",
+          "S",
+          "S",
+          "",
+          "",
+          "",
+          "10"
+        ],
+        [
+          "O",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On"
+        ],
+        [
+          "Vent Rhythm",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On"
+        ],
+        [
+          "x (cid:",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On"
+        ],
+        [
+          "c x x (cid:12)",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "On"
+        ],
+        [
+          "i x x On",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "On"
+        ],
+        [
+          "(cd:1) x x (cid:1",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "(O:On"
+        ],
+        [
+          "(cd:) cx x (c:",
+          "X",
+          "X",
+          "uO",
+          "uO",
+          "uO",
+          "HO",
+          "HO",
+          "HO",
+          "uO"
+        ],
+        [
+          "c) x (cid:12)",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "On"
+        ],
+        [
+          "c x \u25a0 i",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "(O:On"
+        ],
+        [
+          "c x (cid:1no",
+          "X",
+          "On",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "c) \u25a0 3",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On"
+        ],
+        [
+          "Pause",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "(c:On"
+        ],
+        [
+          "Missed Beat",
+          "X",
+          "X",
+          "uO",
+          "uO",
+          "uO",
+          "HO",
+          "HO",
+          "HO",
+          "uO"
+        ],
+        [
+          "LAS",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On",
+          "On"
+        ],
+        [
+          "Afib",
+          "X",
+          "X",
+          "On",
+          "On",
+          "On",
+          "Off",
+          "Off",
+          "Off",
+          "O"
+        ],
+        [
+          "IrregularHR",
+          "X",
+          "X",
+          "uO",
+          "uO",
+          "uO",
+          "HO",
+          "HO",
+          "HO",
+          "uO"
+        ],
+        [
+          "",
+          "X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Analysis Mode",
+          "X",
+          "X",
+          "not applicable, see \"Configuring ECG\" on pae 4",
+          "not applicable, see \"Configuring ECG\" on pae 4",
+          "not applicable, see \"Configuring ECG\" on pae 4",
+          "not applicable, see \"Configuring ECG\" on pae 4",
+          "not applicable, see \"Configuring ECG\" on pae 4",
+          "not applicable, see \"Configuring ECG\" on pae 4",
+          "not applicable, see \"Configuring ECG\" on pae 4"
+        ],
+        [
+          "TimeOut 1st",
+          "X",
+          "",
+          "3 min",
+          "3 min",
+          "3 min",
+          "3 min",
+          "3 min",
+          "3 min",
+          "3 min"
+        ],
+        [
+          "TimeOut 2nd",
+          "X",
+          "",
+          "m",
+          "m",
+          "m",
+          "m",
+          "m",
+          "m",
+          "m"
+        ],
+        [
+          "e e",
+          "X",
+          "",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee",
+          "e oe rer e e re e eee ere ee e ee r eee"
+        ],
+        [
+          "FO SO TE",
+          "X",
+          "",
+          "uO",
+          "uO",
+          "uO",
+          "HO",
+          "HO",
+          "HO",
+          "uO"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p42:0",
+      "page": 42,
+      "kind": "header",
+      "text": "4 Configuration Settings Appendix",
+      "bbox": [
+        164,
+        94,
+        628,
+        120
+      ]
+    },
+    {
+      "id": "p42:1",
+      "page": 42,
+      "kind": "header",
+      "text": "Measurement Settings",
+      "bbox": [
+        1243,
+        95,
+        1491,
+        118
+      ]
+    },
+    {
+      "id": "p42:2",
+      "page": 42,
+      "kind": "paragraph_title",
+      "text": "Configuring Arrhythmia",
+      "bbox": [
+        159,
+        191,
+        632,
+        232
+      ]
+    },
+    {
+      "id": "p42:3",
+      "page": 42,
+      "kind": "text",
+      "text": "Measurement Settings: Main Setup -> Measurements -> Arrhythmia",
+      "bbox": [
+        303,
+        249,
+        1393,
+        275
+      ]
+    },
+    {
+      "id": "p42:4",
+      "page": 42,
+      "kind": "table",
+      "text": "cd: ( (c Item Name Oper. Mode MX800, MP5 - MP90 (H10/20/40) MP5T, MP5SC MP2/X2 MX800, MP5 - MP90 (H30) MP2/X2 C M Profile Adult Profile Pedi Profile Neo Profile Adult Profile Pedi Profile Neo Profile Outdoor c x x (c:1 X X On Off Off On cd) c: X X not applicable, see \"Configuring ECG\" on page 34. id:) x On X X 2.0 sec 1.5 sec 2.0 sec c x (cid:1 X X 100 120 150 100 x (c X X S i x x cn X X FI c x X X 081 000 000 081 x (cid:12) X X S c) (ci:x x (cid:1) X X OI S S 10 O X X On Vent Rhythm X X On x (cid: X X On c x x (cid:12) X X On Off On i x x On X X On Off On (cd:1) x x (cid:1 X X On Off (O:On (cd:) cx x (c: X X uO HO uO c) x (cid:12) X X On Off On c x \u25a0 i X X On Off (O:On c x (cid:1no X On c) \u25a0 3 X X On Pause X X On Off (c:On Missed Beat X X uO HO uO LAS X X On Afib X X On Off O IrregularHR X X uO HO uO X Analysis Mode X X not applicable, see \"Configuring ECG\" on pae 4 TimeOut 1st X 3 min TimeOut 2nd X m e e X e oe rer e e re e eee ere ee e ee r eee FO SO TE X uO HO uO",
+      "bbox": [
+        306,
+        326,
+        1506,
+        1975
+      ]
+    },
+    {
+      "id": "p42:5",
+      "page": 42,
+      "kind": "number",
+      "text": "4",
+      "bbox": [
+        162,
+        2044,
+        190,
+        2063
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

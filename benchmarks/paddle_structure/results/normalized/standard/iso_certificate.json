@@ -1,0 +1,211 @@
+{
+  "tables": [],
+  "blocks": [
+    {
+      "id": "p1:0",
+      "page": 1,
+      "kind": "aside_text",
+      "text": "DEKR EKRA DEK DEKRA RADDEK DEKRA RADE DEKRA KRA DD DEKRA EKRA ATE A KRAU DEKRA EKRA DEKRA DEKRA DDEKR DEKRA 7DEKR DEKRA ADDEK DEKRA RADE DEKRA KRADD DEKRA EKRA DEKR DEKRA 2ADDEK DEKRA RADEM DEKRA KRADE >DEKRA KRADD DEKRA EKRA DEKRA DEKRA >DEKR DEKRA ADDEK DEKRA RADDEN DEKRA KRA>DE DEKRA KRADD DDEKR EKRA >DEKF DEKRA RADEK DEKRA RADDE DEKRA KRA D DEKRA EKRA 7DEKRA EKRA DEKRA DEKRA DDEKR",
+      "bbox": [
+        37,
+        7,
+        129,
+        2336
+      ]
+    },
+    {
+      "id": "p1:1",
+      "page": 1,
+      "kind": "doc_title",
+      "text": "CERTIFICATE",
+      "bbox": [
+        195,
+        193,
+        890,
+        281
+      ]
+    },
+    {
+      "id": "p1:2",
+      "page": 1,
+      "kind": "text",
+      "text": "Number: 2090418",
+      "bbox": [
+        192,
+        375,
+        419,
+        403
+      ]
+    },
+    {
+      "id": "p1:3",
+      "page": 1,
+      "kind": "text",
+      "text": "The management system of the organization(s) and locations mentioned on the addendum belonging to:",
+      "bbox": [
+        191,
+        438,
+        1479,
+        471
+      ]
+    },
+    {
+      "id": "p1:4",
+      "page": 1,
+      "kind": "paragraph_title",
+      "text": "Medtronic EMEA Medtronic B.V. Earl Bakkenstraat 106422 PJHeerlen Netherlands",
+      "bbox": [
+        191,
+        509,
+        684,
+        735
+      ]
+    },
+    {
+      "id": "p1:5",
+      "page": 1,
+      "kind": "text",
+      "text": "including the implementation meets the requirements of thestandard:",
+      "bbox": [
+        191,
+        802,
+        1050,
+        833
+      ]
+    },
+    {
+      "id": "p1:6",
+      "page": 1,
+      "kind": "paragraph_title",
+      "text": "EN I ISO13485:2016",
+      "bbox": [
+        197,
+        880,
+        1095,
+        966
+      ]
+    },
+    {
+      "id": "p1:7",
+      "page": 1,
+      "kind": "text",
+      "text": "Scope: Sales, order management, storage, handling, technical service and distribution of medical devices. Including regulatory affairs, import, post market surveillance,field service EMEA and customer education",
+      "bbox": [
+        190,
+        1047,
+        1487,
+        1143
+      ]
+    },
+    {
+      "id": "p1:8",
+      "page": 1,
+      "kind": "text",
+      "text": "Certificate expiry date:1 July 2027Certificate effective date: 16 March 2026Certified since:1 July 2006",
+      "bbox": [
+        190,
+        1174,
+        705,
+        1265
+      ]
+    },
+    {
+      "id": "p1:9",
+      "page": 1,
+      "kind": "text",
+      "text": "This certificate is valid for the organization(s) and/or locations mentioned on the addendum.",
+      "bbox": [
+        191,
+        1301,
+        1318,
+        1335
+      ]
+    },
+    {
+      "id": "p1:10",
+      "page": 1,
+      "kind": "text",
+      "text": "DEKRA Certification B.V.",
+      "bbox": [
+        193,
+        1632,
+        505,
+        1666
+      ]
+    },
+    {
+      "id": "p1:11",
+      "page": 1,
+      "kind": "image",
+      "text": "",
+      "bbox": [
+        197,
+        1687,
+        510,
+        1810
+      ]
+    },
+    {
+      "id": "p1:12",
+      "page": 1,
+      "kind": "text",
+      "text": "B.T.M. Holtus Managing Director",
+      "bbox": [
+        192,
+        1827,
+        424,
+        1891
+      ]
+    },
+    {
+      "id": "p1:13",
+      "page": 1,
+      "kind": "text",
+      "text": "F.Godeke Certification Manager",
+      "bbox": [
+        749,
+        1825,
+        1017,
+        1890
+      ]
+    },
+    {
+      "id": "p1:14",
+      "page": 1,
+      "kind": "text",
+      "text": "\u00a9 Integral publication of this certificate and adjoining reports is allowed",
+      "bbox": [
+        192,
+        1943,
+        948,
+        1971
+      ]
+    },
+    {
+      "id": "p1:15",
+      "page": 1,
+      "kind": "image",
+      "text": "MGMT. SYS.IAF RvAC 589",
+      "bbox": [
+        199,
+        2005,
+        448,
+        2111
+      ]
+    },
+    {
+      "id": "p1:16",
+      "page": 1,
+      "kind": "text",
+      "text": "DEKRA Certification B.V. Meander 1051, 6825 MJ ArnhemP.O.Box 5185, 6802 ED Arnhem,Netherlands T+31 88 96 83000 F+31 88 96 83100 www.dekra.nlCompanyregistration09085396",
+      "bbox": [
+        189,
+        2169,
+        1285,
+        2226
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}

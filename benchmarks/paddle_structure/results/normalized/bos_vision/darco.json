@@ -1,0 +1,199 @@
+{
+  "tables": [
+    {
+      "id": "p4:5",
+      "page": 4,
+      "bbox": [
+        625,
+        787,
+        1574,
+        1160
+      ],
+      "grid": [
+        [
+          "DIAMETER",
+          "THREAD OPTIONS",
+          "SCREW LENGTHS"
+        ],
+        [
+          "2.7mm",
+          "Full, Short",
+          "8mm-34mm"
+        ],
+        [
+          "3.5mm",
+          "Full, Long, Short",
+          "8mm-60mm"
+        ],
+        [
+          "4.0mm",
+          "Full, Long, Short",
+          "8mm-60mm"
+        ],
+        [
+          "4.5mm",
+          "Full, Long, Short",
+          "8mm-60mm"
+        ],
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ],
+        [
+          "6.5mm",
+          "Long",
+          "70mm-120mm"
+        ],
+        [
+          "7.5mm",
+          "Short",
+          "35mm-120mm"
+        ],
+        [
+          "7.5mm",
+          "Long",
+          "70mm-120mm"
+        ]
+      ],
+      "cell_provenance": false,
+      "coordinate_space": "rendered_image_pixels_top_left"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p4:0",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "Introduction",
+      "bbox": [
+        622,
+        229,
+        930,
+        284
+      ]
+    },
+    {
+      "id": "p4:1",
+      "page": 4,
+      "kind": "aside_text",
+      "text": "Preface",
+      "bbox": [
+        1572,
+        184,
+        1599,
+        283
+      ]
+    },
+    {
+      "id": "p4:2",
+      "page": 4,
+      "kind": "text",
+      "text": "The DARCO\\textsuperscript{\u00ae} Headed Cannulated Screw System is a multi-size, multi-indication screw system designed specifically for the forefoot, midfoot, and hindfoot anatomy. All screws are designed to be self-drilling and self-tapping, and feature a reverse cutting flute for easy removal. With screw diameters ranging from 2.7mm to 7.5mm, the DARCO\\textsuperscript{\u00ae} Headed Cannulated Screw System offers multiple options to solve a variety of foot and ankle issues.",
+      "bbox": [
+        616,
+        475,
+        1556,
+        682
+      ]
+    },
+    {
+      "id": "p4:3",
+      "page": 4,
+      "kind": "paragraph_title",
+      "text": "SYSTEM BASICS",
+      "bbox": [
+        619,
+        703,
+        883,
+        741
+      ]
+    },
+    {
+      "id": "p4:4",
+      "page": 4,
+      "kind": "figure_title",
+      "text": "SCREW OPTIONS",
+      "bbox": [
+        621,
+        748,
+        804,
+        780
+      ]
+    },
+    {
+      "id": "p4:5",
+      "page": 4,
+      "kind": "table",
+      "text": "DIAMETER THREAD OPTIONS SCREW LENGTHS 2.7mm Full, Short 8mm-34mm 3.5mm Full, Long, Short 8mm-60mm 4.0mm Full, Long, Short 8mm-60mm 4.5mm Full, Long, Short 8mm-60mm 6.5mm Short 35mm-120mm Long 70mm-120mm 7.5mm Short 35mm-120mm Long 70mm-120mm",
+      "bbox": [
+        625,
+        787,
+        1574,
+        1160
+      ]
+    },
+    {
+      "id": "p4:6",
+      "page": 4,
+      "kind": "image",
+      "text": "",
+      "bbox": [
+        665,
+        1203,
+        1151,
+        1458
+      ]
+    },
+    {
+      "id": "p4:7",
+      "page": 4,
+      "kind": "image",
+      "text": "",
+      "bbox": [
+        663,
+        1474,
+        1152,
+        1731
+      ]
+    },
+    {
+      "id": "p4:8",
+      "page": 4,
+      "kind": "image",
+      "text": "",
+      "bbox": [
+        649,
+        1745,
+        1150,
+        1987
+      ]
+    },
+    {
+      "id": "p4:9",
+      "page": 4,
+      "kind": "number",
+      "text": "4",
+      "bbox": [
+        108,
+        2057,
+        127,
+        2085
+      ]
+    },
+    {
+      "id": "p4:10",
+      "page": 4,
+      "kind": "footer",
+      "text": "Preface Introduction",
+      "bbox": [
+        604,
+        2053,
+        848,
+        2084
+      ]
+    }
+  ],
+  "explicit_joins": [],
+  "join_evaluation": "Shared global_group_id in official restructure output"
+}
