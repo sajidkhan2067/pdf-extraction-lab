@@ -1,0 +1,14 @@
+{
+  "engine": "jsdom 27.4.0",
+  "checks": [
+    "Loaded result via HTTP",
+    "Rendered alternative grid",
+    "Rejected alternative",
+    "Accepted alternative",
+    "Refreshed summary",
+    "Rendered table",
+    "Linked cell to source PNG"
+  ],
+  "javascript_errors": [],
+  "visual_browser_check": "Unavailable: Chromium binary absent; browser download returned HTTP 403"
+}

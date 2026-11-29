@@ -1,6 +1,6 @@
 # PDF Extraction Lab
 
-Version 0.4.0. A modular Python extraction and review application. Upload a PDF, inspect text,
+Version 0.4.1. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.
 
@@ -78,6 +78,11 @@ sources first. Original public documents retain their publishers' terms and
 are not redistributed in this source archive.
 
 ## Output and provenance
+
+For embedding preparation and OpenSearch Serverless metadata/citations, use
+[the retrieval handoff guide](docs/OPENSEARCH_HANDOFF.md). The app now exports
+section passages and complete table rows in `retrieval.jsonl`, with a generation
+manifest. Embedding and AWS ingestion belong to your next pipeline stage.
 
 - `document.json`: typed canonical result, sections, original blocks, physical
   page references, source cells, spans, fragments, logical tables and findings.

@@ -230,9 +230,14 @@ def collect(result, path, output, options, notify):
     try:
         identities = {key: model_identity(config[key]) for key in ("layout_model", "vision_model")}
     except OSError as exc:
-        result.findings.append(Finding(code="VISUAL_FALLBACK_FAILED", severity="error",
-            message=f"Local visual model files could not be read: {type(exc).__name__}. Primary extraction remains active.",
-            sources=[Source(page=n) for n in targets]))
+        result.findings.append(
+            Finding(
+                code="VISUAL_FALLBACK_FAILED",
+                severity="error",
+                message=f"Local visual model files could not be read: {type(exc).__name__}. Primary extraction remains active.",
+                sources=[Source(page=n) for n in targets],
+            )
+        )
         return
     for position, (number, reasons) in enumerate(targets.items()):
         if position >= options.vision_max_pages:

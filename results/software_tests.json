@@ -1,12 +1,12 @@
 {
-  "tests": 209,
+  "tests": 228,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
-  "app_version": "0.4.0",
+  "app_version": "0.4.1",
   "command": "python -m pytest -q",
-  "scope": "Software and source-backed regression checks with local public assets present",
-  "runtime_seconds": 12.837,
+  "scope": "Software and source-backed regression checks, including retrieval/citation export",
+  "runtime_seconds": 13.481,
   "lint": "ruff check src scripts tests benchmarks: passed",
   "javascript": "node --check src/pdf_extractor/static/app.js: passed"
 }

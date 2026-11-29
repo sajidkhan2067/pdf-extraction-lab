@@ -135,9 +135,9 @@ The base Dockerfile uses the same local application. An optional model-baked
 image recipe is provided:
 
 ```bash
-docker build -t pdf-extraction-lab:0.4.0 .
-docker build -f Dockerfile.vision -t pdf-extraction-lab:0.4.0-vision .
-docker run --rm -p 127.0.0.1:8000:8000 -v "$PWD/data:/data" pdf-extraction-lab:0.4.0-vision
+docker build -t pdf-extraction-lab:0.4.1 .
+docker build -f Dockerfile.vision -t pdf-extraction-lab:0.4.1-vision .
+docker run --rm -p 127.0.0.1:8000:8000 -v "$PWD/data:/data" pdf-extraction-lab:0.4.1-vision
 ```
 
 These Docker recipes were not built here. Local Python, real inference, HTTP API

@@ -257,6 +257,8 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "pagination.json",
             "page_map.csv",
             "alternatives.json",
+            "retrieval.jsonl",
+            "retrieval_manifest.json",
         }:
             raise HTTPException(404, "Unknown export")
         path = directory(identifier) / name

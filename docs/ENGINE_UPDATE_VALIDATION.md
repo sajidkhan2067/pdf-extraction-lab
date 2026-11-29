@@ -94,7 +94,7 @@ Machine-readable evidence:
 - `results/production_selected_checks.json`: targeted facts and qualifications.
 - `results/office_sources.json`, `results/office_validation.json`: original Office
   sources and processing outcomes.
-- `results/software_tests.json`, `results/ui_validation.json`: software/UI scope.
+- `results/software_tests_v040.json`, `results/ui_validation_v040.json`: software/UI scope.
 - `tests/fixtures/engines/manifest.json`: origin of retained structured model
   records used by adapter/continuation tests. Frozen outputs are adapter tests,
   not new inference accuracy measurements.

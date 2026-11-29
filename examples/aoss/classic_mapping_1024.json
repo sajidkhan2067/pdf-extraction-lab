@@ -1,0 +1,187 @@
+{
+  "settings": {
+    "index.knn": true
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "schema_version": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "exporter_version": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "chunk_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "document_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "document_sha256": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "extraction_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "record_type": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "title_source": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "retrieval_generation": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "original_filename": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "section_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "section_path": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "table_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "table_row_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "pdf_labels": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "printed_labels": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "element_ids": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "review_state": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "extraction_risks": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "observed_status_marks": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "source_uri": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "source_version_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "coverage_scope": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "tenant_id": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "access_tags": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "embedding_model": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "embedding_model_version": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "embedding_text_sha256": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "document_key": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "document_revision": {
+        "type": "keyword",
+        "ignore_above": 4096
+      },
+      "document_title": {
+        "type": "text"
+      },
+      "section_title": {
+        "type": "text"
+      },
+      "table_caption": {
+        "type": "text"
+      },
+      "text": {
+        "type": "text"
+      },
+      "row_index": {
+        "type": "integer"
+      },
+      "part_index": {
+        "type": "integer"
+      },
+      "sequence": {
+        "type": "integer"
+      },
+      "embedding_char_count": {
+        "type": "integer"
+      },
+      "embedding_dimension": {
+        "type": "integer"
+      },
+      "physical_pages": {
+        "type": "integer"
+      },
+      "embedding_ready": {
+        "type": "boolean"
+      },
+      "blocked_for_qa": {
+        "type": "boolean"
+      },
+      "embedding_text": {
+        "type": "text",
+        "index": false
+      },
+      "citations": {
+        "type": "object",
+        "enabled": false
+      },
+      "payload": {
+        "type": "object",
+        "enabled": false
+      },
+      "embedding": {
+        "type": "knn_vector",
+        "dimension": 1024,
+        "method": {
+          "name": "hnsw",
+          "engine": "faiss",
+          "space_type": "cosinesimil"
+        }
+      }
+    }
+  }
+}

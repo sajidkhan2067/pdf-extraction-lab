@@ -33,6 +33,7 @@ def csv_text(table):
 
 
 def write(result, output):
+    from . import retrieval
     from .pagination import citation
 
     output.mkdir(parents=True, exist_ok=True)
@@ -105,6 +106,14 @@ def write(result, output):
         ),
     )
     atomic(output / "chunks.jsonl", "\n".join(c.model_dump_json() for c in result.chunks))
+    records = retrieval.build(result)
+    atomic(
+        output / "retrieval.jsonl", "\n".join(json.dumps(r, ensure_ascii=False) for r in records)
+    )
+    atomic(
+        output / "retrieval_manifest.json",
+        json.dumps(retrieval.manifest(result, records), indent=2),
+    )
     lines = [
         "# " + result.title,
         "",
@@ -166,6 +175,8 @@ def write(result, output):
             "pagination.json",
             "page_map.csv",
             "alternatives.json",
+            "retrieval.jsonl",
+            "retrieval_manifest.json",
         ]:
             archive.write(output / name, name)
         for name in sorted(expected):

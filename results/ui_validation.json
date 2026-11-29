@@ -7,7 +7,9 @@
     "Accepted alternative",
     "Refreshed summary",
     "Rendered table",
-    "Linked cell to source PNG"
+    "Linked cell to source PNG",
+    "Displayed retrieval download",
+    "Downloaded citation-bearing retrieval records"
   ],
   "javascript_errors": [],
   "visual_browser_check": "Unavailable: Chromium binary absent; browser download returned HTTP 403"

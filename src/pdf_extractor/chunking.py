@@ -7,6 +7,15 @@ from decimal import Decimal
 from .models import Chunk
 from .pagination import citation
 
+BLOCKING_CODES = frozenset(
+    {
+        "OCR_LOW_QUALITY",
+        "NATIVE_OCR_NUMERIC_DISAGREEMENT",
+        "BLACK_BANDS_REVIEW",
+        "OCR_HEADING_UNCERTAIN",
+    }
+)
+
 
 def parse_number(raw):
     text = raw.strip().replace("−", "-")
@@ -79,12 +88,7 @@ def build(result, limit):
     for finding in result.findings:
         for element in finding.element_ids:
             element_risks[element].add(finding.code)
-        severe = finding.severity == "error" or finding.code in {
-            "OCR_LOW_QUALITY",
-            "NATIVE_OCR_NUMERIC_DISAGREEMENT",
-            "BLACK_BANDS_REVIEW",
-            "OCR_HEADING_UNCERTAIN",
-        }
+        severe = finding.severity == "error" or finding.code in BLOCKING_CODES
         if severe:
             blocked_elements.update(finding.element_ids)
         for source in finding.sources:

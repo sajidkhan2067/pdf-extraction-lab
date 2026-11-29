@@ -27,6 +27,21 @@ def main():
     review.add_argument(
         "--header-rows", type=Path, help="JSON object mapping table IDs to header-row counts"
     )
+    retrieval = commands.add_parser("export-retrieval")
+    retrieval.add_argument("document_json", type=Path)
+    retrieval.add_argument("--output", type=Path, default=Path("retrieval_export"))
+    retrieval.add_argument("--source-uri")
+    retrieval.add_argument("--source-version-id")
+    retrieval.add_argument("--document-title")
+    retrieval.add_argument("--max-chars", type=int, default=3000)
+    retrieval.add_argument("--metadata-only", action="store_true")
+    index_mapping = commands.add_parser("aoss-mapping")
+    index_mapping.add_argument("--dimension", type=int, required=True)
+    index_mapping.add_argument("--profile", choices=["classic", "nextgen"], required=True)
+    index_mapping.add_argument(
+        "--space-type", choices=["cosinesimil", "l2", "innerproduct"], default="cosinesimil"
+    )
+    index_mapping.add_argument("--output", type=Path, default=Path("aoss_mapping.json"))
     server = commands.add_parser("serve")
     server.add_argument("--host", default="127.0.0.1")
     server.add_argument("--port", default=8000, type=int)
@@ -57,6 +72,42 @@ def main():
         rows = json.loads(args.header_rows.read_text()) if args.header_rows else None
         result = decide(args.output, args.candidate_id, args.status, args.note, rows)
         print(result.summary)
+    elif args.command == "export-retrieval":
+        import json
+
+        from .exports import atomic
+        from .models import Result
+        from .retrieval import Config, build, manifest
+
+        result = Result.model_validate_json(args.document_json.read_text())
+        config = Config(
+            max_chars=args.max_chars,
+            document_title=args.document_title,
+            source_uri=args.source_uri,
+            source_version_id=args.source_version_id,
+            metadata_only=args.metadata_only,
+        )
+        records = build(result, config)
+        args.output.mkdir(parents=True, exist_ok=True)
+        atomic(
+            args.output / "retrieval.jsonl",
+            "\n".join(json.dumps(r, ensure_ascii=False) for r in records),
+        )
+        metadata = manifest(result, records)
+        atomic(args.output / "retrieval_manifest.json", json.dumps(metadata, indent=2))
+        print(metadata)
+    elif args.command == "aoss-mapping":
+        import json
+
+        from .aoss import mapping
+        from .exports import atomic
+
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        atomic(
+            args.output,
+            json.dumps(mapping(args.dimension, args.profile, args.space_type), indent=2),
+        )
+        print(args.output)
     else:
         import uvicorn
 

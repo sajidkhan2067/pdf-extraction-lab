@@ -164,3 +164,12 @@ annotations survive replacement. Candidate cell provenance is table-level. Raw
 primary snapshots and decision history make selection reversible. A new export
 regenerates chunk records after selection; downstream indexes must reindex the
 affected extraction generation. See [LOCAL_ENGINES.md](docs/LOCAL_ENGINES.md).
+
+## Retrieval export
+
+`retrieval.py` builds a separate `retrieval-1.0` contract from canonical extraction.
+It groups section text and serializes table rows with original value/header
+citations. Every embedding string repeats context. Immutable generation IDs,
+source hashes and known-risk gates accompany records. `aoss.py` generates explicit
+Classic/NextGen mappings without performing AWS operations. See
+[OPENSEARCH_HANDOFF.md](docs/OPENSEARCH_HANDOFF.md) for the indexing contract.
