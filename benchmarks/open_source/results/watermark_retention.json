@@ -1,0 +1,73 @@
+{
+  "scope": "Word retention on one original source page, not regulatory-status verification",
+  "checks": [
+    {
+      "engine": "baseline",
+      "source": "advanta",
+      "physical_page": 21,
+      "visible_source_marker": "REVOKED",
+      "status": "checked",
+      "present_in_exported_text": true,
+      "observed": [
+        {
+          "kind": "text",
+          "excerpt": "roughly and store on ice or in a cold block. REVOKED"
+        }
+      ]
+    },
+    {
+      "engine": "mineru",
+      "source": "advanta",
+      "physical_page": 21,
+      "visible_source_marker": "REVOKED",
+      "status": "checked",
+      "present_in_exported_text": false,
+      "observed": []
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "advanta",
+      "physical_page": 21,
+      "visible_source_marker": "REVOKED",
+      "status": "checked",
+      "present_in_exported_text": false,
+      "observed": []
+    },
+    {
+      "engine": "marker",
+      "source": "advanta",
+      "physical_page": 21,
+      "visible_source_marker": "REVOKED",
+      "status": "checked",
+      "present_in_exported_text": false,
+      "observed": []
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "advanta",
+      "physical_page": 21,
+      "visible_source_marker": "REVOKED",
+      "status": "checked",
+      "present_in_exported_text": false,
+      "observed": []
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "advanta",
+      "physical_page": 21,
+      "visible_source_marker": "REVOKED",
+      "status": "checked",
+      "present_in_exported_text": false,
+      "observed": []
+    },
+    {
+      "engine": "paddle",
+      "source": "advanta",
+      "physical_page": 21,
+      "visible_source_marker": "REVOKED",
+      "status": "checked",
+      "present_in_exported_text": false,
+      "observed": []
+    }
+  ]
+}

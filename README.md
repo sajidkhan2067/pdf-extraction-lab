@@ -186,6 +186,15 @@ Unreadable, missing or blacked-out information cannot be recovered with a
 correctness guarantee. Full diagram semantics, handwriting, arbitrary nested
 tables, every future PDF and all your private templates remain unverified.
 
+## Comparison with other local parsers
+
+See the [open-source comparison report](docs/OPEN_SOURCE_COMPARISON.md) for actual
+runs of MinerU, PaddleOCR-VL and Marker on selected original public MedTech PDFs,
+including known failures and positive controls from this application. The report
+distinguishes lightweight and VLM configurations, runtime failures, source facts
+and licensing restrictions. The [benchmark harness](benchmarks/open_source/README.md)
+contains pinned candidate versions, source hashes and reproducible checks.
+
 ## Research references
 
 - [Docling heading hierarchy](https://docling-project.github.io/docling/usage/heading_levels/):

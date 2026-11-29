@@ -1,0 +1,3520 @@
+{
+  "scope": "Selected source assertions on a purposive failure regression set",
+  "accuracy_claim": false,
+  "baseline": "Retained v0.3.0 application output; not rerun or timed here",
+  "totals": {
+    "baseline": {
+      "pass": 12,
+      "fail": 11,
+      "untested": 0
+    },
+    "mineru": {
+      "pass": 13,
+      "fail": 10,
+      "untested": 0
+    },
+    "mineru_standard": {
+      "pass": 17,
+      "fail": 6,
+      "untested": 0
+    },
+    "marker": {
+      "pass": 11,
+      "fail": 12,
+      "untested": 0
+    },
+    "marker_balanced": {
+      "pass": 12,
+      "fail": 11,
+      "untested": 0
+    },
+    "marker_vlm": {
+      "pass": 17,
+      "fail": 6,
+      "untested": 0
+    },
+    "paddle": {
+      "pass": 18,
+      "fail": 4,
+      "untested": 1
+    }
+  },
+  "checks": [
+    {
+      "engine": "baseline",
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "fail",
+      "observed": [
+        "p2:#/tables/0"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short Long",
+          "35mm-120mm 70mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short Long",
+          "35mm-120mm 70mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "7.5mm",
+          "Short Long",
+          "35mm-120mm 70mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "7.5mm",
+          "Short Long",
+          "35mm-120mm 70mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Total",
+          "115.2"
+        ]
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "engine": "baseline",
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "engine": "baseline",
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "engine": "baseline",
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "engine": "baseline",
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "pass",
+      "observed": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "pass",
+      "observed": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "pass",
+      "observed": [
+        {
+          "id": "logical:p4:#/tables/2",
+          "pages": [
+            4,
+            5
+          ],
+          "joins": [
+            {
+              "action": "vertical",
+              "from": "p4:#/tables/2",
+              "to": "p5:#/tables/3",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "pass",
+      "observed": [
+        {
+          "kind": "section_header",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "engine": "baseline",
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "fail",
+      "observed": [
+        [
+          "(1) 1 2",
+          "(2) IMP/MD/2020/000070",
+          "(3) Orthopeadic Implants",
+          "(4) Implant",
+          "(5) 5510F101",
+          "TRIATHLON-CR FEM CEMENT #1 LT",
+          "(6) (7) 1",
+          "(8) 30,556.0",
+          "(9) NA",
+          "(10) 5%",
+          "(11) 36,130 36,130",
+          "(12) NA",
+          "(13) (14) 32,850"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "fail",
+      "observed": [
+        "p2:0"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Total",
+          "115.2"
+        ],
+        [
+          "Total * Includes overage",
+          "24.0",
+          "24.0",
+          "24.0"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "fail",
+      "observed": [
+        [
+          "PCR premix (see 4)",
+          "21.6",
+          "21.6",
+          "43.2"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "fail",
+      "observed": [
+        [
+          "2019 nCoV_ Primer- Probe Mix (102-1466)",
+          "2.4",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "fail",
+      "observed": [
+        [
+          "019 nCoV Primer-Probe Mix (102-1467)",
+          "",
+          "2.4",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "fail",
+      "observed": [
+        [
+          "RN Nase rimer-Probe Mix (102-1468)",
+          "",
+          "",
+          "4.8"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "x",
+          "x",
+          "On",
+          "On",
+          "Off",
+          "",
+          "Off",
+          "Off",
+          "Off",
+          "",
+          "On"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "VTach HR",
+          "x",
+          "x",
+          "100",
+          "120",
+          "150",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "100"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "pass",
+      "observed": [
+        {
+          "id": "p5:2",
+          "page": 5,
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "fail",
+      "observed": [
+        {
+          "kind": "image",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "engine": "mineru",
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "pass",
+      "observed": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "fail",
+      "observed": [
+        "p2:0"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "7.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "pass",
+      "observed": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "pass",
+      "observed": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "x",
+          "x",
+          "On",
+          "On",
+          "Off",
+          "",
+          "Off",
+          "Off",
+          "Off",
+          "",
+          "On"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "VTach HR",
+          "x",
+          "x",
+          "100",
+          "120",
+          "150",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "100"
+        ]
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "pass",
+      "observed": [
+        {
+          "id": "p5:2",
+          "page": 5,
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "fail",
+      "observed": [
+        {
+          "kind": "image",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "engine": "mineru_standard",
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "pass",
+      "observed": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "pass",
+      "observed": []
+    },
+    {
+      "engine": "marker",
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "7.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Total",
+          "115.2"
+        ],
+        [
+          "Total",
+          "24.0",
+          "24.0",
+          "",
+          "48.0"
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "fail",
+      "observed": [
+        [
+          "PCR premix (see Table 4)",
+          "21.6",
+          "21.6",
+          "",
+          "43.2"
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "fail",
+      "observed": [
+        [
+          "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+          "2.4",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "fail",
+      "observed": [
+        [
+          "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+          "",
+          "2.4",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "fail",
+      "observed": [
+        [
+          "RNase P Primer-Probe Mix (102-1468)",
+          "",
+          "",
+          "",
+          "4.8"
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "x",
+          "x On",
+          "",
+          "",
+          "Off",
+          "Off",
+          "",
+          "",
+          "On"
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "VTach HR",
+          "x",
+          "x 100 120",
+          "",
+          "",
+          "150",
+          "",
+          "",
+          "",
+          "100"
+        ]
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "engine": "marker",
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "fail",
+      "observed": [
+        {
+          "kind": "ListGroup",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "engine": "marker",
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "fail",
+      "observed": [
+        [
+          "1",
+          "IMP/MD/2020/000070",
+          "Orthopeadic Implants",
+          "Implant",
+          "",
+          "",
+          "5510F101 TRIATHLON-CR FEM CEMENT #1 LT",
+          "",
+          "",
+          "",
+          "30,556.0",
+          "",
+          "NA",
+          "5%",
+          "36,130",
+          "NA",
+          "32,850",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "pass",
+      "observed": []
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "7.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Total",
+          "115.2"
+        ],
+        [
+          "Total",
+          "24.0",
+          "24.0",
+          "",
+          "48.0"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "fail",
+      "observed": [
+        [
+          "PCR premix (see Table 4)",
+          "21.6",
+          "21.6",
+          "",
+          "43.2"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "fail",
+      "observed": [
+        [
+          "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+          "2.4",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "fail",
+      "observed": [
+        [
+          "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+          "",
+          "2.4",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "fail",
+      "observed": [
+        [
+          "RNase P Primer-Probe Mix (102-1468)",
+          "",
+          "",
+          "",
+          "4.8"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "x",
+          "x On",
+          "",
+          "",
+          "Off",
+          "Off",
+          "",
+          "",
+          "On"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "VTach HR",
+          "x",
+          "x 100 120",
+          "",
+          "",
+          "150",
+          "",
+          "",
+          "",
+          "100"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "pass",
+      "observed": [
+        {
+          "kind": "SectionHeader",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "engine": "marker_balanced",
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "fail",
+      "observed": [
+        [
+          "1",
+          "IMP/MD/2020/000070",
+          "Orthopeadic Implants",
+          "Implant",
+          "",
+          "",
+          "5510F101 TRIATHLON-CR FEM CEMENT #1 LT",
+          "",
+          "",
+          "",
+          "30,556.0",
+          "",
+          "NA",
+          "5%",
+          "36,130",
+          "NA",
+          "32,850",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "pass",
+      "observed": []
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "6.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "7.5mm",
+          "Short",
+          "35mm-120mm"
+        ]
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "pass",
+      "observed": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "pass",
+      "observed": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "x",
+          "x",
+          "On",
+          "",
+          "Off",
+          "Off",
+          "",
+          "",
+          "On",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "VTach HR",
+          "x",
+          "x",
+          "100",
+          "120",
+          "150",
+          "",
+          "",
+          "",
+          "100",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "fail",
+      "observed": []
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "pass",
+      "observed": [
+        {
+          "kind": "SectionHeader",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "engine": "marker_vlm",
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "fail",
+      "observed": [
+        [
+          "1",
+          "IMP/MD/2020/000070",
+          "Orthopeadic Implants",
+          "Implant",
+          "5510F101",
+          "TRIATHLON-CR FEM CEMENT #1 LT",
+          "1",
+          "30,556.0",
+          "NA",
+          "5%",
+          "36,130",
+          "NA",
+          "32,850",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table",
+      "status": "fail",
+      "observed": [
+        "p2:0"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ],
+      "status": "pass",
+      "observed": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ],
+      "status": "pass",
+      "observed": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ],
+      "status": "pass",
+      "observed": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix",
+      "status": "pass",
+      "observed": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467",
+      "status": "pass",
+      "observed": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468",
+      "status": "pass",
+      "observed": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "Arrhythmia",
+          "",
+          "x",
+          "On",
+          "",
+          "Off",
+          "Off",
+          "Off",
+          "Off",
+          "On"
+        ]
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ],
+      "status": "fail",
+      "observed": [
+        [
+          "VTach HR",
+          "",
+          "x",
+          "100",
+          "120",
+          "150",
+          "",
+          "",
+          "",
+          "100"
+        ]
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ],
+      "status": "pass",
+      "observed": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ],
+      "status": "pass",
+      "observed": [
+        {
+          "id": "window4:group12",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report",
+      "status": "fail",
+      "observed": [
+        {
+          "kind": "figure_title",
+          "text": "11.3 Annual progress report"
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ],
+      "status": "pass",
+      "observed": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "engine": "paddle",
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101",
+      "status": "untested",
+      "observed": null
+    }
+  ]
+}

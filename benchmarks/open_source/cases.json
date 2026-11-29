@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "frozen_at": "2026-11-28",
+  "scope": "Purposive failure regression, not held-out or population accuracy",
+  "original_public_pdfs_only": true,
+  "sources": [
+    {
+      "id": "M004",
+      "key": "darco",
+      "title": "DARCO headed cannulated screw surgical technique",
+      "path": "corpus/medtech_public/046ea6074970d9ff.pdf",
+      "url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "pages": 8,
+      "selected_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "M005",
+      "key": "advanta",
+      "title": "Advanta Dx COVID-19 EASE assay IFU",
+      "path": "corpus/medtech_public/77d7e2c058fb0d2a.pdf",
+      "url": "https://www.fda.gov/media/156096/download",
+      "sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "pages": 64,
+      "selected_pages": [
+        21
+      ]
+    },
+    {
+      "id": "M011",
+      "key": "philips_config",
+      "title": "Philips IntelliVue configuration guide",
+      "path": "corpus/medtech_public/56620eaa88e560fa.pdf",
+      "url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "pages": 316,
+      "selected_pages": [
+        42
+      ]
+    },
+    {
+      "id": "M014",
+      "key": "lisa_sscp",
+      "title": "LISA implants patient SSCP",
+      "path": "corpus/medtech_public/254c6f7a57eeb068.pdf",
+      "url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "pages": 16,
+      "selected_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "M017",
+      "key": "protocol_predict",
+      "title": "PREDICT neurostimulator clinical protocol",
+      "path": "corpus/medtech_public/8416eb3550ca2d82.pdf",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "pages": 28,
+      "selected_pages": [
+        25
+      ]
+    },
+    {
+      "id": "M020",
+      "key": "knee_prices",
+      "title": "Stryker India knee implant price and registration schedule",
+      "path": "corpus/medtech_public/17c98cee4d2a5f5a.pdf",
+      "url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+      "sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "pages": 21,
+      "selected_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "M021",
+      "key": "iso_certificate",
+      "title": "Medtronic EN ISO 13485 certificate",
+      "path": "corpus/medtech_public/6aecbff0f0b47d00.pdf",
+      "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "pages": 8,
+      "selected_pages": [
+        1
+      ]
+    },
+    {
+      "id": "M036",
+      "key": "mdcg_work",
+      "title": "MDCG work programme January 2025",
+      "path": "corpus/medtech_public/151b1f5c293d541b.pdf",
+      "url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+      "sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "pages": 6,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "cover_title",
+      "source_key": "darco",
+      "physical_pages": [
+        2
+      ],
+      "challenge": "Cover title falsely classified as table"
+    },
+    {
+      "id": "screw_subrows",
+      "source_key": "darco",
+      "physical_pages": [
+        4
+      ],
+      "challenge": "Spanning diameter and distinct Short/Long length rows"
+    },
+    {
+      "id": "watermark_table",
+      "source_key": "advanta",
+      "physical_pages": [
+        21
+      ],
+      "challenge": "Table 5 under diagonal watermark; exact total and primer associations"
+    },
+    {
+      "id": "certificate",
+      "source_key": "iso_certificate",
+      "physical_pages": [
+        1
+      ],
+      "challenge": "Decorative certificate; dates and identifier, plus OCR noise review"
+    },
+    {
+      "id": "dense_price",
+      "source_key": "knee_prices",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "challenge": "Dense price and registration schedule; multi-column associations"
+    },
+    {
+      "id": "headerless_continuation",
+      "source_key": "mdcg_work",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "challenge": "Headerless table continuations; manual review, no assumed all-page merge"
+    },
+    {
+      "id": "udi_continuation",
+      "source_key": "lisa_sscp",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "challenge": "Known continuation with original cell page provenance"
+    },
+    {
+      "id": "merged_headers",
+      "source_key": "philips_config",
+      "physical_pages": [
+        42
+      ],
+      "challenge": "Hierarchical multi-row column headers"
+    },
+    {
+      "id": "rendered_heading",
+      "source_key": "protocol_predict",
+      "physical_pages": [
+        25
+      ],
+      "challenge": "Visible heading missing from native layer"
+    }
+  ]
+}

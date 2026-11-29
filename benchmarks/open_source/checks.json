@@ -1,0 +1,304 @@
+{
+  "scope": "23 selected checks, not a random sample, exhaustive gold set or global accuracy",
+  "gold_method": "Manual reading of original source page renderings, cross-checked against native glyphs where legible",
+  "normalization": "NFKC and whitespace only; explicit spans expanded; no blank filling, numeric repair or inferred rowspans",
+  "checks": [
+    {
+      "id": "C01",
+      "source": "darco",
+      "page": 2,
+      "name": "Cover is not a table",
+      "kind": "not_table"
+    },
+    {
+      "id": "C02",
+      "source": "darco",
+      "page": 4,
+      "name": "Simple diameter and range",
+      "kind": "row",
+      "row": [
+        "2.7mm",
+        "Full, Short",
+        "8mm-34mm"
+      ]
+    },
+    {
+      "id": "C03",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "id": "C04",
+      "source": "darco",
+      "page": 4,
+      "name": "6.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "6.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "id": "C05",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Short length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Short",
+        "35mm-120mm"
+      ]
+    },
+    {
+      "id": "C06",
+      "source": "darco",
+      "page": 4,
+      "name": "7.5mm Long length association",
+      "kind": "row",
+      "row": [
+        "7.5mm",
+        "Long",
+        "70mm-120mm"
+      ]
+    },
+    {
+      "id": "C07",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR MM (102-1458)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR MM (102-1458)",
+        "57.6"
+      ]
+    },
+    {
+      "id": "C08",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx FLR (102-1457)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx FLR (102-1457)",
+        "5.8"
+      ]
+    },
+    {
+      "id": "C09",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Advanta Dx PCR Water (102-0369)",
+      "kind": "row",
+      "row": [
+        "Advanta Dx PCR Water (102-0369)",
+        "51.8"
+      ]
+    },
+    {
+      "id": "C10",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 4 Total",
+      "kind": "row",
+      "row": [
+        "Total",
+        "115.2"
+      ]
+    },
+    {
+      "id": "C11",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 totals, four columns, trailing zeros",
+      "kind": "row",
+      "row": [
+        "Total",
+        "24.0",
+        "24.0",
+        "48.0"
+      ]
+    },
+    {
+      "id": "C12",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 premix row, correct column alignment",
+      "kind": "row",
+      "row": [
+        "PCR premix (see Table 4)",
+        "21.6",
+        "21.6",
+        "43.2"
+      ],
+      "locator": "PCR premix"
+    },
+    {
+      "id": "C13",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1466",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N1 Primer-Probe Mix (102-1466)",
+        "2.4",
+        "\u2014",
+        "\u2014"
+      ],
+      "locator": "102-1466"
+    },
+    {
+      "id": "C14",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1467",
+      "kind": "row",
+      "row": [
+        "2019 nCoV_N2 Primer-Probe Mix (102-1467)",
+        "\u2014",
+        "2.4",
+        "\u2014"
+      ],
+      "locator": "102-1467"
+    },
+    {
+      "id": "C15",
+      "source": "advanta",
+      "page": 21,
+      "name": "Table 5 primer row 102-1468",
+      "kind": "row",
+      "row": [
+        "RNase P Primer-Probe Mix (102-1468)",
+        "\u2014",
+        "\u2014",
+        "4.8"
+      ],
+      "locator": "102-1468"
+    },
+    {
+      "id": "C16",
+      "source": "philips_config",
+      "page": 42,
+      "name": "Arrhythmia settings under ten actual columns",
+      "kind": "row",
+      "row": [
+        "Arrhythmia",
+        "x",
+        "x",
+        "On",
+        "On",
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "id": "C17",
+      "source": "philips_config",
+      "page": 42,
+      "name": "VTach HR profile values and spans",
+      "kind": "row",
+      "row": [
+        "VTach HR",
+        "x",
+        "x",
+        "100",
+        "120",
+        "150",
+        "",
+        "",
+        "",
+        "100"
+      ]
+    },
+    {
+      "id": "C18",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-108",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-108",
+        "Spacer Size 8",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "id": "C19",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Page 5 UDI row BB-LISA-1-110",
+      "kind": "row",
+      "row": [
+        "BB-LISA-1-110",
+        "Spacer Size 10",
+        "376024863LISA106G5"
+      ]
+    },
+    {
+      "id": "C20",
+      "source": "lisa_sscp",
+      "page": 5,
+      "name": "Explicit continuation from page 4 to page 5",
+      "kind": "join",
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "C21",
+      "source": "protocol_predict",
+      "page": 25,
+      "name": "Visible annual report heading classified as heading",
+      "kind": "heading",
+      "text": "11.3 Annual progress report"
+    },
+    {
+      "id": "C22",
+      "source": "iso_certificate",
+      "page": 1,
+      "name": "Selected certificate identifier and dates present",
+      "kind": "text",
+      "values": [
+        "2090418",
+        "1 July 2027",
+        "16 March 2026"
+      ]
+    },
+    {
+      "id": "C23",
+      "source": "knee_prices",
+      "page": 1,
+      "name": "Product 5510F101 has the full fourteen-column association",
+      "kind": "row",
+      "row": [
+        "1",
+        "IMP/MD/2020/000070",
+        "Orthopeadic Implants",
+        "Implant",
+        "5510F101",
+        "TRIATHLON-CR FEM CEMENT #1 LT",
+        "1",
+        "30,556.0",
+        "NA",
+        "5%",
+        "36,130",
+        "NA",
+        "32,850",
+        ""
+      ],
+      "locator": "5510F101"
+    }
+  ]
+}

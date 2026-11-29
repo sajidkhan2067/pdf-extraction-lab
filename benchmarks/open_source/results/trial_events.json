@@ -1,0 +1,37 @@
+{
+  "events": [
+    {
+      "event": "Initial MinerU probe blocked by automatic approval review",
+      "stage": "runtime setup",
+      "reason": "Unexpected Microsoft ONNX Runtime telemetry connection",
+      "resolution": "New local runners start with ORT_DISABLE_TELEMETRY=1 and MINERU_TELEMETRY_DISABLED=1; the original telemetry-enabled probe was not resumed"
+    },
+    {
+      "event": "Paddle native CPU initialization terminated",
+      "shell_exit_code": 137,
+      "extraction_output": false,
+      "cause": "Not established",
+      "resolution": "Supported Transformers recognition engine, BF16, loaded successfully"
+    },
+    {
+      "event": "Paddle multi-document Transformers process crashed",
+      "shell_exit_code": 139,
+      "completed_sources": [
+        "darco",
+        "advanta"
+      ],
+      "partial_source": "lisa_sscp",
+      "cause": "Not established",
+      "resolution": "Subsequent documents use separate bounded workers; the LISA retry completed"
+    },
+    {
+      "event": "Code verification",
+      "full_test_suite_passed": 185,
+      "comparison_integrity_tests": 10,
+      "lint": "passed",
+      "semantic_accuracy_claim": false,
+      "test_log_sha256": "3112737fd4982950d7f9dbfb7b4c05228ce37b64a835ca2b4c304659fe14c140",
+      "lint_log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    }
+  ]
+}

@@ -1,0 +1,1272 @@
+{
+  "scope": "Purposive regression, original public PDFs only, local inference",
+  "speed_ranking": false,
+  "timing_limits": "Some candidate runs overlapped; downloads and imports may be included",
+  "baseline_timing": "Retained output, not a fresh timed run",
+  "records": [
+    {
+      "engine": "baseline",
+      "source": "darco",
+      "physical_pages": [
+        2,
+        4
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "baseline",
+      "source": "advanta",
+      "physical_pages": [
+        21
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "baseline",
+      "source": "philips_config",
+      "physical_pages": [
+        42
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "baseline",
+      "source": "lisa_sscp",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "baseline",
+      "source": "protocol_predict",
+      "physical_pages": [
+        25
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "baseline",
+      "source": "knee_prices",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "baseline",
+      "source": "iso_certificate",
+      "physical_pages": [
+        1
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "baseline",
+      "source": "mdcg_work",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "retained_output",
+      "wall_seconds": null,
+      "context": "Prior document run may include more pages"
+    },
+    {
+      "engine": "mineru",
+      "source": "darco",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages": [
+        2,
+        4
+      ],
+      "status": "completed",
+      "wall_seconds": 8.846,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "a0ffeeeeb0ffce6e688b106769afe129ae68e77fba235f6ac382c76273492d8f"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru",
+      "source": "advanta",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages": [
+        21
+      ],
+      "status": "completed",
+      "wall_seconds": 7.023,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "66bda56cc23d0a055e9b76d8d6bbbcc0899fc2768e61b50b37d3509cca4ee821"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru",
+      "source": "philips_config",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "physical_pages": [
+        42
+      ],
+      "status": "completed",
+      "wall_seconds": 5.972,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "ea322401d89a7ae3f788697b0981dfa4d6503cc6cc1610715bbd3ef33da5de70"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru",
+      "source": "lisa_sscp",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "status": "completed",
+      "wall_seconds": 6.466,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "04e075d4e56c978327e9ddcafd6e5818264848cbcd5a0717b64713f86a5f1e99"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru",
+      "source": "protocol_predict",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "physical_pages": [
+        25
+      ],
+      "status": "completed",
+      "wall_seconds": 10.436,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "96c7b86974b9db794cb0aaafb7d0bd28da20ce04424d5bc8784fb73aec39acca"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru",
+      "source": "knee_prices",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "status": "completed",
+      "wall_seconds": 9.118,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "e3f6d84e08765e3aee3ac1a2edd531a3800d28c4dc97ff2929ab9936d235863a"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru",
+      "source": "iso_certificate",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "physical_pages": [
+        1
+      ],
+      "status": "completed",
+      "wall_seconds": 5.977,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "cb19ab79b7ee845662420c2a6c2919c93a7dd43cb3561d6d24d345d3b4b8d1bf"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru",
+      "source": "mdcg_work",
+      "source_sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "completed",
+      "wall_seconds": 10.67,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "f4e90be42e75ca878a9b7a819d51b2b56c509380e9a3c59c70b0fe72bb1a0c17"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "darco",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages": [
+        2,
+        4
+      ],
+      "status": "completed",
+      "wall_seconds": 35.386,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "b16823169efdd223bd780a5394586808fec3529cca0bbf8df0376e715da08f9b"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "advanta",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages": [
+        21
+      ],
+      "status": "completed",
+      "wall_seconds": 39.225,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "5c924bb1021c9af2fa745933f606f2a7a366be14663d98f6613f64cc41af59e4"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "philips_config",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "physical_pages": [
+        42
+      ],
+      "status": "completed",
+      "wall_seconds": 9.117,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "1770ab72fa7fa1893f42c03d867d0f10d4989d6938253b1fd12b1d58ecf85414"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "lisa_sscp",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "status": "completed",
+      "wall_seconds": 10.595,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "0c1b06d6fbe1d84c677ba72ea41142adb35de4e0a20fcc21b30f884cd50524cf"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "protocol_predict",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "physical_pages": [
+        25
+      ],
+      "status": "completed",
+      "wall_seconds": 66.357,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "c1f28a52fa573fa2b659a1908c0485b3b44f20333ee70a2d4c40ff66dd770bb4"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "knee_prices",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "status": "completed",
+      "wall_seconds": 9.42,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "7a780a2799a4825f5a8cf35950e9423376c9e856810ff86b5c663880cf12ae7f"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "iso_certificate",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "physical_pages": [
+        1
+      ],
+      "status": "completed",
+      "wall_seconds": 27.716,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "10718c618b38a4c01d4a5116c7dfc75b44975fdbfc9fe74c359fc3ff8d2c59c4"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "mineru_standard",
+      "source": "mdcg_work",
+      "source_sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "completed",
+      "wall_seconds": 12.078,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output.zip": "8a346afe89bb39a01035559422bb1da529364434cbe62d38f62caadc5c967944"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "darco",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages": [
+        2,
+        4
+      ],
+      "status": "completed",
+      "wall_seconds": 5.305,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/046ea6074970d9ff/046ea6074970d9ff_meta.json": "383207f7e3dff9b47e2a8172d9653e49bce9764e3d3ad5af54d066f5e0633ef0",
+        "output/046ea6074970d9ff/046ea6074970d9ff.json": "e408cd149d4fec448eb4b7dd8c89fcab2b90fadd6dd32428d4d485bdaf4b3868"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "advanta",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages": [
+        21
+      ],
+      "status": "completed",
+      "wall_seconds": 4.761,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/77d7e2c058fb0d2a/77d7e2c058fb0d2a.json": "c5e6e6e5026935c119a87953d3d11c2586ed32a4351b270300dafb3cfbd14b70",
+        "output/77d7e2c058fb0d2a/77d7e2c058fb0d2a_meta.json": "788cfe8ce4792b542fe334c5669eae37e5d5ff4da4032d8fa1fc5d5edf8b2d0e"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "philips_config",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "physical_pages": [
+        42
+      ],
+      "status": "completed",
+      "wall_seconds": 4.794,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/56620eaa88e560fa/56620eaa88e560fa.json": "4854b324e004bbe0ada1d98f78e6c2352ef5cfb09c905e4197485c2c90544167",
+        "output/56620eaa88e560fa/56620eaa88e560fa_meta.json": "e940d491554ba1a4e41a643c292cd534361cc47c402faf86c853bf817d8f8059"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "lisa_sscp",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "status": "completed",
+      "wall_seconds": 5.165,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/254c6f7a57eeb068/254c6f7a57eeb068.json": "87c3383124f72581116398a2ccf9b757d35e04c65f26d82cc2a0f287d9cb6a18",
+        "output/254c6f7a57eeb068/254c6f7a57eeb068_meta.json": "d55633f6456d75d04827b3451e50f557ad48cf841a49504d9e7572b04258db34"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "protocol_predict",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "physical_pages": [
+        25
+      ],
+      "status": "completed",
+      "wall_seconds": 5.309,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/8416eb3550ca2d82/8416eb3550ca2d82_meta.json": "712471f643f4bfbb78e4d4d47728e256b153a9ca3b2be8f514c3d6f9bcc59d85",
+        "output/8416eb3550ca2d82/8416eb3550ca2d82.json": "9b0e53aeb1e69b3239106aa5c91553e5b07ecb7d550878ee259b876410d68695"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "knee_prices",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "status": "completed",
+      "wall_seconds": 12.41,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/17c98cee4d2a5f5a/17c98cee4d2a5f5a.json": "bbd5fefd1f589d64de676132cee9045eafcc04210c7858a9b819a11eaef9d7e6",
+        "output/17c98cee4d2a5f5a/17c98cee4d2a5f5a_meta.json": "861ffb3f9c8847bc9b7584be22def0f6ca0f165d64cc885d44f486d63e03b40b"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "iso_certificate",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "physical_pages": [
+        1
+      ],
+      "status": "completed",
+      "wall_seconds": 6.584,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/6aecbff0f0b47d00/6aecbff0f0b47d00.json": "37305f65619489a36c28df156d9870106deb348cb0b1d29865495f68c8476a3c",
+        "output/6aecbff0f0b47d00/6aecbff0f0b47d00_meta.json": "1a3e1bcc49a754a05b14f72bb0bf64f83e188b9169ff182090cccb22e7ef5da5"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker",
+      "source": "mdcg_work",
+      "source_sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "completed",
+      "wall_seconds": 6.013,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/151b1f5c293d541b/151b1f5c293d541b.json": "7797de6085653d8f00e7273ed39d2012d1b65e5d89c29c0f63918afc1b80170b",
+        "output/151b1f5c293d541b/151b1f5c293d541b_meta.json": "3dd8b9b1cecde9565ea76ca6bdc7bf939bf6945b14f710ca5f28d8a18f9208e7"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "darco",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages": [
+        2,
+        4
+      ],
+      "status": "completed",
+      "wall_seconds": 6.916,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/046ea6074970d9ff/046ea6074970d9ff_meta.json": "b7edae57def8c697b680ac1be224fd22dbad375f00d295345428fa6aed0e17b1",
+        "output/046ea6074970d9ff/046ea6074970d9ff.json": "cd4064c74ae00e1f135aadec361a9014990b65838d31aa480d2850fdcc151d58"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "advanta",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages": [
+        21
+      ],
+      "status": "completed",
+      "wall_seconds": 4.848,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/77d7e2c058fb0d2a/77d7e2c058fb0d2a.json": "cfb8fad7aa192dca556915a44653f6e984d8801fcbe0ad9b8a2b1d82dffd8212",
+        "output/77d7e2c058fb0d2a/77d7e2c058fb0d2a_meta.json": "7f035c96276f35213a8da8d68aedd351ef34b49dc2d531e3e6ecdba26a5207f3"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "philips_config",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "physical_pages": [
+        42
+      ],
+      "status": "completed",
+      "wall_seconds": 4.906,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/56620eaa88e560fa/56620eaa88e560fa.json": "92ebd041a6c729792186ff43acfeb987835619741395db20506bdc899e14fb82",
+        "output/56620eaa88e560fa/56620eaa88e560fa_meta.json": "6c0227daf26b85f5ecd85893505b07468303eb8cf48611db6a1d977d7bc56b3a"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "lisa_sscp",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "status": "completed",
+      "wall_seconds": 4.902,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/254c6f7a57eeb068/254c6f7a57eeb068.json": "3a85f7ab27c6bd385534e03dcafe7c84d722b6486c98c64301a740b76eb97a47",
+        "output/254c6f7a57eeb068/254c6f7a57eeb068_meta.json": "ca044a6a8c6aa954bd56afa6259a82f63d748810cb3b874d21d4f327a08e7393"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "protocol_predict",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "physical_pages": [
+        25
+      ],
+      "status": "completed",
+      "wall_seconds": 86.972,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/8416eb3550ca2d82/8416eb3550ca2d82_meta.json": "a4226b86cb85b2827aff6bfa338ad1d1224b321c82e51cac543758d2fe85097c",
+        "output/8416eb3550ca2d82/8416eb3550ca2d82.json": "8aecfea435e7568aa7f47e11c902d25fac09de277d6f22c2064b6ea8f49b2a58"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "knee_prices",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "status": "completed",
+      "wall_seconds": 440.219,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/17c98cee4d2a5f5a/17c98cee4d2a5f5a.json": "be1ab354f74a24f9034edafab82e60760fc9d3602c8a7a4f4fbeca6adb73d13c",
+        "output/17c98cee4d2a5f5a/17c98cee4d2a5f5a_meta.json": "b4c1b733f794bf6c314b53fdfd646b21deea21e03b3df1120db463a4719168d8"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "iso_certificate",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "physical_pages": [
+        1
+      ],
+      "status": "completed",
+      "wall_seconds": 146.69,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/6aecbff0f0b47d00/6aecbff0f0b47d00.json": "5f092a99d038bab2ce5cde0ea3477dc15ba6c72afd743c38b457160c3f9f0580",
+        "output/6aecbff0f0b47d00/6aecbff0f0b47d00_meta.json": "51067e65ec8565ba68392606dbc4fa319ca478bc0e73e808ecc6f6e66070609e"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_balanced",
+      "source": "mdcg_work",
+      "source_sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "completed",
+      "wall_seconds": 10.881,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/151b1f5c293d541b/151b1f5c293d541b.json": "95a910464277c2136e2e98fb6b9ec0ead3c4f888a7496cdb45ca28d58f18f3b6",
+        "output/151b1f5c293d541b/151b1f5c293d541b_meta.json": "e0db1124945798df13add71e1e2918f17d335a0b9bdce9c9a2f6e970b62f542a"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "darco",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages": [
+        2,
+        4
+      ],
+      "status": "completed",
+      "wall_seconds": 257.405,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/046ea6074970d9ff/046ea6074970d9ff_meta.json": "819ca529c6334683bd17afe0d1360434406548fbed8d8cea0c71840c0ccca0de",
+        "output/046ea6074970d9ff/046ea6074970d9ff.json": "b4a37c2c6a4e39c3835f228506a9060f1673ee0873eb7285211c675352b5726d"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "advanta",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages": [
+        21
+      ],
+      "status": "completed",
+      "wall_seconds": 101.129,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/77d7e2c058fb0d2a/77d7e2c058fb0d2a.json": "17036b28ef5abf8810655a7bea549774c1d58a05aae11ac9f921a489feba09a3",
+        "output/77d7e2c058fb0d2a/77d7e2c058fb0d2a_meta.json": "e4fa225bb5f794d98210c26637ee2360dcc762fe0cd6125b3eac143dae65ebca"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "philips_config",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "physical_pages": [
+        42
+      ],
+      "status": "completed",
+      "wall_seconds": 139.652,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/56620eaa88e560fa/56620eaa88e560fa.json": "d2c6dde19deac059787fa7411c5a5bb5653adbd81b060f6ce02f333bd1709175",
+        "output/56620eaa88e560fa/56620eaa88e560fa_meta.json": "53d9897ce96830073c18653de3e19b7a5779ca9f03e0edefabe81e733421f9cd"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "lisa_sscp",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "status": "completed",
+      "wall_seconds": 206.277,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/254c6f7a57eeb068/254c6f7a57eeb068.json": "328a50ed27896cf1602dcf5b8b47a493eb916650b504a74e2da6f764479a9661",
+        "output/254c6f7a57eeb068/254c6f7a57eeb068_meta.json": "7ba1797ce9877e80af1d4eeab68bc490982e2a6af211b853977dce3da4473995"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "protocol_predict",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "physical_pages": [
+        25
+      ],
+      "status": "completed",
+      "wall_seconds": 90.429,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/8416eb3550ca2d82/8416eb3550ca2d82_meta.json": "a4226b86cb85b2827aff6bfa338ad1d1224b321c82e51cac543758d2fe85097c",
+        "output/8416eb3550ca2d82/8416eb3550ca2d82.json": "8aecfea435e7568aa7f47e11c902d25fac09de277d6f22c2064b6ea8f49b2a58"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "knee_prices",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "status": "completed",
+      "wall_seconds": 544.728,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/17c98cee4d2a5f5a/17c98cee4d2a5f5a.json": "bed34c7a048d299ddf9e9f8e0943dda0130629cfc6be53fefd1ececf0059dc24",
+        "output/17c98cee4d2a5f5a/17c98cee4d2a5f5a_meta.json": "0f5ec219776d6966d1277e65f21726f9304b56ce4b672754d87f4f862e056089"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "iso_certificate",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "physical_pages": [
+        1
+      ],
+      "status": "completed",
+      "wall_seconds": 97.275,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/6aecbff0f0b47d00/6aecbff0f0b47d00.json": "fbd2f188b601417aa45b77e75b24e2e106ba6d32e126f73f17b9de1e1742b798",
+        "output/6aecbff0f0b47d00/6aecbff0f0b47d00_meta.json": "043b9e7c3c264bf88ffef0fbe6a9deedab8315f9a7b1c599f9c888a2a58ec873"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "marker_vlm",
+      "source": "mdcg_work",
+      "source_sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "completed",
+      "wall_seconds": 438.829,
+      "timing_scope": "Process including imports and any uncached model downloads",
+      "initialization_seconds": null,
+      "worker_process_wall_seconds": null,
+      "returncode": 0,
+      "restructure_status": null,
+      "recognition_engine": null,
+      "recognition_dtype": null,
+      "raw_output_sha256": {
+        "output/151b1f5c293d541b/151b1f5c293d541b.json": "625014093371a87ebe7f0c95418411bcb30fcafd2e75aa6ecc866a95557967a6",
+        "output/151b1f5c293d541b/151b1f5c293d541b_meta.json": "592e71c29fabd84bc988b7247d873249a236a731f92daecb887d81046540573b"
+      },
+      "per_page_times": null
+    },
+    {
+      "engine": "paddle",
+      "source": "darco",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_pages": [
+        2,
+        4
+      ],
+      "status": "completed",
+      "wall_seconds": 58.847,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 5.284835234999946,
+      "worker_process_wall_seconds": null,
+      "returncode": null,
+      "restructure_status": "completed",
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {
+        "page_2/source_page_2_res.json": "1e0b6a51928c85f0dbec38a8137ee07fc765c9f1541a2f9fd6e2fcc7e6dfa23d",
+        "page_4/source_page_4_res.json": "6a18037e114b514737d2e2f20ca264d6fc6697c0b1cd635cfd68221fdfa7cb5d",
+        "restructured/page_2/source_page_2_res.json": "3cc7ad8aa6d81010aedf4216b6be3c90f0db03fcd6321a6790c1e1325171ad05",
+        "restructured/page_4/source_page_4_res.json": "f33a287e97808dc0767f7b68451723d90b83947a24757937397e4be5888735ad"
+      },
+      "per_page_times": [
+        {
+          "physical_page": 2,
+          "input_image": "paddle/darco/source_page_2.png",
+          "wall_seconds": 20.331
+        },
+        {
+          "physical_page": 4,
+          "input_image": "paddle/darco/source_page_4.png",
+          "wall_seconds": 38.26
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "source": "advanta",
+      "source_sha256": "f13be8a47012db9b7e69c28f5ff25340e872d7d9dc8ae72f11e05fb385481af6",
+      "physical_pages": [
+        21
+      ],
+      "status": "completed",
+      "wall_seconds": 71.283,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 5.284835234999946,
+      "worker_process_wall_seconds": null,
+      "returncode": null,
+      "restructure_status": "completed",
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {
+        "page_21/source_page_21_res.json": "732a175d119c276bbe2e646fb45bc421ffe3bc5a32794f636a28c5c550606d06",
+        "restructured/page_21/source_page_21_res.json": "58ef1c15480fa806233f66003aaa3de331ccc1efddefd39c1bd319670e8251a3"
+      },
+      "per_page_times": [
+        {
+          "physical_page": 21,
+          "input_image": "paddle/advanta/source_page_21.png",
+          "wall_seconds": 71.169
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "source": "philips_config",
+      "source_sha256": "c3aacfa309f9300b65d21bb5323e4a39d22efa4f1a374e8e44164039d4207953",
+      "physical_pages": [
+        42
+      ],
+      "status": "completed",
+      "wall_seconds": 313.651,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 4.500575273000095,
+      "worker_process_wall_seconds": 326.235,
+      "returncode": 0,
+      "restructure_status": "completed",
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {
+        "page_42/source_page_42_res.json": "91003afe142cb04c873700cd9909ac2b5a1ef9ecc1c52ff3976209fea92e324c",
+        "restructured/page_42/source_page_42_res.json": "03fc880d0060246302d37163873ff3d3a800d27df7cb24b0da4017c2e490cb54"
+      },
+      "per_page_times": [
+        {
+          "physical_page": 42,
+          "input_image": "paddle/philips_config/source_page_42.png",
+          "wall_seconds": 313.436
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "source": "lisa_sscp",
+      "source_sha256": "6d8906f746cb04435161f9fee1870e879f76379b4785f9ec7a553ce91d065672",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "status": "completed",
+      "wall_seconds": 262.455,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 5.460654362999776,
+      "worker_process_wall_seconds": 277.775,
+      "returncode": 0,
+      "restructure_status": "completed",
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {
+        "page_5/source_page_5_res.json": "fc9d3fa82841f93f03d3ae0cad545ddb4b9a4cc66d0538f1191d9e072d879a1e",
+        "page_4/source_page_4_res.json": "949191082b5df9048ea9db6ea53da604db822387cca1b2bbcc74e5c8840977c5",
+        "restructured/page_5/source_page_5_res.json": "757799abd95ffaf7196d96d786c1dacff267a7bbc04a36ad0c782aa4ec5b8ff5",
+        "restructured/page_4/source_page_4_res.json": "a18e50470d786c7d4056b2b1bbf9e7f0837a517364c5352cab3816b005eccc1a"
+      },
+      "per_page_times": [
+        {
+          "physical_page": 4,
+          "input_image": "paddle/lisa_sscp/source_page_4.png",
+          "wall_seconds": 176.871
+        },
+        {
+          "physical_page": 5,
+          "input_image": "paddle/lisa_sscp/source_page_5.png",
+          "wall_seconds": 85.165
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "source": "protocol_predict",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "physical_pages": [
+        25
+      ],
+      "status": "completed",
+      "wall_seconds": 63.928,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 5.902260284000022,
+      "worker_process_wall_seconds": 78.345,
+      "returncode": 0,
+      "restructure_status": "completed",
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {
+        "page_25/source_page_25_res.json": "342da6e0810d56c1d62e09a04ae0807c7d2dad5bcc5a4fb358d1d25a4cfb95a1",
+        "restructured/page_25/source_page_25_res.json": "04adefe5494f1daad5c6674e4b6995b3068b7f8d1eb3c59381f656b9ad2ba7cc"
+      },
+      "per_page_times": [
+        {
+          "physical_page": 25,
+          "input_image": "paddle/protocol_predict/source_page_25.png",
+          "wall_seconds": 63.711
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "source": "knee_prices",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "physical_pages": [
+        1,
+        2
+      ],
+      "status": "timeout",
+      "wall_seconds": null,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 4.41996094399974,
+      "worker_process_wall_seconds": 600.071,
+      "returncode": null,
+      "restructure_status": null,
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {},
+      "per_page_times": []
+    },
+    {
+      "engine": "paddle",
+      "source": "iso_certificate",
+      "source_sha256": "3272e7fd8f1325b94b9aea8f01f16dbf3ec240b31df494c8c161983f01b57948",
+      "physical_pages": [
+        1
+      ],
+      "status": "completed",
+      "wall_seconds": 48.857,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 4.841571767999994,
+      "worker_process_wall_seconds": 59.843,
+      "returncode": 0,
+      "restructure_status": "completed",
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {
+        "page_1/source_page_1_res.json": "b8d1d421bac59eac696cf24c16afbfc9939ae2ec644ebdad118e342807695a3a",
+        "restructured/page_1/source_page_1_res.json": "4f7cb7b5c5e08c640a669a39124682d83bda0b8711053b6a37aaf855ba24df66"
+      },
+      "per_page_times": [
+        {
+          "physical_page": 1,
+          "input_image": "paddle/iso_certificate/source_page_1.png",
+          "wall_seconds": 48.38
+        }
+      ]
+    },
+    {
+      "engine": "paddle",
+      "source": "mdcg_work",
+      "source_sha256": "856c305d059d7ddeffd74b96adcd41eb21562756b6c3829cbf12172276c59499",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "completed",
+      "wall_seconds": 355.588,
+      "timing_scope": "Extraction and restructure; initialization excluded",
+      "initialization_seconds": 3.718490101000043,
+      "worker_process_wall_seconds": 365.647,
+      "returncode": 0,
+      "restructure_status": "completed",
+      "recognition_engine": "transformers",
+      "recognition_dtype": "bfloat16",
+      "raw_output_sha256": {
+        "page_5/source_page_5_res.json": "02614d5561c03a2a2db99d8d5b28f4e6b93137c1f7ef68cd332ef9bf30a39f82",
+        "page_2/source_page_2_res.json": "2eac4f30a642520b97d469ff00d7f9f62242b0f7f24bcd4fbf28a3d08bab6a50",
+        "page_3/source_page_3_res.json": "980e07447f668b739cfd747f3a68c56f51048c75024bea58cfa34eac837f8831",
+        "page_1/source_page_1_res.json": "64c2f895946a46bcc53e45f0682bc36997477dd125be1c055b6aa81c95b86371",
+        "page_6/source_page_6_res.json": "76494e5bc2c8f8c1f45e0c94ce654986ced83da3353047fd4ba34cc13fd440b2",
+        "page_4/source_page_4_res.json": "dfa96ea61fccfb6267965b785fec4dca30c1d3c5587b1ad2ec29772c69e910ba",
+        "restructured/page_5/source_page_5_res.json": "075e1783f99f6f4c902c71f90354d0ca910871e56bf54dcc76b504a90168ad13",
+        "restructured/page_2/source_page_2_res.json": "9dcca54321551de943abc16df3cd2ed29971b2bb1746d90d635b2f70354d6252",
+        "restructured/page_3/source_page_3_res.json": "91e85da2beb98cd97abff3352cb5a0df648cac8ab1c083d23ea84694794adee5",
+        "restructured/page_1/source_page_1_res.json": "8df8b51d89448e3ab836f4f30e2b5164e8a21c27d4541e64fe318e4116fbb723",
+        "restructured/page_6/source_page_6_res.json": "a566711523cb66328ea4cfb1b1ee224e129b522b12c2f1f071a2caf7cac3ef56",
+        "restructured/page_4/source_page_4_res.json": "69a6f93414267ae34c6af1d1b040a38fe70f6e51425c62dad24e92bf4b31f8a2"
+      },
+      "per_page_times": [
+        {
+          "physical_page": 1,
+          "input_image": "paddle/mdcg_work/source_page_1.png",
+          "wall_seconds": 78.912
+        },
+        {
+          "physical_page": 2,
+          "input_image": "paddle/mdcg_work/source_page_2.png",
+          "wall_seconds": 55.789
+        },
+        {
+          "physical_page": 3,
+          "input_image": "paddle/mdcg_work/source_page_3.png",
+          "wall_seconds": 59.47
+        },
+        {
+          "physical_page": 4,
+          "input_image": "paddle/mdcg_work/source_page_4.png",
+          "wall_seconds": 58.735
+        },
+        {
+          "physical_page": 5,
+          "input_image": "paddle/mdcg_work/source_page_5.png",
+          "wall_seconds": 62.046
+        },
+        {
+          "physical_page": 6,
+          "input_image": "paddle/mdcg_work/source_page_6.png",
+          "wall_seconds": 40.095
+        }
+      ]
+    }
+  ]
+}
