@@ -60,6 +60,8 @@ def test_public_pdf_upload_preview_exports_and_saved_review(client):
         "extraction.zip",
         "pagination.json",
         "page_map.csv",
+        "citations.jsonl",
+        "native_manifest.json",
     ]:
         assert client.get(f"/api/jobs/{identifier}/download/{name}").status_code == 200
     mapping = client.get(f"/api/jobs/{identifier}/pagination").json()

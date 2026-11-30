@@ -1,6 +1,16 @@
 """Rebuild derived structure and retrieval records from retained parser evidence."""
 
-from . import chunking, layout, quality, roles, source_grid, source_subrows, status_marks, tables
+from . import (
+    chunking,
+    headings,
+    layout,
+    quality,
+    roles,
+    source_grid,
+    source_subrows,
+    status_marks,
+    tables,
+)
 
 
 def assemble(result, working, options, is_pdf=True):
@@ -28,6 +38,7 @@ def assemble(result, working, options, is_pdf=True):
     result.blocks, ff = layout.order_blocks(result.blocks, result.pages)
     result.findings.extend(ff)
     result.findings.extend(layout.infer_document_title(result.blocks, result.pages))
+    result.findings.extend(headings.reconcile(result.blocks))
     title = next(
         (b.raw_text for b in result.blocks if b.kind == "title" and b.active and b.raw_text), None
     )

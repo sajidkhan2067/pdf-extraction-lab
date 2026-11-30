@@ -33,10 +33,18 @@ def csv_text(table):
 
 
 def write(result, output):
-    from . import retrieval
+    from . import citations, native, retrieval
     from .pagination import citation
 
     output.mkdir(parents=True, exist_ok=True)
+    native_data = native.manifest(result, output)
+    if any(
+        not d["artifact_verified"] or not d["identity_verified"] for d in native_data["documents"]
+    ):
+        raise ValueError(
+            "Native parser artifact is missing or changed; restore the retained evidence before exporting"
+        )
+    atomic(output / "native_manifest.json", json.dumps(native_data, indent=2, ensure_ascii=False))
     page_map = [
         {**citation(p).model_dump(mode="json"), "numbering": p.numbering.model_dump(mode="json")}
         for p in result.pages
@@ -107,6 +115,10 @@ def write(result, output):
     )
     atomic(output / "chunks.jsonl", "\n".join(c.model_dump_json() for c in result.chunks))
     records = retrieval.build(result)
+    atomic(
+        output / "citations.jsonl",
+        "\n".join(json.dumps(c, ensure_ascii=False) for c in citations.registry(records)),
+    )
     atomic(
         output / "retrieval.jsonl", "\n".join(json.dumps(r, ensure_ascii=False) for r in records)
     )
@@ -190,6 +202,8 @@ def write(result, output):
             "alternatives.json",
             "retrieval.jsonl",
             "retrieval_manifest.json",
+            "native_manifest.json",
+            "citations.jsonl",
         ]:
             archive.write(output / name, name)
         for name in sorted(expected):
@@ -207,6 +221,7 @@ def write(result, output):
             "visual_review.jsonl",
         }
         retained.update(c.raw_file for c in result.visual_candidates)
+        retained.update(d.artifact for d in result.native_documents)
         retained.update(
             str(p.relative_to(output)) for p in (output / "raw" / "assets").glob("*.bin")
         )

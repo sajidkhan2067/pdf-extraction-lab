@@ -50,6 +50,14 @@ Derived tables retain references to original cells. Supported cell repairs retai
 the original parser cells too. Strings and exact raw values remain available
 even when a readable Markdown or CSV representation simplifies their layout.
 
+Version 0.5 retains successful native Docling documents as immutable evidence
+with qualified IDs and original physical-page maps. `native.py` verifies these
+artifacts; blocks retain native ancestry, layers and links. `headings.py` applies
+Docling's numbering inference across batches as an explicit derived overlay.
+`citations.py` validates source locations and answer IDs against retrieved records.
+The app's custom result is a projection, not a replacement for native evidence.
+See [the version 0.5 citation contract](docs/CITATION_EXTRACTION_V050.md).
+
 ## Dynamic layouts and page boundaries
 
 `Options.pages=None` is the normal upload behavior. The orchestrator enumerates
@@ -60,11 +68,14 @@ the evaluation harness and do not control normal uploads.
 Native/OCR routing is decided for each page. Consecutive pages with the same
 routing are grouped up to `batch_pages`, which defaults to eight. Docling's
 explicit body traversal is preserved when all active page-body blocks have its
-parser references. Native or mixed output uses geometric ordering from detected
-blocks, gaps and spanning regions. Both methods remain fallible.
+parser references. It is also preserved when supplemental native/form/annotation
+evidence exists; uncertain supplemental placement/scope is retained separately
+and gated. Pages with no Docling body use geometric fallback. All methods remain fallible.
 
 Section assembly runs after parsing the batches, using one document-wide heading
-stack. Numbering, model heading levels and matching PDF outlines provide evidence.
+stack with native parentage taking precedence when present. Docling's numbering
+pass reconciles batch-relative levels; original levels remain in native evidence.
+Model levels and matching PDF outlines provide additional evidence.
 Unprocessed gaps reset unknown parent context. Missing headings or incorrect
 model classifications can still attach text to the wrong section. Unnumbered
 heading depth is particularly vulnerable when parser batches infer different

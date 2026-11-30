@@ -1,6 +1,6 @@
 # PDF Extraction Lab
 
-Version 0.4.3. A modular Python extraction and review application. Upload a PDF, inspect text,
+Version 0.5.0. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.
 
@@ -108,6 +108,11 @@ one tested candidate omitted a whole line. See the report before using them.
 
 ## Output and provenance
 
+Version 0.5 preserves native Docling structures and adds extracted text-range
+citations, an answer citation-ID validator, original page maps and portable
+native evidence. Read the [citation and RAG handoff update](docs/CITATION_EXTRACTION_V050.md)
+for measured checks, a real page/cell example, migration and remaining limits.
+
 For embedding preparation and OpenSearch Serverless metadata/citations, use
 [the retrieval handoff guide](docs/OPENSEARCH_HANDOFF.md). The app now exports
 section passages and complete table rows in `retrieval.jsonl`, with a generation
@@ -115,6 +120,10 @@ manifest. Embedding and AWS ingestion belong to your next pipeline stage.
 
 - `document.json`: typed canonical result, sections, original blocks, physical
   page references, source cells, spans, fragments, logical tables and findings.
+- `native_manifest.json`: native document IDs, original source/page maps and
+  artifact integrity. Complete native JSON documents are retained in the ZIP.
+- `citations.jsonl`: citation IDs, extracted-text ranges, original locations and
+  supporting chunk IDs. Validate against actually retrieved records.
 - `document.md`: convenient readable text and page-local table views.
 - `tables/*.csv`: logical tables with spreadsheet formula-like values escaped.
   Exact original strings remain available in JSON.
@@ -152,12 +161,14 @@ from zero. Ranges, inequalities, units and ambiguous spacing remain raw strings.
 | `preflight` | All-page native inspection, form/layer hints, geometry, visible dark bands |
 | `parsing` | Replaceable parser protocol, Docling adapter, native fallback |
 | `layout` | Native glyph restoration, column ordering, furniture, heading state |
+| `native`, `headings` | Native evidence, qualified references and Docling document-wide numbering overlays |
 | `source_grid` | Independent drawn-grid comparison and supported span repairs |
 | `roles`, `source_subrows` | Source-supported caption/figure roles and conservative native row alignment |
 | `tables` | Header normalization, key/value and contents roles, continuation assembly |
 | `xfa` | Partial embedded-form XML text recovery without running scripts |
 | `ocr`, `quality` | Independent OCR, native coverage and structural omission checks |
 | `chunking` | Contextual records, numeric conversion and known-risk Q/A gate |
+| `citations` | Source-location checks and answer citation-ID validation |
 | `exports`, `storage` | Atomic exports, review files and local job persistence |
 | `service` | Bounded orchestration and source/options-aware checkpoints |
 | `web`, `cli` | Upload/review API, interface and command line |

@@ -1,0 +1,168 @@
+{
+  "application_version": "0.5.0",
+  "accuracy_claim": false,
+  "scope": "Native graph and citation construction checks on six original public PDFs. No independent full transcription or answer-entailment accuracy claim.",
+  "papers": [
+    {
+      "source": "bert",
+      "source_sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+      "pages": 16,
+      "native_documents": 2,
+      "native_item_references_checked": 965,
+      "passage_range_citations_checked": 578,
+      "retrieval_records": 134,
+      "unique_citation_ids": 984,
+      "blocked_records": 11,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": [],
+      "native_baseline": {
+        "native_hierarchical_chunks": 155,
+        "native_chunk_provenance_entries_checked": 230,
+        "selected_native_table_row_checks": [],
+        "failures": [],
+        "scope": "Same raw Docling predictions, native hierarchical chunking and selected raw table facts. Not a global standalone-Docling accuracy benchmark."
+      }
+    },
+    {
+      "source": "attention",
+      "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "pages": 15,
+      "native_documents": 2,
+      "native_item_references_checked": 799,
+      "passage_range_citations_checked": 550,
+      "retrieval_records": 107,
+      "unique_citation_ids": 795,
+      "blocked_records": 15,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": [],
+      "native_baseline": {
+        "native_hierarchical_chunks": 91,
+        "native_chunk_provenance_entries_checked": 143,
+        "selected_native_table_row_checks": [
+          {
+            "check_id": "attention_row_25",
+            "passed": true
+          },
+          {
+            "check_id": "attention_row_26",
+            "passed": true
+          }
+        ],
+        "failures": [],
+        "scope": "Same raw Docling predictions, native hierarchical chunking and selected raw table facts. Not a global standalone-Docling accuracy benchmark."
+      }
+    },
+    {
+      "source": "rag",
+      "source_sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+      "pages": 19,
+      "native_documents": 3,
+      "native_item_references_checked": 758,
+      "passage_range_citations_checked": 433,
+      "retrieval_records": 106,
+      "unique_citation_ids": 678,
+      "blocked_records": 29,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": [],
+      "native_baseline": {
+        "native_hierarchical_chunks": 87,
+        "native_chunk_provenance_entries_checked": 162,
+        "selected_native_table_row_checks": [
+          {
+            "check_id": "rag_row_27",
+            "passed": true
+          },
+          {
+            "check_id": "rag_row_28",
+            "passed": true
+          },
+          {
+            "check_id": "rag_generation_token",
+            "passed": false
+          },
+          {
+            "check_id": "rag_generation_sequence",
+            "passed": false
+          }
+        ],
+        "failures": [],
+        "scope": "Same raw Docling predictions, native hierarchical chunking and selected raw table facts. Not a global standalone-Docling accuracy benchmark."
+      }
+    },
+    {
+      "source": "chexnet",
+      "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+      "pages": 7,
+      "native_documents": 1,
+      "native_item_references_checked": 205,
+      "passage_range_citations_checked": 103,
+      "retrieval_records": 52,
+      "unique_citation_ids": 192,
+      "blocked_records": 7,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": [],
+      "native_baseline": {
+        "native_hierarchical_chunks": 63,
+        "native_chunk_provenance_entries_checked": 81,
+        "selected_native_table_row_checks": [
+          {
+            "check_id": "chexnet_row_23",
+            "passed": true
+          },
+          {
+            "check_id": "chexnet_row_24",
+            "passed": true
+          }
+        ],
+        "failures": [],
+        "scope": "Same raw Docling predictions, native hierarchical chunking and selected raw table facts. Not a global standalone-Docling accuracy benchmark."
+      }
+    },
+    {
+      "source": "tableformer",
+      "source_sha256": "dd02572fd5199bde6fdf41ca8e3494c1769bd995acd99ad81e8e0a40ff881c8d",
+      "pages": 10,
+      "native_documents": 8,
+      "native_item_references_checked": 739,
+      "passage_range_citations_checked": 549,
+      "retrieval_records": 87,
+      "unique_citation_ids": 722,
+      "blocked_records": 11,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": [],
+      "native_baseline": {
+        "native_hierarchical_chunks": 91,
+        "native_chunk_provenance_entries_checked": 158,
+        "selected_native_table_row_checks": [],
+        "failures": [],
+        "scope": "Same raw Docling predictions, native hierarchical chunking and selected raw table facts. Not a global standalone-Docling accuracy benchmark."
+      }
+    },
+    {
+      "source": "prisma",
+      "source_sha256": "a09df7b2977b925736d0dd7bf0087d8e918a6bbdf52cb7af1246965dd06663a7",
+      "pages": 15,
+      "native_documents": 2,
+      "native_item_references_checked": 598,
+      "passage_range_citations_checked": 376,
+      "retrieval_records": 114,
+      "unique_citation_ids": 548,
+      "blocked_records": 83,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": [],
+      "native_baseline": {
+        "native_hierarchical_chunks": 50,
+        "native_chunk_provenance_entries_checked": 143,
+        "selected_native_table_row_checks": [],
+        "failures": [],
+        "scope": "Same raw Docling predictions, native hierarchical chunking and selected raw table facts. Not a global standalone-Docling accuracy benchmark."
+      }
+    }
+  ]
+}

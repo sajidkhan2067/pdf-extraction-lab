@@ -30,7 +30,23 @@ class Source(BaseModel):
     page: int | None = Field(default=None, ge=1, description="One-based physical PDF page")
     bbox: tuple[float, float, float, float] | None = None
     native_ref: str | None = None
+    native_document_id: str | None = None
+    native_charspan: tuple[int, int] | None = Field(
+        default=None,
+        description="Parser-provided native-item span, not an offset in corrected output text",
+    )
     coordinate_space: str = "display_page_points_top_left"
+
+
+class NativeDocument(BaseModel):
+    id: str
+    engine: str = "docling"
+    artifact: str
+    artifact_sha256: str
+    source_sha256: str
+    page_map: list[int] = Field(default_factory=list)
+    native_schema: str = "DoclingDocument"
+    native_version: str = ""
 
 
 class Finding(BaseModel):
@@ -205,12 +221,13 @@ class Chunk(BaseModel):
 
 
 class Result(BaseModel):
-    schema_version: str = "2.2"
+    schema_version: str = "2.3"
     document_id: str
     filename: str
     title: str
     sha256: str
     options: dict[str, Any]
+    native_documents: list[NativeDocument] = Field(default_factory=list)
     pages: list[Page] = Field(default_factory=list)
     blocks: list[Block] = Field(default_factory=list)
     table_fragments: list[Table] = Field(default_factory=list)

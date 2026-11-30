@@ -23,6 +23,25 @@ def _near_caption(block, box):
 
 def repair(blocks, tables):
     findings = []
+    for block in blocks:
+        ancestors = block.attributes.get("native_structure", {}).get("ancestors", [])
+        containers = [a for a in ancestors if a.get("label") == "table"]
+        if not containers:
+            continue
+        block.attributes["parent_table_ref"] = containers[-1]["ref"]
+        if block.kind not in {"table", "picture", "caption"}:
+            block.attributes.setdefault("parser_label", block.kind)
+            block.kind, block.level = "table_detail", None
+        elif block.kind == "table":
+            findings.append(
+                Finding(
+                    code="NESTED_TABLE_STRUCTURE_UNVERIFIED",
+                    severity="error",
+                    message="A table is nested inside another native table. Its source graph is retained; flattened row/header relationships require review.",
+                    sources=block.sources,
+                    element_ids=[block.id],
+                )
+            )
     pictures = [b for b in blocks if b.active and b.kind == "picture"]
     by_id = {b.id: b for b in blocks}
     for block in blocks:

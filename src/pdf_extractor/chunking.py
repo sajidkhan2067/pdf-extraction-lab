@@ -26,6 +26,7 @@ def processing_risk(mode):
         "template_form_data": "XFA_PARTIAL_NATIVE_RECOVERY",
         "figure_text_unverified": "FIGURE_TEXT_UNVERIFIED",
         "formula_unverified": "FORMULA_TRANSCRIPTION_UNVERIFIED",
+        "supplemental_unverified": "SUPPLEMENTAL_LAYOUT_UNVERIFIED",
     }.get(mode, "UNVERIFIED_PROCESSING_MODE")
 
 
@@ -64,7 +65,12 @@ def build(result, limit):
             )
 
     for block in result.blocks:
-        if block.active and not block.furniture and block.raw_text and block.kind != "table":
+        if (
+            block.active
+            and not block.furniture
+            and block.raw_text
+            and block.kind not in {"table", "table_detail"}
+        ):
             prefix = (
                 "Document: " + result.title + "\nSection: " + " > ".join(block.section_path) + "\n"
             )

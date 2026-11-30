@@ -1,5 +1,12 @@
 # DoclingDocument and the current application
 
+The review below records version 0.4.3. The version 0.5 branch now implements
+native evidence retention, parent/group/layer metadata, Docling numbering
+reconciliation, rich-cell isolation and citation-range/ID validation. See
+[the implemented update and measured limits](CITATION_EXTRACTION_V050.md).
+Native chunkers were exercised as a baseline; contextual retrieval remains app
+code. The complete risk catalogue is not thereby validated.
+
 Code reviewed: application commit
 `d01314dc992dd38229bb6fd913295f38cab97a2a`, version 0.4.3. This is a code and
 documentation comparison, not a new extraction experiment or completed refactor.

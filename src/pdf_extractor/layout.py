@@ -184,13 +184,27 @@ def order_blocks(blocks, pages):
             key=lambda b: bounds(b)[1],
         )
         remaining = [b for b in body if b not in full]
-        if body and all(b.attributes.get("parser_ref") for b in body):
+        primary = [b for b in body if b.attributes.get("parser_ref")]
+        if primary:
             # Docling's body traversal already carries reading order. Author
             # banners, floats and short equations can bridge a column gutter and
             # defeat a second global XY cut. Preserve that explicit ordering.
-            arranged = body
-            for b in arranged:
+            supplements = [b for b in body if not b.attributes.get("parser_ref")]
+            arranged = primary + supplements
+            for b in primary:
                 b.attributes["reading_order_method"] = "docling_body_traversal"
+            for b in supplements:
+                if b.kind != "document_status":
+                    b.attributes["scope_unverified"] = True
+                    b.attributes.setdefault("processing_mode", "supplemental_unverified")
+                    findings.append(
+                        Finding(
+                            code="SUPPLEMENTAL_LAYOUT_UNVERIFIED",
+                            message="Supplemental native/form/annotation evidence is retained separately without re-sorting Docling's body. Its position and section scope require review.",
+                            sources=b.sources,
+                            element_ids=[b.id],
+                        )
+                    )
         else:
             arranged = []
             for barrier in full:
@@ -223,7 +237,12 @@ def infer_document_title(blocks, pages):
     if first is None:
         return []
     body = [
-        b for b in blocks if b.active and not b.furniture and any(s.page == 1 for s in b.sources)
+        b
+        for b in blocks
+        if b.active
+        and not b.furniture
+        and not b.attributes.get("scope_unverified")
+        and any(s.page == 1 for s in b.sources)
     ]
     sizes = [
         b.attributes["font_size"]
@@ -295,6 +314,7 @@ def assemble_sections(blocks, title, processed_pages):
     root = Section(id="root", title=title, level=0, parent_id=None, path=[title])
     sections, stack, findings = [root], [root], []
     previous_page = None
+    native_sections = {}
     for block in blocks:
         if not block.active or block.furniture:
             continue
@@ -315,15 +335,46 @@ def assemble_sections(blocks, title, processed_pages):
             )
         if page:
             previous_page = page
+        native = block.attributes.get("native_structure", {})
+        native_key = (native.get("document_id"), native.get("self_ref"))
+        parents = [
+            native_sections[(native.get("document_id"), a["ref"])]
+            for a in native.get("ancestors", [])
+            if (native.get("document_id"), a["ref"]) in native_sections
+        ]
+        if parents:
+            # Native nested parentage takes precedence over a flat heading stack.
+            stack = [root, *[p for p in parents if p.id != "root"]]
+            block.attributes["section_scope_evidence"] = "native_parentage"
         root_title = block.kind == "title" and canonical(block.raw_text) == canonical(title)
         if root_title:
             block.level = 0
             stack = [root]
-        if block.kind in {"title", "section_header"} and block.raw_text.strip() and not root_title:
+            if native:
+                native_sections[native_key] = root
+        if (
+            block.kind in {"title", "section_header"}
+            and block.raw_text.strip()
+            and not root_title
+            and not block.attributes.get("scope_unverified")
+        ):
             number = re.match(r"^(\d+(?:\.\d+)*)(?:[.)]?\s+)", block.raw_text)
-            level = len(number[1].split(".")) if number else block.level or 1
+            parser_level = block.attributes.get(
+                "document_heading_level", native.get("parser_level")
+            )
+            explicit_level = isinstance(parser_level, int) and parser_level >= 1
+            level = (
+                parser_level
+                if explicit_level
+                else len(number[1].split("."))
+                if number
+                else block.level or 1
+            )
+            block.attributes["section_level_evidence"] = (
+                "docling_level" if explicit_level else "fallback"
+            )
             block.level = level
-            while len(stack) > 1 and stack[-1].level >= level:
+            while not parents and len(stack) > 1 and stack[-1].level >= level:
                 stack.pop()
             if level > stack[-1].level + 1:
                 findings.append(
@@ -343,11 +394,14 @@ def assemble_sections(blocks, title, processed_pages):
             )
             sections.append(section)
             stack.append(section)
-        block.section_id, block.section_path = stack[-1].id, stack[-1].path.copy()
+            if native:
+                native_sections[native_key] = section
+        current = root if block.attributes.get("scope_unverified") else stack[-1]
+        block.section_id, block.section_path = current.id, current.path.copy()
         block.language = language(block.raw_text)
-        stack[-1].block_ids.append(block.id)
-        if page and page not in stack[-1].pages:
-            stack[-1].pages.append(page)
+        current.block_ids.append(block.id)
+        if page and page not in current.pages:
+            current.pages.append(page)
     return sections, findings
 
 

@@ -1,0 +1,1258 @@
+{
+  "scope": "37 selected source-reviewed assertions, not global accuracy; improved assembly uses identical model outputs unless an execution record says fresh inference",
+  "accuracy_claim": false,
+  "totals": {
+    "baseline": {
+      "pass": 0,
+      "fail": 0,
+      "untested": 37
+    },
+    "improved": {
+      "pass": 37,
+      "fail": 0,
+      "untested": 0
+    }
+  },
+  "checks": [
+    {
+      "version": "baseline",
+      "id": "bert_title",
+      "source": "bert",
+      "kind": "title",
+      "expected": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "bert_controls",
+      "source": "bert",
+      "kind": "no_controls",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "bert_order_p1",
+      "source": "bert",
+      "page": 1,
+      "kind": "order",
+      "anchors": [
+        "Abstract",
+        "BERT is conceptually simple",
+        "1 Introduction",
+        "There are two existing strategies",
+        "We argue that current techniques"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "bert_order_p2",
+      "source": "bert",
+      "page": 2,
+      "kind": "order",
+      "anchors": [
+        "The contributions",
+        "2 Related Work",
+        "2.1 Unsupervised Feature-based Approaches",
+        "These approaches",
+        "2.2 Unsupervised Fine-tuning Approaches"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "bert_section_19",
+      "source": "bert",
+      "page": 1,
+      "kind": "section",
+      "anchor": "There are two existing strategies",
+      "expected": "1 Introduction",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "bert_section_20",
+      "source": "bert",
+      "page": 1,
+      "kind": "section",
+      "anchor": "We argue that current techniques",
+      "expected": "1 Introduction",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "bert_section_21",
+      "source": "bert",
+      "page": 2,
+      "kind": "section",
+      "anchor": "These approaches",
+      "expected": "2.1 Unsupervised Feature-based Approaches",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "bert_no_duplicate_title",
+      "source": "bert",
+      "kind": "no_duplicate_title",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "attention_title",
+      "source": "attention",
+      "kind": "title",
+      "expected": "Attention Is All You Need",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "attention_controls",
+      "source": "attention",
+      "kind": "no_controls",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "attention_row_25",
+      "source": "attention",
+      "page": 8,
+      "kind": "row",
+      "row": [
+        "Transformer (big)",
+        "28.4",
+        "41.8"
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "attention_row_26",
+      "source": "attention",
+      "page": 8,
+      "kind": "row",
+      "row": [
+        "Transformer (base model)",
+        "27.3",
+        "38.1"
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "attention_diagram_sections",
+      "source": "attention",
+      "page": 4,
+      "kind": "no_figure_headings",
+      "labels": [
+        "Scaled Dot-Product Attention",
+        "Multi-Head Attention"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "attention_figure_gate",
+      "source": "attention",
+      "page": 4,
+      "kind": "figure_gate",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "rag_title",
+      "source": "rag",
+      "kind": "title",
+      "expected": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "rag_controls",
+      "source": "rag",
+      "kind": "no_controls",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "rag_order_p6",
+      "source": "rag",
+      "page": 6,
+      "kind": "order",
+      "anchors": [
+        "4.2 Abstractive Question Answering",
+        "4.3 Jeopardy Question Generation",
+        "4.4 Fact Verification"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "rag_row_27",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Token",
+        "44.1",
+        "55.2/66.1",
+        "45.5",
+        "50.0"
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "rag_row_28",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Seq.",
+        "44.5",
+        "56.8/68.0",
+        "45.2",
+        "52.2"
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "rag_generation_token",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Tok.",
+        "17.3",
+        "22.2",
+        "40.1",
+        "41.5",
+        "72.5",
+        "89.5"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "rag_generation_sequence",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Seq.",
+        "14.7",
+        "21.4",
+        "40.8",
+        "44.2",
+        "72.5",
+        "89.5"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "chexnet_title",
+      "source": "chexnet",
+      "kind": "title",
+      "expected": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "chexnet_controls",
+      "source": "chexnet",
+      "kind": "no_controls",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "chexnet_order_p1",
+      "source": "chexnet",
+      "page": 1,
+      "kind": "order",
+      "anchors": [
+        "Abstract",
+        "1. Introduction",
+        "Our model, ChexNet"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "chexnet_order_p3",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "order",
+      "anchors": [
+        "3.2. Test",
+        "4. CheXNet vs. Radiologist",
+        "4.1. Comparison",
+        "bootstrap CI. We find",
+        "4.2. Limitations"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "chexnet_section_22",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "section",
+      "anchor": "bootstrap CI. We find",
+      "expected": "4.1. Comparison",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "chexnet_row_23",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "row",
+      "row": [
+        "Pneumonia",
+        "0.633",
+        "0.713",
+        "0.7680"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "chexnet_row_24",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "row",
+      "row": [
+        "Hernia",
+        "0.767",
+        "0.914",
+        "0.9164"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "tableformer_title",
+      "source": "tableformer",
+      "kind": "title",
+      "expected": "TableFormer: Table Structure Understanding with Transformers",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "tableformer_controls",
+      "source": "tableformer",
+      "kind": "no_controls",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "tableformer_order_p6",
+      "source": "tableformer",
+      "page": 6,
+      "kind": "order",
+      "anchors": [
+        "5. Experimental Results",
+        "5.1. Implementation Details",
+        "5.2. Generalization"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "prisma_title",
+      "source": "prisma",
+      "kind": "title",
+      "expected": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "prisma_controls",
+      "source": "prisma",
+      "kind": "no_controls",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "prisma_order_p8",
+      "source": "prisma",
+      "page": 8,
+      "kind": "order",
+      "anchors": [
+        "Table 1.",
+        "Discussion"
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "prisma_caption",
+      "source": "prisma",
+      "page": 7,
+      "kind": "caption",
+      "expected": "Table 1. PRISMA 2020 item checklist.",
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "prisma_join",
+      "source": "prisma",
+      "kind": "join",
+      "pages": [
+        7,
+        8
+      ],
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "baseline",
+      "id": "prisma_join_citation",
+      "source": "prisma",
+      "kind": "joined_row_page",
+      "anchor": "24a",
+      "column": 1,
+      "page": 8,
+      "status": "untested",
+      "observed": null
+    },
+    {
+      "version": "improved",
+      "id": "bert_title",
+      "source": "bert",
+      "kind": "title",
+      "expected": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "status": "pass",
+      "observed": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+    },
+    {
+      "version": "improved",
+      "id": "bert_controls",
+      "source": "bert",
+      "kind": "no_controls",
+      "status": "pass",
+      "observed": 0
+    },
+    {
+      "version": "improved",
+      "id": "bert_order_p1",
+      "source": "bert",
+      "page": 1,
+      "kind": "order",
+      "anchors": [
+        "Abstract",
+        "BERT is conceptually simple",
+        "1 Introduction",
+        "There are two existing strategies",
+        "We argue that current techniques"
+      ],
+      "status": "pass",
+      "observed": [
+        213,
+        871,
+        1287,
+        1976,
+        2685
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "bert_order_p2",
+      "source": "bert",
+      "page": 2,
+      "kind": "order",
+      "anchors": [
+        "The contributions",
+        "2 Related Work",
+        "2.1 Unsupervised Feature-based Approaches",
+        "These approaches",
+        "2.2 Unsupervised Fine-tuning Approaches"
+      ],
+      "status": "pass",
+      "observed": [
+        828,
+        1765,
+        1925,
+        2624,
+        4175
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "bert_section_19",
+      "source": "bert",
+      "page": 1,
+      "kind": "section",
+      "anchor": "There are two existing strategies",
+      "expected": "1 Introduction",
+      "status": "pass",
+      "observed": [
+        [
+          "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "1 Introduction"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "bert_section_20",
+      "source": "bert",
+      "page": 1,
+      "kind": "section",
+      "anchor": "We argue that current techniques",
+      "expected": "1 Introduction",
+      "status": "pass",
+      "observed": [
+        [
+          "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "1 Introduction"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "bert_section_21",
+      "source": "bert",
+      "page": 2,
+      "kind": "section",
+      "anchor": "These approaches",
+      "expected": "2.1 Unsupervised Feature-based Approaches",
+      "status": "pass",
+      "observed": [
+        [
+          "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "2 Related Work",
+          "2.1 Unsupervised Feature-based Approaches"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "bert_no_duplicate_title",
+      "source": "bert",
+      "kind": "no_duplicate_title",
+      "status": "pass",
+      "observed": [
+        [
+          "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "attention_title",
+      "source": "attention",
+      "kind": "title",
+      "expected": "Attention Is All You Need",
+      "status": "pass",
+      "observed": "Attention Is All You Need"
+    },
+    {
+      "version": "improved",
+      "id": "attention_controls",
+      "source": "attention",
+      "kind": "no_controls",
+      "status": "pass",
+      "observed": 0
+    },
+    {
+      "version": "improved",
+      "id": "attention_row_25",
+      "source": "attention",
+      "page": 8,
+      "kind": "row",
+      "row": [
+        "Transformer (big)",
+        "28.4",
+        "41.8"
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "Transformer (big)",
+          "28.4",
+          "41.8"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "attention_row_26",
+      "source": "attention",
+      "page": 8,
+      "kind": "row",
+      "row": [
+        "Transformer (base model)",
+        "27.3",
+        "38.1"
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "Transformer (base model)",
+          "27.3",
+          "38.1"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "attention_diagram_sections",
+      "source": "attention",
+      "page": 4,
+      "kind": "no_figure_headings",
+      "labels": [
+        "Scaled Dot-Product Attention",
+        "Multi-Head Attention"
+      ],
+      "status": "pass",
+      "observed": []
+    },
+    {
+      "version": "improved",
+      "id": "attention_figure_gate",
+      "source": "attention",
+      "page": 4,
+      "kind": "figure_gate",
+      "status": "pass",
+      "observed": 13
+    },
+    {
+      "version": "improved",
+      "id": "rag_title",
+      "source": "rag",
+      "kind": "title",
+      "expected": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "status": "pass",
+      "observed": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+    },
+    {
+      "version": "improved",
+      "id": "rag_controls",
+      "source": "rag",
+      "kind": "no_controls",
+      "status": "pass",
+      "observed": 0
+    },
+    {
+      "version": "improved",
+      "id": "rag_order_p6",
+      "source": "rag",
+      "page": 6,
+      "kind": "order",
+      "anchors": [
+        "4.2 Abstractive Question Answering",
+        "4.3 Jeopardy Question Generation",
+        "4.4 Fact Verification"
+      ],
+      "status": "pass",
+      "observed": [
+        911,
+        1640,
+        3668
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "rag_row_27",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Token",
+        "44.1",
+        "55.2/66.1",
+        "45.5",
+        "50.0"
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "RAG-Token",
+          "44.1",
+          "55.2/66.1",
+          "45.5",
+          "50.0"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "rag_row_28",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Seq.",
+        "44.5",
+        "56.8/68.0",
+        "45.2",
+        "52.2"
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "RAG-Seq.",
+          "44.5",
+          "56.8/68.0",
+          "45.2",
+          "52.2"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "rag_generation_token",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Tok.",
+        "17.3",
+        "22.2",
+        "40.1",
+        "41.5",
+        "72.5",
+        "89.5"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "RAG-Tok.",
+          "17.3",
+          "22.2",
+          "40.1",
+          "41.5",
+          "72.5",
+          "89.5"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "rag_generation_sequence",
+      "source": "rag",
+      "page": 6,
+      "kind": "row",
+      "row": [
+        "RAG-Seq.",
+        "14.7",
+        "21.4",
+        "40.8",
+        "44.2",
+        "72.5",
+        "89.5"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "RAG-Seq.",
+          "14.7",
+          "21.4",
+          "40.8",
+          "44.2",
+          "72.5",
+          "89.5"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "chexnet_title",
+      "source": "chexnet",
+      "kind": "title",
+      "expected": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+      "status": "pass",
+      "observed": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning"
+    },
+    {
+      "version": "improved",
+      "id": "chexnet_controls",
+      "source": "chexnet",
+      "kind": "no_controls",
+      "status": "pass",
+      "observed": 0
+    },
+    {
+      "version": "improved",
+      "id": "chexnet_order_p1",
+      "source": "chexnet",
+      "page": 1,
+      "kind": "order",
+      "anchors": [
+        "Abstract",
+        "1. Introduction",
+        "Our model, ChexNet"
+      ],
+      "status": "pass",
+      "observed": [
+        292,
+        964,
+        2269
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "chexnet_order_p3",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "order",
+      "anchors": [
+        "3.2. Test",
+        "4. CheXNet vs. Radiologist",
+        "4.1. Comparison",
+        "bootstrap CI. We find",
+        "4.2. Limitations"
+      ],
+      "status": "pass",
+      "observed": [
+        236,
+        778,
+        817,
+        1621,
+        2496
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "chexnet_section_22",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "section",
+      "anchor": "bootstrap CI. We find",
+      "expected": "4.1. Comparison",
+      "status": "pass",
+      "observed": [
+        [
+          "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+          "4. CheXNet vs. Radiologist Performance",
+          "4.1. Comparison"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "chexnet_row_23",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "row",
+      "row": [
+        "Pneumonia",
+        "0.633",
+        "0.713",
+        "0.7680"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "Pneumonia",
+          "0.633",
+          "0.713",
+          "0.7680"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "chexnet_row_24",
+      "source": "chexnet",
+      "page": 3,
+      "kind": "row",
+      "row": [
+        "Hernia",
+        "0.767",
+        "0.914",
+        "0.9164"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          "Hernia",
+          "0.767",
+          "0.914",
+          "0.9164"
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "tableformer_title",
+      "source": "tableformer",
+      "kind": "title",
+      "expected": "TableFormer: Table Structure Understanding with Transformers",
+      "status": "pass",
+      "observed": "TableFormer: Table Structure Understanding with Transformers."
+    },
+    {
+      "version": "improved",
+      "id": "tableformer_controls",
+      "source": "tableformer",
+      "kind": "no_controls",
+      "status": "pass",
+      "observed": 0
+    },
+    {
+      "version": "improved",
+      "id": "tableformer_order_p6",
+      "source": "tableformer",
+      "page": 6,
+      "kind": "order",
+      "anchors": [
+        "5. Experimental Results",
+        "5.1. Implementation Details",
+        "5.2. Generalization"
+      ],
+      "status": "pass",
+      "observed": [
+        1885,
+        1909,
+        4468
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "prisma_title",
+      "source": "prisma",
+      "kind": "title",
+      "expected": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews",
+      "status": "pass",
+      "observed": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews"
+    },
+    {
+      "version": "improved",
+      "id": "prisma_controls",
+      "source": "prisma",
+      "kind": "no_controls",
+      "status": "pass",
+      "observed": 0
+    },
+    {
+      "version": "improved",
+      "id": "prisma_order_p8",
+      "source": "prisma",
+      "page": 8,
+      "kind": "order",
+      "anchors": [
+        "Table 1.",
+        "Discussion"
+      ],
+      "status": "pass",
+      "observed": [
+        0,
+        313
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "prisma_caption",
+      "source": "prisma",
+      "page": 7,
+      "kind": "caption",
+      "expected": "Table 1. PRISMA 2020 item checklist.",
+      "status": "pass",
+      "observed": [
+        "Table 1. PRISMA 2020 item checklist."
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "prisma_join",
+      "source": "prisma",
+      "kind": "join",
+      "pages": [
+        7,
+        8
+      ],
+      "status": "pass",
+      "observed": [
+        [
+          7,
+          8
+        ],
+        [
+          9
+        ]
+      ]
+    },
+    {
+      "version": "improved",
+      "id": "prisma_join_citation",
+      "source": "prisma",
+      "kind": "joined_row_page",
+      "anchor": "24a",
+      "column": 1,
+      "page": 8,
+      "status": "pass",
+      "observed": [
+        8,
+        8,
+        8
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "version": "improved",
+      "source": "bert",
+      "pages": 16,
+      "kinds": {
+        "title": 1,
+        "text": 114,
+        "section_header": 33,
+        "list_item": 67,
+        "picture": 5,
+        "caption": 13,
+        "figure_text": 322,
+        "footnote": 17,
+        "table": 8,
+        "code": 1
+      },
+      "control_characters": 0,
+      "replacement_characters": 0,
+      "all_physical_citations_in_bounds": true
+    },
+    {
+      "version": "improved",
+      "source": "attention",
+      "pages": 15,
+      "kinds": {
+        "text": 67,
+        "title": 1,
+        "section_header": 26,
+        "footnote": 5,
+        "picture": 7,
+        "caption": 9,
+        "figure_text": 384,
+        "formula": 6,
+        "list_item": 43,
+        "table": 4
+      },
+      "control_characters": 0,
+      "replacement_characters": 0,
+      "all_physical_citations_in_bounds": true
+    },
+    {
+      "version": "improved",
+      "source": "rag",
+      "pages": 19,
+      "kinds": {
+        "title": 1,
+        "text": 63,
+        "section_header": 34,
+        "picture": 4,
+        "caption": 11,
+        "figure_text": 243,
+        "footnote": 3,
+        "formula": 3,
+        "table": 7,
+        "list_item": 68
+      },
+      "control_characters": 0,
+      "replacement_characters": 0,
+      "all_physical_citations_in_bounds": true
+    },
+    {
+      "version": "improved",
+      "source": "chexnet",
+      "pages": 7,
+      "kinds": {
+        "title": 1,
+        "text": 47,
+        "section_header": 17,
+        "footnote": 2,
+        "picture": 7,
+        "caption": 11,
+        "figure_text": 5,
+        "table": 2,
+        "formula": 3,
+        "list_item": 12
+      },
+      "control_characters": 0,
+      "replacement_characters": 0,
+      "all_physical_citations_in_bounds": true
+    },
+    {
+      "version": "improved",
+      "source": "tableformer",
+      "pages": 10,
+      "kinds": {
+        "picture": 7,
+        "text": 70,
+        "title": 1,
+        "section_header": 16,
+        "table": 6,
+        "list_item": 47,
+        "figure_text": 380,
+        "caption": 11,
+        "footnote": 1,
+        "formula": 3
+      },
+      "control_characters": 0,
+      "replacement_characters": 0,
+      "all_physical_citations_in_bounds": true
+    },
+    {
+      "version": "improved",
+      "source": "prisma",
+      "pages": 15,
+      "kinds": {
+        "picture": 3,
+        "figure_text": 220,
+        "text": 38,
+        "title": 1,
+        "section_header": 14,
+        "list_item": 95,
+        "caption": 4,
+        "table": 3,
+        "table_detail": 1
+      },
+      "control_characters": 0,
+      "replacement_characters": 2,
+      "all_physical_citations_in_bounds": true
+    }
+  ]
+}

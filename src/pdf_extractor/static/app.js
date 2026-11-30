@@ -482,6 +482,8 @@ function renderExports() {
   const exports = [
     ["retrieval.jsonl", "Embedding and citation records", "Section passages and complete table rows with document titles, page citations, raw values and review gates."],
     ["retrieval_manifest.json", "Retrieval generation manifest", "Source digest, record counts and generation IDs for your indexing pipeline."],
+    ["citations.jsonl", "Citation registry", "Exact extracted text ranges, original pages, headings and source references for validating answer citation IDs."],
+    ["native_manifest.json", "Native Docling evidence", "Batch-safe native document IDs and original page maps. Full native structures are retained in the ZIP."],
     ["alternatives.json", "Visual alternatives", "Candidate tables, raw text, source regions and saved page selections."],
     [
       "extraction.zip",

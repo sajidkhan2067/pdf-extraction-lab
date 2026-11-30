@@ -1,0 +1,26 @@
+{
+  "application_version": "0.5.0",
+  "pytest": {
+    "passed": 299,
+    "failed": 0,
+    "warnings": 2,
+    "elapsed_seconds": 16.7,
+    "command": ".venv/bin/pytest -q",
+    "warning_scope": "Upstream FastAPI/Starlette test-client deprecations"
+  },
+  "ruff": {
+    "status": "passed",
+    "command": ".venv/bin/ruff check src scripts tests benchmarks/native_citations benchmarks/research_papers benchmarks/corner_cases"
+  },
+  "javascript": {
+    "status": "passed",
+    "command": "node --check src/pdf_extractor/static/app.js"
+  },
+  "tested_primary_model_data": {
+    "status": "matched",
+    "files": 6,
+    "manifest": "benchmarks/research_papers/environment.json",
+    "optional_formula_model_newly_benchmarked": false
+  },
+  "scope": "Software contracts and source-backed adapter regressions. This is not a measurement of 299 layout classes or global transcription accuracy. Docker, AWS and downstream answer generation were not exercised."
+}

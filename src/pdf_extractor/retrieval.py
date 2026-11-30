@@ -11,9 +11,10 @@ import re
 from dataclasses import dataclass
 
 from . import chunking, pagination
+from .citations import source_problem
 
-SCHEMA = "retrieval-1.0"
-EXPORTER_VERSION = "0.4.3"
+SCHEMA = "retrieval-1.1"
+EXPORTER_VERSION = "0.5.0"
 
 
 @dataclass(frozen=True)
@@ -32,13 +33,13 @@ def digest(value):
     ).hexdigest()
 
 
-def split_text(text, budget, overlap=0):
-    """Split on whitespace, prefer sentences, never cut an unbroken value/ID."""
+def split_spans(text, budget, overlap=0):
+    """Offsets always index the exact extracted string, including overlap."""
     overlap = min(overlap, budget // 3)
     start = 0
     while start < len(text):
         if len(text) - start <= budget:
-            yield text[start:]
+            yield start, len(text)
             return
         upper = start + budget
         choices = [
@@ -50,7 +51,7 @@ def split_text(text, budget, overlap=0):
         if end <= start:
             match = re.search(r"\s", text[upper:])
             end = upper + match.end() if match else len(text)
-        yield text[start:end]
+        yield start, end
         if end == len(text):
             return
         next_start = end
@@ -62,6 +63,12 @@ def split_text(text, budget, overlap=0):
         start = next_start if next_start > start else end
 
 
+def split_text(text, budget, overlap=0):
+    """Split on whitespace, prefer sentences, never cut an unbroken value/ID."""
+    for start, end in split_spans(text, budget, overlap):
+        yield text[start:end]
+
+
 def generation(result):
     """Semantic revision excludes elapsed times, findings IDs and review notes."""
     return digest(
@@ -70,6 +77,7 @@ def generation(result):
             "exporter_version": EXPORTER_VERSION,
             "source": result.sha256,
             "title": result.title,
+            "native_documents": [d.model_dump(mode="json") for d in result.native_documents],
             "pages": [(p.page, p.status, p.label, p.numbering.model_dump()) for p in result.pages],
             "blocks": [
                 (
@@ -80,6 +88,8 @@ def generation(result):
                     b.section_path,
                     b.active,
                     b.furniture,
+                    b.attributes.get("native_structure"),
+                    b.attributes.get("processing_mode", "content"),
                     [s.model_dump() for s in b.sources],
                 )
                 for b in result.blocks
@@ -130,7 +140,16 @@ def build(result, config=None):
     )
     extraction_id = generation(result)
     retrieval_generation = digest(
-        [extraction_id, config.max_chars, overlap, title, config.metadata_only, SCHEMA]
+        [
+            extraction_id,
+            config.max_chars,
+            overlap,
+            title,
+            config.metadata_only,
+            config.source_uri,
+            config.source_version_id,
+            SCHEMA,
+        ]
     )[:32]
     records, risk_index = [], {}
     for chunk in result.chunks or chunking.build(result, config.max_chars):
@@ -155,6 +174,36 @@ def build(result, config=None):
                 entry["risks"].add(finding.code)
     page_index = {p.page: p for p in result.pages}
     owner = {c.id: (t, c) for t in result.table_fragments for c in t.cells}
+    native_ids = {d.id for d in result.native_documents}
+    section_index = {s.id: s for s in result.sections}
+    block_index = {b.id: b for b in result.blocks}
+    native_index = {
+        (
+            b.attributes["native_structure"]["document_id"],
+            b.attributes["native_structure"]["self_ref"],
+        ): b
+        for b in result.blocks
+        if b.attributes.get("native_structure")
+    }
+
+    def context_sources(section_id):
+        result_sources, seen = [], set()
+        while section_id in section_index and section_id not in seen:
+            seen.add(section_id)
+            section = section_index[section_id]
+            heading = block_index.get(section_id.removeprefix("section:"))
+            if heading is None and section_id == "root":
+                heading = next((b for b in result.blocks if b.active and b.kind == "title"), None)
+            if heading:
+                result_sources.append(
+                    {
+                        "element_id": heading.id,
+                        "text": heading.raw_text,
+                        "sources": [s.model_dump(mode="json") for s in heading.sources],
+                    }
+                )
+            section_id = section.parent_id
+        return list(reversed(result_sources))
 
     def context(path, caption=None):
         path = [title, *path[1:]] if path and path[0] == result.title else path
@@ -207,11 +256,45 @@ def build(result, config=None):
                 "element_id": element_id,
                 "bbox": source.bbox,
                 "native_ref": source.native_ref,
+                "native_document_id": source.native_document_id,
+                "native_charspan": source.native_charspan,
+                "native_charspan_space": "native_parser_item",
+                "document_sha256": result.sha256,
+                "source_uri": config.source_uri,
+                "source_version_id": config.source_version_id,
                 "coordinate_space": source.coordinate_space,
                 "role": role,
                 "resolution": resolution,
                 "column_index": entry[4] if len(entry) > 4 else None,
+                "text_span": entry[5].get("text_span")
+                if len(entry) > 5 and not config.metadata_only
+                else None,
+                "source_text_span": entry[5].get("source_text_span")
+                if len(entry) > 5 and not config.metadata_only
+                else None,
+                "source_quote": None,
+                "quote_truncated": False,
+                "quote_kind": "extracted_text_unverified",
+                "span_unit": "unicode_codepoints",
+                "span_end": "exclusive",
+                "source_alignment": entry[5].get("alignment", resolution)
+                if len(entry) > 5
+                else resolution,
             }
+            if not config.metadata_only:
+                quote = entry[5].get("quote") if len(entry) > 5 else None
+                if quote is None and element_id in owner:
+                    quote = owner[element_id][1].raw_text
+                if quote is not None:
+                    ref["source_quote"] = quote[: config.max_chars]
+                    ref["quote_truncated"] = len(quote) > config.max_chars
+            ref["embedding_text_span"] = (
+                [ref["text_span"][0] + len(prefix) + 2, ref["text_span"][1] + len(prefix) + 2]
+                if ref["text_span"] is not None
+                else None
+            )
+            if not source.bbox and source.page:
+                ref["resolution"] = "page"
             ref["citation_id"] = "cite:" + digest([result.sha256, extraction_id, ref])[:24]
             citations.append(ref)
         citations = list({c["citation_id"]: c for c in citations}.values())
@@ -224,6 +307,32 @@ def build(result, config=None):
             entry = page_risks.get(page, {})
             blocked |= entry.get("blocked", False)
             risks.update(entry.get("risks", set()))
+        if not citations:
+            risks.add("SOURCE_CITATION_MISSING")
+            blocked = True
+        if any(c["source_alignment"] == "multi_page_block" for c in citations):
+            risks.add("SOURCE_TEXT_PAGE_ALIGNMENT_UNCERTAIN")
+            blocked = True
+        for entry in evidence:
+            problem = source_problem(entry[1], page_index)
+            if problem:
+                risks.add(problem)
+                blocked = True
+        if config.metadata_only:
+            risks.add("METADATA_ONLY_CONTENT")
+            blocked = True
+        if any(
+            c["native_document_id"] and c["native_document_id"] not in native_ids for c in citations
+        ):
+            risks.add("NATIVE_DOCUMENT_NOT_RETAINED")
+            blocked = True
+        if any(
+            c["physical_page"] in page_index
+            and page_index[c["physical_page"]].status in {"excluded", "failed"}
+            for c in citations
+        ):
+            risks.add("SOURCE_PAGE_NOT_PROCESSED")
+            blocked = True
         oversized = len(embedding_text) > config.max_chars
         if oversized:
             risks.add("RETRIEVAL_TEXT_OVERSIZE")
@@ -277,7 +386,9 @@ def build(result, config=None):
             "printed_labels": sorted({c["printed_label"] for c in citations if c["printed_label"]}),
             "citations": citations,
             "element_ids": list(dict.fromkeys(elements)),
-            "payload": {} if config.metadata_only else payload or {},
+            "payload": {}
+            if config.metadata_only
+            else {**(payload or {}), "context_sources": context_sources(section_id)},
             "review_state": "unverified",
             "blocked_for_qa": blocked,
             "extraction_risks": sorted(risks),
@@ -298,20 +409,45 @@ def build(result, config=None):
         if not buffer:
             return
         first = buffer[0][0]
+        evidence, segments, cursor = [], [], 0
+        for block, text, start, end in buffer:
+            segment = {
+                "element_id": block.id,
+                "text_span": [cursor, cursor + len(text)],
+                "source_text_span": [start, end],
+            }
+            segments.append(segment)
+            evidence.extend(
+                (
+                    block.id,
+                    source,
+                    "content",
+                    "block",
+                    None,
+                    {
+                        **segment,
+                        "quote": text,
+                        "alignment": "multi_page_block"
+                        if len({s.page for s in block.sources if s.page}) > 1
+                        else "block",
+                    },
+                )
+                for source in block.sources
+            )
+            cursor += len(text) + 2
         emit(
             "section_passage",
-            "\n\n".join(text for _, text in buffer),
+            "\n\n".join(text for _, text, _, _ in buffer),
             first.section_path,
             first.section_id,
-            [(b.id, s, "content", "block") for b, _ in buffer for s in b.sources],
-            [b.id for b, _ in buffer],
-            {"block_ids": list(dict.fromkeys(b.id for b, _ in buffer))},
+            evidence,
+            [b.id for b, _, _, _ in buffer],
+            {"block_ids": list(dict.fromkeys(b.id for b, _, _, _ in buffer)), "segments": segments},
         )
         buffer.clear()
 
     logical_for_fragment = {fragment: t for t in result.tables for fragment in t.fragment_ids}
     fragment_index = {t.id: t for t in result.table_fragments}
-    block_index = {b.id: b for b in result.blocks}
     emitted_tables = set()
 
     def empty_table(table, fragments):
@@ -344,11 +480,55 @@ def build(result, config=None):
             )
             return
         caption = table.caption or "Untitled table"
+        associated, unresolved = {}, []
+        for fragment_id in table.fragment_ids:
+            block = block_index.get(fragment_id)
+            info = block.attributes.get("native_structure", {}) if block else {}
+            for role, field in [("caption", "caption_refs"), ("footnote", "footnote_refs")]:
+                for ref in info.get(field, []):
+                    target = native_index.get((info.get("document_id"), ref))
+                    if target:
+                        associated[(role, target.id)] = target
+                    elif role == "footnote":
+                        unresolved.append(ref)
+        notes = [
+            b.raw_text for (role, _), b in associated.items() if role == "footnote" and b.raw_text
+        ]
+        note_text = "".join("Table note (extracted): " + note + "\n" for note in notes)
+        attached = [
+            (
+                b.id,
+                s,
+                role,
+                "block",
+                None,
+                {
+                    "quote": b.raw_text,
+                    "alignment": "multi_page_block"
+                    if len({x.page for x in b.sources if x.page}) > 1
+                    else "block",
+                },
+            )
+            for (role, _), b in associated.items()
+            for s in b.sources
+        ]
+        associated_payload = [
+            {
+                "role": role,
+                "element_id": b.id,
+                "text": b.raw_text,
+                "sources": [s.model_dump(mode="json") for s in b.sources],
+            }
+            for (role, _), b in associated.items()
+        ]
         budget = max(64, config.max_chars - len(context(table.section_path, caption)) - 2)
         for row_index, (values, references) in enumerate(
             zip(table.rows, table.row_cell_ids, strict=True)
         ):
-            evidence_by_col, elements = {}, [table.id, *table.fragment_ids]
+            evidence_by_col, elements = (
+                {},
+                [table.id, *table.fragment_ids, *[b.id for b in associated.values()]],
+            )
             for col, (_value, refs) in enumerate(zip(values, references, strict=True)):
                 evidence = evidence_by_col.setdefault(col, [])
                 for ref in refs:
@@ -389,13 +569,18 @@ def build(result, config=None):
                             for s in c.sources
                         )
             row_key = values[0] if values and values[0] and len(values[0]) <= 128 else None
-            anchor = f"Row: {row_key}\n" if row_key else f"Logical row position: {row_index + 1}\n"
+            anchor = note_text + (
+                f"Row: {row_key}\n" if row_key else f"Logical row position: {row_index + 1}\n"
+            )
             portions, partial_columns = row_windows(
                 table.headers, values, max(64, budget - len(anchor)), overlap
             )
             retain_values = len(json.dumps(values, ensure_ascii=False)) <= config.max_chars * 2
             for part, (portion, columns) in enumerate(portions):
-                evidence = [entry for col in columns for entry in evidence_by_col.get(col, [])]
+                evidence = [
+                    *attached,
+                    *[entry for col in columns for entry in evidence_by_col.get(col, [])],
+                ]
                 if row_key and 0 not in columns:
                     evidence.extend(
                         (entry[0], entry[1], "row_key", entry[3], 0)
@@ -424,15 +609,33 @@ def build(result, config=None):
                         "part_count": len(portions),
                         "columns_in_window": sorted(set(columns)),
                         "partial_columns": partial_columns,
+                        "associated_items": associated_payload,
+                        "section_scope_evidence": {
+                            "method": block_index[table.fragment_ids[0]].attributes.get(
+                                "section_scope_evidence", "inferred_from_heading_order"
+                            )
+                            if table.fragment_ids and table.fragment_ids[0] in block_index
+                            else "unknown",
+                            "verified": False,
+                        },
+                        "unprojected_footnote_refs": unresolved,
                     },
                     caption,
                     table.id,
                     row_index,
                     part,
                 )
+                if unresolved:
+                    records[-1]["blocked_for_qa"] = True
+                    records[-1]["extraction_risks"] = sorted(
+                        set(records[-1]["extraction_risks"]) | {"ASSOCIATED_CONTENT_NOT_PROJECTED"}
+                    )
 
     for block in result.blocks:
         if not block.active or block.furniture:
+            continue
+        if block.kind == "table_detail":
+            flush()
             continue
         if block.kind == "table":
             flush()
@@ -458,14 +661,25 @@ def build(result, config=None):
                 or block.kind in {"title", "section_header"}
                 or block.attributes.get("processing_mode", "content")
                 != prior.attributes.get("processing_mode", "content")
+                or _group_path(block) != _group_path(prior)
             ):
                 flush()
-        for portion in split_text(block.raw_text, budget, overlap):
-            if buffer and sum(len(text) + 2 for _, text in buffer) + len(portion) > budget:
+        for start, end in split_spans(block.raw_text, budget, overlap):
+            portion = block.raw_text[start:end]
+            if buffer and sum(len(text) + 2 for _, text, _, _ in buffer) + len(portion) > budget:
                 flush()
-            buffer.append((block, portion))
+            buffer.append((block, portion, start, end))
     flush()
     return records
+
+
+def _group_path(block):
+    native = block.attributes.get("native_structure", {})
+    return tuple(
+        (native.get("document_id"), a["ref"])
+        for a in native.get("ancestors", [])
+        if a["ref"].startswith("#/groups/")
+    )
 
 
 def manifest(result, records):

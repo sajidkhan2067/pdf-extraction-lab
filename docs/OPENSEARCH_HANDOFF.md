@@ -1,5 +1,11 @@
 # Extraction text and citations for OpenSearch Serverless
 
+Version 0.5 adds the `retrieval-1.1` contract, exact extracted-text ranges,
+native evidence namespaces and a citation-ID validator. See
+[the implemented citation update](CITATION_EXTRACTION_V050.md) for the current
+fields, a real example, validation and migration. The architectural guidance
+below remains applicable; older recorded counts describe their original runs.
+
 Keep the original PDF and canonical `document.json` as immutable source artifacts.
 Use `retrieval.jsonl` to prepare embeddings. Index one retrieval record with its
 vector and metadata in OpenSearch Serverless. Do not embed the entire PDF JSON or

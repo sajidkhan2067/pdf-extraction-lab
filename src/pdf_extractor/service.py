@@ -12,6 +12,7 @@ from pathlib import Path
 from . import (
     chunking,
     exports,
+    native,
     ocr,
     office,
     pagination,
@@ -149,6 +150,7 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                         pdf_backend.subset(working, numbers, subset)
                         bb, tt = parser.parse(subset, numbers, cache, force=force)
                         exports.atomic(meta, json.dumps(fingerprint))
+                    native.retain(result, cache, numbers, output)
                 result.blocks.extend(bb)
                 result.table_fragments.extend(tt)
                 for page in selected:
@@ -273,6 +275,7 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
             result.blocks, result.table_fragments = parser.parse(
                 working, [], raw / "native_document.json"
             )
+            native.retain(result, raw / "native_document.json", [], output)
     notify("Reconstructing headings, source grids and continuation links", 0, 1)
     if is_pdf:
         pagination.analyze(result, working, raw, set(chosen), options, notify)

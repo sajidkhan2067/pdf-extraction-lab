@@ -81,6 +81,7 @@ def main():
     elif args.command == "export-retrieval":
         import json
 
+        from .citations import registry
         from .exports import atomic
         from .models import Result
         from .retrieval import Config, build, manifest
@@ -100,6 +101,10 @@ def main():
             "\n".join(json.dumps(r, ensure_ascii=False) for r in records),
         )
         metadata = manifest(result, records)
+        atomic(
+            args.output / "citations.jsonl",
+            "\n".join(json.dumps(c, ensure_ascii=False) for c in registry(records)),
+        )
         atomic(args.output / "retrieval_manifest.json", json.dumps(metadata, indent=2))
         print(metadata)
     elif args.command == "aoss-mapping":

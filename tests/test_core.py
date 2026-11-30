@@ -117,7 +117,7 @@ def test_native_table_with_empty_page_provenance_has_document_references():
     }
     blocks, tables = adapt(data, [])
     assert blocks[0].sources[0].page is None
-    assert tables[0].cells[0].sources[0].native_ref == "#/tables/0/cell/0"
+    assert tables[0].cells[0].sources[0].native_ref == "#/tables/0/data/table_cells/0"
     assert tables[0].cells[0].sources[0].coordinate_space == "native_document"
 
 

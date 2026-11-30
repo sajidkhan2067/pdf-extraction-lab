@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Protocol
 
 from .models import Block, Cell, Options, Page, Source, Table
+from .native import document_key
 from .pdf_backend import PDF_LOCK
 
 CONVERTER_LOCK = PDF_LOCK
@@ -26,28 +27,47 @@ def _box(box, height):
 def adapt(data: dict, page_map: list[int]):
     blocks, tables = [], []
     visited = set()
+    document_id = document_key(data, page_map)
 
     def sources(item):
         result = []
         for prov in item.get("prov", []):
             local = prov["page_no"]
-            height = data["pages"][str(local)]["size"]["height"]
+            if page_map and (
+                not isinstance(local, int)
+                or isinstance(local, bool)
+                or not 1 <= local <= len(page_map)
+            ):
+                raise ValueError("Native page provenance is outside its original physical-page map")
+            height = data["pages"][str(local)]["size"]["height"] if page_map else 0
             result.append(
                 Source(
                     page=page_map[local - 1] if page_map else None,
                     bbox=_box(prov.get("bbox"), height) if page_map else None,
                     native_ref=item["self_ref"],
+                    native_document_id=document_id,
+                    native_charspan=prov.get("charspan"),
+                    coordinate_space="display_page_points_top_left"
+                    if page_map
+                    else "native_document",
                 )
             )
-        return result or [Source(native_ref=item["self_ref"], coordinate_space="native_document")]
+        return result or [
+            Source(
+                native_ref=item["self_ref"],
+                native_document_id=document_id,
+                coordinate_space="native_document",
+            )
+        ]
 
-    def walk(reference, parent_figure=None):
+    def walk(reference, parent_figure=None, ancestors=(), layer="body"):
         if reference in visited:
             return
         visited.add(reference)
         path = reference.removeprefix("#/").split("/")
         item = data[path[0]] if len(path) == 1 else data[path[0]][int(path[1])]
         kind = item.get("label")
+        effective_layer = "furniture" if layer == "furniture" else item.get("content_layer", layer)
         child_figure = parent_figure
         if kind and path[0] not in {"body", "furniture", "groups"}:
             provenance = sources(item)
@@ -65,10 +85,27 @@ def adapt(data: dict, page_map: list[int]):
                 raw_text=item.get("orig") or item.get("text", ""),
                 sources=provenance,
                 level=item.get("level"),
+                furniture=effective_layer == "furniture",
                 attributes={
                     "parser_text": item.get("text", ""),
                     "parser_ref": item["self_ref"],
                     "caption_refs": [prefix + x["$ref"] for x in item.get("captions", [])],
+                    "native_structure": {
+                        "document_id": document_id,
+                        "self_ref": item["self_ref"],
+                        "parent_ref": item.get("parent", {}).get("$ref")
+                        or (ancestors[-1]["ref"] if ancestors else None),
+                        "parent_consistent": not item.get("parent", {}).get("$ref")
+                        or item["parent"]["$ref"] == (ancestors[-1]["ref"] if ancestors else None),
+                        "child_refs": [x["$ref"] for x in item.get("children", [])],
+                        "caption_refs": [x["$ref"] for x in item.get("captions", [])],
+                        "footnote_refs": [x["$ref"] for x in item.get("footnotes", [])],
+                        "reference_refs": [x["$ref"] for x in item.get("references", [])],
+                        "ancestors": list(ancestors),
+                        "content_layer": effective_layer,
+                        "reading_order": len(blocks),
+                        "parser_level": item.get("level"),
+                    },
                     **({"parent_figure": parent_figure} if parent_figure else {}),
                 },
             )
@@ -114,7 +151,8 @@ def adapt(data: dict, page_map: list[int]):
                                     bbox=_box(cell.get("bbox"), height)
                                     if page_map and not ambiguous
                                     else None,
-                                    native_ref=f"{item['self_ref']}/cell/{index}",
+                                    native_ref=f"{item['self_ref']}/data/table_cells/{index}",
+                                    native_document_id=document_id,
                                     coordinate_space="native_document"
                                     if not page_map or ambiguous
                                     else "display_page_points_top_left",
@@ -123,12 +161,28 @@ def adapt(data: dict, page_map: list[int]):
                         )
                     )
                 tables.append(table)
+        ancestor = {
+            "ref": reference,
+            "label": kind,
+            "text": item.get("orig") or item.get("text", ""),
+            "name": item.get("name"),
+            "level": item.get("level"),
+        }
         for child in item.get("children", []):
-            walk(child["$ref"], child_figure)
+            walk(child["$ref"], child_figure, (*ancestors, ancestor), effective_layer)
 
     walk("#/body")
     if data.get("furniture"):
-        walk("#/furniture")
+        walk("#/furniture", layer="furniture")
+    by_ref = {b.attributes["parser_ref"]: b.id for b in blocks}
+    for block in blocks:
+        # A caption may be on a different page from its table or figure. Resolve
+        # by the actual native item, never by the parent's page-ID prefix.
+        block.attributes["caption_refs"] = [
+            by_ref[ref]
+            for ref in block.attributes["native_structure"]["caption_refs"]
+            if ref in by_ref
+        ]
     return blocks, tables
 
 

@@ -3,6 +3,7 @@
 import re
 from collections import defaultdict
 
+from .citations import source_problem
 from .layout import tokens
 from .models import Block, Finding, Source
 from .tables import TABLE_ID
@@ -86,6 +87,23 @@ def recover_native_gaps(result):
 
 
 def validate(result):
+    pages = {p.page: p for p in result.pages}
+    for item in [
+        *(b for b in result.blocks if b.active and not b.furniture),
+        *(c for t in result.table_fragments for c in t.cells),
+    ]:
+        for source in item.sources:
+            problem = source_problem(source, pages)
+            if problem:
+                result.findings.append(
+                    Finding(
+                        code=problem,
+                        severity="error",
+                        message="Source location is missing, unprocessed or outside the recorded page geometry. Citation alignment requires source review.",
+                        sources=[source],
+                        element_ids=[item.id],
+                    )
+                )
     content = page_text(result.blocks, result.table_fragments)
     for page in result.pages:
         if page.status == "excluded" or page.engine == "xfa_xml":
@@ -148,6 +166,16 @@ def validate(result):
     for block in result.blocks:
         if not block.active:
             continue
+        if block.attributes.get("native_structure", {}).get("parent_consistent") is False:
+            result.findings.append(
+                Finding(
+                    code="NATIVE_PARENT_CONFLICT",
+                    severity="error",
+                    message="The native item's declared parent conflicts with its body-tree location. Both references are retained; section and reading-flow context require review.",
+                    sources=block.sources,
+                    element_ids=[block.id],
+                )
+            )
         if block.kind == "section_header" and re.match(r"^Box\s+\d+[.:\s]", block.raw_text):
             affected = [
                 b.id for b in result.blocks if b.active and block.raw_text in b.section_path

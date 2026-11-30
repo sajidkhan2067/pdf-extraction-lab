@@ -2,10 +2,11 @@
 
 import argparse
 import json
+import shutil
 import time
 from pathlib import Path
 
-from pdf_extractor import exports
+from pdf_extractor import exports, native
 from pdf_extractor.derivation import assemble
 from pdf_extractor.models import Options, Result
 from pdf_extractor.parsing import adapt
@@ -30,14 +31,19 @@ def main():
         started = time.perf_counter()
         extras = [b for b in result.blocks if not b.attributes.get("parser_ref")]
         result.blocks, result.table_fragments = [], []
+        result.native_documents = []
+        output = args.output / source["key"]
+        (output / "raw").mkdir(parents=True, exist_ok=True)
         for path in sorted((previous / "raw").glob("batch_[0-9][0-9][0-9][0-9].json")):
             meta = json.loads(path.with_suffix(".meta.json").read_text())
             blocks, tables = adapt(json.loads(path.read_text()), meta["pages"])
             result.blocks.extend(blocks)
             result.table_fragments.extend(tables)
+            retained = output / "raw" / path.name
+            if retained.resolve() != path.resolve():
+                shutil.copyfile(path, retained)
+            native.retain(result, retained, meta["pages"], output)
         result.blocks.extend(extras)
-        output = args.output / source["key"]
-        output.mkdir(parents=True, exist_ok=True)
         working = previous / "source.pdf"
         assemble(result, working, Options.model_validate(result.options), True)
         _figures(result, working, output)
