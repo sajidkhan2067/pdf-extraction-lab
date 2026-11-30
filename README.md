@@ -191,8 +191,14 @@ instead of silently replacing the original evaluation input. Some source URLs
 may later become unavailable. Missing assets are skipped by asset-dependent tests;
 they are not counted as successful public extraction tests.
 
-`CORNER_CASES.md` lists 105 patterns and distinguishes source observations,
-selected source checks, unit rules, unresolved cases and unvalidated cases.
+The current [`CORNER_CASES.md`](CORNER_CASES.md) lists 188 patterns and 12 unvalidated
+compound scenarios. It distinguishes source observations, selected source checks,
+software rules, unresolved cases and unvalidated cases. The
+[corner-case audit and acceptance plan](docs/CORNER_CASE_VALIDATION_PLAN.md)
+reconciles later evidence and defines the remaining work, including mixed columns,
+rows of text panels and table relationships. Adding a case is not a passing test.
+The [DoclingDocument alignment review](docs/DOCLING_DOCUMENT_ALIGNMENT.md)
+documents which native structures the current custom adapter preserves and loses.
 The report separates input hashes, processing outcomes, software invariants and
 selected facts. It does not turn these measures into a global accuracy percentage.
 The examples used for fixes and checks are not a held-out test set.

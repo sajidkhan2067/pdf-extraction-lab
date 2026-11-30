@@ -1,9 +1,23 @@
 """Document an open-ended failure catalogue with honest, per-pattern evidence."""
 
+import hashlib
 import json
+import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if __package__ in {None, ""}:
+    sys.path.insert(0, str(ROOT))
+
+from benchmarks.corner_cases.catalogue import (  # noqa: E402
+    ADDITIONS,
+    BASE_COMMIT,
+    GROUP_ACCEPTANCE,
+    SCENARIOS,
+    UPDATES,
+)
+
 # status, representative source key, challenge, current handling or boundary
 CASES = {
     "Input and representation": [
@@ -646,8 +660,9 @@ CASES = {
 }
 
 
-def main():
-    manifest = json.loads((ROOT / "results/medtech/sources.json").read_text())
+def build_rows(root=ROOT):
+    """Preserve original IDs/statuses and add scoped current evidence, not passes."""
+    manifest = json.loads((root / "results/medtech/sources.json").read_text())
     sources = {s["key"]: s for s in manifest if s["key"] != "discovered"}
     rows = []
     for group, cases in CASES.items():
@@ -662,22 +677,122 @@ def main():
                     "handling": handling,
                     "source_id": source["id"] if source else None,
                     "source_url": source["url"] if source else None,
+                    "legacy_status": status,
+                    "priority": "P1" if group == "Input and representation" else "P0",
+                    "acceptance": GROUP_ACCEPTANCE[group],
+                    "acceptance_evaluated": False,
+                    "evidence": ["results/medtech/manual_checks.json"]
+                    if status == "spot_checked"
+                    else ["TEST_REPORT.md"]
+                    if status == "unit_only"
+                    else ["results/medtech/sources.json"]
+                    if source
+                    else [],
                 }
             )
-    (ROOT / "results/medtech/coverage.json").write_text(json.dumps(rows, indent=2))
+    for group, priority, cases in ADDITIONS:
+        for challenge, acceptance in cases:
+            rows.append(
+                {
+                    "id": f"C{len(rows) + 1:03}",
+                    "group": group,
+                    "priority": priority,
+                    "challenge": challenge,
+                    "acceptance": acceptance,
+                    "acceptance_evaluated": False,
+                    "status": "not_validated",
+                    "handling": "Required acceptance is defined; no new original-document test is claimed.",
+                    "source_id": None,
+                    "source_url": None,
+                    "evidence": [],
+                }
+            )
+    by_id = {row["id"]: row for row in rows}
+    by_source_id = {source["id"]: source for source in sources.values()}
+    for identifier, update in UPDATES.items():
+        by_id[identifier].update(update)
+        source = by_source_id.get(update.get("source_id"))
+        if source:
+            by_id[identifier]["source_url"] = source["url"]
+    return rows
+
+
+def audit(root=ROOT):
+    rows = build_rows(root)
+    paths = sorted({path for row in rows for path in row["evidence"]})
+    missing = [path for path in paths if not (root / path).is_file()]
+    if missing:
+        raise ValueError("Missing audit evidence: " + ", ".join(missing))
+    evidence = {path: hashlib.sha256((root / path).read_bytes()).hexdigest() for path in paths}
+    return {
+        "schema": "corner-case-audit-1.0",
+        "audited_application_commit": BASE_COMMIT,
+        "scope": "Evidence audit and acceptance plan, no new PDF extraction run",
+        "case_count": len(rows),
+        "legacy_status_counts": dict(
+            Counter(row["legacy_status"] for row in rows if "legacy_status" in row)
+        ),
+        "current_evidence_state_counts": dict(Counter(row["status"] for row in rows)),
+        "full_pattern_acceptance_completed": 0,
+        "accuracy_claim": False,
+        "exhaustive_claim": False,
+        "evidence_file_sha256": evidence,
+        "cases": rows,
+        "compound_scenarios": [
+            {
+                "id": id,
+                "challenge": title,
+                "case_ids": cases,
+                "status": "not_validated",
+                "source_sha256": None,
+                "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass.",
+            }
+            for id, title, cases in SCENARIOS
+        ],
+    }
+
+
+def main():
+    result = audit()
+    rows = result["cases"]
+    output = ROOT / "benchmarks/corner_cases"
+    output.mkdir(parents=True, exist_ok=True)
+    (output / "coverage.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
+    (output / "summary.json").write_text(
+        json.dumps(
+            {
+                key: value
+                for key, value in result.items()
+                if key not in {"cases", "evidence_file_sha256"}
+            },
+            indent=2,
+            ensure_ascii=False,
+        )
+        + "\n"
+    )
     lines = [
         "# Corner-case catalogue",
         "",
-        "This is a broad failure catalogue, not an exhaustive proof. A public document containing a pattern does not establish correct extraction of that pattern. 'Spot checked' covers only the selected assertions in manual_checks.json. 'Unit only' uses model objects or API rules, never generated PDF fixtures. Untested combinations remain untested.",
+        f"Current audit: {len(rows)} named patterns plus {len(result['compound_scenarios'])} explicitly untested compound scenarios. This is an open-ended risk register, not passing tests or an exhaustive list of possible PDFs.",
+        "",
+        "Evidence was audited against application commit `"
+        + BASE_COMMIT
+        + "`. No new PDF extraction was performed in this audit. The historical MedTech snapshot under `results/medtech/coverage.json` is preserved separately.",
+        "",
+        "**Spot checked** means selected source facts or specifically scoped geometry/Office assertions, not the full pattern. **Source observed** means presence only. **Unit only** retains the historical label for software/API evidence. **Unresolved** includes known primary failures even if a reviewed alternative corrected one source. **Not validated** remains untested. Every full-pattern acceptance criterion below still requires broader original-source validation.",
+        "",
+        "P0 cases can silently change a fact, relationship, qualifier, scope or citation. P1 cases focus on availability or explicitly unsupported content. Priority is a proposed engineering order, not severity measured in a benchmark.",
+        "",
+        "See [the validation plan](docs/CORNER_CASE_VALIDATION_PLAN.md) for priorities, metrics, original-source requirements and compound testing. Machine-readable rows and evidence digests are in [coverage.json](benchmarks/corner_cases/coverage.json).",
         "",
     ]
-    for group in CASES:
+    for group in dict.fromkeys(row["group"] for row in rows):
         lines.extend(
             [
                 "## " + group,
                 "",
-                "| ID | Challenge | Evidence state | Handling or boundary |",
-                "| --- | --- | --- | --- |",
+                "| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |",
+                "| --- | --- | --- | --- | --- | --- |",
             ]
         )
         for row in rows:
@@ -685,10 +800,25 @@ def main():
                 state = row["status"].replace("_", " ") + (
                     "; " + row["source_id"] if row["source_id"] else ""
                 )
-                lines.append(f"| {row['id']} | {row['challenge']} | {state} | {row['handling']} |")
+                lines.append(
+                    f"| {row['id']} | {row['priority']} | {row['challenge']} | {state} | {row['handling']} | {row['acceptance']} |"
+                )
         lines.append("")
-    (ROOT / "CORNER_CASES.md").write_text("\n".join(lines))
-    print(len(rows), "catalogued patterns; unvalidated cases remain explicit")
+    lines.extend(
+        [
+            "## Compound scenarios",
+            "",
+            "Each scenario below is unvalidated. Passing its ingredients separately does not pass the combination.",
+            "",
+        ]
+    )
+    for scenario in result["compound_scenarios"]:
+        lines.append(
+            f"- {scenario['id']}: {scenario['challenge']} ({', '.join(scenario['case_ids'])})."
+        )
+    (ROOT / "CORNER_CASES.md").write_text("\n".join(lines) + "\n")
+    print(len(rows), "catalogued patterns; evidence audit, not new extraction tests")
+    print(result["current_evidence_state_counts"])
 
 
 if __name__ == "__main__":

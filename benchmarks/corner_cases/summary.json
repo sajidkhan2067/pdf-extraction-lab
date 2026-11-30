@@ -1,0 +1,179 @@
+{
+  "schema": "corner-case-audit-1.0",
+  "audited_application_commit": "d01314dc992dd38229bb6fd913295f38cab97a2a",
+  "scope": "Evidence audit and acceptance plan, no new PDF extraction run",
+  "case_count": 188,
+  "legacy_status_counts": {
+    "source_observed": 37,
+    "spot_checked": 14,
+    "not_validated": 36,
+    "unit_only": 12,
+    "unresolved": 6
+  },
+  "current_evidence_state_counts": {
+    "source_observed": 39,
+    "spot_checked": 19,
+    "not_validated": 109,
+    "unit_only": 12,
+    "unresolved": 9
+  },
+  "full_pattern_acceptance_completed": 0,
+  "accuracy_claim": false,
+  "exhaustive_claim": false,
+  "compound_scenarios": [
+    {
+      "id": "X001",
+      "challenge": "Rotated scan with three columns, a sidebar and running headers",
+      "case_ids": [
+        "C023",
+        "C019",
+        "C028",
+        "C041"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X002",
+      "challenge": "Long continued table with reordered columns and footnote units",
+      "case_ids": [
+        "C134",
+        "C138",
+        "C144",
+        "C145"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X003",
+      "challenge": "Repeated table number after an appendix/document numbering restart",
+      "case_ids": [
+        "C137",
+        "C129",
+        "C172"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X004",
+      "challenge": "Split table row with duplicate keys and paired option lists",
+      "case_ids": [
+        "C066",
+        "C136",
+        "C142",
+        "C147"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X005",
+      "challenge": "Valid native digits conflict with a hidden layer and covered text",
+      "case_ids": [
+        "C110",
+        "C113",
+        "C114",
+        "C116"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X006",
+      "challenge": "English report with a non-English scanned table and short labels",
+      "case_ids": [
+        "C084",
+        "C085",
+        "C161",
+        "C162"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X007",
+      "challenge": "Rotated two-page spread with changing columns and a cropped page",
+      "case_ids": [
+        "C119",
+        "C121",
+        "C022",
+        "C025"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X008",
+      "challenge": "Merged documents with duplicate printed numbers and restarted scopes",
+      "case_ids": [
+        "C091",
+        "C172",
+        "C044"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X009",
+      "challenge": "Multiline formula candidate mixed with prose and source-scope ambiguity",
+      "case_ids": [
+        "C099",
+        "C164",
+        "C133",
+        "C170"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X010",
+      "challenge": "Long-table batch failure followed by resume with a changed source/config",
+      "case_ids": [
+        "C134",
+        "C174",
+        "C175",
+        "C173"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X011",
+      "challenge": "Correct numeric tokens with wrong headers and detached qualifiers",
+      "case_ids": [
+        "C151",
+        "C144",
+        "C145",
+        "C178"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X012",
+      "challenge": "Huge PDF with embedded attachments, oversized tables and worker failure",
+      "case_ids": [
+        "C010",
+        "C104",
+        "C148",
+        "C175"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    }
+  ]
+}

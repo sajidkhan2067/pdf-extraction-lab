@@ -1,138 +1,281 @@
 # Corner-case catalogue
 
-This is a broad failure catalogue, not an exhaustive proof. A public document containing a pattern does not establish correct extraction of that pattern. 'Spot checked' covers only the selected assertions in manual_checks.json. 'Unit only' uses model objects or API rules, never generated PDF fixtures. Untested combinations remain untested.
+Current audit: 188 named patterns plus 12 explicitly untested compound scenarios. This is an open-ended risk register, not passing tests or an exhaustive list of possible PDFs.
+
+Evidence was audited against application commit `d01314dc992dd38229bb6fd913295f38cab97a2a`. No new PDF extraction was performed in this audit. The historical MedTech snapshot under `results/medtech/coverage.json` is preserved separately.
+
+**Spot checked** means selected source facts or specifically scoped geometry/Office assertions, not the full pattern. **Source observed** means presence only. **Unit only** retains the historical label for software/API evidence. **Unresolved** includes known primary failures even if a reviewed alternative corrected one source. **Not validated** remains untested. Every full-pattern acceptance criterion below still requires broader original-source validation.
+
+P0 cases can silently change a fact, relationship, qualifier, scope or citation. P1 cases focus on availability or explicitly unsupported content. Priority is a proposed engineering order, not severity measured in a benchmark.
+
+See [the validation plan](docs/CORNER_CASE_VALIDATION_PLAN.md) for priorities, metrics, original-source requirements and compound testing. Machine-readable rows and evidence digests are in [coverage.json](benchmarks/corner_cases/coverage.json).
 
 ## Input and representation
 
-| ID | Challenge | Evidence state | Handling or boundary |
-| --- | --- | --- | --- |
-| C001 | Born-digital PDF | source observed; M004 | Native evidence and structured layout parsing. |
-| C002 | Image-only scanned PDF | spot checked; M023 | Rendered OCR; selected identifier checked against source. |
-| C003 | Native text over a large decorative background | source observed; M021 | Independent OCR disagreement; extra OCR text remains a known problem. |
-| C004 | Document mixing visible content and black bands | source observed; M017 | Dark-band review hint; no inference of blacked-out content. |
-| C005 | XFA placeholder page | source observed; M026 | Embedded XML recovery, explicitly partial. |
-| C006 | Encrypted PDF with a correct password | not validated | Password path implemented; no public password fixture used. |
-| C007 | Encrypted PDF with missing or wrong password | not validated | Explicit password-required error; not public-corpus tested. |
-| C008 | Corrupt xref or truncated object stream | not validated | Reader errors and repaired-file warning; no damaged public source benchmark. |
-| C009 | Damaged but reader-repairable PDF | not validated | Repair status reported; cannot certify recovered objects. |
-| C010 | Embedded PDF portfolio or attachments | not validated | Attachment count reported; no recursive parsing. |
-| C011 | Optional content layers | not validated | Layer existence reported; visibility-dependent content needs review. |
-| C012 | Tagged PDF logical structure conflicts with visible layout | not validated | Not a validated tag-tree fidelity implementation. |
-| C013 | Native DOCX headings and tables | not validated | Docling adapter implemented; this corpus contains only public PDFs. |
-| C014 | Legacy binary DOC | not validated | LibreOffice required; not executed here. |
-| C015 | Empty or unsupported upload | unit only | HTTP input validation checked without generating a PDF. |
-| C016 | Malformed or excessive table dimensions | unit only | Allocation bound and original-cell retention checked with model objects. |
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C001 | P1 | Born-digital PDF | source observed; M004 | Native evidence and structured layout parsing. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C002 | P1 | Image-only scanned PDF | spot checked; M023 | Rendered OCR; selected identifier checked against source. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C003 | P1 | Native text over a large decorative background | source observed; M021 | Independent OCR disagreement; extra OCR text remains a known problem. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C004 | P1 | Document mixing visible content and black bands | source observed; M017 | Dark-band review hint; no inference of blacked-out content. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C005 | P1 | XFA placeholder page | source observed; M026 | Embedded XML recovery, explicitly partial. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C006 | P1 | Encrypted PDF with a correct password | not validated | Password path implemented; no public password fixture used. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C007 | P1 | Encrypted PDF with missing or wrong password | not validated | Explicit password-required error; not public-corpus tested. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C008 | P1 | Corrupt xref or truncated object stream | not validated | Reader recovery warnings exist for M038/M044/M053/M059, but the recorded summaries do not establish this specific corrupt-xref/truncated-stream test. It remains unvalidated. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C009 | P1 | Damaged but reader-repairable PDF | source observed | Reader-warning retention and native inspection were checked; repaired content completeness is not certified. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C010 | P1 | Embedded PDF portfolio or attachments | source observed; M005 | Attachment presence is observed and flagged. Recursive attachment extraction remains unsupported. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C011 | P1 | Optional content layers | source observed; M005 | Optional-layer presence is observed and flagged. Alternate visibility states are not semantically validated. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C012 | P1 | Tagged PDF logical structure conflicts with visible layout | not validated | Not a validated tag-tree fidelity implementation. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C013 | P1 | Native DOCX headings and tables | spot checked | Three original DOCX files parsed with local Anydoc; selected heading/table counts, title, spans and native provenance checked. Arbitrary Word features remain unvalidated. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C014 | P1 | Legacy binary DOC | spot checked | One original legacy DOC parsed locally through Anydoc with three tables. LibreOffice belongs only to the optional Docling route. This is not full legacy-Word fidelity. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C015 | P1 | Empty or unsupported upload | unit only | HTTP input validation checked without generating a PDF. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
+| C016 | P1 | Malformed or excessive table dimensions | unit only | Allocation bound and original-cell retention checked with model objects. | A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ. |
 
 ## Page layout and reading order
 
-| ID | Challenge | Evidence state | Handling or boundary |
-| --- | --- | --- | --- |
-| C017 | Single-column narrative | source observed; M017 | Page-local layout with document-wide section state. |
-| C018 | Two-column text with tables and figures | spot checked; M012 | Selected left-before-right ordering checked on page 4. |
-| C019 | Three or more interleaved text columns | not validated | Recursive gutter logic exists; no independent public gold check. |
-| C020 | Landscape tabular pages | source observed; M036 | Displayed page geometry retained. |
-| C021 | Mixed page sizes in one file | not validated | Each page carries its own size; no separate gold case. |
-| C022 | Rotated native pages | not validated | Rotation mapping implemented; no public gold case in this run. |
-| C023 | Rotated scanned text | not validated | OCR routing; independent quality may flag failure; no public gold case. |
-| C024 | Skewed or warped scans | not validated | No certified deskew or dewarping implementation. |
-| C025 | CropBox differs from MediaBox | not validated | Reader display geometry used; no public gold coordinate test. |
-| C026 | Figure inserted into a text column | source observed; M012 | Retained source crop; chart semantics remain unverified. |
-| C027 | Full-width table among text | source observed; M011 | Spanning bands preserved while ordering column regions. |
-| C028 | Sidebar or floating callout overlaps body | not validated | Geometric ordering can be ambiguous; no certified relation graph. |
-| C029 | Vertical marginal text or printer marks | source observed; M012 | Retained source; may be excluded as furniture imperfectly. |
-| C030 | Background graphics resemble characters | source observed; M021 | Known extra-text defect; source review required. |
-| C031 | Large blank gaps | source observed; M004 | Blank space does not itself create a section. |
-| C032 | Overlapping text layers or exact duplicate glyphs | not validated | Not exhaustively deduplicated; underlying page evidence retained. |
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C017 | P0 | Single-column narrative | source observed; M017 | Page-local layout with document-wide section state. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C018 | P0 | Two-column text with tables and figures | spot checked; M012 | Selected research-paper column-order anchors pass after preserving Docling traversal. Arbitrary multi-column layouts remain unvalidated. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C019 | P0 | Three or more interleaved text columns | not validated | Recursive gutter logic exists; no independent public gold check. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C020 | P0 | Landscape tabular pages | source observed; M036 | Displayed page geometry retained. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C021 | P0 | Mixed page sizes in one file | not validated | Each page carries its own size; no separate gold case. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C022 | P0 | Rotated native pages | not validated | Rotated scan geometry was checked at 90/270 degrees, but the recorded rotated sources have zero native characters. Rotated native-text extraction remains unvalidated. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C023 | P0 | Rotated scanned text | spot checked; M023 | Selected printed-number OCR on five rotated scanned pages in M023/M024 was source checked. Full scan-body and table fidelity remains unvalidated. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C024 | P0 | Skewed or warped scans | not validated | No certified deskew or dewarping implementation. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C025 | P0 | CropBox differs from MediaBox | spot checked; M010 | Original M010 CropBox and display dimensions plus coordinate checks passed. Hidden/clipped content semantics are not thereby certified. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C026 | P0 | Figure inserted into a text column | source observed; M012 | Retained source crop; chart semantics remain unverified. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C027 | P0 | Full-width table among text | source observed; M011 | Spanning bands preserved while ordering column regions. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C028 | P0 | Sidebar or floating callout overlaps body | unresolved | PRISMA numbered-box scope can leak into following text. Version 0.4.3 flags and gates affected paths; correct general box-boundary recovery remains unresolved. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C029 | P0 | Vertical marginal text or printer marks | source observed; M012 | Retained source; may be excluded as furniture imperfectly. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C030 | P0 | Background graphics resemble characters | source observed; M021 | Known extra-text defect; source review required. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C031 | P0 | Large blank gaps | source observed; M004 | Blank space does not itself create a section. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
+| C032 | P0 | Overlapping text layers or exact duplicate glyphs | not validated | Not exhaustively deduplicated; underlying page evidence retained. | Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit. |
 
 ## Headings and document scope
 
-| ID | Challenge | Evidence state | Handling or boundary |
-| --- | --- | --- | --- |
-| C033 | Numbered section and subsection paths | spot checked; M014 | Selected table inherits the 1.3 heading scope. |
-| C034 | Roman-numbered sections | source observed; M006 | Parser levels and outline hints; complete hierarchy not gold-scored. |
-| C035 | Unnumbered styled headings | source observed; M004 | Model heading classification and hierarchy stage enabled. |
-| C036 | Section continuing across parser batches | spot checked; M017 | Subsection 1.4 on physical pages 8 and 9 checked. |
-| C037 | Section continues over several physical pages | source observed; M014 | Global state persists until another heading; arbitrary parentage still unverified. |
-| C038 | Forty-page uninterrupted section state | unit only | State logic tested using model objects, not generated PDFs. |
-| C039 | Excluded pages may contain missing headings | unit only | Context reset at unprocessed gaps; no invented parent continuity. |
-| C040 | Table of contents mistaken for header rows | spot checked; M004 | Contents entries retained after role repair. |
-| C041 | Running header resembles a section title | source observed; M011 | Repeated margin text and parser furniture labels suppressed. |
-| C042 | Visible heading partially lost to OCR | spot checked; M017 | The specific Annual-progress heading was recovered through rendered OCR routing and source checked. |
-| C043 | Section label inside a form grid | unresolved; M001 | Preserved cell plus warning; nested scope not automatically reconstructed. |
-| C044 | Two independent numbering schemes restart | not validated | No certified semantic disambiguation across appendices. |
-| C045 | Heading implied by meaning without typographic cues | not validated | No general semantic heading oracle. |
-| C046 | PDF bookmark points to the wrong visible heading | not validated | Exact-title outline hints only; bad bookmarks can still mislead. |
-| C047 | Heading depth skips a level | source observed; M014 | A warning exposes missing parent levels; no fabricated heading title. |
-| C048 | Paragraph continues across page break | spot checked; M014 | Pages 7 and 8 linked without replacing original blocks. |
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C033 | P0 | Numbered section and subsection paths | spot checked; M014 | Selected heading/paragraph relationships pass in MedTech and research papers. Entire section trees have not been exhaustively gold-scored. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C034 | P0 | Roman-numbered sections | source observed; M006 | Parser levels and outline hints; complete hierarchy not gold-scored. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C035 | P0 | Unnumbered styled headings | source observed; M004 | Model heading classification and hierarchy stage enabled. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C036 | P0 | Section continuing across parser batches | spot checked; M017 | Subsection 1.4 on physical pages 8 and 9 checked. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C037 | P0 | Section continues over several physical pages | source observed; M014 | Global state persists until another heading; arbitrary parentage still unverified. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C038 | P0 | Forty-page uninterrupted section state | unit only | State logic tested using model objects, not generated PDFs. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C039 | P0 | Excluded pages may contain missing headings | unit only | Context reset at unprocessed gaps; no invented parent continuity. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C040 | P0 | Table of contents mistaken for header rows | spot checked; M004 | Contents entries retained after role repair. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C041 | P0 | Running header resembles a section title | source observed; M011 | Repeated margin text and parser furniture labels suppressed. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C042 | P0 | Visible heading partially lost to OCR | spot checked; M017 | The specific Annual-progress heading was recovered through rendered OCR routing and source checked. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C043 | P0 | Section label inside a form grid | unresolved; M001 | Preserved cell plus warning; nested scope not automatically reconstructed. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C044 | P0 | Two independent numbering schemes restart | not validated | No certified semantic disambiguation across appendices. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C045 | P0 | Heading implied by meaning without typographic cues | not validated | No general semantic heading oracle. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C046 | P0 | PDF bookmark points to the wrong visible heading | not validated | Exact-title outline hints only; bad bookmarks can still mislead. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C047 | P0 | Heading depth skips a level | source observed; M014 | A warning exposes missing parent levels; no fabricated heading title. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
+| C048 | P0 | Paragraph continues across page break | spot checked; M014 | Pages 7 and 8 linked without replacing original blocks. | Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection. |
 
 ## Tables and relationships
 
-| ID | Challenge | Evidence state | Handling or boundary |
-| --- | --- | --- | --- |
-| C049 | Cover title mistaken for a small one-column table | unresolved; M004 | Title/table ambiguity is flagged; the source cells are retained rather than silently deleted. |
-| C050 | Simple component/value table | spot checked; M005 | Selected decimal values and total checked. |
-| C051 | Nested grouped column headers | spot checked; M006 | Selected mean/SD cells and header associations checked. |
-| C052 | Merged cells spanning multiple columns | spot checked; M011 | Drawn-grid agreement repairs selected profile settings. |
-| C053 | Row-spanning header cells | source observed; M011 | Native vector-grid spans retained where dimensions and text agree. |
-| C054 | Repeated headers across adjacent pages | spot checked; M014 | A specific UDI continuation assembled with per-cell source pages. |
-| C055 | Continuation without repeated headers | unresolved; M036 | Aligned fragments flagged; automatic merge withheld. |
-| C056 | Very dense multi-page fourteen-column schedule | unresolved; M020 | Layout and vector grid disagree; affected chunks blocked for Q/A. |
-| C057 | Watermark prevents table structure detection | unresolved; M005 | Table 5 omission flagged even though text coverage is high. |
-| C058 | Multiple options or subrows flattened in one cell | unresolved; M004 | Short/long alternatives flagged; pair mapping remains unverified. |
-| C059 | Blank form grid with no recovered cells | source observed; M001 | Source region retained as a finding, not an empty logical data table. |
-| C060 | Header-only form awaiting user values | source observed; M027 | No values invented for blank fields. |
-| C061 | Key/value grid misclassified as column headers | source observed; M014 | Generic model header roles can be wrong; complete form semantics unverified. |
-| C062 | Long identifiers wrapped over several lines | source observed; M007 | Raw strings and cell evidence retained; full identifier precision not scored. |
-| C063 | More than one table on a page | source observed; M012 | Separate fragment identities and source boxes. |
-| C064 | Table embedded within a figure or diagram | source observed; M012 | Source crop retained; model may use figure caption for the table region. |
-| C065 | Horizontal panels with repeated row keys | not validated | Key-based assembly implemented; no public source gold case. |
-| C066 | Row split across a page boundary | not validated | Blank-key ambiguity flags review; general row stitching not implemented. |
-| C067 | Nested table inside a table cell | not validated | Not a certified nested-table representation. |
-| C068 | Continuation after an intervening full-page image | not validated | Explicit continued marker required; not public gold-tested. |
-| C069 | A second table reuses the same caption number | not validated | Caption, scope and gap checks reduce joins; no universal guarantee. |
-| C070 | Borderless table indistinguishable from columns of prose | not validated | Learned table detection; vector fallback cannot establish its grid. |
-| C071 | Internal group heading spans an entire table | source observed; M036 | Preserved as source cells; row role may remain ambiguous. |
-| C072 | Table changes schema halfway through continuation | not validated | Schema conflict finding withholds merge. |
-| C073 | Invalid spans and overlapping grid positions | unit only | Error findings retain original cells; model-object tests. |
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C049 | P0 | Cover title mistaken for a small one-column table | unresolved; M004 | Title/table ambiguity is flagged; the source cells are retained rather than silently deleted. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C050 | P0 | Simple component/value table | spot checked; M005 | Selected decimal values and total checked. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C051 | P0 | Nested grouped column headers | spot checked; M006 | Selected mean/SD cells and header associations checked. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C052 | P0 | Merged cells spanning multiple columns | spot checked; M011 | Drawn-grid agreement repairs selected profile settings. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C053 | P0 | Row-spanning header cells | source observed; M011 | Native vector-grid spans retained where dimensions and text agree. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C054 | P0 | Repeated headers across adjacent pages | spot checked; M014 | Selected LISA and PRISMA continuations preserve original cell pages. These do not certify all repeated-header continuations. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C055 | P0 | Continuation without repeated headers | unresolved; M036 | Aligned fragments flagged; automatic merge withheld. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C056 | P0 | Very dense multi-page fourteen-column schedule | unresolved; M020 | Layout and vector grid disagree; affected chunks blocked for Q/A. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C057 | P0 | Watermark prevents table structure detection | unresolved; M005 | Primary parser still misses Advanta Table 5. A selected reviewed visual alternative recovered this example; arbitrary watermarked tables remain unresolved. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C058 | P0 | Multiple options or subrows flattened in one cell | unresolved; M004 | Selected native RAG subrows were recovered with exact glyph/row evidence. DARCO primary option relationships still flatten; reviewed visual selection only corrected the specific tested page. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C059 | P0 | Blank form grid with no recovered cells | source observed; M001 | Source region retained as a finding, not an empty logical data table. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C060 | P0 | Header-only form awaiting user values | source observed; M027 | No values invented for blank fields. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C061 | P0 | Key/value grid misclassified as column headers | source observed; M014 | Generic model header roles can be wrong; complete form semantics unverified. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C062 | P0 | Long identifiers wrapped over several lines | source observed; M007 | Raw strings and cell evidence retained; full identifier precision not scored. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C063 | P0 | More than one table on a page | source observed; M012 | Separate fragment identities and source boxes. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C064 | P0 | Table embedded within a figure or diagram | source observed; M012 | Source crop retained; model may use figure caption for the table region. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C065 | P0 | Horizontal panels with repeated row keys | not validated | Key-based assembly implemented; no public source gold case. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C066 | P0 | Row split across a page boundary | not validated | Blank-key ambiguity flags review; general row stitching not implemented. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C067 | P0 | Nested table inside a table cell | not validated | Not a certified nested-table representation. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C068 | P0 | Continuation after an intervening full-page image | not validated | Explicit continued marker required; not public gold-tested. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C069 | P0 | A second table reuses the same caption number | not validated | Caption, scope and gap checks reduce joins; no universal guarantee. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C070 | P0 | Borderless table indistinguishable from columns of prose | not validated | Learned table detection; vector fallback cannot establish its grid. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C071 | P0 | Internal group heading spans an entire table | source observed; M036 | Preserved as source cells; row role may remain ambiguous. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C072 | P0 | Table changes schema halfway through continuation | not validated | Schema conflict finding withholds merge. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
+| C073 | P0 | Invalid spans and overlapping grid positions | unit only | Error findings retain original cells; model-object tests. | Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure. |
 
 ## Text, values and OCR
 
-| ID | Challenge | Evidence state | Handling or boundary |
-| --- | --- | --- | --- |
-| C074 | Decimal values with units in a header | spot checked; M005 | Selected values and microlitre header retained. |
-| C075 | Trailing zero and mean/SD pairs | spot checked; M006 | Selected exact source strings checked. |
-| C076 | Negative signs versus typographic minus | unit only | Explicit numeric parser and source strings; no float coercion. |
-| C077 | Missing dash versus numeric zero | unit only | Missing remains distinct from zero. |
-| C078 | Locale-ambiguous numbers | unit only | Ambiguous commas/decimals rejected by numeric conversion. |
-| C079 | Inequalities, ranges and unit-bearing strings | unit only | Raw strings retained; simple numeric coercion rejects them. |
-| C080 | Spaces inside a printed number | source observed; M020 | Raw evidence retained; strict conversion refuses ambiguous spacing. |
-| C081 | Percentage, comparator and confidence range in one cell | source observed; M014 | Text retained; no certified semantic decomposition. |
-| C082 | Degree symbols and symbol labels | source observed; M012 | Original text and source crop retained. |
-| C083 | Scientific gene and variant identifiers | source observed; M007 | Selected columns checked, complete transcription not established. |
-| C084 | Multiple languages in one document | source observed; M016 | Raw text retained without translation; language hints are heuristic. |
-| C085 | Non-English scans without language packs | not validated | English OCR cannot certify them; install appropriate packs. |
-| C086 | Tiny, blurred or severely compressed print | not validated | Quality diagnostics may flag it; no comprehensive public gold corpus. |
-| C087 | Handwritten values or signature transcription | not validated | Source crop only; handwriting and identity are unverified. |
-| C088 | Handwritten signature on an otherwise typed form | source observed; M023 | Retained visually, never treated as verified identity or transcription. |
-| C089 | Correct alphabet but wrong native character mapping | not validated | Can evade bad-character tests; rendered comparison is imperfect. |
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C074 | P0 | Decimal values with units in a header | spot checked; M005 | Selected values and microlitre header retained. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C075 | P0 | Trailing zero and mean/SD pairs | spot checked; M006 | Selected exact source strings checked. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C076 | P0 | Negative signs versus typographic minus | unit only | Explicit numeric parser and source strings; no float coercion. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C077 | P0 | Missing dash versus numeric zero | unit only | Missing remains distinct from zero. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C078 | P0 | Locale-ambiguous numbers | unit only | Ambiguous commas/decimals rejected by numeric conversion. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C079 | P0 | Inequalities, ranges and unit-bearing strings | unit only | Raw strings retained; simple numeric coercion rejects them. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C080 | P0 | Spaces inside a printed number | source observed; M020 | Raw evidence retained; strict conversion refuses ambiguous spacing. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C081 | P0 | Percentage, comparator and confidence range in one cell | source observed; M014 | Text retained; no certified semantic decomposition. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C082 | P0 | Degree symbols and symbol labels | source observed; M012 | Original text and source crop retained. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C083 | P0 | Scientific gene and variant identifiers | source observed; M007 | Selected columns checked, complete transcription not established. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C084 | P0 | Multiple languages in one document | source observed; M016 | Raw text retained without translation; language hints are heuristic. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C085 | P0 | Non-English scans without language packs | not validated | English OCR cannot certify them; install appropriate packs. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C086 | P0 | Tiny, blurred or severely compressed print | not validated | Quality diagnostics may flag it; no comprehensive public gold corpus. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C087 | P0 | Handwritten values or signature transcription | not validated | Source crop only; handwriting and identity are unverified. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C088 | P0 | Handwritten signature on an otherwise typed form | source observed; M023 | Retained visually, never treated as verified identity or transcription. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
+| C089 | P0 | Correct alphabet but wrong native character mapping | not validated | Can evade bad-character tests; rendered comparison is imperfect. | Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion. |
 
 ## Evidence and operational limits
 
-| ID | Challenge | Evidence state | Handling or boundary |
-| --- | --- | --- | --- |
-| C090 | Cell still points to page 5 after merging | spot checked; M014 | Explicit original source-page assertion and browser inspection. |
-| C091 | Printed pagination differs from physical page count | source observed; M017 | Citations use physical pages; printed numbers are source text. |
-| C092 | Document is marked revoked or outdated | source observed; M005 | Source text preserved; corpus membership is not a clinical-use endorsement. |
-| C093 | Document version and certificate dates | source observed; M021 | Source hashes prevent silent replacement; selected dates checked. |
-| C094 | Conditional XFA visibility and computed fields | source observed; M026 | Explicit partial mode; calculations and hidden branches not executed. |
-| C095 | XFA contains base64 images and scripts | source observed; M026 | Only text-bearing fields and dataset leaves read; image/script execution excluded. |
-| C096 | AcroForm checkboxes with off or hidden states | not validated | Widget values exposed where supplied; all state semantics not gold-tested. |
-| C097 | PDF annotations affect interpretation | not validated | Annotation content preserved; no complete editorial relationship graph. |
-| C098 | Chart or isotherm values embedded in graphics | source observed; M012 | Crop and labels retained; scientific meaning not extracted as certified data. |
-| C099 | Equation, chemical structure or reaction diagram | not validated | No certified formula or chemical-semantic extraction. |
-| C100 | Document-wide source digest integrity | unit only | Every downloaded public PDF checked against its recorded SHA-256. |
-| C101 | Upload, source preview and portable exports | unit only | API exercised with an actual public PDF. |
-| C102 | Reviewer status survives reload and export | unit only | Persistence checked through the API and browser. |
-| C103 | High token recall hides a structural failure | source observed; M005 | Documented counterexample: complete-looking text without Table 5 structure. |
-| C104 | A thousand pages of full learned OCR/layout extraction | not validated | Bounded batches are implemented; this scale is not claimed as tested. |
-| C105 | All private templates and every future corner-case combination | not validated | Public proxies cannot establish this coverage or universal accuracy. |
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C090 | P0 | Cell still points to page 5 after merging | spot checked; M014 | Selected joined LISA cells retain page 5 and PRISMA item 24a retains page 8. Arbitrary split-cell source alignment is not certified. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C091 | P0 | Printed pagination differs from physical page count | spot checked; M017 | Physical pages, PDF labels and printed candidates are separate; 12 selected rendered-source checks passed. Detector counts over 2,103 pages are not all-page numbering accuracy. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C092 | P0 | Document is marked revoked or outdated | source observed; M005 | Source text preserved; corpus membership is not a clinical-use endorsement. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C093 | P0 | Document version and certificate dates | source observed; M021 | Source hashes prevent silent replacement; selected dates checked. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C094 | P0 | Conditional XFA visibility and computed fields | source observed; M026 | Explicit partial mode; calculations and hidden branches not executed. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C095 | P0 | XFA contains base64 images and scripts | source observed; M026 | Only text-bearing fields and dataset leaves read; image/script execution excluded. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C096 | P0 | AcroForm checkboxes with off or hidden states | not validated | M027/M033 retain 116/297 form/annotation blocks. Counts do not establish the specific checkbox/off/hidden-state cases or their semantics, which remain unvalidated. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C097 | P0 | PDF annotations affect interpretation | not validated | Annotation content preserved; no complete editorial relationship graph. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C098 | P0 | Chart or isotherm values embedded in graphics | source observed; M012 | Crop and labels retained; scientific meaning not extracted as certified data. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C099 | P0 | Equation, chemical structure or reaction diagram | unresolved | Four optional formula candidates were produced; one lost a constraint line. Candidates remain gated. Chemical/reaction semantics are unvalidated. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C100 | P0 | Document-wide source digest integrity | unit only | Every downloaded public PDF checked against its recorded SHA-256. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C101 | P0 | Upload, source preview and portable exports | unit only | API exercised with an actual public PDF. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C102 | P0 | Reviewer status survives reload and export | unit only | Persistence checked through the API and browser. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C103 | P0 | High token recall hides a structural failure | source observed; M005 | Documented counterexample: complete-looking text without Table 5 structure. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C104 | P0 | A thousand pages of full learned OCR/layout extraction | not validated | Bounded batches are implemented; this scale is not claimed as tested. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+| C105 | P0 | All private templates and every future corner-case combination | not validated | Public proxies cannot establish this coverage or universal accuracy. | Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented. |
+
+## PDF representation and visibility
+
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C106 | P0 | File extension, MIME and actual content disagree | not validated | Required acceptance is defined; no new original-document test is claimed. | Reject or route by validated content; never mark a non-PDF upload as successful PDF extraction. |
+| C107 | P0 | PDF has a header but no readable physical pages | not validated | Required acceptance is defined; no new original-document test is claimed. | Return an explicit unreadable/empty-file outcome, without a complete extraction manifest. |
+| C108 | P0 | Incremental updates retain older revisions of the same objects | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare against the latest rendered revision; do not index superseded values as current body content. |
+| C109 | P0 | Text consists of vector outlines with no usable text layer | not validated | Required acceptance is defined; no new original-document test is claimed. | Recognize the lack of usable native glyphs; compare OCR against an independently transcribed visible region. |
+| C110 | P0 | Valid-looking Unicode maps to the wrong visible digits | not validated | Required acceptance is defined; no new original-document test is claimed. | Exact critical digits must agree with the rendered source even when character-quality diagnostics look normal. |
+| C111 | P0 | Ligatures and compatibility normalization change source strings | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain the original string alongside normalized search text; verify symbol, identifier and unit distinctions. |
+| C112 | P0 | ActualText, tag text and visible glyphs disagree | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain distinct evidence channels and surface disagreement; do not silently treat replacement text as visible truth. |
+| C113 | P0 | A stale hidden OCR layer disagrees with the scanned image | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare visible text and native evidence; gate contradictory values and retain the source crop. |
+| C114 | P0 | A drawn black rectangle covers still-extractable native text | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep covered native text out of automatic visible-content answers; surface unresolved visibility rather than guessing. |
+| C115 | P0 | Clipping masks hide text that remains in the content stream | not validated | Required acceptance is defined; no new original-document test is claimed. | Validate extracted regions against the visible clip and preserve the reason for excluded hidden text. |
+| C116 | P0 | Transparency, white-on-white text or paint order hides glyphs | not validated | Required acceptance is defined; no new original-document test is claimed. | Distinguish visible content from hidden diagnostic evidence; a native string alone cannot certify visibility. |
+| C117 | P0 | Widget appearance and stored field value disagree | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain both appearance/state and value with their field association; require review on contradiction. |
+| C118 | P0 | UserUnit, shear or text-level rotation changes coordinates | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare source highlights with rendered glyph regions across transformations; reject invented alignment. |
+| C119 | P0 | One physical sheet contains a two-page spread or booklet | not validated | Required acceptance is defined; no new original-document test is claimed. | Preserve physical-sheet identity while ordering logical regions; do not invent physical PDF pages. |
+
+## Layout, scope and association
+
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C120 | P0 | Landscape page occurs inside a continuing portrait section | not validated | Required acceptance is defined; no new original-document test is claimed. | Check section continuity and exact source coordinates across the orientation change. |
+| C121 | P0 | Column count changes within one page | not validated | Required acceptance is defined; no new original-document test is claimed. | Source-reviewed order follows each one-, two- or three-column region without interleaving unrelated paragraphs. |
+| C122 | P0 | Book gutter, bleed-through or shadows resemble a column boundary | not validated | Required acceptance is defined; no new original-document test is claimed. | Check the complete visible text and its order; report unreadable regions instead of silently dropping them. |
+| C123 | P0 | A floating figure splits a paragraph into several wrapping regions | not validated | Required acceptance is defined; no new original-document test is claimed. | Reconstruct paragraph order while keeping figure labels separate; cite every contributing region. |
+| C124 | P0 | Publisher branding or repeated cover text outranks the actual title | not validated | Required acceptance is defined; no new original-document test is claimed. | Match the manually identified title and retain competing candidates and title evidence for review. |
+| C125 | P0 | A multiline heading is split into several parser blocks | not validated | Required acceptance is defined; no new original-document test is claimed. | Preserve the full heading and its descendants without creating spurious sibling sections. |
+| C126 | P0 | Bold prose or an inline label is promoted to a section heading | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare the heading tree with source annotation; keep the remaining paragraph in its correct scope. |
+| C127 | P0 | Negation or a conditional qualifier is lost at a line/page break | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain exact negation and qualifier text with the fact it modifies; a fluent opposite statement must fail. |
+| C128 | P0 | A truncated or hyphenated heading changes subsequent section scope | not validated | Required acceptance is defined; no new original-document test is claimed. | Check both heading text and all affected membership boundaries against source-reviewed scope. |
+| C129 | P0 | Appendices or references restart a numbering scheme | not validated | Required acceptance is defined; no new original-document test is claimed. | Distinguish numbering scopes and prevent a later section from inheriting an unrelated earlier parent. |
+| C130 | P0 | Footnote anchor and explanation are in different columns or pages | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain the anchor-to-note relation and both source locations; do not append the note to unrelated prose. |
+| C131 | P0 | Bibliography columns and DOI links resemble normal body sections | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep references and link evidence identifiable; validate order and prevent accidental section-state changes. |
+| C132 | P0 | List items continue over pages with repeated or missing numbering | not validated | Required acceptance is defined; no new original-document test is claimed. | Preserve list nesting, item identity and continuation without fabricating missing steps. |
+| C133 | P0 | Code or equation indentation is interpreted as ordinary prose | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain meaningful line structure and source type; unverified semantics remain reviewable. |
+
+## Table continuity and meaning
+
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C134 | P0 | A table spans many pages and crosses parser-batch boundaries | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare all annotated rows, cells, headers and source pages before and after every batch boundary. |
+| C135 | P0 | A continued table changes width, header depth or units | not validated | Required acceptance is defined; no new original-document test is claimed. | Join only with supported schema correspondence; retain changed units and flag ambiguous fragments. |
+| C136 | P0 | A row splits across pages while the second fragment repeats its key | not validated | Required acceptance is defined; no new original-document test is claimed. | Associate fragments only with source evidence; distinguish a continued row from a distinct duplicate-key row. |
+| C137 | P0 | Two nearby unrelated tables reuse the same caption identifier | not validated | Required acceptance is defined; no new original-document test is claimed. | A negative source pair must remain separate even if caption text, column count and position match. |
+| C138 | P0 | Continued-table columns are reordered rather than merely resized | not validated | Required acceptance is defined; no new original-document test is claimed. | Verify value-to-header correspondence; do not append rows by positional column count alone. |
+| C139 | P0 | Uncaptioned continuation is interrupted by prose or a full-page figure | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain unjoined fragments unless source evidence supports identity and schema; no silent cross-table merge. |
+| C140 | P0 | Table notes or a spanning explanation are mistaken for data rows | not validated | Required acceptance is defined; no new original-document test is claimed. | Preserve note scope separately from data and totals; no spurious numeric record should be created. |
+| C141 | P0 | Blank, ditto and carry-forward cells have different meanings | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep original missingness markers; infer inherited values only as separately labelled, reviewed derivations. |
+| C142 | P0 | One cell contains paired option/value lists of unequal length | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain the original pairing evidence and flag ambiguity rather than aligning lists by guessed order. |
+| C143 | P0 | Repeated group headings or subtotals are removed as duplicate headers | not validated | Required acceptance is defined; no new original-document test is claimed. | Source-reviewed group boundaries, subtotal roles and all original values remain available. |
+| C144 | P0 | Units come from a row group, caption or remote footnote | not validated | Required acceptance is defined; no new original-document test is claimed. | Every value carries the supported unit scope and source; missing scope remains explicitly unknown. |
+| C145 | P0 | A footnote changes a denominator, population or measurement definition | not validated | Required acceptance is defined; no new original-document test is claimed. | Associate the qualifier with all affected values; numeric equality without its qualifier must not pass. |
+| C146 | P0 | A matrix has interacting row groups and nested column groups | not validated | Required acceptance is defined; no new original-document test is claimed. | Validate the full row-group/header path for every annotated cell, including blank header intersections. |
+| C147 | P0 | Duplicate row keys make horizontal-panel alignment ambiguous | not validated | Required acceptance is defined; no new original-document test is claimed. | Withhold the join when keys are not unique or contexts differ; preserve both original panels. |
+| C148 | P0 | An oversized table cannot be expanded into a dense grid | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain sparse source cells and an explicit unsupported-size outcome; bound memory and report partial structure. |
+| C149 | P0 | A table mixes raster cells with native text cells | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare all regions against the rendered source and avoid duplicate OCR/native values or missing cells. |
+| C150 | P0 | Diagonal or vertical headers cross several merged cells | not validated | Required acceptance is defined; no new original-document test is claimed. | Verify header association and spans from source geometry; ambiguous roles remain flagged. |
+| C151 | P0 | All numeric tokens are correct but attached to the wrong cells | not validated | Required acceptance is defined; no new original-document test is claimed. | Cell-by-cell value, row, column, group, unit and source association must match gold; token overlap alone fails. |
+
+## Critical values, language and symbols
+
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C152 | P0 | A faint decimal point turns 10.0 into 100 | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare exact visible digits and punctuation for critical values; totals or plausible ranges do not certify them. |
+| C153 | P0 | O/0, I/l/1, B/8 or S/5 are confused in identifiers | not validated | Required acceptance is defined; no new original-document test is claimed. | Compare exact source identifiers including check digits where defined; never silently substitute similar characters. |
+| C154 | P0 | Leading zeros and significant trailing zeros are dropped | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep raw identifiers and decimal strings exactly; typed conversion must remain separate and explicit. |
+| C155 | P0 | Inequalities, plus/minus, powers and scientific exponents change meaning | not validated | Required acceptance is defined; no new original-document test is claimed. | Preserve the full expression and its source relationship; unverified math cannot become a scalar answer. |
+| C156 | P0 | Micro/milli prefixes or superscript unit powers are lost | not validated | Required acceptance is defined; no new original-document test is claimed. | Verify value and unit together, including prefix case and powers; do not silently normalize different units. |
+| C157 | P0 | Parentheses mean a negative number, interval or reference | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain the raw string until context establishes its role; avoid unconditional numeric coercion. |
+| C158 | P0 | Zero, not reported, not applicable, blank and dash are conflated | not validated | Required acceptance is defined; no new original-document test is claimed. | Preserve each source missingness state and prevent missing values from being indexed as zero. |
+| C159 | P0 | A dose or range is separated from its compound unit across lines | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep both bounds, qualifiers and the complete unit associated with the same source fact. |
+| C160 | P0 | Ambiguous dates and version numbers are parsed as measurements | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep original date/version strings and record interpretation separately; no unstated locale assumption. |
+| C161 | P0 | English narrative contains a foreign-language table | not validated | Required acceptance is defined; no new original-document test is claimed. | Apply the configured metadata-only policy to the foreign body and retain title/caption evidence; test actual embedding text for leakage. |
+| C162 | P0 | Short labels and mixed locales defeat document-level language detection | not validated | Required acceptance is defined; no new original-document test is claimed. | Use explicit unknown/mixed states and reviewed policy; do not infer body-language eligibility from a few English words. |
+| C163 | P0 | Inline superscripts, subscripts or chemical notation lose attachment | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain exact source regions and semantic uncertainty; flattened text is not certified formula or chemical meaning. |
+
+## Visual and scientific content
+
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C164 | P0 | A formula model omits an entire line or term | unresolved | Observed TableFormer page-6 candidate omits the line containing 512; version 0.4.3 retains source text and reports the missing numeric literal. This is a detected remaining model defect. | Original text and source image survive; omitted source literals are flagged where detectable, and unreviewed formulas remain gated. |
+| C165 | P1 | A chart uses log scales, dual axes or colour-dependent legends | not validated | Required acceptance is defined; no new original-document test is claimed. | Validate axes, scale, series and extracted points together; retain only a crop when semantic extraction is unsupported. |
+| C166 | P1 | A medical image or screenshot carries unextracted text and labels | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep the image and its caption as evidence; distinguish visible text extraction from interpretation of medical image content. |
+| C167 | P1 | Flowchart meaning depends on arrows and decision branches | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain node/edge and branch-label relationships or declare semantics unsupported; label text alone cannot certify the process. |
+| C168 | P1 | Barcode or QR identifier disagrees with printed UDI text | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep both decoded and printed evidence with source regions and flag disagreement; no automatic choice of one value. |
+| C169 | P1 | Signature, handwritten date or stamp is mistaken for verified status | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain the visual mark and transcription uncertainty; do not infer identity, approval or current document validity. |
+
+## Provenance, retrieval and execution
+
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C170 | P0 | A title or section citation points outside its true source scope | not validated | Required acceptance is defined; no new original-document test is claimed. | Source-reviewed title, heading path and cited regions agree; valid page bounds alone are insufficient. |
+| C171 | P0 | A joined row or cell has evidence on more than one page | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep every original fragment location and do not assign the combined content only to its first page. |
+| C172 | P0 | Merged PDFs restart printed labels and document title context | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep physical positions unique and expose logical-document boundaries and duplicate printed labels without guessed lookup. |
+| C173 | P0 | The same filename is uploaded with revised content | not validated | Required acceptance is defined; no new original-document test is claimed. | A changed digest creates a new extraction generation; stale vectors and metadata cannot masquerade as the revision. |
+| C174 | P0 | Cached parsing uses different models, OCR options or preprocessing | not validated | Required acceptance is defined; no new original-document test is claimed. | Record effective model/configuration fingerprints and invalidate incompatible checkpoints; test missing-model fallback explicitly. |
+| C175 | P0 | Timeout or worker death leaves partial output looking complete | not validated | Required acceptance is defined; no new original-document test is claimed. | Report page/region completion accurately, retain evidence and block affected answers; resume must not duplicate or omit content. |
+| C176 | P0 | The parser and source renderer disagree about pages or visible regions | not validated | Required acceptance is defined; no new original-document test is claimed. | Surface the discrepancy and do not certify alignment merely because conversion returned success. |
+| C177 | P0 | Device, model revision or numerical nondeterminism changes extraction | not validated | Required acceptance is defined; no new original-document test is claimed. | Pin assets and compare independent runs by source assertions; do not infer parity from software version alone. |
+| C178 | P0 | Chunking separates a value from its unit, negation or qualifying note | not validated | Required acceptance is defined; no new original-document test is claimed. | Validate answerable facts in the actual retrieval export with all qualifiers and source associations intact. |
+| C179 | P0 | Partially selected pages or metadata-only content become full-content vectors | not validated | Required acceptance is defined; no new original-document test is claimed. | Retrieval manifests expose partial scope and the configured content policy; embedding inputs contain no excluded body. |
+| C180 | P0 | A rotated scan combines a split row, missing headers and a batch boundary | not validated | Required acceptance is defined; no new original-document test is claimed. | Use an original compound-case source with independent row/header/page gold; fail ambiguous joins and preserve incomplete scope. |
+
+## Page region grids and reading order
+
+| ID | Priority | Challenge | Evidence state | Current boundary | Required acceptance |
+| --- | --- | --- | --- | --- | --- |
+| C181 | P0 | Independent text panels form a grid of rows and columns | not validated | Required acceptance is defined; no new original-document test is claimed. | Source-reviewed panel identity and row-first or column-first order agree; do not interpret the grid automatically as a data table. |
+| C182 | P0 | Short aligned text rows are prose, addresses or author affiliations | not validated | Required acceptance is defined; no new original-document test is claimed. | Classify and order each region with source evidence; alignment alone must not create table cells or join unrelated lines. |
+| C183 | P0 | Independent articles occupy neighbouring columns | not validated | Required acceptance is defined; no new original-document test is claimed. | Keep each article's title, paragraphs and local flow separate; do not continue one article into an unrelated column. |
+| C184 | P0 | Repeated full-width bands interrupt otherwise separate columns | not validated | Required acceptance is defined; no new original-document test is claimed. | Check reading order around every heading, abstract, figure and table band; do not apply one global left-to-right or top-to-bottom sort. |
+| C185 | P0 | Several reading flows coexist inside one page region | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain flow membership and supported order edges; cross-flow text must not be merged solely by proximity. |
+| C186 | P0 | Row-first and column-first reading orders are both plausible | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain region identities and expose unresolved order for review; do not label an arbitrary flattening as verified. |
+| C187 | P0 | Gaps, indents and short wrapped lines resemble separate rows | not validated | Required acceptance is defined; no new original-document test is claimed. | Source-reviewed line-to-paragraph grouping preserves the intended sentence, qualifier and list membership. |
+| C188 | P0 | A mathematical matrix resembles an ordinary data-table grid | not validated | Required acceptance is defined; no new original-document test is claimed. | Retain matrix/formula identity and source geometry; do not assert numeric table semantics from alignment alone. |
+
+## Compound scenarios
+
+Each scenario below is unvalidated. Passing its ingredients separately does not pass the combination.
+
+- X001: Rotated scan with three columns, a sidebar and running headers (C023, C019, C028, C041).
+- X002: Long continued table with reordered columns and footnote units (C134, C138, C144, C145).
+- X003: Repeated table number after an appendix/document numbering restart (C137, C129, C172).
+- X004: Split table row with duplicate keys and paired option lists (C066, C136, C142, C147).
+- X005: Valid native digits conflict with a hidden layer and covered text (C110, C113, C114, C116).
+- X006: English report with a non-English scanned table and short labels (C084, C085, C161, C162).
+- X007: Rotated two-page spread with changing columns and a cropped page (C119, C121, C022, C025).
+- X008: Merged documents with duplicate printed numbers and restarted scopes (C091, C172, C044).
+- X009: Multiline formula candidate mixed with prose and source-scope ambiguity (C099, C164, C133, C170).
+- X010: Long-table batch failure followed by resume with a changed source/config (C134, C174, C175, C173).
+- X011: Correct numeric tokens with wrong headers and detached qualifiers (C151, C144, C145, C178).
+- X012: Huge PDF with embedded attachments, oversized tables and worker failure (C010, C104, C148, C175).

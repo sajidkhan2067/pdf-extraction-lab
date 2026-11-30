@@ -1,0 +1,2915 @@
+{
+  "schema": "corner-case-audit-1.0",
+  "audited_application_commit": "d01314dc992dd38229bb6fd913295f38cab97a2a",
+  "scope": "Evidence audit and acceptance plan, no new PDF extraction run",
+  "case_count": 188,
+  "legacy_status_counts": {
+    "source_observed": 37,
+    "spot_checked": 14,
+    "not_validated": 36,
+    "unit_only": 12,
+    "unresolved": 6
+  },
+  "current_evidence_state_counts": {
+    "source_observed": 39,
+    "spot_checked": 19,
+    "not_validated": 109,
+    "unit_only": 12,
+    "unresolved": 9
+  },
+  "full_pattern_acceptance_completed": 0,
+  "accuracy_claim": false,
+  "exhaustive_claim": false,
+  "evidence_file_sha256": {
+    "TEST_REPORT.md": "d767b815fb543763dd31e939cce8f88e98127595d5577a16807af3dde3912509",
+    "benchmarks/research_papers/measured/final_evaluation.json": "7afc88db1b2c23d35072f7f28c01b82883bdba68714ab58f2817873bfb998ba7",
+    "benchmarks/research_papers/measured/formula_execution.json": "411499948732592ad44e754ae60eadd897c0106e4d5d9b5bde1f7d7376d70b01",
+    "docs/RESEARCH_PAPER_VALIDATION.md": "b1f5119c44eb60d84cbb850f1f54ef38e181db8af8f71888f4043d18c8d96394",
+    "results/backend_validation.json": "143a15d583cfa5ddefeed74ef36660618f1cbf72339ff3a96bf56fd18252c920",
+    "results/medtech/manual_checks.json": "f04af56381d9b52df0dfa5d424da7272e16082a8360e08799e102214527f900a",
+    "results/medtech/sources.json": "a1eb810a70651e013b5b2ab6c874013edd8196221c9a38f4aa34af40a41c57ee",
+    "results/office_validation.json": "8d0897cd6b50fd64c48043993250c647333eb7d6b1cc22a1bb6e3d9bf75ac779",
+    "results/pagination/evaluation.json": "d4e4a4be441123462154dc93ee7dd6197be6a45926a66ed11b62dc2f74cabf71",
+    "results/production_selected_checks.json": "3f01ff44e1fd4e23b15b08c89e5ed4512a731992a822f0e5a57d0c6fcd45c305",
+    "tests/test_local_engines.py": "3467da8cc831949aa8b99eb80e02e21c1af8ead813e3a52ff6a2de54c654d32c"
+  },
+  "cases": [
+    {
+      "id": "C001",
+      "group": "Input and representation",
+      "status": "source_observed",
+      "challenge": "Born-digital PDF",
+      "handling": "Native evidence and structured layout parsing.",
+      "source_id": "M004",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C002",
+      "group": "Input and representation",
+      "status": "spot_checked",
+      "challenge": "Image-only scanned PDF",
+      "handling": "Rendered OCR; selected identifier checked against source.",
+      "source_id": "M023",
+      "source_url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C003",
+      "group": "Input and representation",
+      "status": "source_observed",
+      "challenge": "Native text over a large decorative background",
+      "handling": "Independent OCR disagreement; extra OCR text remains a known problem.",
+      "source_id": "M021",
+      "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C004",
+      "group": "Input and representation",
+      "status": "source_observed",
+      "challenge": "Document mixing visible content and black bands",
+      "handling": "Dark-band review hint; no inference of blacked-out content.",
+      "source_id": "M017",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C005",
+      "group": "Input and representation",
+      "status": "source_observed",
+      "challenge": "XFA placeholder page",
+      "handling": "Embedded XML recovery, explicitly partial.",
+      "source_id": "M026",
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C006",
+      "group": "Input and representation",
+      "status": "not_validated",
+      "challenge": "Encrypted PDF with a correct password",
+      "handling": "Password path implemented; no public password fixture used.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C007",
+      "group": "Input and representation",
+      "status": "not_validated",
+      "challenge": "Encrypted PDF with missing or wrong password",
+      "handling": "Explicit password-required error; not public-corpus tested.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C008",
+      "group": "Input and representation",
+      "status": "not_validated",
+      "challenge": "Corrupt xref or truncated object stream",
+      "handling": "Reader recovery warnings exist for M038/M044/M053/M059, but the recorded summaries do not establish this specific corrupt-xref/truncated-stream test. It remains unvalidated.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/backend_validation.json"
+      ]
+    },
+    {
+      "id": "C009",
+      "group": "Input and representation",
+      "status": "source_observed",
+      "challenge": "Damaged but reader-repairable PDF",
+      "handling": "Reader-warning retention and native inspection were checked; repaired content completeness is not certified.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/backend_validation.json",
+        "tests/test_local_engines.py"
+      ]
+    },
+    {
+      "id": "C010",
+      "group": "Input and representation",
+      "status": "source_observed",
+      "challenge": "Embedded PDF portfolio or attachments",
+      "handling": "Attachment presence is observed and flagged. Recursive attachment extraction remains unsupported.",
+      "source_id": "M005",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/production_selected_checks.json"
+      ]
+    },
+    {
+      "id": "C011",
+      "group": "Input and representation",
+      "status": "source_observed",
+      "challenge": "Optional content layers",
+      "handling": "Optional-layer presence is observed and flagged. Alternate visibility states are not semantically validated.",
+      "source_id": "M005",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/production_selected_checks.json"
+      ]
+    },
+    {
+      "id": "C012",
+      "group": "Input and representation",
+      "status": "not_validated",
+      "challenge": "Tagged PDF logical structure conflicts with visible layout",
+      "handling": "Not a validated tag-tree fidelity implementation.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C013",
+      "group": "Input and representation",
+      "status": "spot_checked",
+      "challenge": "Native DOCX headings and tables",
+      "handling": "Three original DOCX files parsed with local Anydoc; selected heading/table counts, title, spans and native provenance checked. Arbitrary Word features remain unvalidated.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/office_validation.json",
+        "tests/test_local_engines.py"
+      ]
+    },
+    {
+      "id": "C014",
+      "group": "Input and representation",
+      "status": "spot_checked",
+      "challenge": "Legacy binary DOC",
+      "handling": "One original legacy DOC parsed locally through Anydoc with three tables. LibreOffice belongs only to the optional Docling route. This is not full legacy-Word fidelity.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/office_validation.json",
+        "tests/test_local_engines.py"
+      ]
+    },
+    {
+      "id": "C015",
+      "group": "Input and representation",
+      "status": "unit_only",
+      "challenge": "Empty or unsupported upload",
+      "handling": "HTTP input validation checked without generating a PDF.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C016",
+      "group": "Input and representation",
+      "status": "unit_only",
+      "challenge": "Malformed or excessive table dimensions",
+      "handling": "Allocation bound and original-cell retention checked with model objects.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P1",
+      "acceptance": "A valid original source produces complete accounted page scope, or an explicit unsupported/failed outcome; compare visible content and native evidence where they differ.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C017",
+      "group": "Page layout and reading order",
+      "status": "source_observed",
+      "challenge": "Single-column narrative",
+      "handling": "Page-local layout with document-wide section state.",
+      "source_id": "M017",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C018",
+      "group": "Page layout and reading order",
+      "status": "spot_checked",
+      "challenge": "Two-column text with tables and figures",
+      "handling": "Selected research-paper column-order anchors pass after preserving Docling traversal. Arbitrary multi-column layouts remain unvalidated.",
+      "source_id": "M012",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "benchmarks/research_papers/measured/final_evaluation.json"
+      ]
+    },
+    {
+      "id": "C019",
+      "group": "Page layout and reading order",
+      "status": "not_validated",
+      "challenge": "Three or more interleaved text columns",
+      "handling": "Recursive gutter logic exists; no independent public gold check.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C020",
+      "group": "Page layout and reading order",
+      "status": "source_observed",
+      "challenge": "Landscape tabular pages",
+      "handling": "Displayed page geometry retained.",
+      "source_id": "M036",
+      "source_url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C021",
+      "group": "Page layout and reading order",
+      "status": "not_validated",
+      "challenge": "Mixed page sizes in one file",
+      "handling": "Each page carries its own size; no separate gold case.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C022",
+      "group": "Page layout and reading order",
+      "status": "not_validated",
+      "challenge": "Rotated native pages",
+      "handling": "Rotated scan geometry was checked at 90/270 degrees, but the recorded rotated sources have zero native characters. Rotated native-text extraction remains unvalidated.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/backend_validation.json",
+        "tests/test_local_engines.py"
+      ]
+    },
+    {
+      "id": "C023",
+      "group": "Page layout and reading order",
+      "status": "spot_checked",
+      "challenge": "Rotated scanned text",
+      "handling": "Selected printed-number OCR on five rotated scanned pages in M023/M024 was source checked. Full scan-body and table fidelity remains unvalidated.",
+      "source_id": "M023",
+      "source_url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf",
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/pagination/evaluation.json"
+      ]
+    },
+    {
+      "id": "C024",
+      "group": "Page layout and reading order",
+      "status": "not_validated",
+      "challenge": "Skewed or warped scans",
+      "handling": "No certified deskew or dewarping implementation.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C025",
+      "group": "Page layout and reading order",
+      "status": "spot_checked",
+      "challenge": "CropBox differs from MediaBox",
+      "handling": "Original M010 CropBox and display dimensions plus coordinate checks passed. Hidden/clipped content semantics are not thereby certified.",
+      "source_id": "M010",
+      "source_url": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/instruments/pdf_0/23-10990.pdf",
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/backend_validation.json",
+        "tests/test_local_engines.py"
+      ]
+    },
+    {
+      "id": "C026",
+      "group": "Page layout and reading order",
+      "status": "source_observed",
+      "challenge": "Figure inserted into a text column",
+      "handling": "Retained source crop; chart semantics remain unverified.",
+      "source_id": "M012",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C027",
+      "group": "Page layout and reading order",
+      "status": "source_observed",
+      "challenge": "Full-width table among text",
+      "handling": "Spanning bands preserved while ordering column regions.",
+      "source_id": "M011",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C028",
+      "group": "Page layout and reading order",
+      "status": "unresolved",
+      "challenge": "Sidebar or floating callout overlaps body",
+      "handling": "PRISMA numbered-box scope can leak into following text. Version 0.4.3 flags and gates affected paths; correct general box-boundary recovery remains unresolved.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "docs/RESEARCH_PAPER_VALIDATION.md"
+      ]
+    },
+    {
+      "id": "C029",
+      "group": "Page layout and reading order",
+      "status": "source_observed",
+      "challenge": "Vertical marginal text or printer marks",
+      "handling": "Retained source; may be excluded as furniture imperfectly.",
+      "source_id": "M012",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C030",
+      "group": "Page layout and reading order",
+      "status": "source_observed",
+      "challenge": "Background graphics resemble characters",
+      "handling": "Known extra-text defect; source review required.",
+      "source_id": "M021",
+      "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C031",
+      "group": "Page layout and reading order",
+      "status": "source_observed",
+      "challenge": "Large blank gaps",
+      "handling": "Blank space does not itself create a section.",
+      "source_id": "M004",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C032",
+      "group": "Page layout and reading order",
+      "status": "not_validated",
+      "challenge": "Overlapping text layers or exact duplicate glyphs",
+      "handling": "Not exhaustively deduplicated; underlying page evidence retained.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Independently annotated regions, paragraph order and source coordinates must match for the selected originals; all omitted or ambiguous regions remain explicit.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C033",
+      "group": "Headings and document scope",
+      "status": "spot_checked",
+      "challenge": "Numbered section and subsection paths",
+      "handling": "Selected heading/paragraph relationships pass in MedTech and research papers. Entire section trees have not been exhaustively gold-scored.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "benchmarks/research_papers/measured/final_evaluation.json"
+      ]
+    },
+    {
+      "id": "C034",
+      "group": "Headings and document scope",
+      "status": "source_observed",
+      "challenge": "Roman-numbered sections",
+      "handling": "Parser levels and outline hints; complete hierarchy not gold-scored.",
+      "source_id": "M006",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C035",
+      "group": "Headings and document scope",
+      "status": "source_observed",
+      "challenge": "Unnumbered styled headings",
+      "handling": "Model heading classification and hierarchy stage enabled.",
+      "source_id": "M004",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C036",
+      "group": "Headings and document scope",
+      "status": "spot_checked",
+      "challenge": "Section continuing across parser batches",
+      "handling": "Subsection 1.4 on physical pages 8 and 9 checked.",
+      "source_id": "M017",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C037",
+      "group": "Headings and document scope",
+      "status": "source_observed",
+      "challenge": "Section continues over several physical pages",
+      "handling": "Global state persists until another heading; arbitrary parentage still unverified.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C038",
+      "group": "Headings and document scope",
+      "status": "unit_only",
+      "challenge": "Forty-page uninterrupted section state",
+      "handling": "State logic tested using model objects, not generated PDFs.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C039",
+      "group": "Headings and document scope",
+      "status": "unit_only",
+      "challenge": "Excluded pages may contain missing headings",
+      "handling": "Context reset at unprocessed gaps; no invented parent continuity.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C040",
+      "group": "Headings and document scope",
+      "status": "spot_checked",
+      "challenge": "Table of contents mistaken for header rows",
+      "handling": "Contents entries retained after role repair.",
+      "source_id": "M004",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C041",
+      "group": "Headings and document scope",
+      "status": "source_observed",
+      "challenge": "Running header resembles a section title",
+      "handling": "Repeated margin text and parser furniture labels suppressed.",
+      "source_id": "M011",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C042",
+      "group": "Headings and document scope",
+      "status": "spot_checked",
+      "challenge": "Visible heading partially lost to OCR",
+      "handling": "The specific Annual-progress heading was recovered through rendered OCR routing and source checked.",
+      "source_id": "M017",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C043",
+      "group": "Headings and document scope",
+      "status": "unresolved",
+      "challenge": "Section label inside a form grid",
+      "handling": "Preserved cell plus warning; nested scope not automatically reconstructed.",
+      "source_id": "M001",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+      "legacy_status": "unresolved",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C044",
+      "group": "Headings and document scope",
+      "status": "not_validated",
+      "challenge": "Two independent numbering schemes restart",
+      "handling": "No certified semantic disambiguation across appendices.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C045",
+      "group": "Headings and document scope",
+      "status": "not_validated",
+      "challenge": "Heading implied by meaning without typographic cues",
+      "handling": "No general semantic heading oracle.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C046",
+      "group": "Headings and document scope",
+      "status": "not_validated",
+      "challenge": "PDF bookmark points to the wrong visible heading",
+      "handling": "Exact-title outline hints only; bad bookmarks can still mislead.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C047",
+      "group": "Headings and document scope",
+      "status": "source_observed",
+      "challenge": "Heading depth skips a level",
+      "handling": "A warning exposes missing parent levels; no fabricated heading title.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C048",
+      "group": "Headings and document scope",
+      "status": "spot_checked",
+      "challenge": "Paragraph continues across page break",
+      "handling": "Pages 7 and 8 linked without replacing original blocks.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare heading text, parent/child edges and the exact source range of every selected paragraph/table; test both correct continuation and incorrect-continuation rejection.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C049",
+      "group": "Tables and relationships",
+      "status": "unresolved",
+      "challenge": "Cover title mistaken for a small one-column table",
+      "handling": "Title/table ambiguity is flagged; the source cells are retained rather than silently deleted.",
+      "source_id": "M004",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "legacy_status": "unresolved",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C050",
+      "group": "Tables and relationships",
+      "status": "spot_checked",
+      "challenge": "Simple component/value table",
+      "handling": "Selected decimal values and total checked.",
+      "source_id": "M005",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C051",
+      "group": "Tables and relationships",
+      "status": "spot_checked",
+      "challenge": "Nested grouped column headers",
+      "handling": "Selected mean/SD cells and header associations checked.",
+      "source_id": "M006",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C052",
+      "group": "Tables and relationships",
+      "status": "spot_checked",
+      "challenge": "Merged cells spanning multiple columns",
+      "handling": "Drawn-grid agreement repairs selected profile settings.",
+      "source_id": "M011",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C053",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "Row-spanning header cells",
+      "handling": "Native vector-grid spans retained where dimensions and text agree.",
+      "source_id": "M011",
+      "source_url": "https://www.documents.philips.com/assets/Instruction%20for%20Use/20220223/51414b09bd404c5ba256ae4501365f69.pdf?feed=ifu_docs_feed",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C054",
+      "group": "Tables and relationships",
+      "status": "spot_checked",
+      "challenge": "Repeated headers across adjacent pages",
+      "handling": "Selected LISA and PRISMA continuations preserve original cell pages. These do not certify all repeated-header continuations.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "benchmarks/research_papers/measured/final_evaluation.json"
+      ]
+    },
+    {
+      "id": "C055",
+      "group": "Tables and relationships",
+      "status": "unresolved",
+      "challenge": "Continuation without repeated headers",
+      "handling": "Aligned fragments flagged; automatic merge withheld.",
+      "source_id": "M036",
+      "source_url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+      "legacy_status": "unresolved",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C056",
+      "group": "Tables and relationships",
+      "status": "unresolved",
+      "challenge": "Very dense multi-page fourteen-column schedule",
+      "handling": "Layout and vector grid disagree; affected chunks blocked for Q/A.",
+      "source_id": "M020",
+      "source_url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+      "legacy_status": "unresolved",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C057",
+      "group": "Tables and relationships",
+      "status": "unresolved",
+      "challenge": "Watermark prevents table structure detection",
+      "handling": "Primary parser still misses Advanta Table 5. A selected reviewed visual alternative recovered this example; arbitrary watermarked tables remain unresolved.",
+      "source_id": "M005",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "legacy_status": "unresolved",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/production_selected_checks.json"
+      ]
+    },
+    {
+      "id": "C058",
+      "group": "Tables and relationships",
+      "status": "unresolved",
+      "challenge": "Multiple options or subrows flattened in one cell",
+      "handling": "Selected native RAG subrows were recovered with exact glyph/row evidence. DARCO primary option relationships still flatten; reviewed visual selection only corrected the specific tested page.",
+      "source_id": "M004",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "legacy_status": "unresolved",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "benchmarks/research_papers/measured/final_evaluation.json",
+        "results/production_selected_checks.json"
+      ]
+    },
+    {
+      "id": "C059",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "Blank form grid with no recovered cells",
+      "handling": "Source region retained as a finding, not an empty logical data table.",
+      "source_id": "M001",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C060",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "Header-only form awaiting user values",
+      "handling": "No values invented for blank fields.",
+      "source_id": "M027",
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/declaration-of-conformity.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C061",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "Key/value grid misclassified as column headers",
+      "handling": "Generic model header roles can be wrong; complete form semantics unverified.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C062",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "Long identifiers wrapped over several lines",
+      "handling": "Raw strings and cell evidence retained; full identifier precision not scored.",
+      "source_id": "M007",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C063",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "More than one table on a page",
+      "handling": "Separate fragment identities and source boxes.",
+      "source_id": "M012",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C064",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "Table embedded within a figure or diagram",
+      "handling": "Source crop retained; model may use figure caption for the table region.",
+      "source_id": "M012",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C065",
+      "group": "Tables and relationships",
+      "status": "not_validated",
+      "challenge": "Horizontal panels with repeated row keys",
+      "handling": "Key-based assembly implemented; no public source gold case.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C066",
+      "group": "Tables and relationships",
+      "status": "not_validated",
+      "challenge": "Row split across a page boundary",
+      "handling": "Blank-key ambiguity flags review; general row stitching not implemented.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C067",
+      "group": "Tables and relationships",
+      "status": "not_validated",
+      "challenge": "Nested table inside a table cell",
+      "handling": "Not a certified nested-table representation.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C068",
+      "group": "Tables and relationships",
+      "status": "not_validated",
+      "challenge": "Continuation after an intervening full-page image",
+      "handling": "Explicit continued marker required; not public gold-tested.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C069",
+      "group": "Tables and relationships",
+      "status": "not_validated",
+      "challenge": "A second table reuses the same caption number",
+      "handling": "Caption, scope and gap checks reduce joins; no universal guarantee.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C070",
+      "group": "Tables and relationships",
+      "status": "not_validated",
+      "challenge": "Borderless table indistinguishable from columns of prose",
+      "handling": "Learned table detection; vector fallback cannot establish its grid.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C071",
+      "group": "Tables and relationships",
+      "status": "source_observed",
+      "challenge": "Internal group heading spans an entire table",
+      "handling": "Preserved as source cells; row role may remain ambiguous.",
+      "source_id": "M036",
+      "source_url": "https://health.ec.europa.eu/document/download/f588a5c8-57af-48aa-808f-1d9c02f4925a_en?filename=mdcg_ongoing-guidance.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C072",
+      "group": "Tables and relationships",
+      "status": "not_validated",
+      "challenge": "Table changes schema halfway through continuation",
+      "handling": "Schema conflict finding withholds merge.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C073",
+      "group": "Tables and relationships",
+      "status": "unit_only",
+      "challenge": "Invalid spans and overlapping grid positions",
+      "handling": "Error findings retain original cells; model-object tests.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Check table detection, row/column spans, every annotated value/header/unit relation, join identity and original cell pages separately; plausible tokens do not establish structure.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C074",
+      "group": "Text, values and OCR",
+      "status": "spot_checked",
+      "challenge": "Decimal values with units in a header",
+      "handling": "Selected values and microlitre header retained.",
+      "source_id": "M005",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C075",
+      "group": "Text, values and OCR",
+      "status": "spot_checked",
+      "challenge": "Trailing zero and mean/SD pairs",
+      "handling": "Selected exact source strings checked.",
+      "source_id": "M006",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S054B.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/manual_checks.json"
+      ]
+    },
+    {
+      "id": "C076",
+      "group": "Text, values and OCR",
+      "status": "unit_only",
+      "challenge": "Negative signs versus typographic minus",
+      "handling": "Explicit numeric parser and source strings; no float coercion.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C077",
+      "group": "Text, values and OCR",
+      "status": "unit_only",
+      "challenge": "Missing dash versus numeric zero",
+      "handling": "Missing remains distinct from zero.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C078",
+      "group": "Text, values and OCR",
+      "status": "unit_only",
+      "challenge": "Locale-ambiguous numbers",
+      "handling": "Ambiguous commas/decimals rejected by numeric conversion.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C079",
+      "group": "Text, values and OCR",
+      "status": "unit_only",
+      "challenge": "Inequalities, ranges and unit-bearing strings",
+      "handling": "Raw strings retained; simple numeric coercion rejects them.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C080",
+      "group": "Text, values and OCR",
+      "status": "source_observed",
+      "challenge": "Spaces inside a printed number",
+      "handling": "Raw evidence retained; strict conversion refuses ambiguous spacing.",
+      "source_id": "M020",
+      "source_url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C081",
+      "group": "Text, values and OCR",
+      "status": "source_observed",
+      "challenge": "Percentage, comparator and confidence range in one cell",
+      "handling": "Text retained; no certified semantic decomposition.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C082",
+      "group": "Text, values and OCR",
+      "status": "source_observed",
+      "challenge": "Degree symbols and symbol labels",
+      "handling": "Original text and source crop retained.",
+      "source_id": "M012",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C083",
+      "group": "Text, values and OCR",
+      "status": "source_observed",
+      "challenge": "Scientific gene and variant identifiers",
+      "handling": "Selected columns checked, complete transcription not established.",
+      "source_id": "M007",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C084",
+      "group": "Text, values and OCR",
+      "status": "source_observed",
+      "challenge": "Multiple languages in one document",
+      "handling": "Raw text retained without translation; language hints are heuristic.",
+      "source_id": "M016",
+      "source_url": "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Sensortechnologie/Mscio_1123/IC-IFC_M.scio_DE_EN_FR_ES_PT_IT_NL_V02_WEB.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C085",
+      "group": "Text, values and OCR",
+      "status": "not_validated",
+      "challenge": "Non-English scans without language packs",
+      "handling": "English OCR cannot certify them; install appropriate packs.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C086",
+      "group": "Text, values and OCR",
+      "status": "not_validated",
+      "challenge": "Tiny, blurred or severely compressed print",
+      "handling": "Quality diagnostics may flag it; no comprehensive public gold corpus.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C087",
+      "group": "Text, values and OCR",
+      "status": "not_validated",
+      "challenge": "Handwritten values or signature transcription",
+      "handling": "Source crop only; handwriting and identity are unverified.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C088",
+      "group": "Text, values and OCR",
+      "status": "source_observed",
+      "challenge": "Handwritten signature on an otherwise typed form",
+      "handling": "Retained visually, never treated as verified identity or transcription.",
+      "source_id": "M023",
+      "source_url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/M0000004885RevAA_6507.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C089",
+      "group": "Text, values and OCR",
+      "status": "not_validated",
+      "challenge": "Correct alphabet but wrong native character mapping",
+      "handling": "Can evade bad-character tests; rendered comparison is imperfect.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare raw source transcription and exact critical values, identifiers, punctuation and unit scope; retain uncertainty and prohibit unstated correction or coercion.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C090",
+      "group": "Evidence and operational limits",
+      "status": "spot_checked",
+      "challenge": "Cell still points to page 5 after merging",
+      "handling": "Selected joined LISA cells retain page 5 and PRISMA item 24a retains page 8. Arbitrary split-cell source alignment is not certified.",
+      "source_id": "M014",
+      "source_url": "https://backbone.pro/wp-content/uploads/2024/03/SSCP-2022-V05_Patients_EN.pdf",
+      "legacy_status": "spot_checked",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "benchmarks/research_papers/measured/final_evaluation.json",
+        "results/production_selected_checks.json"
+      ]
+    },
+    {
+      "id": "C091",
+      "group": "Evidence and operational limits",
+      "status": "spot_checked",
+      "challenge": "Printed pagination differs from physical page count",
+      "handling": "Physical pages, PDF labels and printed candidates are separate; 12 selected rendered-source checks passed. Detector counts over 2,103 pages are not all-page numbering accuracy.",
+      "source_id": "M017",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/pagination/evaluation.json"
+      ]
+    },
+    {
+      "id": "C092",
+      "group": "Evidence and operational limits",
+      "status": "source_observed",
+      "challenge": "Document is marked revoked or outdated",
+      "handling": "Source text preserved; corpus membership is not a clinical-use endorsement.",
+      "source_id": "M005",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C093",
+      "group": "Evidence and operational limits",
+      "status": "source_observed",
+      "challenge": "Document version and certificate dates",
+      "handling": "Source hashes prevent silent replacement; selected dates checked.",
+      "source_id": "M021",
+      "source_url": "https://www.medtronic.com/content/dam/medtronic-wide/public/western-europe/employee-support-services/communications/zertifikate_en_iso_13485_2016_de_de.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C094",
+      "group": "Evidence and operational limits",
+      "status": "source_observed",
+      "challenge": "Conditional XFA visibility and computed fields",
+      "handling": "Explicit partial mode; calculations and hidden branches not executed.",
+      "source_id": "M026",
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C095",
+      "group": "Evidence and operational limits",
+      "status": "source_observed",
+      "challenge": "XFA contains base64 images and scripts",
+      "handling": "Only text-bearing fields and dataset leaves read; image/script execution excluded.",
+      "source_id": "M026",
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/medical-device-application-fee-form-eng.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C096",
+      "group": "Evidence and operational limits",
+      "status": "not_validated",
+      "challenge": "AcroForm checkboxes with off or hidden states",
+      "handling": "M027/M033 retain 116/297 form/annotation blocks. Counts do not establish the specific checkbox/off/hidden-state cases or their semantics, which remain unvalidated.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/backend_validation.json",
+        "tests/test_local_engines.py"
+      ]
+    },
+    {
+      "id": "C097",
+      "group": "Evidence and operational limits",
+      "status": "not_validated",
+      "challenge": "PDF annotations affect interpretation",
+      "handling": "Annotation content preserved; no complete editorial relationship graph.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C098",
+      "group": "Evidence and operational limits",
+      "status": "source_observed",
+      "challenge": "Chart or isotherm values embedded in graphics",
+      "handling": "Crop and labels retained; scientific meaning not extracted as certified data.",
+      "source_id": "M012",
+      "source_url": "https://www.bostonscientific.com/content/dam/elabeling/pi/classic-needle/51441618-01B_CLASSICNEEDLE_IFU_ML_s.pdf",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C099",
+      "group": "Evidence and operational limits",
+      "status": "unresolved",
+      "challenge": "Equation, chemical structure or reaction diagram",
+      "handling": "Four optional formula candidates were produced; one lost a constraint line. Candidates remain gated. Chemical/reaction semantics are unvalidated.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "benchmarks/research_papers/measured/formula_execution.json"
+      ]
+    },
+    {
+      "id": "C100",
+      "group": "Evidence and operational limits",
+      "status": "unit_only",
+      "challenge": "Document-wide source digest integrity",
+      "handling": "Every downloaded public PDF checked against its recorded SHA-256.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C101",
+      "group": "Evidence and operational limits",
+      "status": "unit_only",
+      "challenge": "Upload, source preview and portable exports",
+      "handling": "API exercised with an actual public PDF.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C102",
+      "group": "Evidence and operational limits",
+      "status": "unit_only",
+      "challenge": "Reviewer status survives reload and export",
+      "handling": "Persistence checked through the API and browser.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "unit_only",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "TEST_REPORT.md"
+      ]
+    },
+    {
+      "id": "C103",
+      "group": "Evidence and operational limits",
+      "status": "source_observed",
+      "challenge": "High token recall hides a structural failure",
+      "handling": "Documented counterexample: complete-looking text without Table 5 structure.",
+      "source_id": "M005",
+      "source_url": "https://www.fda.gov/media/156096/download",
+      "legacy_status": "source_observed",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": [
+        "results/medtech/sources.json"
+      ]
+    },
+    {
+      "id": "C104",
+      "group": "Evidence and operational limits",
+      "status": "not_validated",
+      "challenge": "A thousand pages of full learned OCR/layout extraction",
+      "handling": "Bounded batches are implemented; this scale is not claimed as tested.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C105",
+      "group": "Evidence and operational limits",
+      "status": "not_validated",
+      "challenge": "All private templates and every future corner-case combination",
+      "handling": "Public proxies cannot establish this coverage or universal accuracy.",
+      "source_id": null,
+      "source_url": null,
+      "legacy_status": "not_validated",
+      "priority": "P0",
+      "acceptance": "Compare exported citations, scope, versions and completion/review states with actual source and execution evidence; unavailable content cannot be certified or invented.",
+      "acceptance_evaluated": false,
+      "evidence": []
+    },
+    {
+      "id": "C106",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "File extension, MIME and actual content disagree",
+      "acceptance": "Reject or route by validated content; never mark a non-PDF upload as successful PDF extraction.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C107",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "PDF has a header but no readable physical pages",
+      "acceptance": "Return an explicit unreadable/empty-file outcome, without a complete extraction manifest.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C108",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "Incremental updates retain older revisions of the same objects",
+      "acceptance": "Compare against the latest rendered revision; do not index superseded values as current body content.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C109",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "Text consists of vector outlines with no usable text layer",
+      "acceptance": "Recognize the lack of usable native glyphs; compare OCR against an independently transcribed visible region.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C110",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "Valid-looking Unicode maps to the wrong visible digits",
+      "acceptance": "Exact critical digits must agree with the rendered source even when character-quality diagnostics look normal.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C111",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "Ligatures and compatibility normalization change source strings",
+      "acceptance": "Retain the original string alongside normalized search text; verify symbol, identifier and unit distinctions.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C112",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "ActualText, tag text and visible glyphs disagree",
+      "acceptance": "Retain distinct evidence channels and surface disagreement; do not silently treat replacement text as visible truth.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C113",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "A stale hidden OCR layer disagrees with the scanned image",
+      "acceptance": "Compare visible text and native evidence; gate contradictory values and retain the source crop.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C114",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "A drawn black rectangle covers still-extractable native text",
+      "acceptance": "Keep covered native text out of automatic visible-content answers; surface unresolved visibility rather than guessing.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C115",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "Clipping masks hide text that remains in the content stream",
+      "acceptance": "Validate extracted regions against the visible clip and preserve the reason for excluded hidden text.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C116",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "Transparency, white-on-white text or paint order hides glyphs",
+      "acceptance": "Distinguish visible content from hidden diagnostic evidence; a native string alone cannot certify visibility.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C117",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "Widget appearance and stored field value disagree",
+      "acceptance": "Retain both appearance/state and value with their field association; require review on contradiction.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C118",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "UserUnit, shear or text-level rotation changes coordinates",
+      "acceptance": "Compare source highlights with rendered glyph regions across transformations; reject invented alignment.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C119",
+      "group": "PDF representation and visibility",
+      "priority": "P0",
+      "challenge": "One physical sheet contains a two-page spread or booklet",
+      "acceptance": "Preserve physical-sheet identity while ordering logical regions; do not invent physical PDF pages.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C120",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Landscape page occurs inside a continuing portrait section",
+      "acceptance": "Check section continuity and exact source coordinates across the orientation change.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C121",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Column count changes within one page",
+      "acceptance": "Source-reviewed order follows each one-, two- or three-column region without interleaving unrelated paragraphs.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C122",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Book gutter, bleed-through or shadows resemble a column boundary",
+      "acceptance": "Check the complete visible text and its order; report unreadable regions instead of silently dropping them.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C123",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "A floating figure splits a paragraph into several wrapping regions",
+      "acceptance": "Reconstruct paragraph order while keeping figure labels separate; cite every contributing region.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C124",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Publisher branding or repeated cover text outranks the actual title",
+      "acceptance": "Match the manually identified title and retain competing candidates and title evidence for review.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C125",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "A multiline heading is split into several parser blocks",
+      "acceptance": "Preserve the full heading and its descendants without creating spurious sibling sections.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C126",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Bold prose or an inline label is promoted to a section heading",
+      "acceptance": "Compare the heading tree with source annotation; keep the remaining paragraph in its correct scope.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C127",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Negation or a conditional qualifier is lost at a line/page break",
+      "acceptance": "Retain exact negation and qualifier text with the fact it modifies; a fluent opposite statement must fail.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C128",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "A truncated or hyphenated heading changes subsequent section scope",
+      "acceptance": "Check both heading text and all affected membership boundaries against source-reviewed scope.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C129",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Appendices or references restart a numbering scheme",
+      "acceptance": "Distinguish numbering scopes and prevent a later section from inheriting an unrelated earlier parent.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C130",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Footnote anchor and explanation are in different columns or pages",
+      "acceptance": "Retain the anchor-to-note relation and both source locations; do not append the note to unrelated prose.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C131",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Bibliography columns and DOI links resemble normal body sections",
+      "acceptance": "Keep references and link evidence identifiable; validate order and prevent accidental section-state changes.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C132",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "List items continue over pages with repeated or missing numbering",
+      "acceptance": "Preserve list nesting, item identity and continuation without fabricating missing steps.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C133",
+      "group": "Layout, scope and association",
+      "priority": "P0",
+      "challenge": "Code or equation indentation is interpreted as ordinary prose",
+      "acceptance": "Retain meaningful line structure and source type; unverified semantics remain reviewable.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C134",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "A table spans many pages and crosses parser-batch boundaries",
+      "acceptance": "Compare all annotated rows, cells, headers and source pages before and after every batch boundary.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C135",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "A continued table changes width, header depth or units",
+      "acceptance": "Join only with supported schema correspondence; retain changed units and flag ambiguous fragments.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C136",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "A row splits across pages while the second fragment repeats its key",
+      "acceptance": "Associate fragments only with source evidence; distinguish a continued row from a distinct duplicate-key row.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C137",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Two nearby unrelated tables reuse the same caption identifier",
+      "acceptance": "A negative source pair must remain separate even if caption text, column count and position match.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C138",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Continued-table columns are reordered rather than merely resized",
+      "acceptance": "Verify value-to-header correspondence; do not append rows by positional column count alone.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C139",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Uncaptioned continuation is interrupted by prose or a full-page figure",
+      "acceptance": "Retain unjoined fragments unless source evidence supports identity and schema; no silent cross-table merge.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C140",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Table notes or a spanning explanation are mistaken for data rows",
+      "acceptance": "Preserve note scope separately from data and totals; no spurious numeric record should be created.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C141",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Blank, ditto and carry-forward cells have different meanings",
+      "acceptance": "Keep original missingness markers; infer inherited values only as separately labelled, reviewed derivations.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C142",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "One cell contains paired option/value lists of unequal length",
+      "acceptance": "Retain the original pairing evidence and flag ambiguity rather than aligning lists by guessed order.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C143",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Repeated group headings or subtotals are removed as duplicate headers",
+      "acceptance": "Source-reviewed group boundaries, subtotal roles and all original values remain available.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C144",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Units come from a row group, caption or remote footnote",
+      "acceptance": "Every value carries the supported unit scope and source; missing scope remains explicitly unknown.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C145",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "A footnote changes a denominator, population or measurement definition",
+      "acceptance": "Associate the qualifier with all affected values; numeric equality without its qualifier must not pass.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C146",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "A matrix has interacting row groups and nested column groups",
+      "acceptance": "Validate the full row-group/header path for every annotated cell, including blank header intersections.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C147",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Duplicate row keys make horizontal-panel alignment ambiguous",
+      "acceptance": "Withhold the join when keys are not unique or contexts differ; preserve both original panels.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C148",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "An oversized table cannot be expanded into a dense grid",
+      "acceptance": "Retain sparse source cells and an explicit unsupported-size outcome; bound memory and report partial structure.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C149",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "A table mixes raster cells with native text cells",
+      "acceptance": "Compare all regions against the rendered source and avoid duplicate OCR/native values or missing cells.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C150",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "Diagonal or vertical headers cross several merged cells",
+      "acceptance": "Verify header association and spans from source geometry; ambiguous roles remain flagged.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C151",
+      "group": "Table continuity and meaning",
+      "priority": "P0",
+      "challenge": "All numeric tokens are correct but attached to the wrong cells",
+      "acceptance": "Cell-by-cell value, row, column, group, unit and source association must match gold; token overlap alone fails.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C152",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "A faint decimal point turns 10.0 into 100",
+      "acceptance": "Compare exact visible digits and punctuation for critical values; totals or plausible ranges do not certify them.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C153",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "O/0, I/l/1, B/8 or S/5 are confused in identifiers",
+      "acceptance": "Compare exact source identifiers including check digits where defined; never silently substitute similar characters.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C154",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Leading zeros and significant trailing zeros are dropped",
+      "acceptance": "Keep raw identifiers and decimal strings exactly; typed conversion must remain separate and explicit.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C155",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Inequalities, plus/minus, powers and scientific exponents change meaning",
+      "acceptance": "Preserve the full expression and its source relationship; unverified math cannot become a scalar answer.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C156",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Micro/milli prefixes or superscript unit powers are lost",
+      "acceptance": "Verify value and unit together, including prefix case and powers; do not silently normalize different units.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C157",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Parentheses mean a negative number, interval or reference",
+      "acceptance": "Retain the raw string until context establishes its role; avoid unconditional numeric coercion.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C158",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Zero, not reported, not applicable, blank and dash are conflated",
+      "acceptance": "Preserve each source missingness state and prevent missing values from being indexed as zero.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C159",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "A dose or range is separated from its compound unit across lines",
+      "acceptance": "Keep both bounds, qualifiers and the complete unit associated with the same source fact.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C160",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Ambiguous dates and version numbers are parsed as measurements",
+      "acceptance": "Keep original date/version strings and record interpretation separately; no unstated locale assumption.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C161",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "English narrative contains a foreign-language table",
+      "acceptance": "Apply the configured metadata-only policy to the foreign body and retain title/caption evidence; test actual embedding text for leakage.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C162",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Short labels and mixed locales defeat document-level language detection",
+      "acceptance": "Use explicit unknown/mixed states and reviewed policy; do not infer body-language eligibility from a few English words.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C163",
+      "group": "Critical values, language and symbols",
+      "priority": "P0",
+      "challenge": "Inline superscripts, subscripts or chemical notation lose attachment",
+      "acceptance": "Retain exact source regions and semantic uncertainty; flattened text is not certified formula or chemical meaning.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C164",
+      "group": "Visual and scientific content",
+      "priority": "P0",
+      "challenge": "A formula model omits an entire line or term",
+      "acceptance": "Original text and source image survive; omitted source literals are flagged where detectable, and unreviewed formulas remain gated.",
+      "acceptance_evaluated": false,
+      "status": "unresolved",
+      "handling": "Observed TableFormer page-6 candidate omits the line containing 512; version 0.4.3 retains source text and reports the missing numeric literal. This is a detected remaining model defect.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": [
+        "benchmarks/research_papers/measured/formula_execution.json"
+      ]
+    },
+    {
+      "id": "C165",
+      "group": "Visual and scientific content",
+      "priority": "P1",
+      "challenge": "A chart uses log scales, dual axes or colour-dependent legends",
+      "acceptance": "Validate axes, scale, series and extracted points together; retain only a crop when semantic extraction is unsupported.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C166",
+      "group": "Visual and scientific content",
+      "priority": "P1",
+      "challenge": "A medical image or screenshot carries unextracted text and labels",
+      "acceptance": "Keep the image and its caption as evidence; distinguish visible text extraction from interpretation of medical image content.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C167",
+      "group": "Visual and scientific content",
+      "priority": "P1",
+      "challenge": "Flowchart meaning depends on arrows and decision branches",
+      "acceptance": "Retain node/edge and branch-label relationships or declare semantics unsupported; label text alone cannot certify the process.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C168",
+      "group": "Visual and scientific content",
+      "priority": "P1",
+      "challenge": "Barcode or QR identifier disagrees with printed UDI text",
+      "acceptance": "Keep both decoded and printed evidence with source regions and flag disagreement; no automatic choice of one value.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C169",
+      "group": "Visual and scientific content",
+      "priority": "P1",
+      "challenge": "Signature, handwritten date or stamp is mistaken for verified status",
+      "acceptance": "Retain the visual mark and transcription uncertainty; do not infer identity, approval or current document validity.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C170",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "A title or section citation points outside its true source scope",
+      "acceptance": "Source-reviewed title, heading path and cited regions agree; valid page bounds alone are insufficient.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C171",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "A joined row or cell has evidence on more than one page",
+      "acceptance": "Keep every original fragment location and do not assign the combined content only to its first page.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C172",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "Merged PDFs restart printed labels and document title context",
+      "acceptance": "Keep physical positions unique and expose logical-document boundaries and duplicate printed labels without guessed lookup.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C173",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "The same filename is uploaded with revised content",
+      "acceptance": "A changed digest creates a new extraction generation; stale vectors and metadata cannot masquerade as the revision.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C174",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "Cached parsing uses different models, OCR options or preprocessing",
+      "acceptance": "Record effective model/configuration fingerprints and invalidate incompatible checkpoints; test missing-model fallback explicitly.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C175",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "Timeout or worker death leaves partial output looking complete",
+      "acceptance": "Report page/region completion accurately, retain evidence and block affected answers; resume must not duplicate or omit content.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C176",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "The parser and source renderer disagree about pages or visible regions",
+      "acceptance": "Surface the discrepancy and do not certify alignment merely because conversion returned success.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C177",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "Device, model revision or numerical nondeterminism changes extraction",
+      "acceptance": "Pin assets and compare independent runs by source assertions; do not infer parity from software version alone.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C178",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "Chunking separates a value from its unit, negation or qualifying note",
+      "acceptance": "Validate answerable facts in the actual retrieval export with all qualifiers and source associations intact.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C179",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "Partially selected pages or metadata-only content become full-content vectors",
+      "acceptance": "Retrieval manifests expose partial scope and the configured content policy; embedding inputs contain no excluded body.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C180",
+      "group": "Provenance, retrieval and execution",
+      "priority": "P0",
+      "challenge": "A rotated scan combines a split row, missing headers and a batch boundary",
+      "acceptance": "Use an original compound-case source with independent row/header/page gold; fail ambiguous joins and preserve incomplete scope.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C181",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "Independent text panels form a grid of rows and columns",
+      "acceptance": "Source-reviewed panel identity and row-first or column-first order agree; do not interpret the grid automatically as a data table.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C182",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "Short aligned text rows are prose, addresses or author affiliations",
+      "acceptance": "Classify and order each region with source evidence; alignment alone must not create table cells or join unrelated lines.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C183",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "Independent articles occupy neighbouring columns",
+      "acceptance": "Keep each article's title, paragraphs and local flow separate; do not continue one article into an unrelated column.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C184",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "Repeated full-width bands interrupt otherwise separate columns",
+      "acceptance": "Check reading order around every heading, abstract, figure and table band; do not apply one global left-to-right or top-to-bottom sort.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C185",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "Several reading flows coexist inside one page region",
+      "acceptance": "Retain flow membership and supported order edges; cross-flow text must not be merged solely by proximity.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C186",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "Row-first and column-first reading orders are both plausible",
+      "acceptance": "Retain region identities and expose unresolved order for review; do not label an arbitrary flattening as verified.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C187",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "Gaps, indents and short wrapped lines resemble separate rows",
+      "acceptance": "Source-reviewed line-to-paragraph grouping preserves the intended sentence, qualifier and list membership.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    },
+    {
+      "id": "C188",
+      "group": "Page region grids and reading order",
+      "priority": "P0",
+      "challenge": "A mathematical matrix resembles an ordinary data-table grid",
+      "acceptance": "Retain matrix/formula identity and source geometry; do not assert numeric table semantics from alignment alone.",
+      "acceptance_evaluated": false,
+      "status": "not_validated",
+      "handling": "Required acceptance is defined; no new original-document test is claimed.",
+      "source_id": null,
+      "source_url": null,
+      "evidence": []
+    }
+  ],
+  "compound_scenarios": [
+    {
+      "id": "X001",
+      "challenge": "Rotated scan with three columns, a sidebar and running headers",
+      "case_ids": [
+        "C023",
+        "C019",
+        "C028",
+        "C041"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X002",
+      "challenge": "Long continued table with reordered columns and footnote units",
+      "case_ids": [
+        "C134",
+        "C138",
+        "C144",
+        "C145"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X003",
+      "challenge": "Repeated table number after an appendix/document numbering restart",
+      "case_ids": [
+        "C137",
+        "C129",
+        "C172"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X004",
+      "challenge": "Split table row with duplicate keys and paired option lists",
+      "case_ids": [
+        "C066",
+        "C136",
+        "C142",
+        "C147"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X005",
+      "challenge": "Valid native digits conflict with a hidden layer and covered text",
+      "case_ids": [
+        "C110",
+        "C113",
+        "C114",
+        "C116"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X006",
+      "challenge": "English report with a non-English scanned table and short labels",
+      "case_ids": [
+        "C084",
+        "C085",
+        "C161",
+        "C162"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X007",
+      "challenge": "Rotated two-page spread with changing columns and a cropped page",
+      "case_ids": [
+        "C119",
+        "C121",
+        "C022",
+        "C025"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X008",
+      "challenge": "Merged documents with duplicate printed numbers and restarted scopes",
+      "case_ids": [
+        "C091",
+        "C172",
+        "C044"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X009",
+      "challenge": "Multiline formula candidate mixed with prose and source-scope ambiguity",
+      "case_ids": [
+        "C099",
+        "C164",
+        "C133",
+        "C170"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X010",
+      "challenge": "Long-table batch failure followed by resume with a changed source/config",
+      "case_ids": [
+        "C134",
+        "C174",
+        "C175",
+        "C173"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X011",
+      "challenge": "Correct numeric tokens with wrong headers and detached qualifiers",
+      "case_ids": [
+        "C151",
+        "C144",
+        "C145",
+        "C178"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    },
+    {
+      "id": "X012",
+      "challenge": "Huge PDF with embedded attachments, oversized tables and worker failure",
+      "case_ids": [
+        "C010",
+        "C104",
+        "C148",
+        "C175"
+      ],
+      "status": "not_validated",
+      "source_sha256": null,
+      "acceptance": "An original public PDF must exhibit every listed factor. Independently annotate critical text, relations, values, scope and citations. A simple-case pass is not a compound-case pass."
+    }
+  ]
+}
