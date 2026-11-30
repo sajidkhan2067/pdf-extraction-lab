@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from . import chunking, pagination
 
 SCHEMA = "retrieval-1.0"
-EXPORTER_VERSION = "0.4.1"
+EXPORTER_VERSION = "0.4.3"
 
 
 @dataclass(frozen=True)
@@ -456,6 +456,8 @@ def build(result, config=None):
                 block.section_id != prior.section_id
                 or gap
                 or block.kind in {"title", "section_header"}
+                or block.attributes.get("processing_mode", "content")
+                != prior.attributes.get("processing_mode", "content")
             ):
                 flush()
         for portion in split_text(block.raw_text, budget, overlap):

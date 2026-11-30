@@ -148,6 +148,19 @@ def validate(result):
     for block in result.blocks:
         if not block.active:
             continue
+        if block.kind == "section_header" and re.match(r"^Box\s+\d+[.:\s]", block.raw_text):
+            affected = [
+                b.id for b in result.blocks if b.active and block.raw_text in b.section_path
+            ]
+            result.findings.append(
+                Finding(
+                    code="CALLOUT_SECTION_SCOPE_UNVERIFIED",
+                    message="A numbered box was interpreted as a section. Its visual boundary and the scope of following text may differ; review affected section paths before Q/A.",
+                    sources=block.sources,
+                    element_ids=affected or [block.id],
+                    evidence={"heading": block.raw_text, "affected_blocks": len(affected)},
+                )
+            )
         if block.attributes.get("provenance_warning"):
             result.findings.append(
                 Finding(
@@ -239,6 +252,21 @@ def validate(result):
                         evidence={"row": row},
                     )
                 )
+    for item in [
+        *(b for b in result.blocks if b.active and not b.furniture),
+        *(c for t in result.table_fragments for c in t.cells),
+    ]:
+        uncertain = re.findall(r"[\ufffd\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", item.raw_text)
+        if uncertain:
+            result.findings.append(
+                Finding(
+                    code="EXTRACTED_CHARACTER_UNCERTAIN",
+                    message="Extracted text contains a replacement or non-text control character. The original string is retained; verify the visible source instead of guessing a glyph.",
+                    sources=item.sources,
+                    element_ids=[item.id],
+                    evidence={"uncertain_character_count": len(uncertain)},
+                )
+            )
     identifiers = [b.id for b in result.blocks]
     if len(identifiers) != len(set(identifiers)):
         duplicates = [

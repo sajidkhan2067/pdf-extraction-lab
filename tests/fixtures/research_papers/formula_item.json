@@ -1,0 +1,55 @@
+{
+  "provenance": {
+    "key": "attention",
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/pdf/1706.03762v7",
+    "publisher": "arXiv",
+    "final_url": "https://arxiv.org/pdf/1706.03762v7",
+    "path": "corpus/research_public/attention.pdf",
+    "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "bytes": 2215244,
+    "acquired_at": "2026-11-30T00:35:08.744405+00:00",
+    "synthetic": false,
+    "pages": 15,
+    "selected_physical_pages": [
+      4
+    ],
+    "stage": "fresh Docling CodeFormulaV2 probe on original physical page 4"
+  },
+  "item": {
+    "self_ref": "#/texts/18",
+    "parent": {
+      "$ref": "#/body"
+    },
+    "children": [],
+    "content_layer": "body",
+    "label": "formula",
+    "prov": [
+      {
+        "page_no": 1,
+        "bbox": {
+          "l": 219.97,
+          "t": 326.34610539999994,
+          "r": 504.6673916,
+          "b": 300.9575267325648,
+          "coord_origin": "BOTTOMLEFT"
+        },
+        "charspan": [
+          0,
+          45
+        ]
+      }
+    ],
+    "orig": "Attention(Q, K, V ) = softmax( QKT \u221adk )V (1)",
+    "text": "A t t e n t i o n ( Q , K , V ) = \\text {softmax} ( \\frac { Q K ^ { T } } { \\sqrt { d _ { k } } } ) V & & ( 1 )"
+  },
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    }
+  }
+}

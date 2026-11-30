@@ -1,0 +1,29 @@
+{
+  "application_version": "0.4.3",
+  "commands": [
+    {
+      "command": ".venv/bin/pytest -q",
+      "passed": 259,
+      "failed": 0,
+      "skipped": 0,
+      "dependency_deprecation_warnings": 2
+    },
+    {
+      "command": ".venv/bin/ruff check src scripts tests benchmarks/research_papers",
+      "status": "passed"
+    },
+    {
+      "command": "node --check src/pdf_extractor/static/app.js",
+      "status": "passed"
+    },
+    {
+      "command": ".venv/bin/python -m benchmarks.research_papers.acquire --verify-only",
+      "sources_verified": 6
+    },
+    {
+      "command": ".venv/bin/python -m benchmarks.research_papers.verify_models --include-formula",
+      "files_verified": 17
+    }
+  ],
+  "notice": "Software regression counts are distinct from 37 selected paper assertions. Full originals and models were locally available for this run."
+}

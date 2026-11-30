@@ -1,0 +1,60 @@
+{
+  "provenance": {
+    "key": "tableformer",
+    "title": "TableFormer: Table Structure Understanding with Transformers",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Nassar_TableFormer_Table_Structure_Understanding_With_Transformers_CVPR_2022_paper.pdf",
+    "publisher": "CVF Open Access",
+    "final_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Nassar_TableFormer_Table_Structure_Understanding_With_Transformers_CVPR_2022_paper.pdf",
+    "path": "corpus/research_public/tableformer.pdf",
+    "sha256": "dd02572fd5199bde6fdf41ca8e3494c1769bd995acd99ad81e8e0a40ff881c8d",
+    "bytes": 1161135,
+    "acquired_at": "2026-11-30T00:35:12.649789+00:00",
+    "synthetic": false,
+    "pages": 10
+  },
+  "block": {
+    "id": "p6:#/texts/9",
+    "kind": "formula",
+    "raw_text": "Image width and height ≤ 1024 pixels Structural tags length ≤ 512 tokens. (2)",
+    "sources": [
+      {
+        "page": 6,
+        "bbox": [
+          91.66077,
+          654.3857278400001,
+          286.36195912,
+          684.8082280949677
+        ],
+        "native_ref": "#/texts/9",
+        "coordinate_space": "display_page_points_top_left"
+      }
+    ],
+    "active": true,
+    "furniture": false,
+    "level": null,
+    "section_id": "section:p6:#/texts/7",
+    "section_path": [
+      "tableformer",
+      "5. Experimental Results",
+      "5.1. Implementation Details"
+    ],
+    "language": "en",
+    "attributes": {
+      "parser_text": "Image width and height & \\leq 1 0 2 4 \\, \\text {pixels}",
+      "parser_ref": "#/texts/9",
+      "caption_refs": [],
+      "formula_candidate": {
+        "latex": "Image width and height & \\leq 1 0 2 4 \\, \\text {pixels}",
+        "source_text": "Image width and height ≤ 1024 pixels Structural tags length ≤ 512 tokens. (2)",
+        "review_state": "unverified",
+        "model": "Docling CodeFormulaV2"
+      },
+      "processing_mode": "formula_unverified",
+      "font_size": 1.0,
+      "bold": false,
+      "reading_order_method": "docling_body_traversal"
+    }
+  },
+  "physical_page": 6,
+  "observed_issue": "CodeFormulaV2 candidate omits the second line with 512 tokens. Source text survives."
+}

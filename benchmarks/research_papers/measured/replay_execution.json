@@ -1,0 +1,44 @@
+[
+  {
+    "source": "bert",
+    "source_sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+    "pages": 16,
+    "method": "Identical raw model output, new adapter and assembly",
+    "wall_seconds": 1.223
+  },
+  {
+    "source": "attention",
+    "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "pages": 15,
+    "method": "Identical raw model output, new adapter and assembly",
+    "wall_seconds": 1.064
+  },
+  {
+    "source": "rag",
+    "source_sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "pages": 19,
+    "method": "Identical raw model output, new adapter and assembly",
+    "wall_seconds": 0.671
+  },
+  {
+    "source": "chexnet",
+    "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+    "pages": 7,
+    "method": "Identical raw model output, new adapter and assembly",
+    "wall_seconds": 0.661
+  },
+  {
+    "source": "tableformer",
+    "source_sha256": "dd02572fd5199bde6fdf41ca8e3494c1769bd995acd99ad81e8e0a40ff881c8d",
+    "pages": 10,
+    "method": "Identical raw model output, new adapter and assembly",
+    "wall_seconds": 1.608
+  },
+  {
+    "source": "prisma",
+    "source_sha256": "a09df7b2977b925736d0dd7bf0087d8e918a6bbdf52cb7af1246965dd06663a7",
+    "pages": 15,
+    "method": "Identical raw model output, new adapter and assembly",
+    "wall_seconds": 0.711
+  }
+]

@@ -55,6 +55,8 @@
             <label class="check"><input id="page-number-ocr" type="checkbox" checked />Read printed page numbers on scans</label>
             <label>Office parser<select id="office-engine"><option value="anydoc">Anydoc local</option><option value="docling">Docling</option></select></label>
             <label class="check"><input id="vision-fallback" type="checkbox" />Create local vision alternatives for uncertain pages</label>
+            <label class="check"><input id="formula-enrichment" type="checkbox" />Transcribe equations for review (slower)</label>
+            <p class="muted">Creates unverified LaTeX candidates. Requires a configured local formula model.</p>
             <p id="vision-status" class="muted">Vision alternatives require a configured local model.</p>
           </details>
           <button class="primary" id="extract-button" type="submit">

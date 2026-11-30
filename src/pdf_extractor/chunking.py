@@ -13,8 +13,20 @@ BLOCKING_CODES = frozenset(
         "NATIVE_OCR_NUMERIC_DISAGREEMENT",
         "BLACK_BANDS_REVIEW",
         "OCR_HEADING_UNCERTAIN",
+        "TABLE_NATIVE_SUBROWS_RECOVERED",
+        "CALLOUT_SECTION_SCOPE_UNVERIFIED",
+        "EXTRACTED_CHARACTER_UNCERTAIN",
     }
 )
+
+
+def processing_risk(mode):
+    return {
+        "template_only": "XFA_PARTIAL_NATIVE_RECOVERY",
+        "template_form_data": "XFA_PARTIAL_NATIVE_RECOVERY",
+        "figure_text_unverified": "FIGURE_TEXT_UNVERIFIED",
+        "formula_unverified": "FORMULA_TRANSCRIPTION_UNVERIFIED",
+    }.get(mode, "UNVERIFIED_PROCESSING_MODE")
 
 
 def parse_number(raw):
@@ -108,7 +120,7 @@ def build(result, limit):
             or chunk.processing_mode != "content"
         )
         if chunk.processing_mode != "content":
-            risks.add("XFA_PARTIAL_NATIVE_RECOVERY")
+            risks.add(processing_risk(chunk.processing_mode))
         chunk.extraction_risks = sorted(risks)
         marks = sorted(
             {

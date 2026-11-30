@@ -141,6 +141,19 @@ def write(result, output):
                     ]
                 )
                 lines.extend("| " + " | ".join(map(clean, row)) + " |" for row in table.rows)
+        elif block.attributes.get("formula_candidate"):
+            candidate = block.attributes["formula_candidate"]
+            lines.extend(
+                [
+                    "**Formula transcription candidate (unverified)**",
+                    "",
+                    "```latex",
+                    candidate["latex"],
+                    "```",
+                    "",
+                    "Source text: " + block.raw_text,
+                ]
+            )
         elif block.raw_text:
             lines.append(block.raw_text)
         elif block.attributes.get("image_file"):

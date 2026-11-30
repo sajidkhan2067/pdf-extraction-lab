@@ -1,5 +1,5 @@
-# Build the base image first: docker build -t pdf-extraction-lab:0.4.2 .
-FROM pdf-extraction-lab:0.4.2
+# Build the base image first: docker build -t pdf-extraction-lab:0.4.3 .
+FROM pdf-extraction-lab:0.4.3
 COPY requirements/vision-cpu.txt /app/requirements/vision-cpu.txt
 RUN python -m venv --system-site-packages /opt/vision && /opt/vision/bin/pip install --no-cache-dir -r /app/requirements/vision-cpu.txt
 COPY config/vision_models_bos.json /app/config/vision_models_bos.json

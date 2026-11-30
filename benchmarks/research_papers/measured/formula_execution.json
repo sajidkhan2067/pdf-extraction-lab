@@ -1,0 +1,126 @@
+[
+  {
+    "source": "attention",
+    "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "physical_pages": [
+      4
+    ],
+    "engine": "docling",
+    "formula_candidates": [
+      {
+        "id": "p4:#/texts/18",
+        "source_text": "Attention(Q, K, V ) = softmax( QKT \u221adk )V (1)",
+        "candidate": {
+          "latex": "A t t e n t i o n ( Q , K , V ) = \\text {softmax} ( \\frac { Q K ^ { T } } { \\sqrt { d _ { k } } } ) V & & ( 1 )",
+          "source_text": "Attention(Q, K, V ) = softmax( QKT \u221adk )V (1)",
+          "review_state": "unverified",
+          "model": "Docling CodeFormulaV2"
+        },
+        "source_pages": [
+          4
+        ]
+      }
+    ],
+    "all_formula_records_blocked": true,
+    "findings": [],
+    "warning": "Candidates are unverified. A successful probe is not semantic math accuracy."
+  },
+  {
+    "source": "chexnet",
+    "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+    "physical_pages": [
+      2
+    ],
+    "engine": "docling",
+    "formula_candidates": [
+      {
+        "id": "p2:#/texts/8",
+        "source_text": "L(X, y) = \u2212w+ \u00b7 y log p(Y = 1|X) \u2212w\u2212 \u00b7 (1 \u2212 y) log p(Y = 0|X),",
+        "candidate": {
+          "latex": "\\begin{array} { r l r } { L ( X , y ) } & { = } & { - w _ { + } \\cdot y \\log p ( Y = 1 | X ) } \\\\ & { - w _ { - } \\cdot ( 1 - y ) \\log p ( Y = 0 | X ) , } \\end{array}",
+          "source_text": "L(X, y) = -w+ \u00b7 y log p(Y = 1|X) -w- \u00b7 (1 - y) log p(Y = 0|X),",
+          "review_state": "unverified",
+          "model": "Docling CodeFormulaV2"
+        },
+        "source_pages": [
+          2
+        ]
+      }
+    ],
+    "all_formula_records_blocked": true,
+    "findings": [],
+    "warning": "Candidates are unverified. A successful probe is not semantic math accuracy."
+  },
+  {
+    "source": "tableformer",
+    "source_sha256": "dd02572fd5199bde6fdf41ca8e3494c1769bd995acd99ad81e8e0a40ff881c8d",
+    "physical_pages": [
+      6
+    ],
+    "engine": "docling",
+    "formula_candidates": [
+      {
+        "id": "p6:#/texts/4",
+        "source_text": "lbox = \u03bbiouliou + \u03bbl1 l = \u03bbls + (1 \u2212 \u03bb)lbox (1)",
+        "candidate": {
+          "latex": "l _ { b o x } & = \\lambda _ { i o u } l _ { i o u } + \\lambda l _ { 1 } \\\\ l & = \\lambda l _ { s } + ( 1 - \\lambda ) l _ { b o x } \\\\",
+          "source_text": "lbox = \u03bbiouliou + \u03bbl1 l = \u03bbls + (1 - \u03bb)lbox (1)",
+          "review_state": "unverified",
+          "model": "Docling CodeFormulaV2"
+        },
+        "source_pages": [
+          6
+        ]
+      },
+      {
+        "id": "p6:#/texts/9",
+        "source_text": "Image width and height \u2264 1024 pixels Structural tags length \u2264 512 tokens. (2)",
+        "candidate": {
+          "latex": "Image width and height & \\leq 1 0 2 4 \\, \\text {pixels}",
+          "source_text": "Image width and height \u2264 1024 pixels Structural tags length \u2264 512 tokens. (2)",
+          "review_state": "unverified",
+          "model": "Docling CodeFormulaV2",
+          "missing_source_numeric_literals": [
+            "512"
+          ]
+        },
+        "source_pages": [
+          6
+        ]
+      }
+    ],
+    "all_formula_records_blocked": true,
+    "findings": [
+      {
+        "id": "finding-00001",
+        "code": "FORMULA_CANDIDATE_OMISSION",
+        "severity": "warning",
+        "message": "Some source numeric literals are absent from the formula candidate. Compare the original region; formatting and equation labels can also differ. This check does not validate mathematical meaning.",
+        "sources": [
+          {
+            "page": 6,
+            "bbox": [
+              91.66077,
+              654.3857278400001,
+              286.36195912,
+              684.8082280949677
+            ],
+            "native_ref": "#/texts/9",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "element_ids": [
+          "p6:#/texts/9"
+        ],
+        "evidence": {
+          "missing_source_numeric_literals": [
+            "512"
+          ]
+        },
+        "status": "open",
+        "review_note": ""
+      }
+    ],
+    "warning": "Candidates are unverified. A successful probe is not semantic math accuracy."
+  }
+]

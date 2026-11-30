@@ -3,6 +3,7 @@
 import re
 import unicodedata
 from collections import Counter, defaultdict
+from statistics import median
 
 from . import pdf_backend
 from .models import Block, Finding, Source
@@ -53,7 +54,27 @@ def restore_native(blocks, tables, pages):
         def alnum(s):
             return re.sub(r"[^\w]", "", unicodedata.normalize("NFKC", s).casefold())
 
-        if raw and obj.raw_text and alnum(raw) == alnum(obj.raw_text) and raw != obj.raw_text:
+        # PDF character maps can encode discretionary hyphens as control bytes.
+        # A native layer is evidence, not permission to replace correctly reflowed
+        # parser prose with broken words or invisible control characters.
+        unsafe_controls = bool(re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", raw))
+        wrapped_word = isinstance(obj, Block) and any(
+            re.search(r"[-\u00ad]$", left["text"].rstrip())
+            and re.match(r"^[a-z]", right["text"].lstrip())
+            for left, right in zip(lines, lines[1:], strict=False)
+        )
+        spacing_only = isinstance(obj, Block) and re.sub(r"\s+", "", raw) == re.sub(
+            r"\s+", "", obj.raw_text
+        )
+        if (
+            raw
+            and obj.raw_text
+            and not unsafe_controls
+            and not wrapped_word
+            and not spacing_only
+            and alnum(raw) == alnum(obj.raw_text)
+            and raw != obj.raw_text
+        ):
             if isinstance(obj, Block):
                 obj.attributes["text_before_native_restore"] = obj.raw_text
             else:
@@ -163,15 +184,23 @@ def order_blocks(blocks, pages):
             key=lambda b: bounds(b)[1],
         )
         remaining = [b for b in body if b not in full]
-        arranged = []
-        for barrier in full:
-            before = [
-                b for b in remaining if (bounds(b)[1] + bounds(b)[3]) / 2 < bounds(barrier)[1]
-            ]
-            arranged.extend(_xy(before))
-            remaining = [b for b in remaining if b not in before]
-            arranged.append(barrier)
-        arranged.extend(_xy(remaining))
+        if body and all(b.attributes.get("parser_ref") for b in body):
+            # Docling's body traversal already carries reading order. Author
+            # banners, floats and short equations can bridge a column gutter and
+            # defeat a second global XY cut. Preserve that explicit ordering.
+            arranged = body
+            for b in arranged:
+                b.attributes["reading_order_method"] = "docling_body_traversal"
+        else:
+            arranged = []
+            for barrier in full:
+                before = [
+                    b for b in remaining if (bounds(b)[1] + bounds(b)[3]) / 2 < bounds(barrier)[1]
+                ]
+                arranged.extend(_xy(before))
+                remaining = [b for b in remaining if b not in before]
+                arranged.append(barrier)
+            arranged.extend(_xy(remaining))
         if [b.id for b in body] != [b.id for b in arranged]:
             findings.append(
                 Finding(
@@ -186,10 +215,73 @@ def order_blocks(blocks, pages):
     return output, findings
 
 
+def infer_document_title(blocks, pages):
+    """Promote a large first-page heading, retaining the original parser role."""
+    if any(b.active and b.kind == "title" and b.raw_text.strip() for b in blocks):
+        return []
+    first = next((p for p in pages if p.page == 1 and p.status != "excluded"), None)
+    if first is None:
+        return []
+    body = [
+        b for b in blocks if b.active and not b.furniture and any(s.page == 1 for s in b.sources)
+    ]
+    sizes = [
+        b.attributes["font_size"]
+        for b in body
+        if b.kind == "text" and b.attributes.get("font_size", 0) > 2
+    ]
+    typical = median(sizes) if sizes else None
+    candidates = []
+    for b in body:
+        box = bounds(b)
+        text = b.raw_text.strip()
+        if (
+            b.kind != "section_header"
+            or not 12 <= len(text) <= 400
+            or box[1] > first.height * 0.3
+            or box[3] > first.height * 0.35
+            or re.match(r"^(?:\d+[.\d]*[.)]?\s|Table\s|Figure\s)", text, re.I)
+            or canonical(text).casefold()
+            in {"abstract", "introduction", "acknowledgments", "references", "contents"}
+        ):
+            continue
+        size = b.attributes.get("font_size")
+        large_font = typical and size and size >= typical * 1.18
+        wide_ocr_heading = (
+            (not size or size <= 2) and box[2] - box[0] >= first.width * 0.5 and len(text) >= 35
+        )
+        if large_font or wide_ocr_heading:
+            candidates.append(b)
+    if not candidates:
+        return []
+    reliable = [b for b in candidates if b.attributes.get("font_size", 0) > 2]
+    chosen = (
+        max(reliable, key=lambda b: (b.attributes["font_size"], -bounds(b)[1]))
+        if reliable
+        else min(candidates, key=lambda b: bounds(b)[1])
+    )
+    chosen.attributes["parser_label"] = chosen.kind
+    chosen.attributes["heading_evidence"] = "large_first_page_heading"
+    chosen.kind, chosen.level = "title", 0
+    return [
+        Finding(
+            code="DOCUMENT_TITLE_INFERRED",
+            severity="info",
+            message="A large unnumbered first-page heading supplies the document title. Its parser role and source are retained; title identity remains unverified.",
+            sources=chosen.sources,
+            element_ids=[chosen.id],
+        )
+    ]
+
+
 def outline_hints(path, blocks):
     outline = pdf_backend.outline(path)
     index = {(p, canonical(t).casefold()): level for level, t, p in outline}
     for b in blocks:
+        if b.kind not in {"title", "section_header", "text", "list_item"} or b.attributes.get(
+            "parent_figure"
+        ):
+            continue
         for s in b.sources:
             level = index.get((s.page, canonical(b.raw_text).casefold()))
             if level:
@@ -223,7 +315,11 @@ def assemble_sections(blocks, title, processed_pages):
             )
         if page:
             previous_page = page
-        if block.kind in {"title", "section_header"} and block.raw_text.strip():
+        root_title = block.kind == "title" and canonical(block.raw_text) == canonical(title)
+        if root_title:
+            block.level = 0
+            stack = [root]
+        if block.kind in {"title", "section_header"} and block.raw_text.strip() and not root_title:
             number = re.match(r"^(\d+(?:\.\d+)*)(?:[.)]?\s+)", block.raw_text)
             level = len(number[1].split(".")) if number else block.level or 1
             block.level = level

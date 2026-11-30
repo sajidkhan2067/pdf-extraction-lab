@@ -1,6 +1,6 @@
 # PDF Extraction Lab
 
-Version 0.4.2. A modular Python extraction and review application. Upload a PDF, inspect text,
+Version 0.4.3. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.
 
@@ -87,6 +87,25 @@ The separate PP-StructureV3 comparison does not establish replacement parity.
 See [the measured Paddle comparison](docs/PADDLE_STRUCTURE_COMPARISON.md) and
 [local setup](docs/LOCAL_ENGINES.md).
 
+## Research-paper extraction update
+
+Six original public papers, **82 full pages**, were extracted through actual
+Docling inference. Fixes preserve the parser's column order, avoid corrupted
+native-text replacements, infer prominent titles, separate diagram labels from
+body sections, recover a source-supported subrow alignment, and join the PRISMA
+checklist across pages while retaining each cell's original page.
+
+The selected development assertions improved from **14/37 to 37/37**. These are
+targeted regression checks, not global accuracy. Boxed sidebar scope, unreadable
+symbols and unreviewed equations are explicitly flagged or blocked for Q/A.
+The [research-paper report](docs/RESEARCH_PAPER_VALIDATION.md) includes actual
+before/after evidence, remaining defects and reproduction commands.
+
+Optional **Transcribe equations for review** retains a separate local Docling
+CodeFormulaV2 candidate without replacing the original extracted text. Provision
+the optional model before enabling it. Formula candidates remain unverified;
+one tested candidate omitted a whole line. See the report before using them.
+
 ## Output and provenance
 
 For embedding preparation and OpenSearch Serverless metadata/citations, use
@@ -134,6 +153,7 @@ from zero. Ranges, inequalities, units and ambiguous spacing remain raw strings.
 | `parsing` | Replaceable parser protocol, Docling adapter, native fallback |
 | `layout` | Native glyph restoration, column ordering, furniture, heading state |
 | `source_grid` | Independent drawn-grid comparison and supported span repairs |
+| `roles`, `source_subrows` | Source-supported caption/figure roles and conservative native row alignment |
 | `tables` | Header normalization, key/value and contents roles, continuation assembly |
 | `xfa` | Partial embedded-form XML text recovery without running scripts |
 | `ocr`, `quality` | Independent OCR, native coverage and structural omission checks |

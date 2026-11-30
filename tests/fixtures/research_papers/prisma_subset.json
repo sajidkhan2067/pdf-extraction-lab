@@ -1,0 +1,3840 @@
+{
+  "provenance": {
+    "key": "prisma",
+    "title": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews",
+    "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable",
+    "publisher": "PLOS Medicine",
+    "final_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable",
+    "path": "corpus/research_public/prisma.pdf",
+    "sha256": "a09df7b2977b925736d0dd7bf0087d8e918a6bbdf52cb7af1246965dd06663a7",
+    "bytes": 825448,
+    "acquired_at": "2026-11-30T00:35:16.802262+00:00",
+    "synthetic": false,
+    "pages": 15,
+    "selected_physical_pages": [
+      7,
+      8
+    ],
+    "stage": "v0.4.2 original primary_input, before assembly; derived data, not a full-text gold transcript"
+  },
+  "result": {
+    "schema_version": "2.2",
+    "document_id": "a09df7b2977b925736d0dd7b",
+    "filename": "prisma.pdf",
+    "title": "prisma",
+    "sha256": "a09df7b2977b925736d0dd7bf0087d8e918a6bbdf52cb7af1246965dd06663a7",
+    "options": {
+      "engine": "docling",
+      "office_engine": "anydoc",
+      "vision_fallback": false,
+      "vision_max_pages": 2,
+      "vision_timeout_seconds": 600.0,
+      "vision_max_new_tokens": 8192,
+      "pages": null,
+      "batch_pages": 8,
+      "batch_timeout_seconds": 600.0,
+      "threads": 4,
+      "ocr_languages": [
+        "eng"
+      ],
+      "verify_scans": false,
+      "detect_printed_pages": true,
+      "page_number_ocr": false,
+      "page_number_margin": 0.13,
+      "chunk_chars": 3000
+    },
+    "pages": [
+      {
+        "page": 7,
+        "width": 612.0,
+        "height": 792.0,
+        "rotation": 0,
+        "pdf_crop_box": [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ],
+        "label": "",
+        "native_text": "",
+        "native_lines": [],
+        "image_coverage": 0.0,
+        "image_count": 0,
+        "invisible_text": false,
+        "bad_character_fraction": 0.00023266635644485808,
+        "status": "processed",
+        "engine": "docling",
+        "native_token_recall": null,
+        "numbering": {
+          "status": "observed",
+          "selected": {
+            "label": "7",
+            "raw_text": "7 / 15",
+            "scheme": "decimal",
+            "value": 7,
+            "prefix": "",
+            "total": 15,
+            "source": {
+              "page": 7,
+              "bbox": [
+                557.4142456054688,
+                750.1040725708008,
+                575.697265625,
+                756.1359977722168
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          },
+          "candidates": [
+            {
+              "label": "17",
+              "raw_text": "17",
+              "scheme": "decimal",
+              "value": 17,
+              "prefix": "",
+              "total": null,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  150.99375915527344,
+                  693.0335235595703,
+                  157.5936737060547,
+                  698.1934661865234
+                ],
+                "native_ref": null,
+                "coordinate_space": "display_page_points_top_left"
+              },
+              "region": "footer",
+              "method": "native_text",
+              "explicit": false,
+              "reliable": true,
+              "ocr_confidence": null,
+              "score": 0.3,
+              "evidence": [
+                "isolated_margin_label"
+              ]
+            },
+            {
+              "label": "7",
+              "raw_text": "7 / 15",
+              "scheme": "decimal",
+              "value": 7,
+              "prefix": "",
+              "total": 15,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  557.4142456054688,
+                  750.1040725708008,
+                  575.697265625,
+                  756.1359977722168
+                ],
+                "native_ref": null,
+                "coordinate_space": "display_page_points_top_left"
+              },
+              "region": "footer",
+              "method": "native_text",
+              "explicit": false,
+              "reliable": true,
+              "ocr_confidence": null,
+              "score": 0.72,
+              "evidence": [
+                "isolated_margin_label",
+                "adjacent_number_sequence"
+              ]
+            }
+          ],
+          "confidence": "medium",
+          "pdf_label_agrees": null,
+          "ocr_status": "not_needed",
+          "review_state": "unverified"
+        },
+        "physical_page": 7,
+        "physical_index": 6,
+        "pdf_label": null
+      },
+      {
+        "page": 8,
+        "width": 612.0,
+        "height": 792.0,
+        "rotation": 0,
+        "pdf_crop_box": [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ],
+        "label": "",
+        "native_text": "",
+        "native_lines": [],
+        "image_coverage": 0.0,
+        "image_count": 0,
+        "invisible_text": false,
+        "bad_character_fraction": 0.0005022601707684581,
+        "status": "processed",
+        "engine": "docling",
+        "native_token_recall": null,
+        "numbering": {
+          "status": "observed",
+          "selected": {
+            "label": "8",
+            "raw_text": "8 / 15",
+            "scheme": "decimal",
+            "value": 8,
+            "prefix": "",
+            "total": 15,
+            "source": {
+              "page": 8,
+              "bbox": [
+                557.4222412109375,
+                750.1040725708008,
+                575.697265625,
+                756.1359977722168
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.72,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          },
+          "candidates": [
+            {
+              "label": "8",
+              "raw_text": "8 / 15",
+              "scheme": "decimal",
+              "value": 8,
+              "prefix": "",
+              "total": 15,
+              "source": {
+                "page": 8,
+                "bbox": [
+                  557.4222412109375,
+                  750.1040725708008,
+                  575.697265625,
+                  756.1359977722168
+                ],
+                "native_ref": null,
+                "coordinate_space": "display_page_points_top_left"
+              },
+              "region": "footer",
+              "method": "native_text",
+              "explicit": false,
+              "reliable": true,
+              "ocr_confidence": null,
+              "score": 0.72,
+              "evidence": [
+                "isolated_margin_label",
+                "adjacent_number_sequence"
+              ]
+            }
+          ],
+          "confidence": "medium",
+          "pdf_label_agrees": null,
+          "ocr_status": "not_needed",
+          "review_state": "unverified"
+        },
+        "physical_page": 8,
+        "physical_index": 7,
+        "pdf_label": null
+      }
+    ],
+    "blocks": [
+      {
+        "id": "p7:#/texts/77",
+        "kind": "page_header",
+        "raw_text": "PLOS MEDICINE",
+        "sources": [
+          {
+            "page": 7,
+            "bbox": [
+              34.9795,
+              38.48599999999999,
+              121.70350000000002,
+              47.841238095238054
+            ],
+            "native_ref": "#/texts/77",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "PLOS MEDICINE",
+          "parser_ref": "#/texts/77",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p7:#/texts/78",
+        "kind": "section_header",
+        "raw_text": "Table 1. PRISMA 2020 item checklist.",
+        "sources": [
+          {
+            "page": 7,
+            "bbox": [
+              36.0,
+              77.92206700000008,
+              162.39042009999994,
+              84.62198325000008
+            ],
+            "native_ref": "#/texts/78",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": 5,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Table 1. PRISMA 2020 item checklist.",
+          "parser_ref": "#/texts/78",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p7:#/tables/0",
+        "kind": "table",
+        "raw_text": "",
+        "sources": [
+          {
+            "page": 7,
+            "bbox": [
+              34.615238189697266,
+              87.5576171875,
+              576.3614501953125,
+              703.3609008789062
+            ],
+            "native_ref": "#/tables/0",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "",
+          "parser_ref": "#/tables/0",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p7:#/texts/79",
+        "kind": "text",
+        "raw_text": "(Continued)",
+        "sources": [
+          {
+            "page": 7,
+            "bbox": [
+              536.1985474399997,
+              707.2670000900001,
+              576.0196496699998,
+              714.5825950263138
+            ],
+            "native_ref": "#/texts/79",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "(Continued)",
+          "parser_ref": "#/texts/79",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p7:#/texts/80",
+        "kind": "page_footer",
+        "raw_text": "PLOS Medicine | https://doi.org/10.1371/journal.pmed.1003583 March 29, 2021",
+        "sources": [
+          {
+            "page": 7,
+            "bbox": [
+              36.0,
+              750.640067,
+              316.3140960299999,
+              757.33998325
+            ],
+            "native_ref": "#/texts/80",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "PLOS Medicine | https://doi.org/10.1371/journal.pmed.1003583 March 29, 2021",
+          "parser_ref": "#/texts/80",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p7:#/texts/81",
+        "kind": "page_number",
+        "raw_text": "7 / 15",
+        "sources": [
+          {
+            "page": 7,
+            "bbox": [
+              557.1182859400001,
+              750.640067,
+              576.0012499000002,
+              757.33998325
+            ],
+            "native_ref": "#/texts/81",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": true,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "7 / 15",
+          "parser_ref": "#/texts/81",
+          "caption_refs": [],
+          "kind_before_page_number": "page_footer"
+        }
+      },
+      {
+        "id": "p8:#/texts/82",
+        "kind": "page_header",
+        "raw_text": "PLOS MEDICINE",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              34.9795,
+              38.48599999999999,
+              121.70350000000002,
+              47.841238095238054
+            ],
+            "native_ref": "#/texts/82",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "PLOS MEDICINE",
+          "parser_ref": "#/texts/82",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/tables/1",
+        "kind": "table",
+        "raw_text": "",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              34.85954666137695,
+              90.31175994873047,
+              576.6347045898438,
+              448.8636169433594
+            ],
+            "native_ref": "#/tables/1",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "",
+          "parser_ref": "#/tables/1",
+          "caption_refs": [
+            "p8:#/texts/83"
+          ]
+        }
+      },
+      {
+        "id": "p8:#/texts/83",
+        "kind": "caption",
+        "raw_text": "Table 1. (Continued)",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              36.0,
+              78.14906700000006,
+              107.45510680000001,
+              84.84898325000006
+            ],
+            "native_ref": "#/texts/83",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Table 1. (Continued)",
+          "parser_ref": "#/texts/83",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/texts/84",
+        "kind": "text",
+        "raw_text": "https://doi.org/10.1371/journal.pmed.1003583.t001",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              35.999999999999886,
+              455.66514799000004,
+              189.21648476999988,
+              462.36506424
+            ],
+            "native_ref": "#/texts/84",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "https://doi.org/10.1371/journal.pmed.1003583.t001",
+          "parser_ref": "#/texts/84",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/texts/85",
+        "kind": "text",
+        "raw_text": "included in the main report. Finally, although PRISMA 2020 provides a template for where information might be located, the suggested location should not be seen as prescriptive; the guiding principle is to ensure the information is reported.",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              200.012,
+              485.62100000000004,
+              561.5310000000001,
+              520.017
+            ],
+            "native_ref": "#/texts/85",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "included in the main report. Finally, although PRISMA 2020 provides a template for where information might be located, the suggested location should not be seen as prescriptive; the guiding principle is to ensure the information is reported.",
+          "parser_ref": "#/texts/85",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/texts/86",
+        "kind": "section_header",
+        "raw_text": "Discussion",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              200.012,
+              540.974067,
+              263.61506997,
+              551.02398325
+            ],
+            "native_ref": "#/texts/86",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": 2,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Discussion",
+          "parser_ref": "#/texts/86",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/texts/87",
+        "kind": "text",
+        "raw_text": "Use of PRISMA 2020 has the potential to benefit many stakeholders. Complete reporting allows readers to assess the appropriateness of the methods, and therefore the trustworthiness of the findings. Presenting and summarising characteristics of studies contributing to a synthesis allows healthcare providers and policy makers to evaluate the applicability of the findings to their setting. Describing the certainty in the body of evidence for an outcome and the implications of findings should help policy makers, managers, and other decision makers formulate appropriate recommendations for practice or policy. Complete reporting of all PRISMA 2020 items also facilitates replication and review updates, as well as inclusion of systematic reviews in overviews (of systematic reviews) and guidelines, so teams can leverage work that is already done and decrease research waste.[36, 62, 63]",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              200.01199999999994,
+              559.322,
+              575.9300000000001,
+              684.653
+            ],
+            "native_ref": "#/texts/87",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Use of PRISMA 2020 has the potential to benefit many stakeholders. Complete reporting allows readers to assess the appropriateness of the methods, and therefore the trustworthiness of the findings. Presenting and summarising characteristics of studies contributing to a synthesis allows healthcare providers and policy makers to evaluate the applicability of the findings to their setting. Describing the certainty in the body of evidence for an outcome and the implications of findings should help policy makers, managers, and other decision makers formulate appropriate recommendations for practice or policy. Complete reporting of all PRISMA 2020 items also facilitates replication and review updates, as well as inclusion of systematic reviews in overviews (of systematic reviews) and guidelines, so teams can leverage work that is already done and decrease research waste.[36, 62, 63]",
+          "parser_ref": "#/texts/87",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/texts/88",
+        "kind": "text",
+        "raw_text": "We updated the PRISMA 2009 statement by adapting the EQUATOR Network's guidance for developing health research reporting guidelines.[64] We evaluated the reporting",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              200.012,
+              689.318,
+              570.2510000000002,
+              710.675
+            ],
+            "native_ref": "#/texts/88",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "We updated the PRISMA 2009 statement by adapting the EQUATOR Network's guidance for developing health research reporting guidelines.[64] We evaluated the reporting",
+          "parser_ref": "#/texts/88",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/texts/89",
+        "kind": "page_footer",
+        "raw_text": "PLOS Medicine | https://doi.org/10.1371/journal.pmed.1003583 March 29, 2021",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              36.0,
+              750.640067,
+              316.3140960299999,
+              757.33998325
+            ],
+            "native_ref": "#/texts/89",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "PLOS Medicine | https://doi.org/10.1371/journal.pmed.1003583 March 29, 2021",
+          "parser_ref": "#/texts/89",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p8:#/texts/90",
+        "kind": "page_number",
+        "raw_text": "8 / 15",
+        "sources": [
+          {
+            "page": 8,
+            "bbox": [
+              557.1182859400001,
+              750.640067,
+              576.0012499000002,
+              757.33998325
+            ],
+            "native_ref": "#/texts/90",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": true,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "8 / 15",
+          "parser_ref": "#/texts/90",
+          "caption_refs": [],
+          "kind_before_page_number": "page_footer"
+        }
+      }
+    ],
+    "table_fragments": [
+      {
+        "id": "p7:#/tables/0",
+        "page": 7,
+        "bbox": [
+          34.615238189697266,
+          87.5576171875,
+          576.3614501953125,
+          703.3609008789062
+        ],
+        "num_rows": 30,
+        "num_cols": 4,
+        "cells": [
+          {
+            "id": "p7:#/tables/0:cell:0",
+            "row": 0,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Section and topic",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.412889305502176,
+                  91.16476083127782,
+                  92.8407796472311,
+                  99.73310029320419
+                ],
+                "native_ref": "#/tables/0/cell/0",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:1",
+            "row": 0,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Item #",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  145.04483397305012,
+                  91.53880911367014,
+                  164.83125840127468,
+                  100.59662586264312
+                ],
+                "native_ref": "#/tables/0/cell/1",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:2",
+            "row": 0,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Checklist item",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  165.18752151727676,
+                  90.737437535543,
+                  219.56617307662964,
+                  99.47526627406478
+                ],
+                "native_ref": "#/tables/0/cell/2",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:3",
+            "row": 0,
+            "col": 3,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Location where item is reported",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  500.65457117557526,
+                  89.42977033276111,
+                  567.3582997322083,
+                  108.11565392836928
+                ],
+                "native_ref": "#/tables/0/cell/3",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:4",
+            "row": 1,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Title",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.91656822152436,
+                  113.16865726560354,
+                  51.42912845313549,
+                  122.69313956797123
+                ],
+                "native_ref": "#/tables/0/cell/4",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:5",
+            "row": 2,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Title",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.91770086623728,
+                  124.33063800632954,
+                  52.72510375827551,
+                  133.67587286233902
+                ],
+                "native_ref": "#/tables/0/cell/5",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:6",
+            "row": 2,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "1",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  150.13157765567303,
+                  123.57962607592344,
+                  157.6281055957079,
+                  132.89463735371828
+                ],
+                "native_ref": "#/tables/0/cell/6",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:7",
+            "row": 2,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Identify the report as a systematic review.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  168.92560377717018,
+                  124.2807434424758,
+                  303.88974198699,
+                  133.4881851747632
+                ],
+                "native_ref": "#/tables/0/cell/7",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:8",
+            "row": 3,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Abstract",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.866305600851774,
+                  138.36636967211962,
+                  60.1991480961442,
+                  147.71165034919977
+                ],
+                "native_ref": "#/tables/0/cell/8",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:9",
+            "row": 4,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Abstract",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.02720967307687,
+                  149.2377669289708,
+                  65.30021106824279,
+                  158.50584826618433
+                ],
+                "native_ref": "#/tables/0/cell/9",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:10",
+            "row": 4,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "2",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  149.49965864419937,
+                  149.09689462929964,
+                  157.09111914038658,
+                  158.45971561223269
+                ],
+                "native_ref": "#/tables/0/cell/10",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:11",
+            "row": 4,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "See the PRISMA 2020 for Abstracts checklist (Table 2).",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  170.89904975891113,
+                  148.93264441937208,
+                  351.16352689266205,
+                  158.43858293443918
+                ],
+                "native_ref": "#/tables/0/cell/11",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:12",
+            "row": 5,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Introduction",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.9642995223403,
+                  162.77623000741005,
+                  77.64036916941404,
+                  171.89357835054398
+                ],
+                "native_ref": "#/tables/0/cell/12",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:13",
+            "row": 6,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Rationale",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.05114636570215,
+                  174.65943898260593,
+                  73.98280545324087,
+                  183.36194168031216
+                ],
+                "native_ref": "#/tables/0/cell/13",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:14",
+            "row": 6,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "3",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  149.47987565398216,
+                  174.26955665647984,
+                  157.0856695473194,
+                  183.48556692898273
+                ],
+                "native_ref": "#/tables/0/cell/14",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:15",
+            "row": 6,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe the rationale for the review in the context of existing knowledge.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  170.78280252218246,
+                  175.03062631189823,
+                  413.12062764167786,
+                  184.24997235834599
+                ],
+                "native_ref": "#/tables/0/cell/15",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:16",
+            "row": 7,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Objectives",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.186532678082585,
+                  187.39545139670372,
+                  65.81064486503601,
+                  196.06248858571053
+                ],
+                "native_ref": "#/tables/0/cell/16",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:17",
+            "row": 7,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "4",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  149.76726107299328,
+                  187.45611849427223,
+                  157.03846929967403,
+                  196.5652007162571
+                ],
+                "native_ref": "#/tables/0/cell/17",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:18",
+            "row": 7,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Provide an explicit statement of the objective(s) or question(s) the review addresses.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  170.80956679582596,
+                  186.9173635095358,
+                  440.02320486307144,
+                  196.19933779537678
+                ],
+                "native_ref": "#/tables/0/cell/18",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:19",
+            "row": 8,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Methods",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.17278575710952,
+                  200.02566295862198,
+                  64.24582162499428,
+                  208.85545659065247
+                ],
+                "native_ref": "#/tables/0/cell/19",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:20",
+            "row": 9,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Eligibility criteria",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.030815191566944,
+                  212.6904419362545,
+                  89.53636729717255,
+                  221.66574496030807
+                ],
+                "native_ref": "#/tables/0/cell/20",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:21",
+            "row": 9,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "5",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  150.4138359427452,
+                  212.74586710333824,
+                  156.6795136332512,
+                  221.84384229779243
+                ],
+                "native_ref": "#/tables/0/cell/21",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:22",
+            "row": 9,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Specify the inclusion and exclusion criteria for the review and how studies were grouped for the syntheses.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  168.62731111049652,
+                  211.91038402915,
+                  478.31259393692017,
+                  230.3309126496315
+                ],
+                "native_ref": "#/tables/0/cell/22",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:23",
+            "row": 10,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Information sources",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.20465600118041,
+                  235.44330696761608,
+                  100.45344196259975,
+                  244.23434513807297
+                ],
+                "native_ref": "#/tables/0/cell/23",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:24",
+            "row": 10,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "6",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  150.13838158547878,
+                  235.1829791367054,
+                  156.33942194283009,
+                  244.16634666919708
+                ],
+                "native_ref": "#/tables/0/cell/24",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:25",
+            "row": 10,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Specify all databases, registers, websites, organisations, reference lists and other sources searched or consulted to identify studies. Specify the date when each source was last searched or consulted.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  168.18966686725616,
+                  234.4330531656742,
+                  485.9807195663452,
+                  252.0677870810032
+                ],
+                "native_ref": "#/tables/0/cell/25",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:26",
+            "row": 11,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Search strategy",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.94940987974405,
+                  257.9296949803829,
+                  81.38730298727751,
+                  266.74999448657036
+                ],
+                "native_ref": "#/tables/0/cell/26",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:27",
+            "row": 11,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "7",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  150.03717716038227,
+                  256.51442873477936,
+                  156.4796119183302,
+                  265.3790830373764
+                ],
+                "native_ref": "#/tables/0/cell/27",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:28",
+            "row": 11,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Present the full search strategies for all databases, registers and websites, including any filters and limits used.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  169.22128450870514,
+                  256.5214851796627,
+                  484.0522085428238,
+                  274.7322815954685
+                ],
+                "native_ref": "#/tables/0/cell/28",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:29",
+            "row": 12,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Selection process",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.951185431331396,
+                  279.5598613023758,
+                  87.8999979943037,
+                  288.44639974832535
+                ],
+                "native_ref": "#/tables/0/cell/29",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:30",
+            "row": 12,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "8",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  150.18738761544228,
+                  279.1362913250923,
+                  157.08433133363724,
+                  287.9998825788498
+                ],
+                "native_ref": "#/tables/0/cell/30",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:31",
+            "row": 12,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Specify the methods used to decide whether a study met the inclusion criteria of the review, including how many reviewers screened each record and each report retrieved, whether they worked independently, and if applicable, details of automation tools used in the process.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  167.50738748908043,
+                  278.5153241753578,
+                  491.3629182577133,
+                  306.1060603260994
+                ],
+                "native_ref": "#/tables/0/cell/31",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:32",
+            "row": 13,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Data collection process",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.03551506251097,
+                  309.82515501976013,
+                  109.27580913901329,
+                  319.6461133956909
+                ],
+                "native_ref": "#/tables/0/cell/32",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:33",
+            "row": 13,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "9",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  150.48147216439247,
+                  309.6011632978916,
+                  157.841324955225,
+                  318.56504771113396
+                ],
+                "native_ref": "#/tables/0/cell/33",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:34",
+            "row": 13,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Specify the methods used to collect data from reports, including how many reviewers collected data from each report, whether they worked independently, any processes for obtaining or confirming data from study investigators, and if applicable, details of automation tools used in the process.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  167.80110120773315,
+                  308.20853266119957,
+                  489.0727348327637,
+                  337.19475868344307
+                ],
+                "native_ref": "#/tables/0/cell/34",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:35",
+            "row": 14,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Data items",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.08175598829985,
+                  342.44583505392075,
+                  69.64070916175842,
+                  351.285855948925
+                ],
+                "native_ref": "#/tables/0/cell/35",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:36",
+            "row": 14,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "10a",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.94024501740932,
+                  341.67802053689957,
+                  160.107283487916,
+                  352.84571516513824
+                ],
+                "native_ref": "#/tables/0/cell/36",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:37",
+            "row": 14,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "List and define all outcomes for which data were sought. Specify whether all results that were compatible with each outcome domain in each study were sought (e.g. for all measures, time points, analyses), and if not, the methods used to decide which results to collect.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  167.9282959997654,
+                  342.1264072060585,
+                  486.3213675022125,
+                  369.7587122321129
+                ],
+                "native_ref": "#/tables/0/cell/37",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:38",
+            "row": 15,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "10b",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.62439434230328,
+                  374.4870251715183,
+                  160.2495210915804,
+                  386.09199944138527
+                ],
+                "native_ref": "#/tables/0/cell/38",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:39",
+            "row": 15,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "List and define all other variables for which data were sought (e.g. participant and intervention characteristics, funding sources). Describe any assumptions made about any missing or unclear information.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  169.07106599211693,
+                  371.9336735010147,
+                  481.2971006631851,
+                  401.72964948415756
+                ],
+                "native_ref": "#/tables/0/cell/39",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:40",
+            "row": 16,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Study risk of bias assessment",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.87759778648615,
+                  404.09478652477264,
+                  128.55451852083206,
+                  414.5708762407303
+                ],
+                "native_ref": "#/tables/0/cell/40",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:41",
+            "row": 16,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "11",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  149.58529625833035,
+                  405.3285463452339,
+                  158.9405385106802,
+                  414.4233323931694
+                ],
+                "native_ref": "#/tables/0/cell/41",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:42",
+            "row": 16,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Specify the methods used to assess risk of bias in the included studies, including details of the tool(s) used, how many reviewers assessed each study and whether they worked independently, and if applicable, details of automation tools used in the process.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  167.8608693778515,
+                  404.2829828262329,
+                  491.2494764328003,
+                  429.9080317020416
+                ],
+                "native_ref": "#/tables/0/cell/42",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:43",
+            "row": 17,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Effect measures",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.05330282449722,
+                  436.50952833890915,
+                  86.32530341297388,
+                  445.7768215537071
+                ],
+                "native_ref": "#/tables/0/cell/43",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:44",
+            "row": 17,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "12",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  149.42097006738186,
+                  436.93320828676224,
+                  159.36252726614475,
+                  445.96927005052567
+                ],
+                "native_ref": "#/tables/0/cell/44",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:45",
+            "row": 17,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Specify for each outcome the effect measure(s) (e.g. risk ratio, mean difference) used in the synthesis or presentation of results.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  166.89753288030624,
+                  435.30377435684204,
+                  495.50373834371567,
+                  453.6543433666229
+                ],
+                "native_ref": "#/tables/0/cell/45",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:46",
+            "row": 18,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Synthesis methods",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.03048265352845,
+                  459.09158158302307,
+                  92.90885925292969,
+                  467.9783033132553
+                ],
+                "native_ref": "#/tables/0/cell/46",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:47",
+            "row": 18,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "13a",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.5134918987751,
+                  459.6066837310791,
+                  160.3525232374668,
+                  469.2975835800171
+                ],
+                "native_ref": "#/tables/0/cell/47",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:48",
+            "row": 18,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe the processes used to decide which studies were eligible for each synthesis (e.g. tabulating the study intervention characteristics and comparing against the planned groups for each synthesis (item #5)).",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  168.68214562535286,
+                  457.9394565820694,
+                  490.1378239393234,
+                  486.55394542217255
+                ],
+                "native_ref": "#/tables/0/cell/48",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:49",
+            "row": 19,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "13b",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.7042115330696,
+                  489.79631769657135,
+                  160.7484732568264,
+                  498.9411770105362
+                ],
+                "native_ref": "#/tables/0/cell/49",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:50",
+            "row": 19,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe any methods required to prepare the data for presentation or synthesis, such as handling of missing summary statistics, or data conversions.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  166.9668136537075,
+                  488.648994743824,
+                  490.8342754840851,
+                  506.3885672688484
+                ],
+                "native_ref": "#/tables/0/cell/50",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:51",
+            "row": 20,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "13c",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  147.36672338843346,
+                  511.0580276250839,
+                  161.07314324378967,
+                  520.2701156139374
+                ],
+                "native_ref": "#/tables/0/cell/51",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:52",
+            "row": 20,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe any methods used to tabulate or visually display results of individual studies and syntheses.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  168.0407381951809,
+                  510.79835045337677,
+                  486.37070405483246,
+                  519.9557464122772
+                ],
+                "native_ref": "#/tables/0/cell/52",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:53",
+            "row": 21,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "13d",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.16540317237377,
+                  523.3922900557518,
+                  160.74548242986202,
+                  536.511925637722
+                ],
+                "native_ref": "#/tables/0/cell/53",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:54",
+            "row": 21,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe any methods used to synthesise results and provide a rationale for the choice(s). If meta- analysis was performed, describe the model(s), method(s) to identify the presence and extent of statistical heterogeneity, and software package(s) used.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  168.96633061766624,
+                  522.756146967411,
+                  485.4298269748688,
+                  549.5701243281364
+                ],
+                "native_ref": "#/tables/0/cell/54",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:55",
+            "row": 22,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "13e",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.47920621931553,
+                  555.0642906427383,
+                  160.49094773828983,
+                  564.3377422094345
+                ],
+                "native_ref": "#/tables/0/cell/55",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:56",
+            "row": 22,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe any methods used to explore possible causes of heterogeneity among study results (e.g. subgroup analysis, meta-regression).",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  169.39947652816772,
+                  554.9140341877937,
+                  474.8761256933212,
+                  572.5506009459496
+                ],
+                "native_ref": "#/tables/0/cell/56",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:57",
+            "row": 23,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "13f",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.00139138102531,
+                  577.1997900605202,
+                  160.1303636431694,
+                  586.1937697529793
+                ],
+                "native_ref": "#/tables/0/cell/57",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:58",
+            "row": 23,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe any sensitivity analyses conducted to assess robustness of the synthesised results.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  170.52538180351257,
+                  576.7838080525398,
+                  453.8386971950531,
+                  585.9412040114403
+                ],
+                "native_ref": "#/tables/0/cell/58",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:59",
+            "row": 24,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Reporting bias assessment",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.39805004745722,
+                  589.801427602768,
+                  119.3744532763958,
+                  598.8902019262314
+                ],
+                "native_ref": "#/tables/0/cell/59",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:60",
+            "row": 24,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "14",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.80394876003265,
+                  590.1691691875458,
+                  158.90467277169228,
+                  599.7502450942993
+                ],
+                "native_ref": "#/tables/0/cell/60",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:61",
+            "row": 24,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe any methods used to assess risk of bias due to missing results in a synthesis (arising from reporting biases).",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  169.71732646226883,
+                  589.5036273002625,
+                  482.0300870537758,
+                  607.5888006687164
+                ],
+                "native_ref": "#/tables/0/cell/61",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:62",
+            "row": 25,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Certainty assessment",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.78378175199032,
+                  611.4437090158463,
+                  107.82840205729008,
+                  622.1907662153244
+                ],
+                "native_ref": "#/tables/0/cell/62",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:63",
+            "row": 25,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "15",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  149.55344516038895,
+                  612.5864498615265,
+                  159.4755901992321,
+                  621.58578145504
+                ],
+                "native_ref": "#/tables/0/cell/63",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:64",
+            "row": 25,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe any methods used to assess certainty (or confidence) in the body of evidence for an outcome.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  169.66657108068466,
+                  612.4222638010979,
+                  467.2501457333565,
+                  629.1271598935127
+                ],
+                "native_ref": "#/tables/0/cell/64",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:65",
+            "row": 26,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Results",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  35.029237147420645,
+                  634.1691638827324,
+                  62.35024597495794,
+                  643.3331580758095
+                ],
+                "native_ref": "#/tables/0/cell/65",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:66",
+            "row": 27,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Study selection",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.635975647717714,
+                  647.0453612804413,
+                  82.77765460312366,
+                  656.3424931764603
+                ],
+                "native_ref": "#/tables/0/cell/66",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:67",
+            "row": 27,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "16a",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  147.69253811240196,
+                  648.383483171463,
+                  160.91860374808311,
+                  657.3447649478912
+                ],
+                "native_ref": "#/tables/0/cell/67",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:68",
+            "row": 27,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe the results of the search and selection process, from the number of records identified in the search to the number of studies included in the review, ideally using a flow diagram (see Fig 1).",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  167.2426307797432,
+                  647.1436383128166,
+                  490.31798297166824,
+                  664.3226541876793
+                ],
+                "native_ref": "#/tables/0/cell/68",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:69",
+            "row": 28,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "16b",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  148.1557051539421,
+                  669.9350388646126,
+                  161.13283079862595,
+                  679.6261586546898
+                ],
+                "native_ref": "#/tables/0/cell/69",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:70",
+            "row": 28,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Cite studies that might appear to meet the inclusion criteria, but which were excluded, and explain why they were excluded.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  167.57795810699463,
+                  669.9959992170334,
+                  484.4985592365265,
+                  688.9033858776093
+                ],
+                "native_ref": "#/tables/0/cell/70",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:71",
+            "row": 29,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Study characteristics",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  34.807788982987404,
+                  692.2562785744667,
+                  103.44277754426003,
+                  701.8953456282616
+                ],
+                "native_ref": "#/tables/0/cell/71",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:72",
+            "row": 29,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "17",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  146.95223991572857,
+                  692.15367603302,
+                  161.98905377089977,
+                  701.876394033432
+                ],
+                "native_ref": "#/tables/0/cell/72",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p7:#/tables/0:cell:73",
+            "row": 29,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Cite each included study and present its characteristics.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 7,
+                "bbox": [
+                  168.63781528174877,
+                  691.4499743580818,
+                  340.91938829421997,
+                  701.7389674782753
+                ],
+                "native_ref": "#/tables/0/cell/73",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          }
+        ],
+        "parser_cells": [],
+        "geometry_method": "layout_model",
+        "caption": "",
+        "identity": null,
+        "continued": false,
+        "section_id": "root",
+        "section_path": [],
+        "header_depth": 0,
+        "headers": [],
+        "rows": [],
+        "row_cell_ids": []
+      },
+      {
+        "id": "p8:#/tables/1",
+        "page": 8,
+        "bbox": [
+          34.85954666137695,
+          90.31175994873047,
+          576.6347045898438,
+          448.8636169433594
+        ],
+        "num_rows": 21,
+        "num_cols": 4,
+        "cells": [
+          {
+            "id": "p8:#/tables/1:cell:0",
+            "row": 0,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Section and topic",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.04869683086872,
+                  94.68545860424638,
+                  91.84829834103584,
+                  103.42260785028338
+                ],
+                "native_ref": "#/tables/1/cell/0",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:1",
+            "row": 0,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Item #",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  141.84133151173592,
+                  94.04776643682271,
+                  168.14267602562904,
+                  104.08838598430157
+                ],
+                "native_ref": "#/tables/1/cell/1",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:2",
+            "row": 0,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Checklist item",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  167.54190275073051,
+                  93.9064067909494,
+                  216.24875646829605,
+                  103.72715450823307
+                ],
+                "native_ref": "#/tables/1/cell/2",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:3",
+            "row": 0,
+            "col": 3,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Location where item is reported",
+            "column_header": true,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  500.32509326934814,
+                  94.10387384146452,
+                  569.3521382808685,
+                  112.49515709280968
+                ],
+                "native_ref": "#/tables/1/cell/3",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:4",
+            "row": 1,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Risk of bias in studies",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  34.70955544710159,
+                  115.08019343018532,
+                  101.9526706635952,
+                  124.16841274499893
+                ],
+                "native_ref": "#/tables/1/cell/4",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:5",
+            "row": 1,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "18",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  148.62726053595543,
+                  114.95009050518274,
+                  158.71581920981407,
+                  124.35481398552656
+                ],
+                "native_ref": "#/tables/1/cell/5",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:6",
+            "row": 1,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Present assessments of risk of bias for each included study.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  172.66987812519073,
+                  115.601586766541,
+                  361.03695714473724,
+                  124.87231019884348
+                ],
+                "native_ref": "#/tables/1/cell/6",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:7",
+            "row": 2,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Results of individual studies",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.05840873718262,
+                  128.3756980970502,
+                  125.98473235964775,
+                  137.70524749159813
+                ],
+                "native_ref": "#/tables/1/cell/7",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:8",
+            "row": 2,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "19",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  149.2207892537117,
+                  128.39894442260265,
+                  158.53040862083435,
+                  137.51202829182148
+                ],
+                "native_ref": "#/tables/1/cell/8",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:9",
+            "row": 2,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "For all outcomes, present, for each study: (a) summary statistics for each group (where appropriate) and (b) an effect estimate and its precision (e.g. confidence/credible interval), ideally using structured tables or plots.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  170.83234506845474,
+                  128.3915540650487,
+                  490.8387131690979,
+                  155.24777907133102
+                ],
+                "native_ref": "#/tables/1/cell/9",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:10",
+            "row": 3,
+            "col": 0,
+            "row_span": 4,
+            "col_span": 1,
+            "raw_text": "Results of syntheses",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.284350886940956,
+                  165.22411447763443,
+                  97.07181383669376,
+                  175.69839361310005
+                ],
+                "native_ref": "#/tables/1/cell/10",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:11",
+            "row": 3,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "20a",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  147.35728240013123,
+                  159.46250292658806,
+                  160.47674733400345,
+                  168.48543673753738
+                ],
+                "native_ref": "#/tables/1/cell/11",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:12",
+            "row": 3,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "For each synthesis, briefly summarise the characteristics and risk of bias among contributing studies.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  169.95480871200562,
+                  159.5166935324669,
+                  492.1580140590668,
+                  168.60640001296997
+                ],
+                "native_ref": "#/tables/1/cell/12",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:13",
+            "row": 4,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "20b",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  146.93581393361092,
+                  172.53244253993034,
+                  160.13371714949608,
+                  182.174058675766
+                ],
+                "native_ref": "#/tables/1/cell/13",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:14",
+            "row": 4,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Present results of all statistical syntheses conducted. If meta-analysis was done, present for each the summary estimate and its precision (e.g. confidence/credible interval) and measures of statistical heterogeneity. If comparing groups, describe the direction of the effect.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  169.22130739688873,
+                  171.838652998209,
+                  491.39085018634796,
+                  199.73997834324837
+                ],
+                "native_ref": "#/tables/1/cell/14",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:15",
+            "row": 5,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "20c",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  147.5459639430046,
+                  203.83923822641373,
+                  160.79629933834076,
+                  213.14645606279373
+                ],
+                "native_ref": "#/tables/1/cell/15",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:16",
+            "row": 5,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Present results of all investigations of possible causes of heterogeneity among study results.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  170.58141040802002,
+                  203.7746588587761,
+                  468.3665976524353,
+                  212.9447364807129
+                ],
+                "native_ref": "#/tables/1/cell/16",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:17",
+            "row": 6,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "20d",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  147.5221546292305,
+                  215.66187378764153,
+                  161.18114119768143,
+                  225.03174516558647
+                ],
+                "native_ref": "#/tables/1/cell/17",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:18",
+            "row": 6,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Present results of all sensitivity analyses conducted to assess the robustness of the synthesised results.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  168.81100863218307,
+                  216.23606953024864,
+                  493.3521625995636,
+                  225.52833011746407
+                ],
+                "native_ref": "#/tables/1/cell/18",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:19",
+            "row": 7,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Reporting biases",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.166220992803574,
+                  228.90541592240334,
+                  87.2768939435482,
+                  238.04752627015114
+                ],
+                "native_ref": "#/tables/1/cell/19",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:20",
+            "row": 7,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "21",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  149.3456346988678,
+                  228.7310644686222,
+                  159.2688688635826,
+                  238.19709876179695
+                ],
+                "native_ref": "#/tables/1/cell/20",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:21",
+            "row": 7,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Present assessments of risk of bias due to missing results (arising from reporting biases) for each synthesis assessed.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  170.43172186613083,
+                  228.90760922431946,
+                  482.05058884620667,
+                  247.0853745341301
+                ],
+                "native_ref": "#/tables/1/cell/21",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:22",
+            "row": 8,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Certainty of evidence",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  34.95982380211353,
+                  250.83723679184914,
+                  103.12939834594727,
+                  259.88316282629967
+                ],
+                "native_ref": "#/tables/1/cell/22",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:23",
+            "row": 8,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "22",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  148.55334505438805,
+                  250.29021659493446,
+                  159.58074018359184,
+                  259.65745601058006
+                ],
+                "native_ref": "#/tables/1/cell/23",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:24",
+            "row": 8,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Present assessments of certainty (or confidence) in the body of evidence for each outcome assessed.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  169.37425881624222,
+                  250.76665526628494,
+                  486.3486707210541,
+                  260.0310983657837
+                ],
+                "native_ref": "#/tables/1/cell/24",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:25",
+            "row": 9,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Discussion",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.25067217648029,
+                  263.2448206245899,
+                  71.1891796886921,
+                  272.12734031677246
+                ],
+                "native_ref": "#/tables/1/cell/25",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:26",
+            "row": 10,
+            "col": 0,
+            "row_span": 4,
+            "col_span": 1,
+            "raw_text": "Discussion",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.306914411485195,
+                  277.2269063591957,
+                  71.46162188053131,
+                  286.8830410838127
+                ],
+                "native_ref": "#/tables/1/cell/26",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:27",
+            "row": 10,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "23a",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  147.1682454943657,
+                  275.14055198431015,
+                  160.16719394922256,
+                  284.377798140049
+                ],
+                "native_ref": "#/tables/1/cell/27",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:28",
+            "row": 10,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Provide a general interpretation of the results in the context of other evidence.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  169.72693225741386,
+                  275.42461133003235,
+                  432.0782313346863,
+                  284.72532415390015
+                ],
+                "native_ref": "#/tables/1/cell/28",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:29",
+            "row": 11,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "23b",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  146.91530787944794,
+                  287.82074719667435,
+                  160.991490483284,
+                  297.0690775513649
+                ],
+                "native_ref": "#/tables/1/cell/29",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:30",
+            "row": 11,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Discuss any limitations of the evidence included in the review.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  171.62213909626007,
+                  287.7387925982475,
+                  379.207857131958,
+                  296.941288292408
+                ],
+                "native_ref": "#/tables/1/cell/30",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:31",
+            "row": 12,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "23c",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  146.7355184853077,
+                  300.82148545980453,
+                  160.96991834044456,
+                  310.1646092534065
+                ],
+                "native_ref": "#/tables/1/cell/31",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:32",
+            "row": 12,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Discuss any limitations of the review processes used.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  170.08907935023308,
+                  300.83306181430817,
+                  345.4719978570938,
+                  310.0599513053894
+                ],
+                "native_ref": "#/tables/1/cell/32",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:33",
+            "row": 13,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "23d",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  146.89140164852142,
+                  312.8891181945801,
+                  160.88173180818558,
+                  322.2249666452408
+                ],
+                "native_ref": "#/tables/1/cell/33",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:34",
+            "row": 13,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Discuss implications of the results for practice, policy, and future research.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  169.21909445524216,
+                  313.2471292614937,
+                  423.018351316452,
+                  322.57065242528915
+                ],
+                "native_ref": "#/tables/1/cell/34",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:35",
+            "row": 14,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Other information",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  34.76156159490347,
+                  325.6491709947586,
+                  100.00106611847878,
+                  334.8143484592438
+                ],
+                "native_ref": "#/tables/1/cell/35",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:36",
+            "row": 15,
+            "col": 0,
+            "row_span": 3,
+            "col_span": 1,
+            "raw_text": "Registration and protocol",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  34.65586334466934,
+                  339.17315620183945,
+                  120.6219590306282,
+                  368.5357555747032
+                ],
+                "native_ref": "#/tables/1/cell/36",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:37",
+            "row": 15,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "24a",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  147.49173879623413,
+                  338.33801102638245,
+                  160.56563651561737,
+                  347.6132173538208
+                ],
+                "native_ref": "#/tables/1/cell/37",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:38",
+            "row": 15,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Provide registration information for the review, including register name and registration number, or state that the review was not registered.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  166.51101922988892,
+                  338.24995797872543,
+                  495.0619103908539,
+                  356.03106731176376
+                ],
+                "native_ref": "#/tables/1/cell/38",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:39",
+            "row": 16,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "24b",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  147.35931766033173,
+                  359.40196907520294,
+                  160.90381276607513,
+                  368.54882979393005
+                ],
+                "native_ref": "#/tables/1/cell/39",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:40",
+            "row": 16,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Indicate where the review protocol can be accessed, or state that a protocol was not prepared.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  170.15289121866226,
+                  359.9501875638962,
+                  474.32499957084656,
+                  369.18537950515747
+                ],
+                "native_ref": "#/tables/1/cell/40",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:41",
+            "row": 17,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "24c",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  148.17058691382408,
+                  371.85125774145126,
+                  160.53971925377846,
+                  381.04622131586075
+                ],
+                "native_ref": "#/tables/1/cell/41",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:42",
+            "row": 17,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe and explain any amendments to information provided at registration or in the protocol.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  169.47951084375381,
+                  371.6036393046379,
+                  480.25335717201233,
+                  380.8467485308647
+                ],
+                "native_ref": "#/tables/1/cell/42",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:43",
+            "row": 18,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Support",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.05585153773427,
+                  384.5817384123802,
+                  61.49603492021561,
+                  393.6411666274071
+                ],
+                "native_ref": "#/tables/1/cell/43",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:44",
+            "row": 18,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "25",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  149.0604882836342,
+                  385.13956463336945,
+                  159.08020347356796,
+                  394.29194605350494
+                ],
+                "native_ref": "#/tables/1/cell/44",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:45",
+            "row": 18,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Describe sources of financial or non-financial support for the review, and the role of the funders or sponsors in the review.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  168.56997567415237,
+                  384.77937096357346,
+                  485.8613712787628,
+                  402.8648036122322
+                ],
+                "native_ref": "#/tables/1/cell/45",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:46",
+            "row": 19,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Competing interests",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  34.52560265362263,
+                  406.36126923561096,
+                  100.28326867520809,
+                  415.80038475990295
+                ],
+                "native_ref": "#/tables/1/cell/46",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:47",
+            "row": 19,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "26",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  149.05365562438965,
+                  406.5962200164795,
+                  158.73827975988388,
+                  415.78853023052216
+                ],
+                "native_ref": "#/tables/1/cell/47",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:48",
+            "row": 19,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Declare any competing interests of review authors.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  170.76335620880127,
+                  406.3575673699379,
+                  340.9540432691574,
+                  415.6391503214836
+                ],
+                "native_ref": "#/tables/1/cell/48",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:49",
+            "row": 20,
+            "col": 0,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Availability of data, code, and other materials",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  35.04893508553505,
+                  418.01585507392883,
+                  134.868392765522,
+                  437.2397505044937
+                ],
+                "native_ref": "#/tables/1/cell/49",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:50",
+            "row": 20,
+            "col": 1,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "27",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  149.06572180986404,
+                  418.9081972837448,
+                  157.97953152656555,
+                  427.7250142097473
+                ],
+                "native_ref": "#/tables/1/cell/50",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          },
+          {
+            "id": "p8:#/tables/1:cell:51",
+            "row": 20,
+            "col": 2,
+            "row_span": 1,
+            "col_span": 1,
+            "raw_text": "Report which of the following are publicly available and where they can be found: template data collection forms; data extracted from included studies; data used for all analyses; analytic code; any other materials used in the review.",
+            "column_header": false,
+            "row_header": false,
+            "sources": [
+              {
+                "page": 8,
+                "bbox": [
+                  166.86161702871323,
+                  418.7540456056595,
+                  486.77762603759766,
+                  445.9923732280731
+                ],
+                "native_ref": "#/tables/1/cell/51",
+                "coordinate_space": "display_page_points_top_left"
+              }
+            ],
+            "parser_text": null
+          }
+        ],
+        "parser_cells": [],
+        "geometry_method": "layout_model",
+        "caption": "",
+        "identity": null,
+        "continued": false,
+        "section_id": "root",
+        "section_path": [],
+        "header_depth": 0,
+        "headers": [],
+        "rows": [],
+        "row_cell_ids": []
+      }
+    ],
+    "tables": [],
+    "sections": [],
+    "chunks": [],
+    "findings": [],
+    "paragraph_links": [],
+    "pagination_segments": [
+      {
+        "scheme": "decimal",
+        "prefix": "",
+        "physical_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "first_label": "1",
+        "last_label": "15",
+        "review_state": "unverified"
+      }
+    ],
+    "summary": {},
+    "visual_candidates": []
+  }
+}

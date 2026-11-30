@@ -1,10 +1,11 @@
 """Rebuild derived structure and retrieval records from retained parser evidence."""
 
-from . import chunking, layout, quality, source_grid, status_marks, tables
+from . import chunking, layout, quality, roles, source_grid, source_subrows, status_marks, tables
 
 
 def assemble(result, working, options, is_pdf=True):
     status_marks.collect(result)
+    result.findings.extend(roles.repair(result.blocks, result.table_fragments))
     result.findings.extend(
         layout.restore_native(result.blocks, result.table_fragments, result.pages)
     )
@@ -16,9 +17,17 @@ def assemble(result, working, options, is_pdf=True):
                 result.pages,
             )
         )
+        result.findings.extend(
+            source_subrows.reconcile(
+                working,
+                [t for t in result.table_fragments if not t.geometry_method.startswith("paddle")],
+                result.pages,
+            )
+        )
         layout.outline_hints(working, result.blocks)
     result.blocks, ff = layout.order_blocks(result.blocks, result.pages)
     result.findings.extend(ff)
+    result.findings.extend(layout.infer_document_title(result.blocks, result.pages))
     title = next(
         (b.raw_text for b in result.blocks if b.kind == "title" and b.active and b.raw_text), None
     )

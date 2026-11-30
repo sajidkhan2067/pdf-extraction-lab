@@ -37,8 +37,8 @@ Docling legacy-Word path.
 | Visual alternatives | `vision`, `vision_worker`, `visual_review` | Offline child processes, raw candidates and reversible whole-page selection |
 | Inspection | `preflight` | Physical pages, native lines, fonts, geometry, form and layer hints |
 | Parser interface | `parsing` | Replaceable `Parser` protocol returning typed blocks and table fragments |
-| Relationship reconstruction | `layout`, `tables` | Ordered blocks, heading paths, section membership and logical tables |
-| Source comparison | `source_grid`, `ocr`, `quality` | Evidence, supported repairs and explicit findings |
+| Relationship reconstruction | `layout`, `roles`, `tables` | Explicit parser order, geometric fallback, heading paths, visual roles and logical tables |
+| Source comparison | `source_grid`, `source_subrows`, `ocr`, `quality` | Evidence, conservative repairs and explicit findings |
 | Partial form recovery | `xfa` | XML-backed text with XPath references rather than invented page coordinates |
 | Page identity | `page_labels`, `pagination` | Explicit PDF metadata, printed-number observations, typed citation lookup and conflicts |
 | Retrieval records | `chunking` | Raw values, contextual metadata, source references and known-risk gate |
@@ -58,9 +58,10 @@ and recorded as partial runs. The benchmark's recorded page selections belong to
 the evaluation harness and do not control normal uploads.
 
 Native/OCR routing is decided for each page. Consecutive pages with the same
-routing are grouped up to `batch_pages`, which defaults to eight. Reading order
-is recomputed for each page from detected blocks, gaps and spanning regions.
-This supports layout variation within a document, with fallible geometry rules.
+routing are grouped up to `batch_pages`, which defaults to eight. Docling's
+explicit body traversal is preserved when all active page-body blocks have its
+parser references. Native or mixed output uses geometric ordering from detected
+blocks, gaps and spanning regions. Both methods remain fallible.
 
 Section assembly runs after parsing the batches, using one document-wide heading
 stack. Numbering, model heading levels and matching PDF outlines provide evidence.
@@ -96,6 +97,26 @@ at least 98% token agreement. Disagreement produces a finding. Native token
 recall checks omission of available text, not table relationships or precision.
 The rendered comparison uses Tesseract like the main OCR path, so agreement is
 correlated evidence, not independent ground truth.
+
+Native glyph restoration refuses control-character evidence, broken line-end
+word wraps and spacing-only prose changes. A first-page title can be inferred
+from a prominent unnumbered heading; its original role and source survive.
+Figure children and supported caption-like headings are isolated before section
+assembly. Unresolved numbered-box scope is flagged and blocked for Q/A.
+
+`source_subrows` splits a merged native-text cell only when two other cells
+independently locate each row, target coordinates are unoccupied, all source
+glyphs agree exactly apart from NFKC/whitespace, and values are numeric scalars or
+short identifiers sharing a delimiter-bearing stem. Ordinary narrative, missing
+text and digit conflicts reject repair. Parser cells are retained. Such repairs
+remain unverified and blocked for Q/A.
+
+Optional `Options.formula_enrichment=True` enables local CodeFormulaV2 in Docling.
+The adapter keeps the original formula string and a separate unverified LaTeX
+candidate. A numeric omission hint can identify some dropped content, but does
+not validate math. Formula and figure-text processing modes stay separate from
+normal prose in retrieval; their records are blocked for automatic Q/A.
+See [the research-paper evaluation](docs/RESEARCH_PAPER_VALIDATION.md).
 
 The review UI persists finding decisions and notes. `acknowledged` does not mean
 correct. Every retrieval chunk starts as `unverified`; a detected severe risk

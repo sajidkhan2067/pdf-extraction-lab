@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field, computed_field
 class Options(BaseModel):
     engine: Literal["docling", "native"] = "docling"
     office_engine: Literal["anydoc", "docling"] = "anydoc"
+    formula_enrichment: bool = False
     vision_fallback: bool = False
     vision_max_pages: int = Field(default=2, ge=1, le=10)
     vision_timeout_seconds: float = Field(default=600, ge=30, le=3600)

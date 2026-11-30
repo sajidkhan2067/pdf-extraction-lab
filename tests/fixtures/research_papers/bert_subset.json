@@ -1,0 +1,1623 @@
+{
+  "provenance": {
+    "key": "bert",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "url": "https://aclanthology.org/N19-1423.pdf",
+    "publisher": "ACL Anthology",
+    "final_url": "https://aclanthology.org/N19-1423.pdf",
+    "path": "corpus/research_public/bert.pdf",
+    "sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+    "bytes": 786279,
+    "acquired_at": "2026-11-30T00:35:09.834213+00:00",
+    "synthetic": false,
+    "pages": 16,
+    "selected_physical_pages": [
+      1
+    ],
+    "stage": "v0.4.2 original primary_input, before assembly; derived data, not a full-text gold transcript"
+  },
+  "result": {
+    "schema_version": "2.2",
+    "document_id": "987545ffb087f1ece898142c",
+    "filename": "bert.pdf",
+    "title": "bert",
+    "sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+    "options": {
+      "engine": "docling",
+      "office_engine": "anydoc",
+      "vision_fallback": false,
+      "vision_max_pages": 2,
+      "vision_timeout_seconds": 600.0,
+      "vision_max_new_tokens": 8192,
+      "pages": null,
+      "batch_pages": 8,
+      "batch_timeout_seconds": 600.0,
+      "threads": 4,
+      "ocr_languages": [
+        "eng"
+      ],
+      "verify_scans": false,
+      "detect_printed_pages": true,
+      "page_number_ocr": false,
+      "page_number_margin": 0.13,
+      "chunk_chars": 3000
+    },
+    "pages": [
+      {
+        "page": 1,
+        "width": 595.2760009765625,
+        "height": 841.8900146484375,
+        "rotation": 0,
+        "pdf_crop_box": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          841.8900146484375
+        ],
+        "label": "1",
+        "native_text": "Proceedings of NAACL-HLT 2019, pages 4171–4186\nMinneapolis, Minnesota, June 2 - June 7, 2019. \rc 2019 Association for Computational Linguistics\n4171\nBERT: Pre-training of Deep Bidirectional Transformers for\nLanguage Understanding\nJacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova\nGoogle AI Language\n{jacobdevlin,mingweichang,kentonl,kristout}@google.com\nAbstract\nWe introduce a new language representa\u0002tion model called BERT, which stands for\nBidirectional Encoder Representations from\nTransformers. Unlike recent language repre\u0002sentation models (Peters et al., 2018a; Rad\u0002ford et al., 2018), BERT is designed to pre\u0002train deep bidirectional representations from\nunlabeled text by jointly conditioning on both\nleft and right context in all layers. As a re\u0002sult, the pre-trained BERT model can be fine\u0002tuned with just one additional output layer\nto create state-of-the-art models for a wide\nrange of tasks, such as question answering and\nlanguage inference, without substantial task\u0002specific architecture modifications.\nBERT is conceptually simple and empirically\npowerful. It obtains new state-of-the-art re\u0002sults on eleven natural language processing\ntasks, including pushing the GLUE score to\n80.5% (7.7% point absolute improvement),\nMultiNLI accuracy to 86.7% (4.6% absolute\nimprovement), SQuAD v1.1 question answer\u0002ing Test F1 to 93.2 (1.5 point absolute im\u0002provement) and SQuAD v2.0 Test F1 to 83.1\n(5.1 point absolute improvement).\n1 Introduction\nLanguage model pre-training has been shown to\nbe effective for improving many natural language\nprocessing tasks (Dai and Le, 2015; Peters et al.,\n2018a; Radford et al., 2018; Howard and Ruder,\n2018). These include sentence-level tasks such as\nnatural language inference (Bowman et al., 2015;\nWilliams et al., 2018) and paraphrasing (Dolan\nand Brockett, 2005), which aim to predict the re\u0002lationships between sentences by analyzing them\nholistically, as well as token-level tasks such as\nnamed entity recognition and question answering,\nwhere models are required to produce fine-grained\noutput at the token level (Tjong Kim Sang and\nDe Meulder, 2003; Rajpurkar et al., 2016).\nThere are two existing strategies for apply\u0002ing pre-trained language representations to down\u0002stream tasks: feature-based and fine-tuning. The\nfeature-based approach, such as ELMo (Peters\net al., 2018a), uses task-specific architectures that\ninclude the pre-trained representations as addi\u0002tional features. The fine-tuning approach, such as\nthe Generative Pre-trained Transformer (OpenAI\nGPT) (Radford et al., 2018), introduces minimal\ntask-specific parameters, and is trained on the\ndownstream tasks by simply fine-tuning all pre\u0002trained parameters. The two approaches share the\nsame objective function during pre-training, where\nthey use unidirectional language models to learn\ngeneral language representations.\nWe argue that current techniques restrict the\npower of the pre-trained representations, espe\u0002cially for the fine-tuning approaches. The ma\u0002jor limitation is that standard language models are\nunidirectional, and this limits the choice of archi\u0002tectures that can be used during pre-training. For\nexample, in OpenAI GPT, the authors use a left-to\u0002right architecture, where every token can only at\u0002tend to previous tokens in the self-attention layers\nof the Transformer (Vaswani et al., 2017). Such re\u0002strictions are sub-optimal for sentence-level tasks,\nand could be very harmful when applying fine\u0002tuning based approaches to token-level tasks such\nas question answering, where it is crucial to incor\u0002porate context from both directions.\nIn this paper, we improve the fine-tuning based\napproaches by proposing BERT: Bidirectional\nEncoder Representations from Transformers.\nBERT alleviates the previously mentioned unidi\u0002rectionality constraint by using a “masked lan\u0002guage model” (MLM) pre-training objective, in\u0002spired by the Cloze task (Taylor, 1953). The\nmasked language model randomly masks some of\nthe tokens from the input, and the objective is to\npredict the original vocabulary id of the masked",
+        "native_lines": [
+          {
+            "text": "Proceedings of NAACL-HLT 2019, pages 4171–4186",
+            "bbox": [
+              202.54400634765625,
+              795.3069953918457,
+              392.44219970703125,
+              803.3857231140137
+            ],
+            "size": 8.966400146484375,
+            "bold": false
+          },
+          {
+            "text": "Minneapolis, Minnesota, June 2 - June 7, 2019.",
+            "bbox": [
+              120.2706069946289,
+              806.6539649963379,
+              289.6458740234375,
+              814.7147579193115
+            ],
+            "size": 8.966400146484375,
+            "bold": false
+          },
+          {
+            "text": "c 2019 Association for Computational Linguistics",
+            "bbox": [
+              295.8831481933594,
+              806.6539649963379,
+              474.74462890625,
+              814.7237243652344
+            ],
+            "size": 8.966400146484375,
+            "bold": false
+          },
+          {
+            "text": "4171",
+            "bbox": [
+              287.9939270019531,
+              778.2684631347656,
+              308.52484130859375,
+              785.7193756103516
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "BERT: Pre-training of Deep Bidirectional Transformers for",
+            "bbox": [
+              116.74853515625,
+              71.77978515625,
+              480.88385009765625,
+              84.63397216796875
+            ],
+            "size": 14.346199989318848,
+            "bold": false
+          },
+          {
+            "text": "Language Understanding",
+            "bbox": [
+              221.1235809326172,
+              87.71978759765625,
+              376.44989013671875,
+              100.573974609375
+            ],
+            "size": 14.346199989318848,
+            "bold": false
+          },
+          {
+            "text": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova",
+            "bbox": [
+              121.85386657714844,
+              131.7469482421875,
+              478.5731506347656,
+              142.45880126953125
+            ],
+            "size": 11.9552001953125,
+            "bold": false
+          },
+          {
+            "text": "Google AI Language",
+            "bbox": [
+              250.1865692138672,
+              145.79058837890625,
+              350.4906921386719,
+              156.55029296875
+            ],
+            "size": 11.9552001953125,
+            "bold": false
+          },
+          {
+            "text": "{jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+            "bbox": [
+              108.64876556396484,
+              158.9376220703125,
+              492.66058349609375,
+              170.880859375
+            ],
+            "size": 11.9552001953125,
+            "bold": false
+          },
+          {
+            "text": "Abstract",
+            "bbox": [
+              158.99855041503906,
+              225.25091552734375,
+              203.3643035888672,
+              233.6553955078125
+            ],
+            "size": 11.9552001953125,
+            "bold": false
+          },
+          {
+            "text": "We introduce a new language representa\u0002",
+            "bbox": [
+              89.05776977539062,
+              246.570556640625,
+              272.7781066894531,
+              255.536865234375
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "tion model called BERT, which stands for",
+            "bbox": [
+              89.1374740600586,
+              258.52557373046875,
+              273.2827453613281,
+              266.72479248046875
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "Bidirectional Encoder Representations from",
+            "bbox": [
+              89.16735076904297,
+              270.4815673828125,
+              273.2287292480469,
+              279.43792724609375
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "Transformers. Unlike recent language repre\u0002",
+            "bbox": [
+              89.31678771972656,
+              282.43658447265625,
+              272.77801513671875,
+              291.40289306640625
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "sentation models (Peters et al., 2018a; Rad\u0002",
+            "bbox": [
+              89.51604461669922,
+              294.3916015625,
+              272.7780456542969,
+              302.949462890625
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "ford et al., 2018), BERT is designed to pre\u0002",
+            "bbox": [
+              89.20719909667969,
+              306.34661865234375,
+              272.7780456542969,
+              315.31292724609375
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "train deep bidirectional representations from",
+            "bbox": [
+              89.13746643066406,
+              318.3016357421875,
+              273.22637939453125,
+              327.25799560546875
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "unlabeled text by jointly conditioning on both",
+            "bbox": [
+              89.09761047363281,
+              330.2566223144531,
+              273.126708984375,
+              339.22296142578125
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "left and right context in all layers. As a re\u0002",
+            "bbox": [
+              89.1972427368164,
+              342.2126159667969,
+              272.778076171875,
+              351.178955078125
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "sult, the pre-trained BERT model can be fine\u0002",
+            "bbox": [
+              89.51604461669922,
+              354.1676025390625,
+              272.778076171875,
+              363.12396240234375
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "tuned with just one additional output layer",
+            "bbox": [
+              89.13746643066406,
+              366.1225891113281,
+              273.27618408203125,
+              375.08892822265625
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "to create state-of-the-art models for a wide",
+            "bbox": [
+              89.13746643066406,
+              378.07757568359375,
+              273.0570068359375,
+              385.01153564453125
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "range of tasks, such as question answering and",
+            "bbox": [
+              89.0577621459961,
+              390.0325622558594,
+              273.1665954589844,
+              398.9989013671875
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "language inference, without substantial task\u0002",
+            "bbox": [
+              89.1972427368164,
+              401.9885559082031,
+              272.778076171875,
+              410.95489501953125
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "specific architecture modifications.",
+            "bbox": [
+              89.51604461669922,
+              413.94354248046875,
+              227.498046875,
+              422.89990234375
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "BERT is conceptually simple and empirically",
+            "bbox": [
+              89.17731475830078,
+              430.0105285644531,
+              273.0072021484375,
+              438.97686767578125
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "powerful. It obtains new state-of-the-art re\u0002",
+            "bbox": [
+              89.0577621459961,
+              441.96551513671875,
+              272.778076171875,
+              450.921875
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "sults on eleven natural language processing",
+            "bbox": [
+              89.51604461669922,
+              453.9205017089844,
+              272.9573974609375,
+              462.8868408203125
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "tasks, including pushing the GLUE score to",
+            "bbox": [
+              89.13746643066406,
+              465.87548828125,
+              272.9573974609375,
+              474.8418273925781
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "80.5% (7.7% point absolute improvement),",
+            "bbox": [
+              89.56585693359375,
+              477.7806396484375,
+              272.70831298828125,
+              486.7868347167969
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "MultiNLI accuracy to 86.7% (4.6% absolute",
+            "bbox": [
+              89.12750244140625,
+              489.7764892578125,
+              273.0570068359375,
+              498.7528076171875
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "improvement), SQuAD v1.1 question answer\u0002",
+            "bbox": [
+              89.16735076904297,
+              501.741455078125,
+              272.778076171875,
+              510.69781494140625
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "ing Test F1 to 93.2 (1.5 point absolute im\u0002",
+            "bbox": [
+              89.16735076904297,
+              513.6466064453125,
+              272.778076171875,
+              522.6627807617188
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "provement) and SQuAD v2.0 Test F1 to 83.1",
+            "bbox": [
+              89.0577621459961,
+              525.6514282226562,
+              272.20025634765625,
+              534.6077880859375
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "(5.1 point absolute improvement).",
+            "bbox": [
+              89.48615264892578,
+              537.5565795898438,
+              223.89158630371094,
+              546.5627746582031
+            ],
+            "size": 9.962599754333496,
+            "bold": false
+          },
+          {
+            "text": "1 Introduction",
+            "bbox": [
+              72.77703857421875,
+              558.017822265625,
+              154.61038208007812,
+              566.4342956542969
+            ],
+            "size": 11.9552001953125,
+            "bold": false
+          },
+          {
+            "text": "Language model pre-training has been shown to",
+            "bbox": [
+              72.13086700439453,
+              579.3749389648438,
+              289.94195556640625,
+              589.1931457519531
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "be effective for improving many natural language",
+            "bbox": [
+              72.03268432617188,
+              592.9249572753906,
+              290.051025390625,
+              602.7431488037109
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "processing tasks (Dai and Le, 2015; Peters et al.,",
+            "bbox": [
+              72.05449676513672,
+              606.4194030761719,
+              289.66925048828125,
+              616.2921447753906
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "2018a; Radford et al., 2018; Howard and Ruder,",
+            "bbox": [
+              72.32722473144531,
+              620.02294921875,
+              289.6692199707031,
+              629.0011291503906
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "2018). These include sentence-level tasks such as",
+            "bbox": [
+              72.32722473144531,
+              633.5719451904297,
+              289.8219299316406,
+              642.9428558349609
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "natural language inference (Bowman et al., 2015;",
+            "bbox": [
+              72.17449951171875,
+              647.0663909912109,
+              289.6255798339844,
+              656.9391326904297
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "Williams et al., 2018) and paraphrasing (Dolan",
+            "bbox": [
+              72.05449676513672,
+              660.6709442138672,
+              290.1055908203125,
+              670.4891357421875
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "and Brockett, 2005), which aim to predict the re\u0002",
+            "bbox": [
+              72.4035873413086,
+              674.1653900146484,
+              289.74560546875,
+              684.0272216796875
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "lationships between sentences by analyzing them",
+            "bbox": [
+              72.20722961425781,
+              687.7689361572266,
+              290.2364501953125,
+              697.5871276855469
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "holistically, as well as token-level tasks such as",
+            "bbox": [
+              72.09813690185547,
+              701.3179321289062,
+              289.82196044921875,
+              711.1361236572266
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "named entity recognition and question answering,",
+            "bbox": [
+              72.17449951171875,
+              714.8669281005859,
+              289.6692199707031,
+              724.6851119995117
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "where models are required to produce fine-grained",
+            "bbox": [
+              72.22904205322266,
+              728.4169311523438,
+              290.1710510253906,
+              738.2351150512695
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "output at the token level (Tjong Kim Sang and",
+            "bbox": [
+              72.31631469726562,
+              741.9659271240234,
+              290.1710510253906,
+              751.7841110229492
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "De Meulder, 2003; Rajpurkar et al., 2016).",
+            "bbox": [
+              72.17449951171875,
+              755.5040130615234,
+              257.880126953125,
+              765.3331069946289
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "There are two existing strategies for apply\u0002",
+            "bbox": [
+              318.3703918457031,
+              226.04888916015625,
+              525.021484375,
+              235.8670654296875
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "ing pre-trained language representations to down\u0002",
+            "bbox": [
+              307.45050048828125,
+              239.597900390625,
+              525.0215454101562,
+              249.41607666015625
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "stream tasks: feature-based and fine-tuning. The",
+            "bbox": [
+              307.8323059082031,
+              253.14691162109375,
+              525.3273315429688,
+              262.8450927734375
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "feature-based approach, such as ELMo (Peters",
+            "bbox": [
+              307.4941101074219,
+              266.6959228515625,
+              525.097900390625,
+              276.50323486328125
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "et al., 2018a), uses task-specific architectures that",
+            "bbox": [
+              307.5486755371094,
+              280.24591064453125,
+              525.55615234375,
+              290.05322265625
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "include the pre-trained representations as addi\u0002",
+            "bbox": [
+              307.45050048828125,
+              293.794921875,
+              525.0215454101562,
+              303.60223388671875
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "tional features. The fine-tuning approach, such as",
+            "bbox": [
+              307.4177551269531,
+              307.34393310546875,
+              525.097900390625,
+              317.162109375
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "the Generative Pre-trained Transformer (OpenAI",
+            "bbox": [
+              307.4177551269531,
+              320.8929443359375,
+              525.348876953125,
+              330.7002258300781
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "GPT) (Radford et al., 2018), introduces minimal",
+            "bbox": [
+              307.6250305175781,
+              334.44195556640625,
+              525.3161010742188,
+              343.8128967285156
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "task-specific parameters, and is trained on the",
+            "bbox": [
+              307.4177551269531,
+              347.990966796875,
+              525.3269653320312,
+              357.7982482910156
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "downstream tasks by simply fine-tuning all pre\u0002",
+            "bbox": [
+              307.57049560546875,
+              361.54095458984375,
+              525.0199584960938,
+              371.3591613769531
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "trained parameters. The two approaches share the",
+            "bbox": [
+              307.4177551269531,
+              375.0899658203125,
+              525.3270263671875,
+              384.8972473144531
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "same objective function during pre-training, where",
+            "bbox": [
+              307.8323059082031,
+              388.63897705078125,
+              525.3270263671875,
+              398.4571838378906
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "they use unidirectional language models to learn",
+            "bbox": [
+              307.4177551269531,
+              402.18798828125,
+              525.381591796875,
+              412.0061950683594
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "general language representations.",
+            "bbox": [
+              307.5813903808594,
+              415.73699951171875,
+              452.2360534667969,
+              425.5552062988281
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "We argue that current techniques restrict the",
+            "bbox": [
+              318.2394714355469,
+              429.80999755859375,
+              525.326904296875,
+              439.6282043457031
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "power of the pre-trained representations, espe\u0002",
+            "bbox": [
+              307.3304748535156,
+              443.3599853515625,
+              525.0216064453125,
+              453.1672668457031
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "cially for the fine-tuning approaches. The ma\u0002",
+            "bbox": [
+              307.5486755371094,
+              456.90899658203125,
+              525.0216064453125,
+              466.7272033691406
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "jor limitation is that standard language models are",
+            "bbox": [
+              306.5232238769531,
+              470.4580078125,
+              525.3270263671875,
+              480.2762145996094
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "unidirectional, and this limits the choice of archi\u0002",
+            "bbox": [
+              307.3741149902344,
+              484.00701904296875,
+              525.0216064453125,
+              492.9852294921875
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "tectures that can be used during pre-training. For",
+            "bbox": [
+              307.4177551269531,
+              497.5560302734375,
+              525.5670166015625,
+              507.3742370605469
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "example, in OpenAI GPT, the authors use a left-to\u0002",
+            "bbox": [
+              307.5486755371094,
+              511.10601806640625,
+              525.0216064453125,
+              520.9132995605469
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "right architecture, where every token can only at\u0002",
+            "bbox": [
+              307.3304748535156,
+              524.655029296875,
+              525.0216064453125,
+              534.4732360839844
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "tend to previous tokens in the self-attention layers",
+            "bbox": [
+              307.4177551269531,
+              538.2040405273438,
+              525.0979614257812,
+              548.0222473144531
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "of the Transformer (Vaswani et al., 2017). Such re\u0002",
+            "bbox": [
+              307.5923156738281,
+              551.7530517578125,
+              525.0215454101562,
+              561.1239929199219
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "strictions are sub-optimal for sentence-level tasks,",
+            "bbox": [
+              307.8323059082031,
+              565.3020629882812,
+              524.9451904296875,
+              575.1093444824219
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "and could be very harmful when applying fine\u0002",
+            "bbox": [
+              307.6795654296875,
+              578.8520812988281,
+              525.0215454101562,
+              588.6702728271484
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "tuning based approaches to token-level tasks such",
+            "bbox": [
+              307.4177551269531,
+              592.4010772705078,
+              525.4033813476562,
+              602.2192687988281
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "as question answering, where it is crucial to incor\u0002",
+            "bbox": [
+              307.6795654296875,
+              605.9500732421875,
+              525.0216064453125,
+              615.7682647705078
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "porate context from both directions.",
+            "bbox": [
+              307.3304748535156,
+              619.4990692138672,
+              463.0033264160156,
+              629.3063507080078
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "In this paper, we improve the fine-tuning based",
+            "bbox": [
+              318.38128662109375,
+              633.5720672607422,
+              525.4468994140625,
+              643.3902587890625
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "approaches by proposing BERT: Bidirectional",
+            "bbox": [
+              307.6795654296875,
+              647.1210632324219,
+              525.3148193359375,
+              656.9392547607422
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "Encoder Representations from Transformers.",
+            "bbox": [
+              307.45050048828125,
+              660.6700592041016,
+              524.7913208007812,
+              670.4773406982422
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "BERT alleviates the previously mentioned unidi\u0002",
+            "bbox": [
+              307.4613952636719,
+              674.2200622558594,
+              525.0215454101562,
+              684.0382537841797
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "rectionality constraint by using a “masked lan\u0002",
+            "bbox": [
+              307.3304748535156,
+              687.7690582275391,
+              525.0216064453125,
+              697.5872497558594
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "guage model” (MLM) pre-training objective, in\u0002",
+            "bbox": [
+              307.5813903808594,
+              701.3180541992188,
+              525.0215454101562,
+              711.1362457275391
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "spired by the Cloze task (Taylor, 1953). The",
+            "bbox": [
+              307.8323059082031,
+              714.8125,
+              525.3270263671875,
+              724.6852340698242
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "masked language model randomly masks some of",
+            "bbox": [
+              307.45050048828125,
+              728.4160461425781,
+              526.0906372070312,
+              738.2342300415039
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "the tokens from the input, and the objective is to",
+            "bbox": [
+              307.4177551269531,
+              741.9660491943359,
+              525.2179565429688,
+              751.7842330932617
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          },
+          {
+            "text": "predict the original vocabulary id of the masked",
+            "bbox": [
+              307.3304748535156,
+              755.5150451660156,
+              525.447021484375,
+              765.3332290649414
+            ],
+            "size": 10.909099578857422,
+            "bold": false
+          }
+        ],
+        "image_coverage": 0.0,
+        "image_count": 0,
+        "invisible_text": false,
+        "bad_character_fraction": 0.006422924901185771,
+        "status": "processed",
+        "engine": "docling",
+        "native_token_recall": null,
+        "numbering": {
+          "status": "observed",
+          "selected": {
+            "label": "4171",
+            "raw_text": "4171",
+            "scheme": "decimal",
+            "value": 4171,
+            "prefix": "",
+            "total": null,
+            "source": {
+              "page": 1,
+              "bbox": [
+                287.9939270019531,
+                778.2684631347656,
+                308.52484130859375,
+                785.7193756103516
+              ],
+              "native_ref": null,
+              "coordinate_space": "display_page_points_top_left"
+            },
+            "region": "footer",
+            "method": "native_text",
+            "explicit": false,
+            "reliable": true,
+            "ocr_confidence": null,
+            "score": 0.66,
+            "evidence": [
+              "isolated_margin_label",
+              "adjacent_number_sequence"
+            ]
+          },
+          "candidates": [
+            {
+              "label": "4171",
+              "raw_text": "4171",
+              "scheme": "decimal",
+              "value": 4171,
+              "prefix": "",
+              "total": null,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  287.9939270019531,
+                  778.2684631347656,
+                  308.52484130859375,
+                  785.7193756103516
+                ],
+                "native_ref": null,
+                "coordinate_space": "display_page_points_top_left"
+              },
+              "region": "footer",
+              "method": "native_text",
+              "explicit": false,
+              "reliable": true,
+              "ocr_confidence": null,
+              "score": 0.66,
+              "evidence": [
+                "isolated_margin_label",
+                "adjacent_number_sequence"
+              ]
+            }
+          ],
+          "confidence": "medium",
+          "pdf_label_agrees": false,
+          "ocr_status": "not_needed",
+          "review_state": "unverified"
+        },
+        "physical_page": 1,
+        "physical_index": 0,
+        "pdf_label": "1"
+      }
+    ],
+    "blocks": [
+      {
+        "id": "p1:#/texts/0",
+        "kind": "section_header",
+        "raw_text": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              116.519,
+              71.79412200000002,
+              481.0272495999997,
+              100.63135580000005
+            ],
+            "native_ref": "#/texts/0",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": 1,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "parser_ref": "#/texts/0",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/1",
+        "kind": "text",
+        "raw_text": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              121.818,
+              131.758912,
+              478.71658559999986,
+              142.50663680000002
+            ],
+            "native_ref": "#/texts/1",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Jacob Devlin Ming-Wei Chang Kenton Lee Kristina Toutanova",
+          "parser_ref": "#/texts/1",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/2",
+        "kind": "text",
+        "raw_text": "Google AI Language",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              249.804,
+              146.1731648,
+              350.72979840000005,
+              156.435487320354
+            ],
+            "native_ref": "#/texts/2",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Google AI Language",
+          "parser_ref": "#/texts/2",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/3",
+        "kind": "text",
+        "raw_text": "{jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              107.78800000000001,
+              159.7385984,
+              492.7443199999998,
+              170.01611721386666
+            ],
+            "native_ref": "#/texts/3",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "{jacobdevlin,mingweichang,kentonl,kristout}@google.com",
+          "parser_ref": "#/texts/3",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/4",
+        "kind": "section_header",
+        "raw_text": "Abstract",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              158.89099999999996,
+              225.25091199999997,
+              203.3762992,
+              235.99863679999999
+            ],
+            "native_ref": "#/texts/4",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": 3,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Abstract",
+          "parser_ref": "#/texts/4",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/5",
+        "kind": "text",
+        "raw_text": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pretrain deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be finetuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial taskspecific architecture modifications.",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              89.00799999999994,
+              246.88934740000002,
+              273.26288639999996,
+              422.81422560707983
+            ],
+            "native_ref": "#/texts/5",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pretrain deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be finetuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial taskspecific architecture modifications.",
+          "parser_ref": "#/texts/5",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/6",
+        "kind": "text",
+        "raw_text": "BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              89.00799999999995,
+              430.3293474000002,
+              273.2563244000001,
+              546.4772256070797
+            ],
+            "native_ref": "#/texts/6",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).",
+          "parser_ref": "#/texts/6",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/7",
+        "kind": "section_header",
+        "raw_text": "1 Introduction",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              71.99999999999996,
+              558.0299120000001,
+              154.81367039999998,
+              568.7776368
+            ],
+            "native_ref": "#/texts/7",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": 1,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "1 Introduction",
+          "parser_ref": "#/texts/7",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/8",
+        "kind": "text",
+        "raw_text": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018). These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the relationships between sentences by analyzing them holistically, as well as token-level tasks such as named entity recognition and question answering, where models are required to produce fine-grained output at the token level (Tjong Kim Sang and De Meulder, 2003; Rajpurkar et al., 2016).",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              71.99999999999996,
+              579.7241759000001,
+              290.2692728000002,
+              765.2285280318586
+            ],
+            "native_ref": "#/texts/8",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Language model pre-training has been shown to be effective for improving many natural language processing tasks (Dai and Le, 2015; Peters et al., 2018a; Radford et al., 2018; Howard and Ruder, 2018). These include sentence-level tasks such as natural language inference (Bowman et al., 2015; Williams et al., 2018) and paraphrasing (Dolan and Brockett, 2005), which aim to predict the relationships between sentences by analyzing them holistically, as well as token-level tasks such as named entity recognition and question answering, where models are required to produce fine-grained output at the token level (Tjong Kim Sang and De Meulder, 2003; Rajpurkar et al., 2016).",
+          "parser_ref": "#/texts/8",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/9",
+        "kind": "text",
+        "raw_text": "There are two existing strategies for applying pre-trained language representations to downstream tasks: feature-based and fine-tuning. The feature-based approach, such as ELMo (Peters et al., 2018a), uses task-specific architectures that include the pre-trained representations as additional features. The fine-tuning approach, such as the Generative Pre-trained Transformer (OpenAI GPT) (Radford et al., 2018), introduces minimal task-specific parameters, and is trained on the downstream tasks by simply fine-tuning all pretrained parameters. The two approaches share the same objective function during pre-training, where they use unidirectional language models to learn general language representations.",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              307.27599999999995,
+              226.39817590000007,
+              525.5455669,
+              425.4505280318582
+            ],
+            "native_ref": "#/texts/9",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "There are two existing strategies for applying pre-trained language representations to downstream tasks: feature-based and fine-tuning. The feature-based approach, such as ELMo (Peters et al., 2018a), uses task-specific architectures that include the pre-trained representations as additional features. The fine-tuning approach, such as the Generative Pre-trained Transformer (OpenAI GPT) (Radford et al., 2018), introduces minimal task-specific parameters, and is trained on the downstream tasks by simply fine-tuning all pretrained parameters. The two approaches share the same objective function during pre-training, where they use unidirectional language models to learn general language representations.",
+          "parser_ref": "#/texts/9",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/10",
+        "kind": "text",
+        "raw_text": "We argue that current techniques restrict the power of the pre-trained representations, especially for the fine-tuning approaches. The major limitation is that standard language models are unidirectional, and this limits the choice of architectures that can be used during pre-training. For example, in OpenAI GPT, the authors use a left-toright architecture, where every token can only attend to previous tokens in the self-attention layers of the Transformer (Vaswani et al., 2017). Such restrictions are sub-optimal for sentence-level tasks, and could be very harmful when applying finetuning based approaches to token-level tasks such as question answering, where it is crucial to incorporate context from both directions.",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              307.27599999999995,
+              430.1591758999998,
+              525.5452728000006,
+              629.212528031858
+            ],
+            "native_ref": "#/texts/10",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "We argue that current techniques restrict the power of the pre-trained representations, especially for the fine-tuning approaches. The major limitation is that standard language models are unidirectional, and this limits the choice of architectures that can be used during pre-training. For example, in OpenAI GPT, the authors use a left-toright architecture, where every token can only attend to previous tokens in the self-attention layers of the Transformer (Vaswani et al., 2017). Such restrictions are sub-optimal for sentence-level tasks, and could be very harmful when applying finetuning based approaches to token-level tasks such as question answering, where it is crucial to incorporate context from both directions.",
+          "parser_ref": "#/texts/10",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/11",
+        "kind": "text",
+        "raw_text": "In this paper, we improve the fine-tuning based approaches by proposing BERT: Bidirectional Encoder Representations from Transformers. BERT alleviates the previously mentioned unidirectionality constraint by using a \"masked language model\" (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953). The masked language model randomly masks some of the tokens from the input, and the objective is to predict the original vocabulary id of the masked word based only on its context. Unlike left-toright language model pre-training, the MLM objective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer. In addition to the masked language model, we also use a \"next sentence prediction\" task that jointly pretrains text-pair representations. The contributions of our paper are as follows:",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              307.27599999999995,
+              633.9211758999998,
+              525.5452728000004,
+              765.2285280318581
+            ],
+            "native_ref": "#/texts/11",
+            "coordinate_space": "display_page_points_top_left"
+          },
+          {
+            "page": 2,
+            "bbox": [
+              72.0,
+              66.6651758999999,
+              290.2692728000002,
+              184.42352803185815
+            ],
+            "native_ref": "#/texts/11",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "In this paper, we improve the fine-tuning based approaches by proposing BERT: Bidirectional Encoder Representations from Transformers. BERT alleviates the previously mentioned unidirectionality constraint by using a \"masked language model\" (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953). The masked language model randomly masks some of the tokens from the input, and the objective is to predict the original vocabulary id of the masked word based only on its context. Unlike left-toright language model pre-training, the MLM objective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer. In addition to the masked language model, we also use a \"next sentence prediction\" task that jointly pretrains text-pair representations. The contributions of our paper are as follows:",
+          "parser_ref": "#/texts/11",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/12",
+        "kind": "page_number",
+        "raw_text": "4171",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              287.86300000000006,
+              778.5411759,
+              309.6812,
+              787.9055280318584
+            ],
+            "native_ref": "#/texts/12",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": true,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "4171",
+          "parser_ref": "#/texts/12",
+          "caption_refs": [],
+          "kind_before_page_number": "page_footer"
+        }
+      },
+      {
+        "id": "p1:#/texts/13",
+        "kind": "page_footer",
+        "raw_text": "Proceedings of NAACL-HLT 2019, pages 4171-4186",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              202.544,
+              795.4504448,
+              392.7290928000001,
+              803.2996154902655
+            ],
+            "native_ref": "#/texts/13",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Proceedings of NAACL-HLT 2019, pages 4171-4186",
+          "parser_ref": "#/texts/13",
+          "caption_refs": []
+        }
+      },
+      {
+        "id": "p1:#/texts/14",
+        "kind": "page_footer",
+        "raw_text": "Minneapolis, Minnesota, June 2 - June 7, 2019. c©2019 Association for Computational Linguistics",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              120.16300000000004,
+              806.6539488,
+              475.1122591999999,
+              814.6376154902655
+            ],
+            "native_ref": "#/texts/14",
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ],
+        "active": true,
+        "furniture": false,
+        "level": null,
+        "section_id": "root",
+        "section_path": [],
+        "language": "und",
+        "attributes": {
+          "parser_text": "Minneapolis, Minnesota, June 2 - June 7, 2019. c©2019 Association for Computational Linguistics",
+          "parser_ref": "#/texts/14",
+          "caption_refs": []
+        }
+      }
+    ],
+    "table_fragments": [],
+    "tables": [],
+    "sections": [],
+    "chunks": [],
+    "findings": [],
+    "paragraph_links": [],
+    "pagination_segments": [
+      {
+        "scheme": "decimal",
+        "prefix": "",
+        "physical_pages": [
+          1,
+          2
+        ],
+        "first_label": "4171",
+        "last_label": "4172",
+        "review_state": "unverified"
+      },
+      {
+        "scheme": "decimal",
+        "prefix": "",
+        "physical_pages": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "first_label": "4174",
+        "last_label": "4186",
+        "review_state": "unverified"
+      }
+    ],
+    "summary": {},
+    "visual_candidates": []
+  }
+}

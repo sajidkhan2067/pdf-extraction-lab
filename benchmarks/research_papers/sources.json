@@ -1,0 +1,80 @@
+[
+  {
+    "key": "bert",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "url": "https://aclanthology.org/N19-1423.pdf",
+    "publisher": "ACL Anthology",
+    "final_url": "https://aclanthology.org/N19-1423.pdf",
+    "path": "corpus/research_public/bert.pdf",
+    "sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+    "bytes": 786279,
+    "acquired_at": "2026-11-30T00:35:09.834213+00:00",
+    "synthetic": false,
+    "pages": 16
+  },
+  {
+    "key": "attention",
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/pdf/1706.03762v7",
+    "publisher": "arXiv",
+    "final_url": "https://arxiv.org/pdf/1706.03762v7",
+    "path": "corpus/research_public/attention.pdf",
+    "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "bytes": 2215244,
+    "acquired_at": "2026-11-30T00:35:08.744405+00:00",
+    "synthetic": false,
+    "pages": 15
+  },
+  {
+    "key": "rag",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "url": "https://arxiv.org/pdf/2005.11401v4",
+    "publisher": "arXiv",
+    "final_url": "https://arxiv.org/pdf/2005.11401v4",
+    "path": "corpus/research_public/rag.pdf",
+    "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "bytes": 885323,
+    "acquired_at": "2026-11-30T00:35:08.676004+00:00",
+    "synthetic": false,
+    "pages": 19
+  },
+  {
+    "key": "chexnet",
+    "title": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+    "url": "https://arxiv.org/pdf/1711.05225v3",
+    "publisher": "arXiv",
+    "final_url": "https://arxiv.org/pdf/1711.05225v3",
+    "path": "corpus/research_public/chexnet.pdf",
+    "sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+    "bytes": 557031,
+    "acquired_at": "2026-11-30T00:35:11.833836+00:00",
+    "synthetic": false,
+    "pages": 7
+  },
+  {
+    "key": "tableformer",
+    "title": "TableFormer: Table Structure Understanding with Transformers",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Nassar_TableFormer_Table_Structure_Understanding_With_Transformers_CVPR_2022_paper.pdf",
+    "publisher": "CVF Open Access",
+    "final_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Nassar_TableFormer_Table_Structure_Understanding_With_Transformers_CVPR_2022_paper.pdf",
+    "path": "corpus/research_public/tableformer.pdf",
+    "sha256": "dd02572fd5199bde6fdf41ca8e3494c1769bd995acd99ad81e8e0a40ff881c8d",
+    "bytes": 1161135,
+    "acquired_at": "2026-11-30T00:35:12.649789+00:00",
+    "synthetic": false,
+    "pages": 10
+  },
+  {
+    "key": "prisma",
+    "title": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews",
+    "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable",
+    "publisher": "PLOS Medicine",
+    "final_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003583&type=printable",
+    "path": "corpus/research_public/prisma.pdf",
+    "sha256": "a09df7b2977b925736d0dd7bf0087d8e918a6bbdf52cb7af1246965dd06663a7",
+    "bytes": 825448,
+    "acquired_at": "2026-11-30T00:35:16.802262+00:00",
+    "synthetic": false,
+    "pages": 15
+  }
+]

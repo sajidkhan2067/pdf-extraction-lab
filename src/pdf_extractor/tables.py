@@ -264,6 +264,20 @@ def assemble(fragments, blocks, pages):
         if previous:
             prior = index[previous.fragment_ids[-1]]
             same_caption = _base(previous.caption) == _base(fragment.caption)
+            caption_remainder = TABLE_ID.sub("", _base(fragment.caption)).strip(" .:;-()")
+            explicit_short_continuation = (
+                fragment.continued
+                and not caption_remainder
+                and fragment.page
+                and prior.page
+                and fragment.page == prior.page + 1
+                and fragment.num_cols == prior.num_cols
+                and fragment.headers == previous.headers
+                and fragment.bbox
+                and prior.bbox
+                and all(abs(fragment.bbox[i] - prior.bbox[i]) < 12 for i in (0, 2))
+            )
+            same_caption = same_caption or explicit_short_continuation
             gap = (
                 not fragment.page
                 or not prior.page

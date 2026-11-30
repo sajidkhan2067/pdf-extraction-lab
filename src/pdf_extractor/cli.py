@@ -17,6 +17,11 @@ def main():
     extraction.add_argument("--engine", choices=["docling", "native"], default="docling")
     extraction.add_argument("--office-engine", choices=["anydoc", "docling"], default="anydoc")
     extraction.add_argument("--vision-fallback", action="store_true")
+    extraction.add_argument(
+        "--formula-enrichment",
+        action="store_true",
+        help="Create source-linked, unverified LaTeX formula candidates",
+    )
     extraction.add_argument("--vision-max-pages", type=int, default=2)
     extraction.add_argument("--vision-timeout", type=float, default=600)
     review = commands.add_parser("review-visual")
@@ -53,6 +58,7 @@ def main():
             engine=args.engine,
             office_engine=args.office_engine,
             vision_fallback=args.vision_fallback,
+            formula_enrichment=args.formula_enrichment,
             vision_max_pages=args.vision_max_pages,
             vision_timeout_seconds=args.vision_timeout,
             pages=[int(x) for x in args.pages.split(",")] if args.pages else None,

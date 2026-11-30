@@ -301,6 +301,26 @@ function renderText() {
             text: b.section_path.join(" > "),
           }),
           node("p", { text: b.raw_text }),
+          ...(b.attributes.formula_candidate
+            ? [
+                node("details", {}, [
+                  node("summary", {
+                    text: "Equation transcription candidate (unverified)",
+                  }),
+                  node("pre", { text: b.attributes.formula_candidate.latex }),
+                  ...(b.attributes.formula_candidate.missing_source_numeric_literals
+                    ? [node("p", {
+                        text: "Source numeric literals missing from candidate: " +
+                          b.attributes.formula_candidate.missing_source_numeric_literals.join(", "),
+                      })]
+                    : []),
+                  node("p", {
+                    className: "muted",
+                    text: "Compare with the source image. Formula chunks are blocked for automatic Q/A.",
+                  }),
+                ]),
+              ]
+            : []),
           sourceButton(b.sources, b.id),
         ],
       ),
@@ -622,6 +642,7 @@ $("upload-form").addEventListener("submit", async (e) => {
         engine: $("engine").value,
         office_engine: $("office-engine").value,
         vision_fallback: $("vision-fallback").checked,
+        formula_enrichment: $("formula-enrichment").checked,
         pages,
         verify_scans: $("verify").checked,
         page_number_ocr: $("page-number-ocr").checked,

@@ -1,0 +1,257 @@
+[
+  {
+    "source": "bert",
+    "source_sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+    "pages": 16,
+    "engines": [
+      "docling"
+    ],
+    "summary": {
+      "page_numbering": {
+        "observed": 15,
+        "ambiguous": 1
+      },
+      "pages_total": 16,
+      "pages_processed": 16,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 599,
+      "sections": 33,
+      "table_fragments": 8,
+      "logical_tables": 8,
+      "images": 5,
+      "warnings": 32,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 48.645,
+      "chunks": 893,
+      "chunks_blocked_for_qa": 322,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "parser_failures": [],
+    "status": "completed",
+    "wall_seconds": 48.854
+  },
+  {
+    "source": "attention",
+    "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "pages": 15,
+    "engines": [
+      "docling"
+    ],
+    "summary": {
+      "page_numbering": {
+        "not_detected": 1,
+        "observed": 14
+      },
+      "pages_total": 15,
+      "pages_processed": 15,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 568,
+      "sections": 26,
+      "table_fragments": 4,
+      "logical_tables": 4,
+      "images": 7,
+      "warnings": 1,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 39.026,
+      "chunks": 903,
+      "chunks_blocked_for_qa": 390,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "parser_failures": [],
+    "status": "completed",
+    "wall_seconds": 39.201
+  },
+  {
+    "source": "rag",
+    "source_sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "pages": 19,
+    "engines": [
+      "docling"
+    ],
+    "summary": {
+      "page_numbering": {
+        "not_detected": 1,
+        "observed": 18
+      },
+      "pages_total": 19,
+      "pages_processed": 19,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 456,
+      "sections": 34,
+      "table_fragments": 7,
+      "logical_tables": 7,
+      "images": 4,
+      "warnings": 4,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 38.85,
+      "chunks": 631,
+      "chunks_blocked_for_qa": 320,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "parser_failures": [],
+    "status": "completed",
+    "wall_seconds": 39.017
+  },
+  {
+    "source": "chexnet",
+    "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+    "pages": 7,
+    "engines": [
+      "docling"
+    ],
+    "summary": {
+      "page_numbering": {
+        "not_detected": 7
+      },
+      "pages_total": 7,
+      "pages_processed": 7,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 114,
+      "sections": 17,
+      "table_fragments": 2,
+      "logical_tables": 2,
+      "images": 7,
+      "warnings": 8,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 12.945,
+      "chunks": 178,
+      "chunks_blocked_for_qa": 8,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "parser_failures": [],
+    "status": "completed",
+    "wall_seconds": 13.015
+  },
+  {
+    "source": "tableformer",
+    "source_sha256": "dd02572fd5199bde6fdf41ca8e3494c1769bd995acd99ad81e8e0a40ff881c8d",
+    "pages": 10,
+    "engines": [
+      "docling"
+    ],
+    "summary": {
+      "page_numbering": {
+        "candidate": 10
+      },
+      "pages_total": 10,
+      "pages_processed": 10,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 552,
+      "sections": 16,
+      "table_fragments": 6,
+      "logical_tables": 6,
+      "images": 7,
+      "warnings": 12,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 41.175,
+      "chunks": 683,
+      "chunks_blocked_for_qa": 383,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "parser_failures": [],
+    "status": "completed",
+    "wall_seconds": 41.331
+  },
+  {
+    "source": "prisma",
+    "source_sha256": "a09df7b2977b925736d0dd7bf0087d8e918a6bbdf52cb7af1246965dd06663a7",
+    "pages": 15,
+    "engines": [
+      "docling"
+    ],
+    "summary": {
+      "page_numbering": {
+        "observed": 15
+      },
+      "pages_total": 15,
+      "pages_processed": 15,
+      "pages_excluded": 0,
+      "pages_failed": 0,
+      "pages_blank": 0,
+      "blocks": 424,
+      "sections": 14,
+      "table_fragments": 3,
+      "logical_tables": 2,
+      "images": 3,
+      "warnings": 17,
+      "errors": 0,
+      "review_state": "unverified",
+      "notice": "Detected issues are not a complete inventory of errors. No detected issue does not prove correct extraction.",
+      "visual_candidates": 0,
+      "visual_pending": 0,
+      "elapsed_seconds": 35.372,
+      "chunks": 624,
+      "chunks_blocked_for_qa": 491,
+      "versions": {
+        "docling": "2.151.1",
+        "pypdfium2": "5.15.2",
+        "pypdf": "6.21.4",
+        "pdfplumber": "0.11.9",
+        "firecrawl-anydoc": "0.2.5"
+      }
+    },
+    "parser_failures": [],
+    "status": "completed",
+    "wall_seconds": 35.504
+  }
+]
