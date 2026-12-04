@@ -615,6 +615,9 @@ $("file").addEventListener("change", () => {
   $("file-label").textContent =
     $("file").files[0]?.name || "Browse files up to 100 MB";
 });
+$("engine").addEventListener("change", () => {
+  $("granite-options").classList.toggle("hidden", $("engine").value !== "granite");
+});
 $("upload-form").addEventListener("submit", async (e) => {
   e.preventDefault();
   message("");
@@ -642,6 +645,8 @@ $("upload-form").addEventListener("submit", async (e) => {
       "options",
       JSON.stringify({
         engine: $("engine").value,
+        granite_model: $("granite-model").value,
+        granite_device: $("granite-device").value,
         office_engine: $("office-engine").value,
         vision_fallback: $("vision-fallback").checked,
         formula_enrichment: $("formula-enrichment").checked,

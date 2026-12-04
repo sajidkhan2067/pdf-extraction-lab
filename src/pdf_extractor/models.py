@@ -2,11 +2,15 @@
 
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field, computed_field
+from pydantic import BaseModel, Field, computed_field, model_validator
 
 
 class Options(BaseModel):
-    engine: Literal["docling", "native"] = "docling"
+    engine: Literal["docling", "granite", "native"] = "docling"
+    granite_model: Literal["500m", "2b"] = "500m"
+    granite_device: Literal["cpu", "cuda"] = "cpu"
+    granite_fine_route: bool = True
+    granite_max_new_tokens: int = Field(default=16384, ge=256, le=32768)
     office_engine: Literal["anydoc", "docling"] = "anydoc"
     formula_enrichment: bool = False
     vision_fallback: bool = False
@@ -24,6 +28,13 @@ class Options(BaseModel):
     page_number_margin: float = Field(default=0.13, ge=0.03, le=0.25)
     chunk_chars: int = Field(default=3000, ge=256, le=16000)
     password: str | None = Field(default=None, exclude=True, repr=False)
+
+    @model_validator(mode="before")
+    @classmethod
+    def granite_batch_defaults(cls, value):
+        if isinstance(value, dict) and value.get("engine") == "granite":
+            return {"batch_pages": 1, "batch_timeout_seconds": 1200, **value}
+        return value
 
 
 class Source(BaseModel):

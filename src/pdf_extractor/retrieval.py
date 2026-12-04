@@ -14,7 +14,7 @@ from . import chunking, pagination
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.5.0"
+EXPORTER_VERSION = "0.6.0a1"
 
 
 @dataclass(frozen=True)
@@ -484,6 +484,9 @@ def build(result, config=None):
         for fragment_id in table.fragment_ids:
             block = block_index.get(fragment_id)
             info = block.attributes.get("native_structure", {}) if block else {}
+            for identifier in block.attributes.get("caption_refs", []) if block else []:
+                if identifier in block_index:
+                    associated[("caption", identifier)] = block_index[identifier]
             for role, field in [("caption", "caption_refs"), ("footnote", "footnote_refs")]:
                 for ref in info.get(field, []):
                     target = native_index.get((info.get("document_id"), ref))
@@ -537,7 +540,10 @@ def build(result, config=None):
                     fragment, cell = owner[ref]
                     elements.append(ref)
                     resolution = (
-                        "table_region" if fragment.geometry_method.startswith("paddle") else "cell"
+                        "table_region"
+                        if fragment.geometry_method.startswith("paddle")
+                        or fragment.geometry_method.endswith("_table_region_only")
+                        else "cell"
                     )
                     evidence.extend((ref, s, "value", resolution, col) for s in cell.sources)
                     header_fragments = (
@@ -561,6 +567,7 @@ def build(result, config=None):
                                 "header",
                                 "table_region"
                                 if header.geometry_method.startswith("paddle")
+                                or header.geometry_method.endswith("_table_region_only")
                                 else "cell",
                                 col,
                             )
@@ -618,6 +625,12 @@ def build(result, config=None):
                             else "unknown",
                             "verified": False,
                         },
+                        "caption_link_evidence": block_index[table.fragment_ids[0]].attributes.get(
+                            "caption_link_evidence",
+                            {"method": "native_or_existing", "verified": False},
+                        )
+                        if table.fragment_ids and table.fragment_ids[0] in block_index
+                        else {},
                         "unprojected_footnote_refs": unresolved,
                     },
                     caption,

@@ -1,5 +1,7 @@
 # PDF Extraction Lab
 
+Experimental Granite branch (`0.6.0a1`): see [the local Granite guide](docs/GRANITE_EXPERIMENT.md) and [selected public-page comparison](benchmarks/granite/README.md). The standard parser remains the default. The v0.5.0 notes below are historical.
+
 Version 0.5.0. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.

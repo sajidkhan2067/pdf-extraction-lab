@@ -128,6 +128,10 @@ def adapt(data: dict, page_map: list[int]):
                     num_rows=native.get("num_rows", 0),
                     num_cols=native.get("num_cols", 0),
                 )
+                if data.get("_pdf_lab", {}).get("granite") and any(
+                    not c.get("bbox") for c in native.get("table_cells", [])
+                ):
+                    table.geometry_method = "granite_doclang_table_region_only"
                 ambiguous = len({s.page for s in provenance if s.page}) > 1
                 if ambiguous:
                     table.page, table.bbox = None, None
@@ -148,7 +152,14 @@ def adapt(data: dict, page_map: list[int]):
                             sources=[
                                 Source(
                                     page=table.page,
-                                    bbox=_box(cell.get("bbox"), height)
+                                    bbox=(
+                                        _box(cell.get("bbox"), height)
+                                        or (
+                                            table.bbox
+                                            if table.geometry_method.endswith("_table_region_only")
+                                            else None
+                                        )
+                                    )
                                     if page_map and not ambiguous
                                     else None,
                                     native_ref=f"{item['self_ref']}/data/table_cells/{index}",
@@ -183,6 +194,10 @@ def adapt(data: dict, page_map: list[int]):
             for ref in block.attributes["native_structure"]["caption_refs"]
             if ref in by_ref
         ]
+    if data.get("_pdf_lab", {}).get("granite"):
+        from .granite import link_captions
+
+        link_captions(blocks, tables)
     return blocks, tables
 
 

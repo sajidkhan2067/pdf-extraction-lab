@@ -14,7 +14,13 @@ def main():
     extraction.add_argument("document", type=Path)
     extraction.add_argument("--output", type=Path, default=Path("extracted"))
     extraction.add_argument("--pages")
-    extraction.add_argument("--engine", choices=["docling", "native"], default="docling")
+    extraction.add_argument("--engine", choices=["docling", "granite", "native"], default="docling")
+    extraction.add_argument("--granite-model", choices=["500m", "2b"], default="500m")
+    extraction.add_argument("--granite-device", choices=["cpu", "cuda"], default="cpu")
+    extraction.add_argument("--granite-coarse-route", action="store_true")
+    extraction.add_argument("--granite-max-new-tokens", type=int, default=16384)
+    extraction.add_argument("--batch-pages", type=int)
+    extraction.add_argument("--batch-timeout", type=float)
     extraction.add_argument("--office-engine", choices=["anydoc", "docling"], default="anydoc")
     extraction.add_argument("--vision-fallback", action="store_true")
     extraction.add_argument(
@@ -54,14 +60,24 @@ def main():
     server.add_argument("--strictPort", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
     if args.command == "extract":
+        batch_options = {}
+        if args.batch_pages is not None:
+            batch_options["batch_pages"] = args.batch_pages
+        if args.batch_timeout is not None:
+            batch_options["batch_timeout_seconds"] = args.batch_timeout
         options = Options(
             engine=args.engine,
+            granite_model=args.granite_model,
+            granite_device=args.granite_device,
+            granite_fine_route=not args.granite_coarse_route,
+            granite_max_new_tokens=args.granite_max_new_tokens,
             office_engine=args.office_engine,
             vision_fallback=args.vision_fallback,
             formula_enrichment=args.formula_enrichment,
             vision_max_pages=args.vision_max_pages,
             vision_timeout_seconds=args.vision_timeout,
             pages=[int(x) for x in args.pages.split(",")] if args.pages else None,
+            **batch_options,
         )
         result = extract(
             args.document,

@@ -1,0 +1,523 @@
+{
+  "source_url": "https://arxiv.org/pdf/1711.05225",
+  "physical_page": 3,
+  "scope": "An actual 500M table-row export, with table-region citations. Selected values visually checked against the original; this is not an exact-cell localization claim.",
+  "record": {
+    "schema_version": "retrieval-1.1",
+    "exporter_version": "0.6.0a1",
+    "chunk_id": "chunk:f16b10edeec4de46238929dc3e0941e791b09e78",
+    "document_id": "3419d5eb50b8f33f41f2d47d",
+    "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+    "extraction_id": "235126d9ef66f2b18d9538e27b3c0722",
+    "retrieval_generation": "e0a2e1eaf6056e82b89cb417b8036923",
+    "sequence": 6,
+    "record_type": "table_row",
+    "document_title": "chexnet",
+    "title_source": "fallback",
+    "original_filename": "chexnet.pdf",
+    "section_id": "root",
+    "section_title": "chexnet",
+    "section_path": [
+      "chexnet"
+    ],
+    "table_id": "logical:p3:#/tables/0",
+    "table_row_id": "3419d5eb50b8f33f41f2d47d:logical:p3:#/tables/0:row:6",
+    "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+    "row_index": 6,
+    "part_index": 0,
+    "text": "Row: Pneumonia\nPathology: Pneumonia\nWang et al. (2017): 0.633\nYao et al. (2017): 0.713\nCheXNet (ours): 0.7680",
+    "embedding_text": "Document: chexnet\nSection: chexnet\nTable: Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.\n\nRow: Pneumonia\nPathology: Pneumonia\nWang et al. (2017): 0.633\nYao et al. (2017): 0.713\nCheXNet (ours): 0.7680",
+    "embedding_text_sha256": "de9a68be89729531078806becf34050b395f3a7d62b0edc3624066e7bf55701a",
+    "embedding_char_count": 388,
+    "embedding_ready": true,
+    "physical_pages": [
+      3
+    ],
+    "pdf_labels": [],
+    "printed_labels": [],
+    "citations": [
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/texts/1",
+        "bbox": [
+          54.984375,
+          269.15625,
+          541.4765625,
+          301.640625
+        ],
+        "native_ref": "#/texts/1",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": [
+          0,
+          235
+        ],
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "caption",
+        "resolution": "block",
+        "column_index": null,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "block",
+        "embedding_text_span": null,
+        "citation_id": "cite:8481939a00033e5ef27de18d"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:28",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/28",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "value",
+        "resolution": "table_region",
+        "column_index": 0,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Pneumonia",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:b96580d68c37cff463387a64"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:0",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/0",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 0,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Pathology",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:12957425e99b1e2e775cff5b"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:29",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/29",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "value",
+        "resolution": "table_region",
+        "column_index": 1,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "0.633",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:29b906243bce40e39f3613cf"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:1",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/1",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 1,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Wang et al. (2017)",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:96ec064f99b1e40ddfac9fea"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:30",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/30",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "value",
+        "resolution": "table_region",
+        "column_index": 2,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "0.713",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:0d9b46080e9642fb1622671a"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:2",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/2",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 2,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Yao et al. (2017)",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:9eee5c6685d0802b9c97e63a"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:31",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/31",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "value",
+        "resolution": "table_region",
+        "column_index": 3,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "0.7680",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:cf8539f72b75c60ff2962c3a"
+      },
+      {
+        "physical_page": 3,
+        "physical_index": 2,
+        "pdf_label": null,
+        "printed_label": null,
+        "printed_status": "not_detected",
+        "printed_confidence": "none",
+        "display": "PDF page 3",
+        "document_title": "chexnet",
+        "section_path": [
+          "chexnet"
+        ],
+        "table_caption": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+        "element_id": "p3:#/tables/0:cell:3",
+        "bbox": [
+          119.53125,
+          66.515625,
+          476.9296875,
+          259.875
+        ],
+        "native_ref": "#/tables/0/data/table_cells/3",
+        "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "source_uri": null,
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 3,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "CheXNet (ours)",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:73bda3a844c06645c046231e"
+      }
+    ],
+    "element_ids": [
+      "logical:p3:#/tables/0",
+      "p3:#/tables/0",
+      "p3:#/texts/1",
+      "p3:#/tables/0:cell:28",
+      "p3:#/tables/0:cell:29",
+      "p3:#/tables/0:cell:30",
+      "p3:#/tables/0:cell:31"
+    ],
+    "payload": {
+      "headers": [
+        "Pathology",
+        "Wang et al. (2017)",
+        "Yao et al. (2017)",
+        "CheXNet (ours)"
+      ],
+      "raw_values": [
+        "Pneumonia",
+        "0.633",
+        "0.713",
+        "0.7680"
+      ],
+      "raw_values_in_canonical": false,
+      "canonical_row": {
+        "document_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+        "table_id": "logical:p3:#/tables/0",
+        "row_index": 6
+      },
+      "cell_ids": [
+        [
+          "p3:#/tables/0:cell:28"
+        ],
+        [
+          "p3:#/tables/0:cell:29"
+        ],
+        [
+          "p3:#/tables/0:cell:30"
+        ],
+        [
+          "p3:#/tables/0:cell:31"
+        ]
+      ],
+      "row_group_id": "logical:p3:#/tables/0:row:6",
+      "window_is_partial_row": false,
+      "part_count": 1,
+      "columns_in_window": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_columns": [],
+      "associated_items": [
+        {
+          "role": "caption",
+          "element_id": "p3:#/texts/1",
+          "text": "Table 2. CheXNet outperforms the best published results on all 14 pathologies in the ChestX-ray14 dataset. In detecting Mass, Nodule, Pneumonia, and Emphysema, CheXNet has a margin of >0.05 AUROC over previous state of the art results.",
+          "sources": [
+            {
+              "page": 3,
+              "bbox": [
+                54.984375,
+                269.15625,
+                541.4765625,
+                301.640625
+              ],
+              "native_ref": "#/texts/1",
+              "native_document_id": "docling:61968a3b6088b4caa17d3d9df3c26b3c",
+              "native_charspan": [
+                0,
+                235
+              ],
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ]
+        }
+      ],
+      "section_scope_evidence": {
+        "method": "inferred_from_heading_order",
+        "verified": false
+      },
+      "caption_link_evidence": {
+        "method": "unique_adjacent_table_caption",
+        "verified": false,
+        "caption_element_id": "p3:#/texts/1"
+      },
+      "unprojected_footnote_refs": [],
+      "context_sources": []
+    },
+    "review_state": "unverified",
+    "blocked_for_qa": false,
+    "extraction_risks": [
+      "CAPTION_ROLE_REPAIRED",
+      "DOCUMENT_HEADING_LEVELS_RECONCILED",
+      "HEADING_LEVEL_GAP",
+      "NATIVE_TEXT_GAP"
+    ],
+    "observed_status_marks": [],
+    "source_uri": null,
+    "source_version_id": null,
+    "coverage_scope": "selected_pages"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "command": ".venv/bin/pytest -q -rs --junitxml=results/granite_validation/software_checks.xml",
+  "pytest": {
+    "tests": 319,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 129,
+    "passed": 190
+  },
+  "skip_reasons": {
+    "Fetch the original public corpus manifest first": 3,
+    "Fetch the public source manifest first": 8,
+    "Fetch results/office_sources.json with the Office downloader": 4,
+    "Fetch and evaluate the original public corpus first": 11,
+    "Download the manifest's public corpus first": 98,
+    "Run the public corpus evaluation first": 4,
+    "Download a public eSTAR form first": 1
+  },
+  "checks": {
+    "ruff": {
+      "command": ".venv/bin/ruff check src scripts tests benchmarks/granite",
+      "exit_code": 0,
+      "output": "All checks passed!"
+    },
+    "javascript": {
+      "command": "node --check src/pdf_extractor/static/app.js",
+      "exit_code": 0,
+      "output": ""
+    },
+    "diff_whitespace": {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "output": ""
+    }
+  },
+  "runtime_versions": {
+    "docling": "2.151.1",
+    "docling-core": "2.109.0",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "transformers": "5.26.0",
+    "accelerate": "1.16.0",
+    "pypdfium2": "5.15.2",
+    "pypdf": "7.2.0",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6"
+  },
+  "inference_tested": {
+    "model": "500M",
+    "device": "cpu",
+    "fine_route": true,
+    "selected_original_public_pages": 4
+  },
+  "not_inference_tested": [
+    "2B",
+    "CUDA",
+    "AWS deployment",
+    "multi-page table continuation with Granite",
+    "complete document extraction accuracy",
+    "RAG answer or retrieval quality"
+  ],
+  "failure_paths_checked": [
+    "Empty prediction list",
+    "Missing batch page",
+    "Unterminated DocLang",
+    "Non-successful conversion",
+    "Stale checkpoint invalidation after a failed replacement",
+    "Missing local assets through upload API",
+    "Explicit CUDA selection without GPU",
+    "Wrong model architecture or missing weight shards"
+  ]
+}

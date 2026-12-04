@@ -223,6 +223,9 @@ def write(result, output):
         retained.update(c.raw_file for c in result.visual_candidates)
         retained.update(d.artifact for d in result.native_documents)
         retained.update(
+            str(p.relative_to(output)) for p in (output / "raw").glob("*.granite-*.json")
+        )
+        retained.update(
             str(p.relative_to(output)) for p in (output / "raw" / "assets").glob("*.bin")
         )
         retained.update(

@@ -1,0 +1,110 @@
+{
+  "scope": "Native pointer, immutable-artifact, citation-range and invented-ID checks; not independent transcription or answer correctness",
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "case": "chexnet_table",
+      "engine": "docling",
+      "native_documents": 1,
+      "native_item_references_checked": 72,
+      "passage_range_citations_checked": 10,
+      "retrieval_records": 19,
+      "unique_citation_ids": 71,
+      "blocked_records": 0,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    },
+    {
+      "case": "chexnet_table",
+      "engine": "granite",
+      "native_documents": 1,
+      "native_item_references_checked": 72,
+      "passage_range_citations_checked": 10,
+      "retrieval_records": 19,
+      "unique_citation_ids": 71,
+      "blocked_records": 0,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    },
+    {
+      "case": "attention_columns",
+      "engine": "docling",
+      "native_documents": 1,
+      "native_item_references_checked": 17,
+      "passage_range_citations_checked": 15,
+      "retrieval_records": 3,
+      "unique_citation_ids": 15,
+      "blocked_records": 0,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    },
+    {
+      "case": "attention_columns",
+      "engine": "granite",
+      "native_documents": 1,
+      "native_item_references_checked": 25,
+      "passage_range_citations_checked": 23,
+      "retrieval_records": 11,
+      "unique_citation_ids": 23,
+      "blocked_records": 0,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    },
+    {
+      "case": "darco_table",
+      "engine": "docling",
+      "native_documents": 1,
+      "native_item_references_checked": 26,
+      "passage_range_citations_checked": 6,
+      "retrieval_records": 10,
+      "unique_citation_ids": 20,
+      "blocked_records": 0,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    },
+    {
+      "case": "darco_table",
+      "engine": "granite",
+      "native_documents": 1,
+      "native_item_references_checked": 26,
+      "passage_range_citations_checked": 6,
+      "retrieval_records": 10,
+      "unique_citation_ids": 20,
+      "blocked_records": 0,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    },
+    {
+      "case": "pmcf_form",
+      "engine": "docling",
+      "native_documents": 1,
+      "native_item_references_checked": 26,
+      "passage_range_citations_checked": 3,
+      "retrieval_records": 22,
+      "unique_citation_ids": 23,
+      "blocked_records": 1,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    },
+    {
+      "case": "pmcf_form",
+      "engine": "granite",
+      "native_documents": 1,
+      "native_item_references_checked": 59,
+      "passage_range_citations_checked": 17,
+      "retrieval_records": 19,
+      "unique_citation_ids": 58,
+      "blocked_records": 19,
+      "native_artifacts_and_identity_verified": true,
+      "invented_id_rejected": true,
+      "failures": []
+    }
+  ]
+}

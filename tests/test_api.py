@@ -27,6 +27,33 @@ def test_rejects_invalid_paths_and_review_status(client):
     assert client.get("/api/jobs/not-a-job/download/secrets").status_code == 404
 
 
+def test_granite_upload_reports_unprepared_models_without_native_success(
+    client, tmp_path, monkeypatch
+):
+    source = next(
+        s
+        for s in json.loads((ROOT / "results/medtech/sources.json").read_text())
+        if s.get("key") == "pmcf_evaluation"
+    )
+    path = ROOT / source["path"]
+    if not path.exists():
+        pytest.skip("Download the original public MedTech source first")
+    monkeypatch.setenv("PDF_LAB_GRANITE_MODELS_PATH", str(tmp_path / "no-models"))
+    response = client.post(
+        "/api/jobs",
+        files={"file": ("original.pdf", path.read_bytes(), "application/pdf")},
+        data={"options": json.dumps({"engine": "granite", "pages": [5]})},
+    )
+    assert response.status_code == 202
+    for _ in range(100):
+        job = client.get(f"/api/jobs/{response.json()['id']}").json()
+        if job["status"] == "failed":
+            break
+        time.sleep(0.01)
+    assert job["status"] == "failed"
+    assert "GRANITE_MODEL_NOT_PREPARED" in job["error"]
+
+
 def test_public_pdf_upload_preview_exports_and_saved_review(client):
     sources = json.loads((ROOT / "results/medtech/sources.json").read_text())
     source = next(s for s in sources if s["key"] == "pmcf_evaluation")

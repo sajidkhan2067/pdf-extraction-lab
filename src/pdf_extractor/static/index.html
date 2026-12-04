@@ -37,9 +37,22 @@
             <label
               >Parser<select id="engine">
                 <option value="docling">Structured extraction</option>
+                <option value="granite">Granite Docling V2 (experimental, local)</option>
                 <option value="native">Native text only</option>
               </select></label
-            ><label
+            >
+            <div id="granite-options" class="hidden">
+              <label>Granite model<select id="granite-model">
+                <option value="500m">500M</option>
+                <option value="2b">2B</option>
+              </select></label>
+              <label>Granite device<select id="granite-device">
+                <option value="cpu">CPU (slow, testing)</option>
+                <option value="cuda">CUDA GPU</option>
+              </select></label>
+              <p class="muted">Granite requires prepared local weights. No document upload to a model provider.</p>
+            </div>
+            <label
               >Physical pages<input
                 id="pages"
                 placeholder="All pages, or 1,2,8-12" /></label
@@ -70,8 +83,8 @@
         </div>
         <div id="jobs"></div>
         <p class="sidebar-note">
-          Files stay in this app's local data directory. First use downloads the
-          parser models.
+          Files stay in this app's local data directory. The structured parser
+          can download models on first use. Granite requires prepared weights.
         </p>
       </aside>
       <main>

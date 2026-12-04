@@ -12,7 +12,7 @@ from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import pdf_backend, vision, visual_review
+from . import granite, pdf_backend, vision, visual_review
 from .exports import atomic, write
 from .models import Options, Result
 from .pagination import resolve
@@ -88,6 +88,7 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "pdf_backend": "pdfium",
             "office_backend": "anydoc",
             "vision": vision.capability(),
+            "granite": granite.capability(),
         }
 
     @app.get("/api/jobs")

@@ -1,0 +1,615 @@
+{
+  "scope": "Final projection of identical retained model outputs; no new inference",
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "case": "chexnet_table",
+      "engine": "docling",
+      "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 13.241,
+      "raw_native_rows": [
+        {
+          "expected": [
+            "Pneumonia",
+            "0.633",
+            "0.713",
+            "0.7680"
+          ],
+          "passed": true
+        }
+      ],
+      "app_projected_rows": [
+        {
+          "expected": [
+            "Pneumonia",
+            "0.633",
+            "0.713",
+            "0.7680"
+          ],
+          "passed": true
+        }
+      ],
+      "anchors": [],
+      "anchor_order_passed": true,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 19,
+      "blocked_for_qa": 0,
+      "citation_resolutions": [
+        "block",
+        "cell"
+      ],
+      "findings": [
+        "HEADING_LEVEL_GAP",
+        "NATIVE_TEXT_GAP"
+      ],
+      "projection_wall_seconds": 2.529
+    },
+    {
+      "case": "chexnet_table",
+      "engine": "granite",
+      "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 203.301,
+      "raw_native_rows": [
+        {
+          "expected": [
+            "Pneumonia",
+            "0.633",
+            "0.713",
+            "0.7680"
+          ],
+          "passed": true
+        }
+      ],
+      "app_projected_rows": [
+        {
+          "expected": [
+            "Pneumonia",
+            "0.633",
+            "0.713",
+            "0.7680"
+          ],
+          "passed": true
+        }
+      ],
+      "anchors": [],
+      "anchor_order_passed": true,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 19,
+      "blocked_for_qa": 0,
+      "citation_resolutions": [
+        "block",
+        "table_region"
+      ],
+      "findings": [
+        "CAPTION_ROLE_REPAIRED",
+        "DOCUMENT_HEADING_LEVELS_RECONCILED",
+        "HEADING_LEVEL_GAP",
+        "NATIVE_TEXT_GAP"
+      ],
+      "projection_wall_seconds": 0.179
+    },
+    {
+      "case": "attention_columns",
+      "engine": "docling",
+      "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 1.785,
+      "raw_native_rows": [],
+      "app_projected_rows": [],
+      "anchors": [
+        {
+          "text": "Attention Is All You Need",
+          "position": 174
+        },
+        {
+          "text": "Abstract",
+          "position": 592
+        },
+        {
+          "text": "The dominant sequence transduction models",
+          "position": 601
+        }
+      ],
+      "anchor_order_passed": true,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [
+        {
+          "text": "Attention Is All You Need",
+          "position": 174
+        },
+        {
+          "text": "Abstract",
+          "position": 592
+        },
+        {
+          "text": "The dominant sequence transduction models",
+          "position": 601
+        }
+      ],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [
+        {
+          "text": "Attention Is All You Need",
+          "element_ids": []
+        },
+        {
+          "text": "Abstract",
+          "element_ids": [
+            "p1:#/texts/5"
+          ]
+        },
+        {
+          "text": "The dominant sequence transduction models",
+          "element_ids": []
+        }
+      ],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 3,
+      "blocked_for_qa": 0,
+      "citation_resolutions": [
+        "block"
+      ],
+      "findings": [
+        "DOCUMENT_TITLE_INFERRED",
+        "HEADING_LEVEL_GAP"
+      ],
+      "projection_wall_seconds": 0.077
+    },
+    {
+      "case": "attention_columns",
+      "engine": "granite",
+      "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 149.775,
+      "raw_native_rows": [],
+      "app_projected_rows": [],
+      "anchors": [
+        {
+          "text": "Attention Is All You Need",
+          "position": 174
+        },
+        {
+          "text": "Abstract",
+          "position": 592
+        },
+        {
+          "text": "The dominant sequence transduction models",
+          "position": 601
+        }
+      ],
+      "anchor_order_passed": true,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [
+        {
+          "text": "Attention Is All You Need",
+          "position": 174
+        },
+        {
+          "text": "Abstract",
+          "position": 592
+        },
+        {
+          "text": "The dominant sequence transduction models",
+          "position": 601
+        }
+      ],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [
+        {
+          "text": "Attention Is All You Need",
+          "element_ids": []
+        },
+        {
+          "text": "Abstract",
+          "element_ids": [
+            "p1:#/texts/19"
+          ]
+        },
+        {
+          "text": "The dominant sequence transduction models",
+          "element_ids": []
+        }
+      ],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 11,
+      "blocked_for_qa": 0,
+      "citation_resolutions": [
+        "block"
+      ],
+      "findings": [
+        "DOCUMENT_TITLE_INFERRED",
+        "SOURCE_GLYPHS_RESTORED"
+      ],
+      "projection_wall_seconds": 0.1
+    },
+    {
+      "case": "darco_table",
+      "engine": "docling",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 3.341,
+      "raw_native_rows": [
+        {
+          "expected": [
+            "2.7mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "3.5mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.0mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.5mm",
+            "1.6mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "6.5mm",
+            "2.5mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "7.5mm",
+            "3.0mm"
+          ],
+          "passed": true
+        }
+      ],
+      "app_projected_rows": [
+        {
+          "expected": [
+            "2.7mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "3.5mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.0mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.5mm",
+            "1.6mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "6.5mm",
+            "2.5mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "7.5mm",
+            "3.0mm"
+          ],
+          "passed": true
+        }
+      ],
+      "anchors": [
+        {
+          "text": "K-Wire Placement",
+          "position": 19
+        }
+      ],
+      "anchor_order_passed": true,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [
+        {
+          "text": "K-Wire Placement",
+          "position": 19
+        }
+      ],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [
+        {
+          "text": "K-Wire Placement",
+          "element_ids": [
+            "p5:#/texts/3"
+          ]
+        }
+      ],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 10,
+      "blocked_for_qa": 0,
+      "citation_resolutions": [
+        "block",
+        "cell"
+      ],
+      "findings": [
+        "VISUAL_CONTENT_UNVERIFIED"
+      ],
+      "projection_wall_seconds": 0.134
+    },
+    {
+      "case": "darco_table",
+      "engine": "granite",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 74.827,
+      "raw_native_rows": [
+        {
+          "expected": [
+            "2.7mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "3.5mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.0mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.5mm",
+            "1.6mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "6.5mm",
+            "2.5mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "7.5mm",
+            "3.0mm"
+          ],
+          "passed": true
+        }
+      ],
+      "app_projected_rows": [
+        {
+          "expected": [
+            "2.7mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "3.5mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.0mm",
+            "1.2mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "4.5mm",
+            "1.6mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "6.5mm",
+            "2.5mm"
+          ],
+          "passed": true
+        },
+        {
+          "expected": [
+            "7.5mm",
+            "3.0mm"
+          ],
+          "passed": true
+        }
+      ],
+      "anchors": [
+        {
+          "text": "K-Wire Placement",
+          "position": 19
+        }
+      ],
+      "anchor_order_passed": true,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [
+        {
+          "text": "K-Wire Placement",
+          "position": 19
+        }
+      ],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [
+        {
+          "text": "K-Wire Placement",
+          "element_ids": [
+            "p5:#/texts/2"
+          ]
+        }
+      ],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 10,
+      "blocked_for_qa": 0,
+      "citation_resolutions": [
+        "block",
+        "table_region"
+      ],
+      "findings": [
+        "VISUAL_CONTENT_UNVERIFIED"
+      ],
+      "projection_wall_seconds": 0.079
+    },
+    {
+      "case": "pmcf_form",
+      "engine": "docling",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 5.786,
+      "raw_native_rows": [],
+      "app_projected_rows": [],
+      "anchors": [
+        {
+          "text": "Section A. Manufacturer contact details",
+          "position": -1
+        },
+        {
+          "text": "Section B. Medical Device description and specification",
+          "position": -1
+        }
+      ],
+      "anchor_order_passed": false,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [
+        {
+          "text": "Section A. Manufacturer contact details",
+          "position": 70
+        },
+        {
+          "text": "Section B. Medical Device description and specification",
+          "position": 303
+        }
+      ],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [
+        {
+          "text": "Section A. Manufacturer contact details",
+          "element_ids": []
+        },
+        {
+          "text": "Section B. Medical Device description and specification",
+          "element_ids": []
+        }
+      ],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 22,
+      "blocked_for_qa": 1,
+      "citation_resolutions": [
+        "block",
+        "cell",
+        "table_region"
+      ],
+      "findings": [
+        "SECTION_LABEL_INSIDE_TABLE",
+        "TABLE_HEADERS_UNKNOWN",
+        "TABLE_REGION_WITHOUT_CELLS"
+      ],
+      "projection_wall_seconds": 0.037
+    },
+    {
+      "case": "pmcf_form",
+      "engine": "granite",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "stage": "projection_replay",
+      "inference_wall_seconds": 94.101,
+      "raw_native_rows": [],
+      "app_projected_rows": [],
+      "anchors": [
+        {
+          "text": "Section A. Manufacturer contact details",
+          "position": 70
+        },
+        {
+          "text": "Section B. Medical Device description and specification",
+          "position": -1
+        }
+      ],
+      "anchor_order_passed": false,
+      "anchor_scope": "Active prose blocks; table cell text is checked separately below",
+      "anchors_including_table_cells": [
+        {
+          "text": "Section A. Manufacturer contact details",
+          "position": 70
+        },
+        {
+          "text": "Section B. Medical Device description and specification",
+          "position": 536
+        }
+      ],
+      "including_table_cells_order_passed": true,
+      "anchors_recognized_as_section_headers": [
+        {
+          "text": "Section A. Manufacturer contact details",
+          "element_ids": [
+            "p5:#/texts/3"
+          ]
+        },
+        {
+          "text": "Section B. Medical Device description and specification",
+          "element_ids": []
+        }
+      ],
+      "physical_source_page_passed": true,
+      "native_artifacts_verified": true,
+      "retrieval_records": 19,
+      "blocked_for_qa": 19,
+      "citation_resolutions": [
+        "block",
+        "table_region"
+      ],
+      "findings": [
+        "SECTION_LABEL_INSIDE_TABLE",
+        "TABLE_HEADERS_UNKNOWN",
+        "TABLE_VECTOR_GRID_DISAGREEMENT"
+      ],
+      "projection_wall_seconds": 0.085
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "scope": "Linux worker peak RSS and generation telemetry, not total job memory or GPU VRAM. Not a production minimum.",
+  "runs": [
+    {
+      "case": "chexnet_table",
+      "physical_page": 3,
+      "device": "cpu",
+      "wall_seconds": 199.902,
+      "peak_process_rss_kib": 3891500,
+      "peak_rss_platform": "Linux KiB; macOS reports bytes",
+      "pages": 1,
+      "generation_telemetry": [
+        {
+          "generation_time": 192.40013909339905,
+          "num_tokens": 1137,
+          "usage": null,
+          "stop_reason": "unspecified",
+          "input_prompt": null,
+          "error_message": null,
+          "nemotron_parse": null
+        }
+      ]
+    },
+    {
+      "case": "attention_columns",
+      "physical_page": 1,
+      "device": "cpu",
+      "wall_seconds": 147.344,
+      "peak_process_rss_kib": 3873856,
+      "peak_rss_platform": "Linux KiB; macOS reports bytes",
+      "pages": 1,
+      "generation_telemetry": [
+        {
+          "generation_time": 137.9691834449768,
+          "num_tokens": 776,
+          "usage": null,
+          "stop_reason": "unspecified",
+          "input_prompt": null,
+          "error_message": null,
+          "nemotron_parse": null
+        }
+      ]
+    },
+    {
+      "case": "darco_table",
+      "physical_page": 5,
+      "device": "cpu",
+      "wall_seconds": 73.185,
+      "peak_process_rss_kib": 3892952,
+      "peak_rss_platform": "Linux KiB; macOS reports bytes",
+      "pages": 1,
+      "generation_telemetry": [
+        {
+          "generation_time": 63.95025110244751,
+          "num_tokens": 262,
+          "usage": null,
+          "stop_reason": "unspecified",
+          "input_prompt": null,
+          "error_message": null,
+          "nemotron_parse": null
+        }
+      ]
+    },
+    {
+      "case": "pmcf_form",
+      "physical_page": 5,
+      "device": "cpu",
+      "wall_seconds": 92.232,
+      "peak_process_rss_kib": 3892316,
+      "peak_rss_platform": "Linux KiB; macOS reports bytes",
+      "pages": 1,
+      "generation_telemetry": [
+        {
+          "generation_time": 82.98316168785095,
+          "num_tokens": 366,
+          "usage": null,
+          "stop_reason": "unspecified",
+          "input_prompt": null,
+          "error_message": null,
+          "nemotron_parse": null
+        }
+      ]
+    }
+  ]
+}

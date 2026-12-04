@@ -1,0 +1,79 @@
+[
+  {
+    "id": "chexnet_table",
+    "manifest": "benchmarks/research_papers/sources.json",
+    "source": "chexnet",
+    "page": 3,
+    "rows": [
+      [
+        "Pneumonia",
+        "0.633",
+        "0.713",
+        "0.7680"
+      ]
+    ],
+    "anchors": [],
+    "scope": "Selected previously source-reviewed Table 2 row; not every cell"
+  },
+  {
+    "id": "attention_columns",
+    "manifest": "benchmarks/research_papers/sources.json",
+    "source": "attention",
+    "page": 1,
+    "rows": [],
+    "anchors": [
+      "Attention Is All You Need",
+      "Abstract",
+      "The dominant sequence transduction models"
+    ],
+    "scope": "Original first-page four-column author layout and abstract; selected title/abstract ordering only, not body-column fidelity"
+  },
+  {
+    "id": "darco_table",
+    "manifest": "results/medtech/sources.json",
+    "source": "darco",
+    "page": 5,
+    "rows": [
+      [
+        "2.7mm",
+        "1.2mm"
+      ],
+      [
+        "3.5mm",
+        "1.2mm"
+      ],
+      [
+        "4.0mm",
+        "1.2mm"
+      ],
+      [
+        "4.5mm",
+        "1.6mm"
+      ],
+      [
+        "6.5mm",
+        "2.5mm"
+      ],
+      [
+        "7.5mm",
+        "3.0mm"
+      ]
+    ],
+    "anchors": [
+      "K-Wire Placement"
+    ],
+    "scope": "Six selected screw/K-wire size pairs; inspect original rendered page"
+  },
+  {
+    "id": "pmcf_form",
+    "manifest": "results/medtech/sources.json",
+    "source": "pmcf_evaluation",
+    "page": 5,
+    "rows": [],
+    "anchors": [
+      "Section A. Manufacturer contact details",
+      "Section B. Medical Device description and specification"
+    ],
+    "scope": "Two selected form section labels and their order; not all form relationships"
+  }
+]

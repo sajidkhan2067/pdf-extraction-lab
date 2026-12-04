@@ -12,6 +12,7 @@ from pathlib import Path
 from . import (
     chunking,
     exports,
+    granite,
     native,
     ocr,
     office,
@@ -65,8 +66,14 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
         sha256=digest,
         options=options.model_dump(mode="json"),
     )
-    parser = DoclingParser(options)
     is_pdf = path.suffix.lower() == ".pdf"
+    if options.engine == "granite" and not is_pdf:
+        raise ValueError("GRANITE_PDF_ONLY: use the existing Office parser for DOC/DOCX")
+    parser = (
+        granite.GraniteParser(options) if options.engine == "granite" else DoclingParser(options)
+    )
+    if options.engine == "granite":
+        result.options["granite_identity"] = parser.settings
     notify("Inspecting native source pages", 0, 1)
     if is_pdf:
         working = output / "source.pdf"
@@ -140,6 +147,8 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                         ),
                         "docling": importlib.metadata.version("docling"),
                     }
+                    if options.engine == "granite":
+                        fingerprint["granite"] = parser.settings
                     if (
                         cache.exists()
                         and meta.exists()
@@ -147,6 +156,9 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                     ):
                         bb, tt = adapt(json.loads(cache.read_text()), numbers)
                     else:
+                        # A failed replacement must not leave an old success marker
+                        # pointing to the newly written, incomplete raw document.
+                        meta.unlink(missing_ok=True)
                         pdf_backend.subset(working, numbers, subset)
                         bb, tt = parser.parse(subset, numbers, cache, force=force)
                         exports.atomic(meta, json.dumps(fingerprint))

@@ -1,0 +1,199 @@
+{
+  "base_commit": "2b32006a3a4bd890a20ab559a612677068b48990",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scope": "Fresh local inference on selected original public pages. Development examples, not held-out/global accuracy or retrieval-quality measurement.",
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "case": "chexnet_table",
+      "source_url": "https://arxiv.org/pdf/1711.05225v3",
+      "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+      "physical_page": 3,
+      "engine": "docling",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "wall_seconds": 13.241
+    },
+    {
+      "case": "chexnet_table",
+      "source_url": "https://arxiv.org/pdf/1711.05225v3",
+      "source_sha256": "3419d5eb50b8f33f41f2d47d0e727c6933a4918d36b861968e6c3854138d86be",
+      "physical_page": 3,
+      "engine": "granite",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "29fdc3b7b4fc3d85d69c3691e38c1c0b558e7274a0948ad6e958dab0c815bda4",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "d7a093df782d43a16003556fc375a5f103180bb99cb44959a2672fd860624bdc",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 203.301
+    },
+    {
+      "case": "attention_columns",
+      "source_url": "https://arxiv.org/pdf/1706.03762v7",
+      "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "physical_page": 1,
+      "engine": "docling",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "wall_seconds": 1.785
+    },
+    {
+      "case": "attention_columns",
+      "source_url": "https://arxiv.org/pdf/1706.03762v7",
+      "source_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "physical_page": 1,
+      "engine": "granite",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "29fdc3b7b4fc3d85d69c3691e38c1c0b558e7274a0948ad6e958dab0c815bda4",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "d7a093df782d43a16003556fc375a5f103180bb99cb44959a2672fd860624bdc",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 149.775
+    },
+    {
+      "case": "darco_table",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_page": 5,
+      "engine": "docling",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "wall_seconds": 3.341
+    },
+    {
+      "case": "darco_table",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "physical_page": 5,
+      "engine": "granite",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "29fdc3b7b4fc3d85d69c3691e38c1c0b558e7274a0948ad6e958dab0c815bda4",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "d7a093df782d43a16003556fc375a5f103180bb99cb44959a2672fd860624bdc",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 74.827
+    },
+    {
+      "case": "pmcf_form",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "physical_page": 5,
+      "engine": "docling",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "wall_seconds": 5.786
+    },
+    {
+      "case": "pmcf_form",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "physical_page": 5,
+      "engine": "granite",
+      "stage": "fresh_inference",
+      "status": "completed",
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "29fdc3b7b4fc3d85d69c3691e38c1c0b558e7274a0948ad6e958dab0c815bda4",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "d7a093df782d43a16003556fc375a5f103180bb99cb44959a2672fd860624bdc",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 94.101
+    }
+  ],
+  "evaluation_note": "Fresh conversion facts only. The selected assertions from the final adapter are in projection.json; neither model output was regenerated for that replay.",
+  "date": "2026-12-04",
+  "runtime_note": "Granite starts a bounded worker per batch; standard Docling reuses a converter in-process. These wall times are observed application runs, not a controlled engine throughput comparison."
+}

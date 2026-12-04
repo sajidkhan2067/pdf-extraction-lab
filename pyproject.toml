@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pdf-extraction-lab"
-version = "0.5.0"
+version = "0.6.0a1"
 description = "Local, source-linked document extraction and public MedTech validation"
 requires-python = ">=3.11,<3.14"
 dependencies = [
@@ -23,6 +23,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+granite = ["transformers==5.26.0", "accelerate==1.16.0", "docling-core==2.109.0"]
 dev = ["pytest>=8,<10", "httpx>=0.28,<1", "ruff>=0.9,<1", "beautifulsoup4>=4.12,<5"]
 
 [project.scripts]
