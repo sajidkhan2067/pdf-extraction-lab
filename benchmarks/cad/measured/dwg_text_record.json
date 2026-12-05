@@ -1,0 +1,175 @@
+{
+  "schema_version": "retrieval-1.1",
+  "exporter_version": "0.5.1a1",
+  "chunk_id": "chunk:2ca6e299ac6f76520333b26fd3e1259fb96e63c7",
+  "document_id": "7c63119cfca4e1b337d2714d",
+  "document_sha256": "7c63119cfca4e1b337d2714d22f996c91937a7527bb0d7e29b0ad0c91aeba658",
+  "source_derivation": {
+    "schema_version": "cad-text-1",
+    "kind": "cad_annotation_text_rendition",
+    "source_format": "dwg",
+    "source_sha256": "7c63119cfca4e1b337d2714d22f996c91937a7527bb0d7e29b0ad0c91aeba658",
+    "rendition_sha256": "a6ed4f6d33fb6c253137e70b2511be57c8579f9ac485baa82fcc657bd2652792",
+    "dxf_sha256": "8d8369e03a73f21e0c16df18b93de4c26a20f149ee98967b3e442268f89f11e9",
+    "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "manifest": "cad/manifest.json",
+    "pdf": "source.pdf",
+    "page_reference_kind": "generated_cad_text_rendition"
+  },
+  "extraction_id": "760f815e7f50e57bf17fabf8fc8e2b6e",
+  "retrieval_generation": "cc1337ee3ee0565895207c4a4954ba30",
+  "sequence": 1,
+  "record_type": "section_passage",
+  "document_title": "libredwg_Text",
+  "title_source": "fallback",
+  "original_filename": "libredwg_Text.dwg",
+  "section_id": "section:cad:layout:1",
+  "section_title": "Layout: Model",
+  "section_path": [
+    "libredwg_Text",
+    "Layout: Model"
+  ],
+  "table_id": null,
+  "table_row_id": null,
+  "table_caption": null,
+  "row_index": null,
+  "part_index": 0,
+  "text": "This a multiline text to check if libredwg is able to read this in the current file format version",
+  "embedding_text": "Document: libredwg_Text\nSection: libredwg_Text > Layout: Model\n\nThis a multiline text to check if libredwg is able to read this in the current file format version",
+  "embedding_text_sha256": "4e9781b07f5cf8eb2eb1ea0ee93d080bb7fdf6df4f27f40580ac5f51e6c8a893",
+  "embedding_char_count": 162,
+  "embedding_ready": true,
+  "physical_pages": [
+    1
+  ],
+  "pdf_labels": [],
+  "printed_labels": [],
+  "citations": [
+    {
+      "physical_page": 1,
+      "physical_index": 0,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 1",
+      "document_title": "libredwg_Text",
+      "section_path": [
+        "libredwg_Text",
+        "Layout: Model"
+      ],
+      "table_caption": null,
+      "element_id": "cad:annotation:000000:part:0",
+      "bbox": [
+        40.0,
+        65.88999999999999,
+        503.7646484375,
+        80.38999999999999
+      ],
+      "native_ref": "cad:annotation:000000",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "7c63119cfca4e1b337d2714d22f996c91937a7527bb0d7e29b0ad0c91aeba658",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        0,
+        98
+      ],
+      "source_text_span": [
+        0,
+        98
+      ],
+      "source_quote": "This a multiline text to check if libredwg is able to read this in the current file format version",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        64,
+        162
+      ],
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "a6ed4f6d33fb6c253137e70b2511be57c8579f9ac485baa82fcc657bd2652792",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1C0"
+      ],
+      "citation_id": "cite:64939d6c53bfd5cbbb379c5b"
+    }
+  ],
+  "element_ids": [
+    "cad:annotation:000000:part:0"
+  ],
+  "payload": {
+    "block_ids": [
+      "cad:annotation:000000:part:0"
+    ],
+    "segments": [
+      {
+        "element_id": "cad:annotation:000000:part:0",
+        "text_span": [
+          0,
+          98
+        ],
+        "source_text_span": [
+          0,
+          98
+        ]
+      }
+    ],
+    "context_sources": [
+      {
+        "element_id": "cad:layout:1",
+        "text": "Layout: Model",
+        "sources": [
+          {
+            "page": 1,
+            "bbox": [
+              40.0,
+              43.0,
+              555.0,
+              68.0
+            ],
+            "native_ref": "cad:layout:Model",
+            "native_document_id": null,
+            "native_charspan": null,
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ]
+      }
+    ],
+    "cad_annotations": [
+      {
+        "element_id": "cad:annotation:000000:part:0",
+        "annotation_id": "cad:annotation:000000",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          98
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1C0"
+        ]
+      }
+    ]
+  },
+  "review_state": "unverified",
+  "blocked_for_qa": false,
+  "extraction_risks": [
+    "CAD_HIERARCHY_UNVERIFIED",
+    "CAD_TEXT_RENDITION",
+    "NATIVE_TEXT_GAP"
+  ],
+  "observed_status_marks": [],
+  "source_uri": null,
+  "source_version_id": null,
+  "coverage_scope": "full_document"
+}

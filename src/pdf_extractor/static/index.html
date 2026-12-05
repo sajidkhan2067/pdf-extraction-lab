@@ -25,12 +25,13 @@
     <div class="shell">
       <aside class="sidebar">
         <h2>Your documents</h2>
-        <p class="muted">PDF, DOCX and DOC</p>
+        <p class="muted">PDF, DOCX, DOC, DWG and DXF</p>
+        <p class="muted">CAD uploads create a text rendition PDF. Drawing graphics are excluded; generated pages retain CAD layout references.</p>
         <form id="upload-form">
           <label class="dropzone" for="file"
             ><strong>Choose a document</strong
             ><span id="file-label">Browse files up to 100 MB</span
-            ><input id="file" type="file" accept=".pdf,.docx,.doc" required
+            ><input id="file" type="file" accept=".pdf,.docx,.doc,.dwg,.dxf,.dws,.dwt,.dsw" required
           /></label>
           <details>
             <summary>Extraction options</summary>
@@ -145,7 +146,7 @@
               </div>
               <aside class="source-panel">
                 <div class="source-heading">
-                  <strong>Original source</strong
+                  <strong id="source-heading-label">Original source</strong
                   ><span id="source-selection" class="muted"
                     >Select extracted text or a table cell</span
                   >

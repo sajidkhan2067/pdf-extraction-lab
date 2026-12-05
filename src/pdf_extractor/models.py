@@ -8,6 +8,8 @@ from pydantic import BaseModel, Field, computed_field
 class Options(BaseModel):
     engine: Literal["docling", "native"] = "docling"
     office_engine: Literal["anydoc", "docling"] = "anydoc"
+    cad_layouts: list[str] | None = None
+    cad_timeout_seconds: float = Field(default=180, ge=10, le=1200)
     formula_enrichment: bool = False
     vision_fallback: bool = False
     vision_max_pages: int = Field(default=2, ge=1, le=10)
@@ -227,6 +229,7 @@ class Result(BaseModel):
     title: str
     sha256: str
     options: dict[str, Any]
+    source_derivation: dict[str, Any] = Field(default_factory=dict)
     native_documents: list[NativeDocument] = Field(default_factory=list)
     pages: list[Page] = Field(default_factory=list)
     blocks: list[Block] = Field(default_factory=list)

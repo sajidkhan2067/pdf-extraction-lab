@@ -116,6 +116,7 @@ async function pollJob() {
       const result = await api(`/api/jobs/${id}/result`);
       if (request !== state.request || state.job.id !== id) return;
       state.result = result;
+      $("source-heading-label").textContent = result.source_derivation?.kind ? "Generated CAD text PDF" : "Original source";
       renderResult();
       refreshJobs();
     } else if (["running", "queued"].includes(job.status)) {
@@ -480,6 +481,10 @@ function renderImages() {
 }
 function renderExports() {
   const exports = [
+    ...(state.result.source_derivation?.kind ? [
+      ["source.pdf", "CAD annotation PDF", "Generated text pages. Layout and entity references identify the CAD source."],
+      ["cad_manifest.json", "CAD source manifest", "Native annotations, original strings, layouts, entity handles, conversion diagnostics and artifact hashes."],
+    ] : []),
     ["retrieval.jsonl", "Embedding and citation records", "Section passages and complete table rows with document titles, page citations, raw values and review gates."],
     ["retrieval_manifest.json", "Retrieval generation manifest", "Source digest, record counts and generation IDs for your indexing pipeline."],
     ["citations.jsonl", "Citation registry", "Exact extracted text ranges, original pages, headings and source references for validating answer citation IDs."],

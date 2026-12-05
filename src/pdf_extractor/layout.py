@@ -38,6 +38,8 @@ def restore_native(blocks, tables, pages):
     findings = []
     page_index = {p.page: p for p in pages}
     for obj in [*blocks, *(c for t in tables for c in t.cells)]:
+        if isinstance(obj, Block) and obj.attributes.get("cad_annotation_id"):
+            continue  # Exact native CAD strings are preserved by their adapter.
         source = next((s for s in obj.sources if s.page and s.bbox), None)
         page = page_index.get(source.page) if source else None
         if not page or page.invisible_text or page.bad_character_fraction > 0.01:
@@ -157,6 +159,12 @@ def order_blocks(blocks, pages):
             and bounds(b)[2] - bounds(b)[0] < page.width * 0.4
         ]
         for b in group:
+            if (
+                b.attributes.get("cad_annotation_id")
+                or b.attributes.get("role_evidence") == "generated_layout_label"
+            ):
+                b.furniture = b.kind in {"page_header", "page_footer", "page_number"}
+                continue
             if b.kind == "document_status":
                 b.furniture = False
                 continue

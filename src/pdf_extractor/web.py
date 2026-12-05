@@ -12,7 +12,7 @@ from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import pdf_backend, vision, visual_review
+from . import cad, pdf_backend, vision, visual_review
 from .exports import atomic, write
 from .models import Options, Result
 from .pagination import resolve
@@ -87,6 +87,7 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "scope": "single_user",
             "pdf_backend": "pdfium",
             "office_backend": "anydoc",
+            "cad": cad.capability(),
             "vision": vision.capability(),
         }
 
@@ -100,8 +101,10 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
     ):
         filename = Path((file.filename or "document.pdf").replace("\\", "/")).name
         suffix = Path(filename).suffix.lower()
-        if suffix not in {".pdf", ".docx", ".doc"}:
-            raise HTTPException(400, "Upload a PDF, DOCX or DOC file")
+        if suffix not in {".pdf", ".docx", ".doc", ".dwg", ".dxf", ".dws", ".dwt", ".dsw"}:
+            raise HTTPException(
+                400, "Upload PDF, DOCX, DOC, DWG or DXF. Other CAD formats need an approved export."
+            )
         try:
             settings = Options.model_validate_json(options)
             settings.password = password or None
@@ -261,6 +264,8 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "retrieval_manifest.json",
             "citations.jsonl",
             "native_manifest.json",
+            "source.pdf",
+            "cad_manifest.json",
         }:
             raise HTTPException(404, "Unknown export")
         path = directory(identifier) / name

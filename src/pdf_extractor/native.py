@@ -75,6 +75,7 @@ def manifest(result, root):
     return {
         "schema_version": "native-evidence-1.0",
         "document_sha256": result.sha256,
+        "source_derivation": result.source_derivation,
         "documents": entries,
-        "notice": "Native parser documents are immutable evidence. Derived corrections and section/table links remain separate and unverified. Page maps use original physical PDF positions; do not concatenate local page numbers blindly.",
+        "notice": "Native parser documents are immutable evidence. Derived corrections and section/table links remain separate and unverified. For CAD, page maps refer to generated annotation PDF pages described by source_derivation; otherwise they use original physical PDF positions.",
     }

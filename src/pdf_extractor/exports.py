@@ -33,6 +33,8 @@ def csv_text(table):
 
 
 def write(result, output):
+    if result.source_derivation:
+        atomic(output / "cad_manifest.json", (output / "cad/manifest.json").read_text())
     from . import citations, native, retrieval
     from .pagination import citation
 
@@ -58,6 +60,7 @@ def write(result, output):
                 "physical_index_base": 0,
                 "pages": page_map,
                 "segments": result.pagination_segments,
+                "source_derivation": result.source_derivation,
                 "notice": "Observed printed labels are unverified. Missing labels are not inferred. Physical pages remain the source key.",
             },
             indent=2,
@@ -222,6 +225,11 @@ def write(result, output):
         }
         retained.update(c.raw_file for c in result.visual_candidates)
         retained.update(d.artifact for d in result.native_documents)
+        if result.source_derivation:
+            retained.update({"source.pdf", "cad_manifest.json"})
+            retained.update(
+                str(p.relative_to(output)) for p in (output / "cad").iterdir() if p.is_file()
+            )
         retained.update(
             str(p.relative_to(output)) for p in (output / "raw" / "assets").glob("*.bin")
         )

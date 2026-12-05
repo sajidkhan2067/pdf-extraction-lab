@@ -14,7 +14,7 @@ from . import chunking, pagination
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.5.0"
+EXPORTER_VERSION = "0.5.1a1"
 
 
 @dataclass(frozen=True)
@@ -76,6 +76,7 @@ def generation(result):
             "schema": SCHEMA,
             "exporter_version": EXPORTER_VERSION,
             "source": result.sha256,
+            "source_derivation": result.source_derivation,
             "title": result.title,
             "native_documents": [d.model_dump(mode="json") for d in result.native_documents],
             "pages": [(p.page, p.status, p.label, p.numbering.model_dump()) for p in result.pages],
@@ -205,11 +206,13 @@ def build(result, config=None):
             section_id = section.parent_id
         return list(reversed(result_sources))
 
-    def context(path, caption=None):
+    def context(path, caption=None, cad_tag=None):
         path = [title, *path[1:]] if path and path[0] == result.title else path
         lines = [f"Document: {title}", "Section: " + " > ".join(path or [title])]
         if caption:
             lines.append("Table: " + caption)
+        if cad_tag:
+            lines.append("CAD attribute: " + cad_tag)
         return "\n".join(lines)
 
     def emit(
@@ -226,7 +229,17 @@ def build(result, config=None):
         part=0,
     ):
         path = [title, *path[1:]] if path and path[0] == result.title else path
-        prefix = context(path, caption)
+        cad_items = [
+            block_index[e]
+            for e in dict.fromkeys(elements)
+            if e in block_index and block_index[e].attributes.get("cad_annotation_id")
+        ]
+        cad_tags = {
+            b.attributes.get("cad_attribute_tag")
+            for b in cad_items
+            if b.attributes.get("cad_attribute_tag")
+        }
+        prefix = context(path, caption, next(iter(cad_tags)) if len(cad_tags) == 1 else None)
         body = prefix if config.metadata_only else text
         embedding_text = body if config.metadata_only else prefix + "\n\n" + body
         citations = []
@@ -295,6 +308,19 @@ def build(result, config=None):
             )
             if not source.bbox and source.page:
                 ref["resolution"] = "page"
+            if result.source_derivation:
+                block = block_index.get(element_id)
+                ref.update(
+                    page_reference_kind=result.source_derivation["page_reference_kind"],
+                    rendition_sha256=result.source_derivation["rendition_sha256"],
+                    cad_layout=block.attributes.get("cad_layout") if block else None,
+                    cad_entity_handles=block.attributes.get("cad_entity_handles", [])
+                    if block
+                    else [],
+                    printed_label=None,
+                    printed_status="unavailable",
+                    display=f"Generated CAD text PDF page {source.page}",
+                )
             ref["citation_id"] = "cite:" + digest([result.sha256, extraction_id, ref])[:24]
             citations.append(ref)
         citations = list({c["citation_id"]: c for c in citations}.values())
@@ -359,6 +385,11 @@ def build(result, config=None):
             )[:40],
             "document_id": result.document_id,
             "document_sha256": result.sha256,
+            "source_derivation": {
+                k: v
+                for k, v in result.source_derivation.items()
+                if k not in {"layouts", "converter"}
+            },
             "extraction_id": extraction_id,
             "retrieval_generation": retrieval_generation,
             "sequence": len(records),
@@ -401,6 +432,18 @@ def build(result, config=None):
             if result.pages
             else "native_document",
         }
+        if cad_items and not config.metadata_only:
+            record["payload"]["cad_annotations"] = [
+                {
+                    "element_id": b.id,
+                    "annotation_id": b.attributes["cad_annotation_id"],
+                    "attribute_tag": b.attributes.get("cad_attribute_tag"),
+                    "annotation_text_span": b.attributes.get("cad_source_text_span"),
+                    "layout": b.attributes.get("cad_layout"),
+                    "entity_handles": b.attributes.get("cad_entity_handles"),
+                }
+                for b in cad_items
+            ]
         records.append(record)
 
     buffer = []
@@ -648,7 +691,7 @@ def build(result, config=None):
             continue
         if not block.raw_text.strip():
             continue
-        prefix = context(block.section_path)
+        prefix = context(block.section_path, cad_tag=block.attributes.get("cad_attribute_tag"))
         budget = max(64, config.max_chars - len(prefix) - 2)
         if buffer:
             prior = buffer[-1][0]
@@ -657,6 +700,8 @@ def build(result, config=None):
             gap = previous_pages and next_pages and min(next_pages) > max(previous_pages) + 1
             if (
                 block.section_id != prior.section_id
+                or block.attributes.get("cad_annotation_id")
+                != prior.attributes.get("cad_annotation_id")
                 or gap
                 or block.kind in {"title", "section_header"}
                 or block.attributes.get("processing_mode", "content")

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ezdxf_multi_insert_with_attribs",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/multi_insert_with_attribs.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_multi_insert_with_attribs.dxf",
+    "sha256": "14951dbef1c750fefc0a452e0bd4fb5b281dc092820d5b6da31b3855dddb4411",
+    "bytes": 17346,
+    "synthetic_by_this_project": false,
+    "fixture_path": "tests/fixtures/cad/ezdxf_multi_insert_with_attribs.dxf"
+  },
+  {
+    "key": "ezdxf_dimension_in_nested_blocks",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/dimension_in_nested_blocks.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_dimension_in_nested_blocks.dxf",
+    "sha256": "03b50bf9a29513147d2b66f6ec1a4377494ced38437082c979639dfa42d613ea",
+    "bytes": 91234,
+    "synthetic_by_this_project": false,
+    "fixture_path": "tests/fixtures/cad/ezdxf_dimension_in_nested_blocks.dxf"
+  },
+  {
+    "key": "ezdxf_text_in_viewports",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_in_viewports.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_in_viewports.dxf",
+    "sha256": "51dc85fbbcc04c4c3c103d92b99524bde9ef7272a9f818ad321a683cd6877d10",
+    "bytes": 78620,
+    "synthetic_by_this_project": false,
+    "fixture_path": "tests/fixtures/cad/ezdxf_text_in_viewports.dxf"
+  }
+]

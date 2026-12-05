@@ -1,0 +1,254 @@
+[
+  {
+    "key": "ezdxf_text",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text.dxf",
+    "sha256": "303f8a23596ad94e084f6bdf2b60350a7ae32795c77c63f67945c83ae6f5d64c",
+    "bytes": 232364,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_multi_insert_with_attribs",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/multi_insert_with_attribs.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_multi_insert_with_attribs.dxf",
+    "sha256": "14951dbef1c750fefc0a452e0bd4fb5b281dc092820d5b6da31b3855dddb4411",
+    "bytes": 17346,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_dimension_in_nested_blocks",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/dimension_in_nested_blocks.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_dimension_in_nested_blocks.dxf",
+    "sha256": "03b50bf9a29513147d2b66f6ec1a4377494ced38437082c979639dfa42d613ea",
+    "bytes": 91234,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_mtext_columns_R2000",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_columns_R2000.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_mtext_columns_R2000.dxf",
+    "sha256": "6981bc669929bd1e626ffb4846f05dc37b7444160abda796d753496630adee5b",
+    "bytes": 20896,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_mtext_columns_R2007",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_columns_R2007.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_mtext_columns_R2007.dxf",
+    "sha256": "f0a04b0072986e6623eb9caf2562ef3064ef88ba1f9015724f856fd6937ab2e9",
+    "bytes": 22331,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_mtext_columns_R2018",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_columns_R2018.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_mtext_columns_R2018.dxf",
+    "sha256": "51ab94490167ff11a2c154d94e626ac309b36d64ee994915aac53fd89efde60f",
+    "bytes": 20695,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_mtext_complex_inline_codes",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_complex_inline_codes.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_mtext_complex_inline_codes.dxf",
+    "sha256": "fb09a7af8882787553149a675c6d15b45bab8ff4a49f58200460832eab3de401",
+    "bytes": 166396,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_text_negative_extrusion",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_negative_extrusion.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_negative_extrusion.dxf",
+    "sha256": "6c183742a7c226e3196ba03b50eb8c32ab6a0dfbf12256d349ce2fc4b078b310",
+    "bytes": 228688,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_text_mirror_shx_font",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_mirror_shx_font.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_mirror_shx_font.dxf",
+    "sha256": "5bed117ca6271aefb54e23203cee730c8205064ae2e8fae7afe2aed0d0946602",
+    "bytes": 187554,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_text_mirror_true_type_font",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_mirror_true_type_font.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_mirror_true_type_font.dxf",
+    "sha256": "8aabce617aa44b71dfc9d6ecdd2af5cfb5168ad2542e154c271b1fc4b347ad00",
+    "bytes": 187545,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_text_oblique_rotate",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_oblique_rotate.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_oblique_rotate.dxf",
+    "sha256": "abbbb19a0bda300d1d56d9c845ca0dabb59eb737eb19f6dc6995e17e7f213862",
+    "bytes": 127953,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_text_stacked_true_type_font",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_stacked_true_type_font.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_stacked_true_type_font.dxf",
+    "sha256": "27ac1654952c6c0eeb669e786b1f43c0808df1e3ac103375e7a62362240f0bdb",
+    "bytes": 151448,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_text_stacked_shx_font",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_stacked_shx_font.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_stacked_shx_font.dxf",
+    "sha256": "40fe35296b70b0314825637bb79e73f5b1ab24b7ff1a13e44b6d06f0e6bb5413",
+    "bytes": 151383,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_text_in_viewports",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_in_viewports.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_text_in_viewports.dxf",
+    "sha256": "51dc85fbbcc04c4c3c103d92b99524bde9ef7272a9f818ad321a683cd6877d10",
+    "bytes": 78620,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_viewport_frozen_layers",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/viewport_frozen_layers.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_viewport_frozen_layers.dxf",
+    "sha256": "c04a78677627e94c0056b2c01f641770439668932bd2288392ae9ec654a5e222",
+    "bytes": 73504,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_visibility",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/visibility.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_visibility.dxf",
+    "sha256": "b67896731e038949e6c11f21a90ea8d345009226f8ec82f24c22d11565be8275",
+    "bytes": 121512,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_xclip",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/xclip.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_xclip.dxf",
+    "sha256": "cc1e5ffd5c88bd4b11f74324dc397a45f337471267a6458d5b8a2a213e6f7551",
+    "bytes": 94031,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_acad_table_simple",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/acad_table_simple.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_acad_table_simple.dxf",
+    "sha256": "2fc8d0e9517b36dd13db95740b37bc2f534005f16abc222faab036c3407d9e8d",
+    "bytes": 92040,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_images",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/image/images.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_images.dxf",
+    "sha256": "31c8ee077bb16cc3c2b2bcbe5cbe6687038f932acbbbfeeddca2a934ab0db65b",
+    "bytes": 215924,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_Minimal_DXF_AC1006",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/Minimal_DXF_AC1006.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_Minimal_DXF_AC1006.dxf",
+    "sha256": "93c8197ca313b3224647c4b7c88ce857ab55e2e8c0258cc0298c40c847882ebc",
+    "bytes": 805,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "libredwg_Text",
+    "url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/2007/Text.dwg",
+    "source_commit": "50443bce347feac3521aa59956948f84aa155a2d",
+    "path": "corpus/cad_public/libredwg_Text.dwg",
+    "sha256": "7c63119cfca4e1b337d2714d22f996c91937a7527bb0d7e29b0ad0c91aeba658",
+    "bytes": 76448,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "libredwg_2018_Text",
+    "url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/2018/Text.dwg",
+    "source_commit": "50443bce347feac3521aa59956948f84aa155a2d",
+    "path": "corpus/cad_public/libredwg_2018_Text.dwg",
+    "sha256": "7aa9601e7add926b36feccbaec2a9cd3371f5d105b67dae734befd577f70c335",
+    "bytes": 27916,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "libredwg_example_2000",
+    "url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/example_2000.dwg",
+    "source_commit": "50443bce347feac3521aa59956948f84aa155a2d",
+    "path": "corpus/cad_public/libredwg_example_2000.dwg",
+    "sha256": "34574244d7556d1ef7b437443d9b3d1ad8662e1c669c42d80cff6a8a19799be9",
+    "bytes": 582572,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "libredwg_example_2018",
+    "url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/example_2018.dwg",
+    "source_commit": "50443bce347feac3521aa59956948f84aa155a2d",
+    "path": "corpus/cad_public/libredwg_example_2018.dwg",
+    "sha256": "7bc7721224003062b237845842b7a976e46771c37eba6833b9ed3712e7a5a65a",
+    "bytes": 149218,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "libredwg_sample_2000",
+    "url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/sample_2000.dwg",
+    "source_commit": "50443bce347feac3521aa59956948f84aa155a2d",
+    "path": "corpus/cad_public/libredwg_sample_2000.dwg",
+    "sha256": "4b8d9b1396a6d0decaa328dfc7cf17a09f2afa716ff8f40e9ca62ad1f1504ffa",
+    "bytes": 22027,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_bin_dxf_r12",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/integration_tests/data/bin_dxf_r12.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_bin_dxf_r12.dxf",
+    "sha256": "1e7a904d67bc7036bd3f78a6273cdf28124ba7e8b731604c0593288182f2aa0e",
+    "bytes": 3761,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_ASCII_R12",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/integration_tests/data/ASCII_R12.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_ASCII_R12.dxf",
+    "sha256": "b476d3e53fe24c1db3c701d20b2bebd774f7bd7966b12d81891505b9b29e4d21",
+    "bytes": 6766,
+    "synthetic_by_this_project": false
+  },
+  {
+    "key": "ezdxf_insert_bricscad_level_1",
+    "url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/insert_bricscad_level_1.dxf",
+    "source_commit": "aba528ea929d941e4f99aee8b7bc72df200edfbb",
+    "path": "corpus/cad_public/ezdxf_insert_bricscad_level_1.dxf",
+    "sha256": "c2597f95c007852db2ba82dedd9558f9318981115dda82fccfc0267ca60e5a56",
+    "bytes": 91914,
+    "synthetic_by_this_project": false
+  }
+]

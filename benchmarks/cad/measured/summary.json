@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "application_version": "0.5.1a1",
+  "scope": "Native CAD annotation text rendition and provenance checks on public engineering test drawings. Not a drawing plot, not complete CAD semantic recognition, and not a MedTech production accuracy claim.",
+  "accuracy_claim": false,
+  "public_originals": 28,
+  "completed_cad_to_pdf_to_docling": 25,
+  "explicit_no_native_text_rejections": 3,
+  "generated_annotation_pdf_pages": 79,
+  "native_annotations_including_hidden": 1338,
+  "visible_native_annotations": 1337,
+  "exact_native_text_pieces_checked": 1349,
+  "citation_contract_failures": 0,
+  "exact_passage_citation_ranges_checked": 1381,
+  "native_item_references_checked": 480,
+  "native_docling_documents_checked": 26,
+  "retrieval_records": 1369,
+  "blocked_retrieval_records": 175,
+  "software_tests": {
+    "passed": 207,
+    "skipped": 125,
+    "new_cad_tests": 33,
+    "skip_reason": "Unavailable older public-corpus files or optional engine assets; skips are not passing source checks."
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cuda_tested": false,
+    "aws_tested": false,
+    "versions": {
+      "docling": "2.151.1",
+      "docling-core": "2.109.0",
+      "ezdxf": "1.4.5",
+      "reportlab": "4.5.1",
+      "pypdfium2": "5.15.2",
+      "pdfplumber": "0.11.11"
+    }
+  },
+  "external_converter": {
+    "source_revision": "50443bce347feac3521aa59956948f84aa155a2d",
+    "license": "GPL-3.0-or-later",
+    "build": "Linux CPU, static LibreDWG dwg2dxf, Release, LTO off"
+  },
+  "independent_selected_facts": {
+    "basis": "AutoCAD-exported property dumps in the same pinned LibreDWG test corpus, 2007/Text.txt and 2018/Text.txt",
+    "checks": 2,
+    "passed": 2
+  },
+  "limits": [
+    "Programmatic equality checks compare native strings with derived output; they are not independent full drawing ground truth.",
+    "Original drawing appearance and reading order are not reproduced.",
+    "Original title/subtitle hierarchy is not established by text reflow.",
+    "Stacked mathematical text, viewports, clipping, opaque content, undecoded escapes, converter diagnostics and audit changes remain gated.",
+    "Public engineering test files do not establish production MedTech template coverage.",
+    "Converter binaries, fonts and model assets are not bundled."
+  ],
+  "core_file_sha256": {
+    "src/pdf_extractor/aoss.py": "aed67c702baf53dee6822b4206c16f3e0481a993cba87d41cd92a8e85e858b19",
+    "src/pdf_extractor/cad/__init__.py": "b12adb21cd8622e830b14cc3bf87c7bf7b18d9769f4e098fca0f96dea3ee43bd",
+    "src/pdf_extractor/cad/contracts.py": "18f14554264d110b3f7a5e9812ac2f9d7ab5eaf75392f09a5bdf0392ff8a6df2",
+    "src/pdf_extractor/cad/inventory.py": "be4ba96953dedf304fd0e50590ae57be5471af51b483ba8946b71682dba60bf9",
+    "src/pdf_extractor/cad/projection.py": "e8fb771dd02b4d53d9f91043f7b16b8f0d6981a948dc0415f677c9e44af2cf2e",
+    "src/pdf_extractor/cad/rendition.py": "09027cd3abdc01fae7b35275a2f9fbbefd9a232928ccf0b6a77cd93aa828ad1b",
+    "src/pdf_extractor/cad/worker.py": "4526c9aaabd0849031438a27a019cb029fabc8e5c2bcf081ea6db84b90ac0fab",
+    "src/pdf_extractor/exports.py": "28ac8a5d277211b350c9b5c4e5e5488493f92c7b5e7ce3be1a1287c1a21a8f77",
+    "src/pdf_extractor/layout.py": "ed5d6e54dd363be7f0cb26c1cc6eda008291701372e3035f8683b06fdb6c1197",
+    "src/pdf_extractor/models.py": "3c9d9fbd2b6aa3a7a566ccff9ac5ffec0b9c748ce9a44a55239d1534fa9add59",
+    "src/pdf_extractor/native.py": "54717bf4273ac529e4cd5229c474d579c13c9b5b0ec3bb25018606dcd614aff5",
+    "src/pdf_extractor/retrieval.py": "7c2368cc05ff2b18485934c460906beebdf7a558e3a592f2a536cd855da0c86c",
+    "src/pdf_extractor/service.py": "ad879eaa75236252073b0d5c73e4c47cf20fbebd3d00f1b7c91c5bcb5c163dce"
+  },
+  "evidence_note": "Fresh inference report precedes only a subsequent retry-cleanup guard and same-file copy guard; selected successful-source behavior is unchanged, and the final software suite exercises the guards."
+}

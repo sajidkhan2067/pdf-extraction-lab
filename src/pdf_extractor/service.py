@@ -10,6 +10,7 @@ import zipfile
 from pathlib import Path
 
 from . import (
+    cad,
     chunking,
     exports,
     native,
@@ -22,6 +23,7 @@ from . import (
     vision,
     xfa,
 )
+from .cad.contracts import SUFFIXES
 from .models import Block, Finding, Options, Result, Source
 from .parsing import DoclingParser, adapt, native_blocks
 
@@ -52,6 +54,10 @@ def _figures(result, path, output):
 
 def extract(path: Path, output: Path, options: Options | None = None, progress=None, filename=None):
     options = options or Options()
+    if path.suffix.lower() not in {".pdf", ".doc", ".docx", *SUFFIXES}:
+        raise ValueError(
+            "UNSUPPORTED_FORMAT: upload PDF, DOC, DOCX, DWG or DXF; other CAD formats require an approved export"
+        )
     notify = progress or (lambda message, done, total: None)
     start = time.perf_counter()
     output.mkdir(parents=True, exist_ok=True)
@@ -66,6 +72,16 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
         options=options.model_dump(mode="json"),
     )
     parser = DoclingParser(options)
+    is_cad = path.suffix.lower() in SUFFIXES
+    cad_manifest = None
+    original = path
+    if is_cad:
+        notify("Converting native CAD annotations to a searchable text PDF", 0, 1)
+        path, cad_manifest = cad.prepare(path, output, options)
+        result.source_derivation = cad.lineage(cad_manifest)
+        retained = output / "cad" / ("original." + cad_manifest.source_format)
+        if original.resolve() != retained.resolve():
+            shutil.copyfile(original, retained)
     is_pdf = path.suffix.lower() == ".pdf"
     notify("Inspecting native source pages", 0, 1)
     if is_pdf:
@@ -121,6 +137,7 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                 else:
                     fingerprint = {
                         "sha256": digest,
+                        "source_derivation": result.source_derivation,
                         "pages": numbers,
                         "force": force,
                         # A timeout affects interruption, not successful parser output.
@@ -278,9 +295,14 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
             native.retain(result, raw / "native_document.json", [], output)
     notify("Reconstructing headings, source grids and continuation links", 0, 1)
     if is_pdf:
-        pagination.analyze(result, working, raw, set(chosen), options, notify)
+        if not is_cad:
+            pagination.analyze(result, working, raw, set(chosen), options, notify)
         pagination.mark_furniture(result)
     # Keep the unassembled input and primary output for reversible page selection.
+    if cad_manifest is not None:
+        from .cad.projection import apply
+
+        apply(result, cad_manifest)
     exports.atomic(raw / "primary_input.json", result.model_dump_json(indent=2))
     from .derivation import assemble
 

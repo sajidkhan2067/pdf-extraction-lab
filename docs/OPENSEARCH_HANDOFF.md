@@ -18,6 +18,27 @@ fine-grained diagnostics; the new export supplies contextual passages and rows.
 
 ## What is generated
 
+Exporter `0.5.1a1` adds `source_derivation`, stored as an unindexed object by the
+mapping generator. Regenerate the mapping for a strict existing index before
+ingesting this exporter. Regenerate records and embeddings so extraction and
+citation generations do not mix.
+
+For CAD uploads, `document_sha256` identifies the original CAD bytes. A distinct
+`rendition_sha256` identifies the generated annotation PDF. Citation
+`page_reference_kind="generated_cad_text_rendition"` means `physical_page` is a
+page of that generated PDF, with `cad_layout` and `cad_entity_handles` retaining
+the CAD origin. It is not an original CAD sheet number. `printed_label` stays
+unset. Full conversion/layout/native-text evidence is in `cad_manifest.json`.
+Retrieve the matching generated PDF for highlighting; a different rendering
+of the same CAD file may have different pages and boxes.
+
+CAD passages keep different native annotation objects separate, while allowing
+one annotation to span generated pages. Attribute tags enter embedding context
+as `CAD attribute: TAG`. Native object IDs, source character ranges and handles
+stay in `payload.cad_annotations` and citation metadata. The preservation overlay
+uses native CAD strings; retained Docling predictions are separate evidence.
+See [the CAD contract and limits](CAD_TEXT_EXTRACTION.md).
+
 | Output | Purpose |
 | --- | --- |
 | `document.json` | Canonical blocks, hierarchy, original cells/spans, source geometry, raw values and findings |

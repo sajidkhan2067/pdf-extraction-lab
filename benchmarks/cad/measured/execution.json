@@ -1,0 +1,1659 @@
+{
+  "scope": "Native CAD annotation text rendition and provenance checks on public engineering test drawings. Not a drawing plot, not complete CAD semantic recognition, and not a MedTech production accuracy claim.",
+  "application_version": "0.5.1a1",
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "source": "ezdxf_text",
+      "source_sha256": "303f8a23596ad94e084f6bdf2b60350a7ae32795c77c63f67945c83ae6f5d64c",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text.dxf",
+      "status": "completed",
+      "pages": 6,
+      "annotations": 96,
+      "visible_annotations": 96,
+      "exact_native_text_pieces_checked": 96,
+      "records": 99,
+      "blocked_records": 2,
+      "findings": {
+        "CAD_VIEWPORT_NOT_EXPANDED": 2,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 6
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "303f8a23596ad94e084f6bdf2b60350a7ae32795c77c63f67945c83ae6f5d64c",
+        "rendition_sha256": "527596ab411942b840b0272ea8e7d9611f12d04084af235ee6f2905066791561",
+        "dxf_sha256": "303f8a23596ad94e084f6bdf2b60350a7ae32795c77c63f67945c83ae6f5d64c",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Layout2",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Layout2"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 54,
+        "passage_range_citations_checked": 99,
+        "retrieval_records": 99,
+        "unique_citation_ids": 99,
+        "blocked_records": 2,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 12.234
+    },
+    {
+      "source": "ezdxf_multi_insert_with_attribs",
+      "source_sha256": "14951dbef1c750fefc0a452e0bd4fb5b281dc092820d5b6da31b3855dddb4411",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/multi_insert_with_attribs.dxf",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 75,
+      "visible_annotations": 75,
+      "exact_native_text_pieces_checked": 75,
+      "records": 76,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "14951dbef1c750fefc0a452e0bd4fb5b281dc092820d5b6da31b3855dddb4411",
+        "rendition_sha256": "31730453ecb5dd1528fb9c531f053e2172f7e9c56312f72ba5ad5965191e66b3",
+        "dxf_sha256": "14951dbef1c750fefc0a452e0bd4fb5b281dc092820d5b6da31b3855dddb4411",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          },
+          {
+            "name": "Layout1",
+            "pages": []
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 11,
+        "passage_range_citations_checked": 76,
+        "retrieval_records": 76,
+        "unique_citation_ids": 76,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.688
+    },
+    {
+      "source": "ezdxf_dimension_in_nested_blocks",
+      "source_sha256": "03b50bf9a29513147d2b66f6ec1a4377494ced38437082c979639dfa42d613ea",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/dimension_in_nested_blocks.dxf",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 20,
+      "visible_annotations": 20,
+      "exact_native_text_pieces_checked": 20,
+      "records": 21,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "03b50bf9a29513147d2b66f6ec1a4377494ced38437082c979639dfa42d613ea",
+        "rendition_sha256": "99d29410070de70e584b0724caaf34081edf69d7ae79675a616044f0c7ab32aa",
+        "dxf_sha256": "03b50bf9a29513147d2b66f6ec1a4377494ced38437082c979639dfa42d613ea",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 3,
+        "passage_range_citations_checked": 21,
+        "retrieval_records": 21,
+        "unique_citation_ids": 21,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.357
+    },
+    {
+      "source": "ezdxf_mtext_columns_R2000",
+      "source_sha256": "6981bc669929bd1e626ffb4846f05dc37b7444160abda796d753496630adee5b",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_columns_R2000.dxf",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 3,
+      "visible_annotations": 3,
+      "exact_native_text_pieces_checked": 4,
+      "records": 4,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "6981bc669929bd1e626ffb4846f05dc37b7444160abda796d753496630adee5b",
+        "rendition_sha256": "1b5fc0ecdbe1777d33985bf0552d4cacae97c798267c43b3f1ac30195f26517a",
+        "dxf_sha256": "6981bc669929bd1e626ffb4846f05dc37b7444160abda796d753496630adee5b",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Model"
+          },
+          {
+            "name": "Layout1",
+            "pages": []
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 7,
+        "passage_range_citations_checked": 5,
+        "retrieval_records": 4,
+        "unique_citation_ids": 5,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.134
+    },
+    {
+      "source": "ezdxf_mtext_columns_R2007",
+      "source_sha256": "f0a04b0072986e6623eb9caf2562ef3064ef88ba1f9015724f856fd6937ab2e9",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_columns_R2007.dxf",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 3,
+      "visible_annotations": 3,
+      "exact_native_text_pieces_checked": 4,
+      "records": 4,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "f0a04b0072986e6623eb9caf2562ef3064ef88ba1f9015724f856fd6937ab2e9",
+        "rendition_sha256": "47513b7b5ae53ff37c4929cea9fb972f084b5dde9f20d800f85b88637bbab1b8",
+        "dxf_sha256": "f0a04b0072986e6623eb9caf2562ef3064ef88ba1f9015724f856fd6937ab2e9",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Model"
+          },
+          {
+            "name": "Layout1",
+            "pages": []
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 7,
+        "passage_range_citations_checked": 5,
+        "retrieval_records": 4,
+        "unique_citation_ids": 5,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.348
+    },
+    {
+      "source": "ezdxf_mtext_columns_R2018",
+      "source_sha256": "51ab94490167ff11a2c154d94e626ac309b36d64ee994915aac53fd89efde60f",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_columns_R2018.dxf",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 3,
+      "visible_annotations": 3,
+      "exact_native_text_pieces_checked": 4,
+      "records": 4,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "51ab94490167ff11a2c154d94e626ac309b36d64ee994915aac53fd89efde60f",
+        "rendition_sha256": "b51dab5436266bf3628d3d04de3e863dfbe83e25840158c7d9b0a2e002c71f6f",
+        "dxf_sha256": "51ab94490167ff11a2c154d94e626ac309b36d64ee994915aac53fd89efde60f",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Model"
+          },
+          {
+            "name": "Layout1",
+            "pages": []
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 7,
+        "passage_range_citations_checked": 5,
+        "retrieval_records": 4,
+        "unique_citation_ids": 5,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.572
+    },
+    {
+      "source": "ezdxf_mtext_complex_inline_codes",
+      "source_sha256": "fb09a7af8882787553149a675c6d15b45bab8ff4a49f58200460832eab3de401",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/mtext_complex_inline_codes.dxf",
+      "status": "completed",
+      "pages": 9,
+      "annotations": 8,
+      "visible_annotations": 8,
+      "exact_native_text_pieces_checked": 16,
+      "records": 9,
+      "blocked_records": 9,
+      "findings": {
+        "CAD_STACKED_TEXT_UNINTERPRETED": 8,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "SOURCE_GLYPHS_RESTORED": 24,
+        "NATIVE_TEXT_GAP": 9
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "fb09a7af8882787553149a675c6d15b45bab8ff4a49f58200460832eab3de401",
+        "rendition_sha256": "d4c8727be7493dcae771cec2db205aa52f8e490b70cb1422650a7cddfd5172c0",
+        "dxf_sha256": "fb09a7af8882787553149a675c6d15b45bab8ff4a49f58200460832eab3de401",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 176,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 9,
+        "unique_citation_ids": 17,
+        "blocked_records": 9,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 10.483
+    },
+    {
+      "source": "ezdxf_text_negative_extrusion",
+      "source_sha256": "6c183742a7c226e3196ba03b50eb8c32ab6a0dfbf12256d349ce2fc4b078b310",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_negative_extrusion.dxf",
+      "status": "completed",
+      "pages": 5,
+      "annotations": 96,
+      "visible_annotations": 96,
+      "exact_native_text_pieces_checked": 96,
+      "records": 98,
+      "blocked_records": 1,
+      "findings": {
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 5
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "6c183742a7c226e3196ba03b50eb8c32ab6a0dfbf12256d349ce2fc4b078b310",
+        "rendition_sha256": "21993e046011daeba6d6a98f60a33d9238dd9dc9263564778c3ebeb8ad004b81",
+        "dxf_sha256": "6c183742a7c226e3196ba03b50eb8c32ab6a0dfbf12256d349ce2fc4b078b310",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout2"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 51,
+        "passage_range_citations_checked": 98,
+        "retrieval_records": 98,
+        "unique_citation_ids": 98,
+        "blocked_records": 1,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 5.978
+    },
+    {
+      "source": "ezdxf_text_mirror_shx_font",
+      "source_sha256": "5bed117ca6271aefb54e23203cee730c8205064ae2e8fae7afe2aed0d0946602",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_mirror_shx_font.dxf",
+      "status": "completed",
+      "pages": 7,
+      "annotations": 192,
+      "visible_annotations": 192,
+      "exact_native_text_pieces_checked": 192,
+      "records": 193,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 7
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "5bed117ca6271aefb54e23203cee730c8205064ae2e8fae7afe2aed0d0946602",
+        "rendition_sha256": "098b8eee524c42479ad96cde4fc19c9d67b668b9814405616d5d5cd73a79edc1",
+        "dxf_sha256": "5bed117ca6271aefb54e23203cee730c8205064ae2e8fae7afe2aed0d0946602",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 21,
+        "passage_range_citations_checked": 193,
+        "retrieval_records": 193,
+        "unique_citation_ids": 193,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 8.265
+    },
+    {
+      "source": "ezdxf_text_mirror_true_type_font",
+      "source_sha256": "8aabce617aa44b71dfc9d6ecdd2af5cfb5168ad2542e154c271b1fc4b347ad00",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_mirror_true_type_font.dxf",
+      "status": "completed",
+      "pages": 7,
+      "annotations": 192,
+      "visible_annotations": 192,
+      "exact_native_text_pieces_checked": 192,
+      "records": 193,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 7
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "8aabce617aa44b71dfc9d6ecdd2af5cfb5168ad2542e154c271b1fc4b347ad00",
+        "rendition_sha256": "d45cdbee8fe09e4687d5e66f6fb9a09406674db40c8f4a70b75b0fed4ec24171",
+        "dxf_sha256": "8aabce617aa44b71dfc9d6ecdd2af5cfb5168ad2542e154c271b1fc4b347ad00",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 21,
+        "passage_range_citations_checked": 193,
+        "retrieval_records": 193,
+        "unique_citation_ids": 193,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 8.169
+    },
+    {
+      "source": "ezdxf_text_oblique_rotate",
+      "source_sha256": "abbbb19a0bda300d1d56d9c845ca0dabb59eb737eb19f6dc6995e17e7f213862",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_oblique_rotate.dxf",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 93,
+      "visible_annotations": 93,
+      "exact_native_text_pieces_checked": 93,
+      "records": 94,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "abbbb19a0bda300d1d56d9c845ca0dabb59eb737eb19f6dc6995e17e7f213862",
+        "rendition_sha256": "b86208d2fa633e6e087a032c8f00ea35228b82ad60e4ab2c27cfc18fc5adbcf5",
+        "dxf_sha256": "abbbb19a0bda300d1d56d9c845ca0dabb59eb737eb19f6dc6995e17e7f213862",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 9,
+        "passage_range_citations_checked": 94,
+        "retrieval_records": 94,
+        "unique_citation_ids": 94,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.324
+    },
+    {
+      "source": "ezdxf_text_stacked_true_type_font",
+      "source_sha256": "27ac1654952c6c0eeb669e786b1f43c0808df1e3ac103375e7a62362240f0bdb",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_stacked_true_type_font.dxf",
+      "status": "completed",
+      "pages": 5,
+      "annotations": 131,
+      "visible_annotations": 131,
+      "exact_native_text_pieces_checked": 131,
+      "records": 132,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 5
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "27ac1654952c6c0eeb669e786b1f43c0808df1e3ac103375e7a62362240f0bdb",
+        "rendition_sha256": "88f65fa75262baceaee8ccf3a001ac1af29ae82918a070945c413c15db6e66cf",
+        "dxf_sha256": "27ac1654952c6c0eeb669e786b1f43c0808df1e3ac103375e7a62362240f0bdb",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 15,
+        "passage_range_citations_checked": 132,
+        "retrieval_records": 132,
+        "unique_citation_ids": 132,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 6.092
+    },
+    {
+      "source": "ezdxf_text_stacked_shx_font",
+      "source_sha256": "40fe35296b70b0314825637bb79e73f5b1ab24b7ff1a13e44b6d06f0e6bb5413",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_stacked_shx_font.dxf",
+      "status": "completed",
+      "pages": 5,
+      "annotations": 131,
+      "visible_annotations": 131,
+      "exact_native_text_pieces_checked": 131,
+      "records": 132,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 5
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "40fe35296b70b0314825637bb79e73f5b1ab24b7ff1a13e44b6d06f0e6bb5413",
+        "rendition_sha256": "3e9ab1da485b15cf52859010618ec8e7887a484e02a633df2893588cb6073033",
+        "dxf_sha256": "40fe35296b70b0314825637bb79e73f5b1ab24b7ff1a13e44b6d06f0e6bb5413",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 15,
+        "passage_range_citations_checked": 132,
+        "retrieval_records": 132,
+        "unique_citation_ids": 132,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 6.721
+    },
+    {
+      "source": "ezdxf_text_in_viewports",
+      "source_sha256": "51dc85fbbcc04c4c3c103d92b99524bde9ef7272a9f818ad321a683cd6877d10",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/text_in_viewports.dxf",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 14,
+      "visible_annotations": 14,
+      "exact_native_text_pieces_checked": 14,
+      "records": 16,
+      "blocked_records": 7,
+      "findings": {
+        "CAD_VIEWPORT_NOT_EXPANDED": 6,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 2
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "51dc85fbbcc04c4c3c103d92b99524bde9ef7272a9f818ad321a683cd6877d10",
+        "rendition_sha256": "3b9cb9287555688a623f7a4b7d3d45f5b4f0f8a72b2dbf1ade19ecf76a3d717f",
+        "dxf_sha256": "51dc85fbbcc04c4c3c103d92b99524bde9ef7272a9f818ad321a683cd6877d10",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 7,
+        "passage_range_citations_checked": 16,
+        "retrieval_records": 16,
+        "unique_citation_ids": 16,
+        "blocked_records": 7,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.613
+    },
+    {
+      "source": "ezdxf_viewport_frozen_layers",
+      "source_sha256": "c04a78677627e94c0056b2c01f641770439668932bd2288392ae9ec654a5e222",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/viewport_frozen_layers.dxf",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 7,
+      "visible_annotations": 6,
+      "exact_native_text_pieces_checked": 6,
+      "records": 8,
+      "blocked_records": 4,
+      "findings": {
+        "CAD_VIEWPORT_NOT_EXPANDED": 3,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 2
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "c04a78677627e94c0056b2c01f641770439668932bd2288392ae9ec654a5e222",
+        "rendition_sha256": "17d9ef6fa26d5d5e9b892b4999c97ea93c052628c158b07915385e52e7cc34d4",
+        "dxf_sha256": "c04a78677627e94c0056b2c01f641770439668932bd2288392ae9ec654a5e222",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 6,
+        "passage_range_citations_checked": 8,
+        "retrieval_records": 8,
+        "unique_citation_ids": 8,
+        "blocked_records": 4,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.159
+    },
+    {
+      "source": "ezdxf_visibility",
+      "source_sha256": "b67896731e038949e6c11f21a90ea8d345009226f8ec82f24c22d11565be8275",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/visibility.dxf",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 8,
+      "visible_annotations": 8,
+      "exact_native_text_pieces_checked": 8,
+      "records": 9,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "b67896731e038949e6c11f21a90ea8d345009226f8ec82f24c22d11565be8275",
+        "rendition_sha256": "0402f38ea401877649e3945e86dc0a21baed5e11eb98ce59e09ef35934e5b83a",
+        "dxf_sha256": "b67896731e038949e6c11f21a90ea8d345009226f8ec82f24c22d11565be8275",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 15,
+        "passage_range_citations_checked": 9,
+        "retrieval_records": 9,
+        "unique_citation_ids": 9,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.519
+    },
+    {
+      "source": "ezdxf_xclip",
+      "source_sha256": "cc1e5ffd5c88bd4b11f74324dc397a45f337471267a6458d5b8a2a213e6f7551",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/xclip.dxf",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 9,
+      "visible_annotations": 9,
+      "exact_native_text_pieces_checked": 9,
+      "records": 12,
+      "blocked_records": 12,
+      "findings": {
+        "CAD_VIEWPORT_NOT_EXPANDED": 7,
+        "CAD_VISIBILITY_CONTEXT_UNRESOLVED": 9,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "cc1e5ffd5c88bd4b11f74324dc397a45f337471267a6458d5b8a2a213e6f7551",
+        "rendition_sha256": "24a6c734810cd12e19f65b9f77b4a1e2cf93e558e1bf502f35247a7cb6da7896",
+        "dxf_sha256": "cc1e5ffd5c88bd4b11f74324dc397a45f337471267a6458d5b8a2a213e6f7551",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Layout2",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Layout2"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 9,
+        "passage_range_citations_checked": 12,
+        "retrieval_records": 12,
+        "unique_citation_ids": 12,
+        "blocked_records": 12,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.728
+    },
+    {
+      "source": "ezdxf_acad_table_simple",
+      "source_sha256": "2fc8d0e9517b36dd13db95740b37bc2f534005f16abc222faab036c3407d9e8d",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/acad_table_simple.dxf",
+      "status": "expected_rejection",
+      "error": "CadError: CadError: CAD_NO_NATIVE_TEXT: no visible native annotations; outlined or raster text needs a CAD export/OCR route",
+      "wall_seconds": 0.366
+    },
+    {
+      "source": "ezdxf_images",
+      "source_sha256": "31c8ee077bb16cc3c2b2bcbe5cbe6687038f932acbbbfeeddca2a934ab0db65b",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/image/images.dxf",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 101,
+      "visible_annotations": 101,
+      "exact_native_text_pieces_checked": 102,
+      "records": 102,
+      "blocked_records": 102,
+      "findings": {
+        "NATIVE_TEXT_RECOVERED": 5,
+        "CAD_DXF_AUDIT_CHANGES": 1,
+        "CAD_OPAQUE_CONTENT": 64,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "31c8ee077bb16cc3c2b2bcbe5cbe6687038f932acbbbfeeddca2a934ab0db65b",
+        "rendition_sha256": "d91781258fd79dafb20ad7c0e25fd4869ba6c5b3d0bb9218ef8c106ba5d1d8f7",
+        "dxf_sha256": "31c8ee077bb16cc3c2b2bcbe5cbe6687038f932acbbbfeeddca2a934ab0db65b",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 14,
+        "passage_range_citations_checked": 103,
+        "retrieval_records": 102,
+        "unique_citation_ids": 103,
+        "blocked_records": 102,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 8.041
+    },
+    {
+      "source": "ezdxf_Minimal_DXF_AC1006",
+      "source_sha256": "93c8197ca313b3224647c4b7c88ce857ab55e2e8c0258cc0298c40c847882ebc",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/Minimal_DXF_AC1006.dxf",
+      "status": "expected_rejection",
+      "error": "CadError: CadError: CAD_NO_NATIVE_TEXT: no visible native annotations; outlined or raster text needs a CAD export/OCR route",
+      "wall_seconds": 0.366
+    },
+    {
+      "source": "libredwg_Text",
+      "source_sha256": "7c63119cfca4e1b337d2714d22f996c91937a7527bb0d7e29b0ad0c91aeba658",
+      "source_url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/2007/Text.dwg",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 1,
+      "visible_annotations": 1,
+      "exact_native_text_pieces_checked": 1,
+      "records": 2,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": true,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "7c63119cfca4e1b337d2714d22f996c91937a7527bb0d7e29b0ad0c91aeba658",
+        "rendition_sha256": "a6ed4f6d33fb6c253137e70b2511be57c8579f9ac485baa82fcc657bd2652792",
+        "dxf_sha256": "8d8369e03a73f21e0c16df18b93de4c26a20f149ee98967b3e442268f89f11e9",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 4,
+        "passage_range_citations_checked": 2,
+        "retrieval_records": 2,
+        "unique_citation_ids": 2,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.412
+    },
+    {
+      "source": "libredwg_2018_Text",
+      "source_sha256": "7aa9601e7add926b36feccbaec2a9cd3371f5d105b67dae734befd577f70c335",
+      "source_url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/2018/Text.dwg",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 1,
+      "visible_annotations": 1,
+      "exact_native_text_pieces_checked": 1,
+      "records": 2,
+      "blocked_records": 2,
+      "findings": {
+        "CAD_DXF_AUDIT_CHANGES": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": true,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "7aa9601e7add926b36feccbaec2a9cd3371f5d105b67dae734befd577f70c335",
+        "rendition_sha256": "5a2f3e458395a6e1f6be2a687f6b845c8a9810401b0eb146651e112505c09d4f",
+        "dxf_sha256": "8357571834a7065bb02aa06b150a8526e025a9f4550b6293daca6d70acbca041",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 4,
+        "passage_range_citations_checked": 2,
+        "retrieval_records": 2,
+        "unique_citation_ids": 2,
+        "blocked_records": 2,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.468
+    },
+    {
+      "source": "libredwg_example_2000",
+      "source_sha256": "34574244d7556d1ef7b437443d9b3d1ad8662e1c669c42d80cff6a8a19799be9",
+      "source_url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/example_2000.dwg",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 16,
+      "visible_annotations": 16,
+      "exact_native_text_pieces_checked": 16,
+      "records": 17,
+      "blocked_records": 17,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_OPAQUE_CONTENT": 2,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "34574244d7556d1ef7b437443d9b3d1ad8662e1c669c42d80cff6a8a19799be9",
+        "rendition_sha256": "9fcf9f76e8354682d8121adf26da7c2675f9b7cd71a99571bb10ea435acb9deb",
+        "dxf_sha256": "a78c152e113ae998e69a1a6809f2b162cf3cdbbf785b999d4b6458f62221fb17",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 3,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 17,
+        "unique_citation_ids": 17,
+        "blocked_records": 17,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.613
+    },
+    {
+      "source": "libredwg_example_2018",
+      "source_sha256": "7bc7721224003062b237845842b7a976e46771c37eba6833b9ed3712e7a5a65a",
+      "source_url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/example_2018.dwg",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 16,
+      "visible_annotations": 16,
+      "exact_native_text_pieces_checked": 16,
+      "records": 17,
+      "blocked_records": 17,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_OPAQUE_CONTENT": 2,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "7bc7721224003062b237845842b7a976e46771c37eba6833b9ed3712e7a5a65a",
+        "rendition_sha256": "04db3d410c8ed838323104e1010eaa9fbc62577c5d6a423adcfe39b70f2c14e1",
+        "dxf_sha256": "60f27b800239bb87e68d9437125132c635b6acee203fe49d18560e2786c9b8cd",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 3,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 17,
+        "unique_citation_ids": 17,
+        "blocked_records": 17,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.587
+    },
+    {
+      "source": "libredwg_sample_2000",
+      "source_sha256": "4b8d9b1396a6d0decaa328dfc7cf17a09f2afa716ff8f40e9ca62ad1f1504ffa",
+      "source_url": "https://raw.githubusercontent.com/LibreDWG/libredwg/50443bce347feac3521aa59956948f84aa155a2d/test/test-data/sample_2000.dwg",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 1,
+      "visible_annotations": 1,
+      "exact_native_text_pieces_checked": 1,
+      "records": 2,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "4b8d9b1396a6d0decaa328dfc7cf17a09f2afa716ff8f40e9ca62ad1f1504ffa",
+        "rendition_sha256": "cc6924bcf6f787e7c93f5e59a582b82f5e21a788d72af314e24265f70db054b7",
+        "dxf_sha256": "5893f1c5efa3ef878c7efb85cb4b61597fa97042bf29fa0c1ab40c1c0585a670",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 3,
+        "passage_range_citations_checked": 2,
+        "retrieval_records": 2,
+        "unique_citation_ids": 2,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.541
+    },
+    {
+      "source": "ezdxf_bin_dxf_r12",
+      "source_sha256": "1e7a904d67bc7036bd3f78a6273cdf28124ba7e8b731604c0593288182f2aa0e",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/integration_tests/data/bin_dxf_r12.dxf",
+      "status": "expected_rejection",
+      "error": "CadError: CadError: CAD_NO_NATIVE_TEXT: no visible native annotations; outlined or raster text needs a CAD export/OCR route",
+      "wall_seconds": 0.37
+    },
+    {
+      "source": "ezdxf_ASCII_R12",
+      "source_sha256": "b476d3e53fe24c1db3c701d20b2bebd774f7bd7966b12d81891505b9b29e4d21",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/integration_tests/data/ASCII_R12.dxf",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 1,
+      "visible_annotations": 1,
+      "exact_native_text_pieces_checked": 1,
+      "records": 2,
+      "blocked_records": 2,
+      "findings": {
+        "CAD_TEXT_ESCAPE_UNRESOLVED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "b476d3e53fe24c1db3c701d20b2bebd774f7bd7966b12d81891505b9b29e4d21",
+        "rendition_sha256": "5c4aa091da955195af935fbf0f6e12025f63f1898960bae5c33158c69e6888ea",
+        "dxf_sha256": "b476d3e53fe24c1db3c701d20b2bebd774f7bd7966b12d81891505b9b29e4d21",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          },
+          {
+            "name": "Layout1",
+            "pages": []
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 3,
+        "passage_range_citations_checked": 2,
+        "retrieval_records": 2,
+        "unique_citation_ids": 2,
+        "blocked_records": 2,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.435
+    },
+    {
+      "source": "ezdxf_insert_bricscad_level_1",
+      "source_sha256": "c2597f95c007852db2ba82dedd9558f9318981115dda82fccfc0267ca60e5a56",
+      "source_url": "https://raw.githubusercontent.com/mozman/ezdxf/aba528ea929d941e4f99aee8b7bc72df200edfbb/examples_dxf/insert_bricscad_level_1.dxf",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 120,
+      "visible_annotations": 120,
+      "exact_native_text_pieces_checked": 120,
+      "records": 121,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dxf",
+        "source_sha256": "c2597f95c007852db2ba82dedd9558f9318981115dda82fccfc0267ca60e5a56",
+        "rendition_sha256": "a33aaf2e92089d939663230b1808d036cf30184506f9963716908aff7b169718",
+        "dxf_sha256": "c2597f95c007852db2ba82dedd9558f9318981115dda82fccfc0267ca60e5a56",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 12,
+        "passage_range_citations_checked": 121,
+        "retrieval_records": 121,
+        "unique_citation_ids": 121,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 5.384
+    }
+  ]
+}
