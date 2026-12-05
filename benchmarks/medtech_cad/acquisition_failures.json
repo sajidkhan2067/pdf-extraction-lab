@@ -1,0 +1,86 @@
+[
+  {
+    "key": "ge_definium5000_dwg",
+    "url": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/generic/radiography/definium-5000/gehc-sp-definium-5000-1-136d.dwg",
+    "status": 403,
+    "content_type": "text/html",
+    "bytes": 552,
+    "counted_as_tested": false,
+    "reason": "Access denied"
+  },
+  {
+    "key": "ge_definium5000_pdf",
+    "url": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/generic/radiography/definium-5000/gehc-sp-definium-5000-1-136p.pdf",
+    "status": 403,
+    "content_type": "text/html",
+    "bytes": 552,
+    "counted_as_tested": false,
+    "reason": "Access denied"
+  },
+  {
+    "key": "ge_revolutionct_dwg",
+    "url": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/generic/computerized-tomography/revolution-ct/gehc-sp-revct-6-106d.dwg",
+    "status": 403,
+    "content_type": "text/html",
+    "bytes": 556,
+    "counted_as_tested": false,
+    "reason": "Access denied"
+  },
+  {
+    "key": "ge_revolutionct_pdf",
+    "url": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/generic/computerized-tomography/revolution-ct/gehc-sp-revct-6-106f.pdf",
+    "status": 403,
+    "content_type": "text/html",
+    "bytes": 556,
+    "counted_as_tested": false,
+    "reason": "Access denied"
+  },
+  {
+    "key": "philips_ct16_dwg",
+    "url": "https://incenter.medical.philips.com/doclib/getdoc.aspx?func=ll&objaction=open&objid=5970065",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 7294,
+    "counted_as_tested": false,
+    "reason": "HTML response, not CAD/PDF bytes"
+  },
+  {
+    "key": "philips_ct16_pdf",
+    "url": "https://incenter.medical.philips.com/doclib/getdoc.aspx?func=ll&objaction=open&objid=5970066",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 7294,
+    "counted_as_tested": false,
+    "reason": "HTML response, not CAD/PDF bytes"
+  },
+  {
+    "key": "philips_bigbore_dwg",
+    "url": "https://incenter.medical.philips.com/doclib/getdoc.aspx?func=ll&objaction=open&objid=5970434",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 7294,
+    "counted_as_tested": false,
+    "reason": "HTML response, not CAD/PDF bytes"
+  },
+  {
+    "key": "philips_bigbore_pdf",
+    "url": "https://incenter.medical.philips.com/doclib/getdoc.aspx?func=ll&objaction=open&objid=5969786",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 7294,
+    "counted_as_tested": false,
+    "reason": "HTML response, not CAD/PDF bytes"
+  },
+  {
+    "url": "https://www.beaconmedaes.com/en-us/nfpa-documentation/hose-reels-documentation",
+    "status": 403,
+    "reason": "Access denied on source listing page",
+    "counted_as_tested": false
+  },
+  {
+    "url": "https://www.beaconmedaes.com/en-apac/nfpa-documentation/emergency-oxygen-supply-documentation",
+    "status": 403,
+    "reason": "Access denied on source listing page",
+    "counted_as_tested": false
+  }
+]

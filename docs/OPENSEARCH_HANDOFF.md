@@ -39,6 +39,15 @@ stay in `payload.cad_annotations` and citation metadata. The preservation overla
 uses native CAD strings; retained Docling predictions are separate evidence.
 See [the CAD contract and limits](CAD_TEXT_EXTRACTION.md).
 
+Exporter `0.5.1a2` uses CAD manifest `cad-text-2`. Supported numeric stacked
+fractions retain their token boundaries, and a narrow native-geometry rule can
+repair numbered note lists. `payload.cad_annotations[].text_derivation` records
+the prior parser string, original stack components and serialized text spans;
+`order_derivation` records original and derived annotation ordering. Raw MTEXT
+codes remain in the CAD manifest. Re-extract CAD files and regenerate records,
+PDF artifacts, citations and embeddings: the corrected text and order can change
+page placement and citation IDs. Do not mix the previous generation with this one.
+
 | Output | Purpose |
 | --- | --- |
 | `document.json` | Canonical blocks, hierarchy, original cells/spans, source geometry, raw values and findings |

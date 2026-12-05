@@ -14,7 +14,7 @@ from . import chunking, pagination
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.5.1a1"
+EXPORTER_VERSION = "0.5.1a2"
 
 
 @dataclass(frozen=True)
@@ -441,6 +441,8 @@ def build(result, config=None):
                     "annotation_text_span": b.attributes.get("cad_source_text_span"),
                     "layout": b.attributes.get("cad_layout"),
                     "entity_handles": b.attributes.get("cad_entity_handles"),
+                    "text_derivation": b.attributes.get("cad_text_derivation", {}),
+                    "order_derivation": b.attributes.get("cad_order_derivation", {}),
                 }
                 for b in cad_items
             ]

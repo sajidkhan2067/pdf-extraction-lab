@@ -12,6 +12,7 @@ from .contracts import (
     CadError,
     Issue,
 )
+from .text import serialize_stacks
 
 TEXT_TYPES = {"TEXT", "MTEXT", "ATTRIB", "ATTDEF"}
 OPAQUE_TYPES = {
@@ -27,8 +28,6 @@ OPAQUE_TYPES = {
 
 
 def collect(doc, manifest, selected=None):
-    from ezdxf.tools.text import MTextParser, TokenType
-
     available = [layout.name for layout in doc.layouts]
     if selected == []:
         raise CadError("CAD_LAYOUT_SELECTION: an explicit layout selection must not be empty")
@@ -158,6 +157,12 @@ def collect(doc, manifest, selected=None):
                 text, raw = embedded.all_columns_plain_text(), embedded.all_columns_raw_content()
             else:
                 text, raw = entity.plain_text(), entity.dxf.text
+            rich = kind == "MTEXT" or (
+                kind in {"ATTRIB", "ATTDEF"} and entity.has_embedded_mtext_entity
+            )
+            derivation, unresolved = {}, False
+            if rich:
+                text, derivation, unresolved = serialize_stacks(raw, text)
             if not text.strip():
                 continue
             if "%<" in raw:
@@ -174,23 +179,22 @@ def collect(doc, manifest, selected=None):
                     layout,
                     list(handles),
                 )
-            rich = kind == "MTEXT" or (
-                kind in {"ATTRIB", "ATTDEF"} and entity.has_embedded_mtext_entity
-            )
-            if rich and any(token.type == TokenType.STACK for token in MTextParser(raw)):
+            if unresolved:
                 issue(
                     "CAD_STACKED_TEXT_UNINTERPRETED",
-                    "Stacked fractions or tolerances retain their original MTEXT codes. Plain-text rendering does not establish their mathematical interpretation.",
+                    "A stack is not a supported unsigned proper numeric fraction. Original MTEXT codes and stack tokens are retained; its mathematical interpretation is unresolved.",
                     layout,
                     list(handles),
                 )
             insert = list(entity.dxf.get("insert", (0, 0, 0)))
+            extrusion = list(entity.dxf.get("extrusion", (0, 0, 1)))
             height = entity.dxf.get("char_height" if kind == "MTEXT" else "height", None)
             rotation = entity.dxf.get("rotation", None)
             if not all(
                 math.isfinite(v)
                 for v in [
                     *insert,
+                    *extrusion,
                     *([height] if height is not None else []),
                     *([rotation] if rotation is not None else []),
                 ]
@@ -212,8 +216,10 @@ def collect(doc, manifest, selected=None):
                     layer=layer_name,
                     raw_text=raw,
                     text=text,
+                    text_derivation=derivation,
                     tag=entity.dxf.get("tag", "") if kind in {"ATTRIB", "ATTDEF"} else "",
                     insert=insert,
+                    extrusion=extrusion,
                     height=height,
                     rotation=rotation,
                     visible=bool(shown),

@@ -1,0 +1,1358 @@
+{
+  "scope": "Baseline before any fixes, on the 19 hash-pinned public Amico manufacturer DWGs. Native-to-PDF-to-Docling preservation and citation checks, not an independent accuracy score.",
+  "application_version": "0.5.1a1",
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "source": "acp_dr_alarm_valve_combo",
+      "source_sha256": "24b13d4e02df959ec887a2556e185b37b6b5836438c4983db66fb45302285ca3",
+      "source_url": "https://docs.amico.com/acp_dr_alarm_valve_combo.dwg",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 30,
+      "visible_annotations": 30,
+      "exact_native_text_pieces_checked": 30,
+      "records": 32,
+      "blocked_records": 32,
+      "findings": {
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 14,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 2
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "24b13d4e02df959ec887a2556e185b37b6b5836438c4983db66fb45302285ca3",
+        "rendition_sha256": "b873f509f5951e481bf64cc6ae37e82d385b4098256efdb2b7f0cb4407b80bd1",
+        "dxf_sha256": "98c4cff517eb2b9f88dacd610a1a8f2562bf0a62a5e698d90b9c42c6d0f88792",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 40,
+        "passage_range_citations_checked": 32,
+        "retrieval_records": 32,
+        "unique_citation_ids": 32,
+        "blocked_records": 32,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 7.011
+    },
+    {
+      "source": "acp_dr_chem_cons_outlt",
+      "source_sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+      "source_url": "https://docs.amico.com/acp_dr_chem_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 39,
+      "visible_annotations": 39,
+      "exact_native_text_pieces_checked": 40,
+      "records": 41,
+      "blocked_records": 41,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 7,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+        "rendition_sha256": "c0fd2d49203982f72454da476b0d2a4dc7c14f48214b0694907a39946421c11c",
+        "dxf_sha256": "a9992e0c43603525329e25df5db0d3b3ab5a8f62f72126fb9f6c00242117a410",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 15,
+        "passage_range_citations_checked": 42,
+        "retrieval_records": 41,
+        "unique_citation_ids": 42,
+        "blocked_records": 41,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.932
+    },
+    {
+      "source": "acp_dr_chem_wall_outlt",
+      "source_sha256": "046378fea54c422a4b426151cc565bf445565253062aba91800c329802631879",
+      "source_url": "https://docs.amico.com/acp_dr_chem_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 41,
+      "visible_annotations": 41,
+      "exact_native_text_pieces_checked": 42,
+      "records": 43,
+      "blocked_records": 43,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 6,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "046378fea54c422a4b426151cc565bf445565253062aba91800c329802631879",
+        "rendition_sha256": "1502d22d6f35735f45a9ee4bb36e9207d3e6c4d1975ba3fcebb1ca5a00330e27",
+        "dxf_sha256": "08486db86db4913df06074c4327a6949d4fea25819301ae5d3c70f1fe9297cee",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 19,
+        "passage_range_citations_checked": 44,
+        "retrieval_records": 43,
+        "unique_citation_ids": 44,
+        "blocked_records": 43,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.492
+    },
+    {
+      "source": "acp_dr_combo_alarm_compact_master",
+      "source_sha256": "6ae219e030a30aaaf099370d9509272c17d440cfab00c227dd0f8bf778bf2e05",
+      "source_url": "https://docs.amico.com/acp_dr_combo_alarm_compact_master.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 60,
+      "visible_annotations": 60,
+      "exact_native_text_pieces_checked": 60,
+      "records": 63,
+      "blocked_records": 63,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 2,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 11,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "6ae219e030a30aaaf099370d9509272c17d440cfab00c227dd0f8bf778bf2e05",
+        "rendition_sha256": "8c428b69837539d904846fc00fb1f14f38ad69faa1e133f23b058ee85f7f7aa1",
+        "dxf_sha256": "0c44e7bd3f8966a96b8edf476da26b78e9be851a669a6ac6665ceec5672bdb21",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Layout2",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Layout2"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 13,
+        "passage_range_citations_checked": 63,
+        "retrieval_records": 63,
+        "unique_citation_ids": 63,
+        "blocked_records": 63,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 4.61
+    },
+    {
+      "source": "acp_dr_diss_ceil_col_outlt",
+      "source_sha256": "e08617043bde3c8242a7043f255dcc38f2ce8b4a229330ec0037a3b12fffb22c",
+      "source_url": "https://docs.amico.com/acp_dr_diss_ceil_col_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 34,
+      "visible_annotations": 34,
+      "exact_native_text_pieces_checked": 34,
+      "records": 36,
+      "blocked_records": 36,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 7,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "e08617043bde3c8242a7043f255dcc38f2ce8b4a229330ec0037a3b12fffb22c",
+        "rendition_sha256": "d6e32401794f0391e27ae6246a1e2ce4e2099f9a54cd99f74a54e3e0faebbfaf",
+        "dxf_sha256": "103266a34ca66be52ed4cba35bd45aa217ca2394933786923c11fc286477ee8e",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 36,
+        "passage_range_citations_checked": 36,
+        "retrieval_records": 36,
+        "unique_citation_ids": 36,
+        "blocked_records": 36,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.435
+    },
+    {
+      "source": "acp_dr_diss_ceil_outlt",
+      "source_sha256": "915ec625848fd9d72095770678ff3eac1a0058c5e79769f7bee251217469a7b3",
+      "source_url": "https://docs.amico.com/acp_dr_diss_ceil_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 39,
+      "visible_annotations": 39,
+      "exact_native_text_pieces_checked": 40,
+      "records": 41,
+      "blocked_records": 41,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 6,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "915ec625848fd9d72095770678ff3eac1a0058c5e79769f7bee251217469a7b3",
+        "rendition_sha256": "39e5ba237169552d122438df95cbdf80e499e881f34e97ff172a2bf33c768008",
+        "dxf_sha256": "1365ee07110e6fe53ecfe74b1dbbf094c546fbc3c77e0acbdbdc0672ca2016a5",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 70,
+        "passage_range_citations_checked": 42,
+        "retrieval_records": 41,
+        "unique_citation_ids": 42,
+        "blocked_records": 41,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.2
+    },
+    {
+      "source": "acp_dr_diss_cons_outlt",
+      "source_sha256": "c49e1365e83de355543a445cc9e75aaf47d1ae5512854c4a9dff61c92075a505",
+      "source_url": "https://docs.amico.com/acp_dr_diss_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 33,
+      "visible_annotations": 33,
+      "exact_native_text_pieces_checked": 33,
+      "records": 35,
+      "blocked_records": 35,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 7,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "c49e1365e83de355543a445cc9e75aaf47d1ae5512854c4a9dff61c92075a505",
+        "rendition_sha256": "6a690cf8de379835181dedfed30ba60eeb15a895638fb7e83d53c71de582a336",
+        "dxf_sha256": "af20fd530215904bf3b9aa071b0017e52a7d704126536428410050758c40ec9e",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 45,
+        "passage_range_citations_checked": 35,
+        "retrieval_records": 35,
+        "unique_citation_ids": 35,
+        "blocked_records": 35,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.192
+    },
+    {
+      "source": "acp_dr_diss_wall_outlt",
+      "source_sha256": "cd14750847a3c9f64408472740b58732c7af22c3f65a7a6d032e75692d5a6dce",
+      "source_url": "https://docs.amico.com/acp_dr_diss_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 39,
+      "visible_annotations": 39,
+      "exact_native_text_pieces_checked": 39,
+      "records": 41,
+      "blocked_records": 41,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 6,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "cd14750847a3c9f64408472740b58732c7af22c3f65a7a6d032e75692d5a6dce",
+        "rendition_sha256": "ad63b9075bec92b85d772e2f747030e55a67103c7a01ea4519229672c42f1581",
+        "dxf_sha256": "dc5e9a6a99cd5d2a037e7e9f0fecd388c8d898c2e11c8f4cbccc457bd89329d1",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 47,
+        "passage_range_citations_checked": 41,
+        "retrieval_records": 41,
+        "unique_citation_ids": 41,
+        "blocked_records": 41,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.58
+    },
+    {
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "source_sha256": "259ebb3fa2f62ace4c44243d7e4a20993c6fe85df66831fcccab292fe79387c6",
+      "source_url": "https://docs.amico.com/acp_dr_gas_cntrl_panl_gcp.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 50,
+      "visible_annotations": 50,
+      "exact_native_text_pieces_checked": 51,
+      "records": 52,
+      "blocked_records": 52,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 2,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 5,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "259ebb3fa2f62ace4c44243d7e4a20993c6fe85df66831fcccab292fe79387c6",
+        "rendition_sha256": "f580b1d9d80e009ac81793211fc3173656b6a5551b87307c2a6bfc153e2edabb",
+        "dxf_sha256": "06e7a5160a4ff1ba46fb4575b89f2bae69d56dc2797a8a65cdd778366b7ee452",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 18,
+        "passage_range_citations_checked": 53,
+        "retrieval_records": 52,
+        "unique_citation_ids": 53,
+        "blocked_records": 52,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 3.352
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "source_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_url": "https://docs.amico.com/acp_dr_isovlv_bvlv_ext_dual_purg_prt.dwg",
+      "status": "completed",
+      "pages": 7,
+      "annotations": 120,
+      "visible_annotations": 120,
+      "exact_native_text_pieces_checked": 123,
+      "records": 122,
+      "blocked_records": 122,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 7
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+        "rendition_sha256": "24df4d29fe66017cb7d176452f4fd532c87063ceb35600f021bf42bec4846112",
+        "dxf_sha256": "e59135112f351edb139d083a4d9a47108b5b52e2a8e072379faccffb16027cb2",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 165,
+        "passage_range_citations_checked": 125,
+        "retrieval_records": 122,
+        "unique_citation_ids": 125,
+        "blocked_records": 122,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 7.351
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4",
+      "source_sha256": "8b4763cfa5f558fd81b657ed878c319c71dca3f8b695f840e4f64a89ab52517d",
+      "source_url": "https://docs.amico.com/acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4.dwg",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 13,
+      "visible_annotations": 13,
+      "exact_native_text_pieces_checked": 13,
+      "records": 14,
+      "blocked_records": 14,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_DXF_AUDIT_CHANGES": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "8b4763cfa5f558fd81b657ed878c319c71dca3f8b695f840e4f64a89ab52517d",
+        "rendition_sha256": "d48690dadf8ca890cebefe93f002520eb5066ba69e1d1839792173e9068a8e54",
+        "dxf_sha256": "c53b819fcb53913b7cf244960c804dcc2ae534e30b74b4ae39deeed2b762b743",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 3,
+        "passage_range_citations_checked": 14,
+        "retrieval_records": 14,
+        "unique_citation_ids": 14,
+        "blocked_records": 14,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.375
+    },
+    {
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "source_sha256": "c1a355701e3e124fd6a8fe412b29c5d33873ac91791b520cba534b21368a9a39",
+      "source_url": "https://docs.amico.com/acp_dr_isovlv_gaug_vlvbx_isovlv.dwg",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 15,
+      "visible_annotations": 15,
+      "exact_native_text_pieces_checked": 15,
+      "records": 17,
+      "blocked_records": 17,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 2
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "c1a355701e3e124fd6a8fe412b29c5d33873ac91791b520cba534b21368a9a39",
+        "rendition_sha256": "f7c4e06f61a604f838cfe5578356a56821a66647862024817f98c2af5a22d233",
+        "dxf_sha256": "220e6b0dceb6738098ff42d5b74ed9eb8e788fd1e98525dfa742120476bcabd4",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 7,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 17,
+        "unique_citation_ids": 17,
+        "blocked_records": 17,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 1.931
+    },
+    {
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "source_sha256": "5d270f7971fda9980a53c539eecbe7051f3f88ed95eff35d9beb4b5e7fba4875",
+      "source_url": "https://docs.amico.com/acp_dr_man_dual_line_reg_stns_nfpa.dwg",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 24,
+      "visible_annotations": 24,
+      "exact_native_text_pieces_checked": 24,
+      "records": 26,
+      "blocked_records": 26,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 2
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "5d270f7971fda9980a53c539eecbe7051f3f88ed95eff35d9beb4b5e7fba4875",
+        "rendition_sha256": "52ee2b12a65dd584cc1fd083e586be8afb6d037e27eb37071579af3403bad59a",
+        "dxf_sha256": "203dd287df6f237e894542cbe13e1d70a06dca147fa3cbfcb13f79d243e93616",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 37,
+        "passage_range_citations_checked": 26,
+        "retrieval_records": 26,
+        "unique_citation_ids": 26,
+        "blocked_records": 26,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 65.259
+    },
+    {
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "source_sha256": "7a7b35fe709d659c37057766ac6054f28c3e88951eff36db5fedbc0fd9cb94f7",
+      "source_url": "https://docs.amico.com/acp_dr_man_pip_simplx_rsrv.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 27,
+      "visible_annotations": 27,
+      "exact_native_text_pieces_checked": 27,
+      "records": 29,
+      "blocked_records": 29,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "7a7b35fe709d659c37057766ac6054f28c3e88951eff36db5fedbc0fd9cb94f7",
+        "rendition_sha256": "ddcd56bf80232afcfff3c9656ccd0eb6262798a62524517b5acbfe32f0c9fd10",
+        "dxf_sha256": "e236719828547cdd046b4b3a90946e36544abe746e4dfe8fbc5e986fd4b2bd1b",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 42,
+        "passage_range_citations_checked": 29,
+        "retrieval_records": 29,
+        "unique_citation_ids": 29,
+        "blocked_records": 29,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.977
+    },
+    {
+      "source": "acp_dr_mast_alrm",
+      "source_sha256": "45d0951348267fcb4b6c31950be97c400e0901a2c78693262db691e6cc22e64a",
+      "source_url": "https://docs.amico.com/acp_dr_mast_alrm.dwg",
+      "status": "completed",
+      "pages": 12,
+      "annotations": 278,
+      "visible_annotations": 278,
+      "exact_native_text_pieces_checked": 278,
+      "records": 281,
+      "blocked_records": 281,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 3,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 3,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 12
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "45d0951348267fcb4b6c31950be97c400e0901a2c78693262db691e6cc22e64a",
+        "rendition_sha256": "34de0cc0d353e4b9d510f2cdae731127b945e54fb15aee14652ac56fe81a8042",
+        "dxf_sha256": "8f63b0baee0b8dba47ef391327b5cda422ea16a21f707718637fb74abb87c84c",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Dimensions",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Dimensions"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "display_label": "Layout: Model"
+          },
+          {
+            "name": "MODEL NUMBERS",
+            "pages": [
+              12
+            ],
+            "display_label": "Layout: MODEL NUMBERS"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 37,
+        "passage_range_citations_checked": 281,
+        "retrieval_records": 281,
+        "unique_citation_ids": 281,
+        "blocked_records": 281,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 11.445
+    },
+    {
+      "source": "acp_dr_ohm_cons_outlt",
+      "source_sha256": "6f4f1ec1fedb3d01969b9f7a50ba2d40aafc39f9bbed982442adf6279437a60a",
+      "source_url": "https://docs.amico.com/acp_dr_ohm_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 33,
+      "visible_annotations": 33,
+      "exact_native_text_pieces_checked": 34,
+      "records": 35,
+      "blocked_records": 35,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 7,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "6f4f1ec1fedb3d01969b9f7a50ba2d40aafc39f9bbed982442adf6279437a60a",
+        "rendition_sha256": "9eafe3a3be0083452b143dc85ed2958b53acbb27321079a11f1e993ad0d21da8",
+        "dxf_sha256": "e36de200ec2fb53949b278bc7f1dcfb0567d77bae2e18f1a01a831d6c47874ec",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 17,
+        "passage_range_citations_checked": 36,
+        "retrieval_records": 35,
+        "unique_citation_ids": 36,
+        "blocked_records": 35,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.846
+    },
+    {
+      "source": "acp_dr_ohm_wall_outlt",
+      "source_sha256": "1a0a424e7eeed577daa8878109f1f83ebe6f14353741ee5ebd865704fc08f3aa",
+      "source_url": "https://docs.amico.com/acp_dr_ohm_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 40,
+      "visible_annotations": 40,
+      "exact_native_text_pieces_checked": 40,
+      "records": 42,
+      "blocked_records": 42,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 6,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "1a0a424e7eeed577daa8878109f1f83ebe6f14353741ee5ebd865704fc08f3aa",
+        "rendition_sha256": "e13a3c27d94c0e87103b33d410b06bf8cdcd7f2cf6e56b3da9513d57c7617272",
+        "dxf_sha256": "5089917a7fa2ca46457ee9fa4bd58d692b7b3bb098bf0e308813eb91d3d8d387",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 32,
+        "passage_range_citations_checked": 42,
+        "retrieval_records": 42,
+        "unique_citation_ids": 42,
+        "blocked_records": 42,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 2.938
+    },
+    {
+      "source": "acp_dr_pb_cons_outlt",
+      "source_sha256": "9bbfec17159215fef853b5fad70568d25a4f33e5954623d9e57e9aa76695f66e",
+      "source_url": "https://docs.amico.com/acp_dr_pb_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 61,
+      "visible_annotations": 61,
+      "exact_native_text_pieces_checked": 62,
+      "records": 63,
+      "blocked_records": 63,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 7,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "9bbfec17159215fef853b5fad70568d25a4f33e5954623d9e57e9aa76695f66e",
+        "rendition_sha256": "9b3b48210f748c6c8291ef02afbb0798b6f754c7fd6b1a2d3351ac0fc9ee4b49",
+        "dxf_sha256": "7dbdfc6758de314dccbe949f55a70c1803cb7e13c90ae9857784863c898a2d6e",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 19,
+        "passage_range_citations_checked": 64,
+        "retrieval_records": 63,
+        "unique_citation_ids": 64,
+        "blocked_records": 63,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 4.097
+    },
+    {
+      "source": "acp_dr_pb_wall_outlt",
+      "source_sha256": "1c234bc093bc3f529be6dcfc3fcb396cfc9ea2c9b2db0aa4bd25589853401bd3",
+      "source_url": "https://docs.amico.com/acp_dr_pb_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 5,
+      "annotations": 82,
+      "visible_annotations": 82,
+      "exact_native_text_pieces_checked": 83,
+      "records": 84,
+      "blocked_records": 84,
+      "findings": {
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_VIEWPORT_NOT_EXPANDED": 1,
+        "CAD_STACKED_TEXT_UNINTERPRETED": 6,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 5
+      },
+      "source_property_dump_fact": null,
+      "source_derivation": {
+        "schema_version": "cad-text-1",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "1c234bc093bc3f529be6dcfc3fcb396cfc9ea2c9b2db0aa4bd25589853401bd3",
+        "rendition_sha256": "ee2addc47edeecda6c03dff797cad5dbf9811a4d9529e58231e63adfca246308",
+        "dxf_sha256": "6731d68cf125becfe1de2f9afc2fd7580d3dfa76ead20280c4c0419a4e01a0f2",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "LibreDWG dwg2dxf",
+          "version": "dwg2dxf 0.15.9520-0-g50443bc",
+          "binary_sha256": "5b90b13ae8c2afb7c45ce84dafd355121eeade26844460f784a64724ef501988",
+          "log": "cad/dwg_conversion.log",
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 46,
+        "passage_range_citations_checked": 85,
+        "retrieval_records": 84,
+        "unique_citation_ids": 85,
+        "blocked_records": 84,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 5.473
+    }
+  ],
+  "implementation_commit": "686b423ef782e5fe76eabdc7888467292d18bdfb"
+}

@@ -5,7 +5,8 @@ import os
 import re
 from pathlib import Path
 
-from .contracts import MAX_PAGES, CadError
+from .contracts import MAX_PAGES, CadError, Issue
+from .ordering import numbered_notes
 
 
 def font_path():
@@ -89,7 +90,21 @@ def render(manifest, destination, title):
         )
 
     for layout in manifest.layouts:
-        annotations = [a for a in visible if a.layout == layout["name"]]
+        annotations = numbered_notes([a for a in visible if a.layout == layout["name"]])
+        repaired_groups = {
+            tuple(a.order_derivation["rendition_group_order"])
+            for a in annotations
+            if a.order_derivation
+        }
+        for group in sorted(repaired_groups):
+            manifest.issues.append(
+                Issue(
+                    code="CAD_NUMBERED_NOTES_ORDERED",
+                    severity="info",
+                    message=f"A {len(group)}-item native note list was reordered where its numbering and aligned planar coordinates agree. General CAD reading order remains unverified.",
+                    layout=layout["name"],
+                )
+            )
         if not annotations and not any(i.layout == layout["name"] for i in manifest.issues):
             continue
         start(layout)

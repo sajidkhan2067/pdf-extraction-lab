@@ -1,0 +1,473 @@
+{
+  "source_sha256": "259ebb3fa2f62ace4c44243d7e4a20993c6fe85df66831fcccab292fe79387c6",
+  "pdf_sha256": "d3348851f41cd004aabecc3e6dfc6bc9324a63866380171f8055c7b10f7c65a3",
+  "scope": "Only the local seven-note group. General CAD reading order remains unverified. Original spellings are preserved.",
+  "native_inventory_order": [
+    "cad:annotation:000007",
+    "cad:annotation:000008",
+    "cad:annotation:000009",
+    "cad:annotation:000010",
+    "cad:annotation:000011",
+    "cad:annotation:000012",
+    "cad:annotation:000013"
+  ],
+  "rendition_order": [
+    "cad:annotation:000007",
+    "cad:annotation:000008",
+    "cad:annotation:000010",
+    "cad:annotation:000009",
+    "cad:annotation:000013",
+    "cad:annotation:000012",
+    "cad:annotation:000011"
+  ],
+  "annotations": [
+    {
+      "id": "cad:annotation:000007",
+      "layout": "Model",
+      "entity_type": "TEXT",
+      "handles": [
+        "1128"
+      ],
+      "layer": "OBJ1",
+      "raw_text": "1.   OPEN THE SIPPLY VALVE AND VERIFY THE SUPPLY PRESSURE.",
+      "text": "1.   OPEN THE SIPPLY VALVE AND VERIFY THE SUPPLY PRESSURE.",
+      "text_derivation": {},
+      "order_derivation": {
+        "method": "numbered_notes_native_geometry_v1",
+        "native_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000009",
+          "cad:annotation:000010",
+          "cad:annotation:000011",
+          "cad:annotation:000012",
+          "cad:annotation:000013"
+        ],
+        "rendition_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000010",
+          "cad:annotation:000009",
+          "cad:annotation:000013",
+          "cad:annotation:000012",
+          "cad:annotation:000011"
+        ],
+        "verified": false
+      },
+      "tag": "",
+      "insert": [
+        9.315805448937205,
+        5.284707955614358,
+        0.0
+      ],
+      "extrusion": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "height": 0.125,
+      "rotation": null,
+      "visible": true,
+      "pieces": [
+        {
+          "page": 2,
+          "bbox": [
+            40.0,
+            88.88999999999999,
+            367.6513671875,
+            103.38999999999999
+          ],
+          "text_span": [
+            0,
+            58
+          ],
+          "role_hint": "text"
+        }
+      ]
+    },
+    {
+      "id": "cad:annotation:000008",
+      "layout": "Model",
+      "entity_type": "TEXT",
+      "handles": [
+        "1129"
+      ],
+      "layer": "OBJ1",
+      "raw_text": "2.   CONNECT THE EQUIPMENT TO THE GAS OUTLET",
+      "text": "2.   CONNECT THE EQUIPMENT TO THE GAS OUTLET",
+      "text_derivation": {},
+      "order_derivation": {
+        "method": "numbered_notes_native_geometry_v1",
+        "native_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000009",
+          "cad:annotation:000010",
+          "cad:annotation:000011",
+          "cad:annotation:000012",
+          "cad:annotation:000013"
+        ],
+        "rendition_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000010",
+          "cad:annotation:000009",
+          "cad:annotation:000013",
+          "cad:annotation:000012",
+          "cad:annotation:000011"
+        ],
+        "verified": false
+      },
+      "tag": "",
+      "insert": [
+        9.315805448937205,
+        5.061857129727876,
+        0.0
+      ],
+      "extrusion": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "height": 0.125,
+      "rotation": null,
+      "visible": true,
+      "pieces": [
+        {
+          "page": 2,
+          "bbox": [
+            40.0,
+            111.88999999999999,
+            300.5029296875,
+            126.38999999999999
+          ],
+          "text_span": [
+            0,
+            44
+          ],
+          "role_hint": "text"
+        }
+      ]
+    },
+    {
+      "id": "cad:annotation:000009",
+      "layout": "Model",
+      "entity_type": "TEXT",
+      "handles": [
+        "112A"
+      ],
+      "layer": "OBJ1",
+      "raw_text": "4.   CHECK THE OUTLET PREDDURE GAUGE FOR REQUIRED PRESSURE",
+      "text": "4.   CHECK THE OUTLET PREDDURE GAUGE FOR REQUIRED PRESSURE",
+      "text_derivation": {},
+      "order_derivation": {
+        "method": "numbered_notes_native_geometry_v1",
+        "native_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000009",
+          "cad:annotation:000010",
+          "cad:annotation:000011",
+          "cad:annotation:000012",
+          "cad:annotation:000013"
+        ],
+        "rendition_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000010",
+          "cad:annotation:000009",
+          "cad:annotation:000013",
+          "cad:annotation:000012",
+          "cad:annotation:000011"
+        ],
+        "verified": false
+      },
+      "tag": "",
+      "insert": [
+        9.315805448937205,
+        4.587843165496754,
+        0.0
+      ],
+      "extrusion": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "height": 0.125,
+      "rotation": null,
+      "visible": true,
+      "pieces": [
+        {
+          "page": 2,
+          "bbox": [
+            40.0,
+            157.89,
+            391.7138671875,
+            172.39
+          ],
+          "text_span": [
+            0,
+            58
+          ],
+          "role_hint": "text"
+        }
+      ]
+    },
+    {
+      "id": "cad:annotation:000010",
+      "layout": "Model",
+      "entity_type": "TEXT",
+      "handles": [
+        "112B"
+      ],
+      "layer": "OBJ1",
+      "raw_text": "3.   TURN THE PRESSURE REGULATOR TO THE DESIRED PRESSURE.",
+      "text": "3.   TURN THE PRESSURE REGULATOR TO THE DESIRED PRESSURE.",
+      "text_derivation": {},
+      "order_derivation": {
+        "method": "numbered_notes_native_geometry_v1",
+        "native_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000009",
+          "cad:annotation:000010",
+          "cad:annotation:000011",
+          "cad:annotation:000012",
+          "cad:annotation:000013"
+        ],
+        "rendition_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000010",
+          "cad:annotation:000009",
+          "cad:annotation:000013",
+          "cad:annotation:000012",
+          "cad:annotation:000011"
+        ],
+        "verified": false
+      },
+      "tag": "",
+      "insert": [
+        9.315805448937205,
+        4.810693991383236,
+        0.0
+      ],
+      "extrusion": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "height": 0.125,
+      "rotation": null,
+      "visible": true,
+      "pieces": [
+        {
+          "page": 2,
+          "bbox": [
+            40.0,
+            134.89,
+            377.3486328125,
+            149.39
+          ],
+          "text_span": [
+            0,
+            57
+          ],
+          "role_hint": "text"
+        }
+      ]
+    },
+    {
+      "id": "cad:annotation:000011",
+      "layout": "Model",
+      "entity_type": "TEXT",
+      "handles": [
+        "112C"
+      ],
+      "layer": "OBJ1",
+      "raw_text": "7.   WHEN PRESSURE IS \"ZERO\" DISCONNECT EQUIPMENT.",
+      "text": "7.   WHEN PRESSURE IS \"ZERO\" DISCONNECT EQUIPMENT.",
+      "text_derivation": {},
+      "order_derivation": {
+        "method": "numbered_notes_native_geometry_v1",
+        "native_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000009",
+          "cad:annotation:000010",
+          "cad:annotation:000011",
+          "cad:annotation:000012",
+          "cad:annotation:000013"
+        ],
+        "rendition_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000010",
+          "cad:annotation:000009",
+          "cad:annotation:000013",
+          "cad:annotation:000012",
+          "cad:annotation:000011"
+        ],
+        "verified": false
+      },
+      "tag": "",
+      "insert": [
+        9.315805448937205,
+        3.893579996210022,
+        0.0
+      ],
+      "extrusion": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "height": 0.125,
+      "rotation": null,
+      "visible": true,
+      "pieces": [
+        {
+          "page": 2,
+          "bbox": [
+            40.0,
+            226.89,
+            333.662109375,
+            241.39
+          ],
+          "text_span": [
+            0,
+            50
+          ],
+          "role_hint": "text"
+        }
+      ]
+    },
+    {
+      "id": "cad:annotation:000012",
+      "layout": "Model",
+      "entity_type": "TEXT",
+      "handles": [
+        "112E"
+      ],
+      "layer": "OBJ1",
+      "raw_text": "6.   TURN THE REGULATOR FULLY COUNTER CLOCKWISE.",
+      "text": "6.   TURN THE REGULATOR FULLY COUNTER CLOCKWISE.",
+      "text_derivation": {},
+      "order_derivation": {
+        "method": "numbered_notes_native_geometry_v1",
+        "native_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000009",
+          "cad:annotation:000010",
+          "cad:annotation:000011",
+          "cad:annotation:000012",
+          "cad:annotation:000013"
+        ],
+        "rendition_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000010",
+          "cad:annotation:000009",
+          "cad:annotation:000013",
+          "cad:annotation:000012",
+          "cad:annotation:000011"
+        ],
+        "verified": false
+      },
+      "tag": "",
+      "insert": [
+        9.315805448937205,
+        4.144743134554663,
+        0.0
+      ],
+      "extrusion": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "height": 0.125,
+      "rotation": null,
+      "visible": true,
+      "pieces": [
+        {
+          "page": 2,
+          "bbox": [
+            40.0,
+            203.89,
+            326.4453125,
+            218.39
+          ],
+          "text_span": [
+            0,
+            48
+          ],
+          "role_hint": "text"
+        }
+      ]
+    },
+    {
+      "id": "cad:annotation:000013",
+      "layout": "Model",
+      "entity_type": "TEXT",
+      "handles": [
+        "112F"
+      ],
+      "layer": "OBJ1",
+      "raw_text": "5.   CLOSE SUPPLY VALVE WHEN NOT USE.",
+      "text": "5.   CLOSE SUPPLY VALVE WHEN NOT USE.",
+      "text_derivation": {},
+      "order_derivation": {
+        "method": "numbered_notes_native_geometry_v1",
+        "native_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000009",
+          "cad:annotation:000010",
+          "cad:annotation:000011",
+          "cad:annotation:000012",
+          "cad:annotation:000013"
+        ],
+        "rendition_group_order": [
+          "cad:annotation:000007",
+          "cad:annotation:000008",
+          "cad:annotation:000010",
+          "cad:annotation:000009",
+          "cad:annotation:000013",
+          "cad:annotation:000012",
+          "cad:annotation:000011"
+        ],
+        "verified": false
+      },
+      "tag": "",
+      "insert": [
+        9.315805448937205,
+        4.367593960441145,
+        0.0
+      ],
+      "extrusion": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "height": 0.125,
+      "rotation": null,
+      "visible": true,
+      "pieces": [
+        {
+          "page": 2,
+          "bbox": [
+            40.0,
+            180.89,
+            253.7109375,
+            195.39
+          ],
+          "text_span": [
+            0,
+            37
+          ],
+          "role_hint": "text"
+        }
+      ]
+    }
+  ]
+}

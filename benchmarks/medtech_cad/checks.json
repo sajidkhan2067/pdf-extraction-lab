@@ -1,0 +1,784 @@
+{
+  "scope": "Selected independent printed facts from five visually inspected manufacturer PDFs. Native handle chains locate their DWG counterparts. This is not a full transcription, complete table benchmark, or proof of correct original sheet layout.",
+  "checks": [
+    {
+      "id": "acp_dr_chem_cons_outlt:3D8C:001",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3D8C"
+      ],
+      "expected": "CONSOLE OUTLET QUICK DISCONNECT CHEMETRON COMPATIBLE",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3DDD:002",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3DA3",
+        "3DDD"
+      ],
+      "expected": "8 7/8 [225]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3DC3:003",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3DBB",
+        "3DC3"
+      ],
+      "expected": "3 9/32 [83]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3DF1:004",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3DC9",
+        "3DF1"
+      ],
+      "expected": "3 9/16 [91]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3DFD:005",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3DF5",
+        "3DFD"
+      ],
+      "expected": "3 3/4 [95]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3E17:006",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3E03",
+        "3E17"
+      ],
+      "expected": "2 7/16 [62]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3E32:007",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3E1C",
+        "3E32"
+      ],
+      "expected": "2 7/16 [62]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3FC7:008",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3FBF",
+        "3FC7"
+      ],
+      "expected": "1 13/16 [46]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:4076:009",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "4076"
+      ],
+      "expected": "O-CHCON-L-XXX",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:4078:010",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "4078"
+      ],
+      "expected": "MODEL NUMBERS:",
+      "match": "exact",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:4075:011",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "4075"
+      ],
+      "expected": "English NFPA - Chemetron compatible, Oxygen = O-CHCON-U-OXY",
+      "match": "contains",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_chem_cons_outlt:3FFC:012",
+      "source": "acp_dr_chem_cons_outlt",
+      "handles": [
+        "3FFC"
+      ],
+      "expected": "1/2\"O.D.(12.7mm) (3/8\"nominal) size",
+      "match": "contains",
+      "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "reference_sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:1346:013",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "1182",
+        "1346"
+      ],
+      "expected": "11 [279]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:13EA:014",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "13E2",
+        "13EA"
+      ],
+      "expected": "3 5/16 [84]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:13FC:015",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "13F4",
+        "13FC"
+      ],
+      "expected": "3/4 [19]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:140A:016",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "1402",
+        "140A"
+      ],
+      "expected": "6 1/8 [156]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:1418:017",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "1410",
+        "1418"
+      ],
+      "expected": "9 [229]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:1434:018",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "142C",
+        "1434"
+      ],
+      "expected": "3/4 [19]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:1466:019",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "143A",
+        "1466"
+      ],
+      "expected": "4 [102]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:145C:020",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "1448",
+        "145C"
+      ],
+      "expected": "2 1/2 [64]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:1472:021",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "146A",
+        "1472"
+      ],
+      "expected": "16 [406]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:157C:022",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "157C"
+      ],
+      "expected": "GAS CONTROL PANEL",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:158F:023",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "158F"
+      ],
+      "expected": "N-X-CON-ADA-B25",
+      "match": "contains",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:158F:024",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "158F"
+      ],
+      "expected": "1/4\" Hose barb.",
+      "match": "contains",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_gas_cntrl_panl_gcp:1128:025",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        "1128"
+      ],
+      "expected": "1. OPEN THE SIPPLY VALVE AND VERIFY THE SUPPLY PRESSURE.",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "SIPPLY is present in the original source. Do not silently correct it."
+    },
+    {
+      "id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13B2:026",
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "handles": [
+        "12C1",
+        "13B2"
+      ],
+      "expected": "2.00\"",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "reference_sha256": "ad60817ab923b1067fd36df58d209334cef8043ed6778e418e9b1834143d8b4f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13BC:027",
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "handles": [
+        "12CF",
+        "13BC"
+      ],
+      "expected": "1.10\"",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "reference_sha256": "ad60817ab923b1067fd36df58d209334cef8043ed6778e418e9b1834143d8b4f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13C6:028",
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "handles": [
+        "12DD",
+        "13C6"
+      ],
+      "expected": "1.85\"",
+      "match": "exact",
+      "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "reference_sha256": "ad60817ab923b1067fd36df58d209334cef8043ed6778e418e9b1834143d8b4f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13DA:029",
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "handles": [
+        "13DA"
+      ],
+      "expected": "Vacuum(0-30\"Hg) =V-X-GAUGE-VAC",
+      "match": "contains",
+      "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "reference_sha256": "ad60817ab923b1067fd36df58d209334cef8043ed6778e418e9b1834143d8b4f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13DA:030",
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "handles": [
+        "13DA"
+      ],
+      "expected": "Gas(0-100 psi) =V-X-GAUGE-100",
+      "match": "contains",
+      "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "reference_sha256": "ad60817ab923b1067fd36df58d209334cef8043ed6778e418e9b1834143d8b4f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13DA:031",
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "handles": [
+        "13DA"
+      ],
+      "expected": "Nitrogen(0-300 psi) =V-X-GAUGE-300",
+      "match": "contains",
+      "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "reference_sha256": "ad60817ab923b1067fd36df58d209334cef8043ed6778e418e9b1834143d8b4f",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:148E:032",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "148E"
+      ],
+      "expected": "56 [1422]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:16BD:033",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "16BD"
+      ],
+      "expected": "12 [305]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:16C4:034",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "16C4"
+      ],
+      "expected": "24 [610]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:16D6:035",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "16D6"
+      ],
+      "expected": "11 [279]",
+      "match": "exact",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14F7:036",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14F7"
+      ],
+      "expected": "SIMPLEX MANIFOLD",
+      "match": "exact",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14CD:037",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14CD"
+      ],
+      "expected": "M-SIMP-E-XX-GAS",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:038",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "2 26[660]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:039",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "4 39[991]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:040",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "6 52[1321]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:041",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "8 65[1651]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:042",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "10 78[1981]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:043",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "12 91[2311]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:044",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "14 104[2642]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:045",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "16 117[2972]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:046",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "18 130[3302]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14DC:047",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14DC"
+      ],
+      "expected": "20 143[3632]",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Selected row in one native multiline annotation; not spatial reconstruction of separate CAD cells."
+    },
+    {
+      "id": "acp_dr_man_pip_simplx_rsrv:14EE:048",
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "handles": [
+        "14EE"
+      ],
+      "expected": "Pressure Switch set@1,100psi dcreasing pressure.",
+      "match": "contains",
+      "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "reference_sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": "Source spelling and comma are retained."
+    },
+    {
+      "id": "acp_dr_man_dual_line_reg_stns_nfpa:1899:049",
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "handles": [
+        "1899"
+      ],
+      "expected": "DUAL LINE REGULATING STATION 1/2\" NFPA VERSION",
+      "match": "exact",
+      "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+      "reference_sha256": "37ed7a2852b57f3dc84073bab0cd37beb2a165bf5ccbc2a4cfefa19fa961cdb4",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_dual_line_reg_stns_nfpa:1892:050",
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "handles": [
+        "1892"
+      ],
+      "expected": "M-DLRS-NFPA-05",
+      "match": "contains",
+      "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+      "reference_sha256": "37ed7a2852b57f3dc84073bab0cd37beb2a165bf5ccbc2a4cfefa19fa961cdb4",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_dual_line_reg_stns_nfpa:189A:051",
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "handles": [
+        "189A"
+      ],
+      "expected": "3. L 700 Regulator 0-300psi range",
+      "match": "contains",
+      "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+      "reference_sha256": "37ed7a2852b57f3dc84073bab0cd37beb2a165bf5ccbc2a4cfefa19fa961cdb4",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    },
+    {
+      "id": "acp_dr_man_dual_line_reg_stns_nfpa:189A:052",
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "handles": [
+        "189A"
+      ],
+      "expected": "6. Pressure Gauge 0-300 psi",
+      "match": "contains",
+      "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+      "reference_sha256": "37ed7a2852b57f3dc84073bab0cd37beb2a165bf5ccbc2a4cfefa19fa961cdb4",
+      "reference_page": 1,
+      "method": "selected_fact_visually_transcribed_from_published_pdf",
+      "note": ""
+    }
+  ],
+  "order_checks": [
+    {
+      "id": "gas_control_panel_numbered_instructions",
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "handles": [
+        [
+          "1128"
+        ],
+        [
+          "1129"
+        ],
+        [
+          "112B"
+        ],
+        [
+          "112A"
+        ],
+        [
+          "112F"
+        ],
+        [
+          "112E"
+        ],
+        [
+          "112C"
+        ]
+      ],
+      "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+      "reference_page": 1,
+      "method": "visually_checked_top_down_numbered_list_in_published_pdf"
+    }
+  ]
+}

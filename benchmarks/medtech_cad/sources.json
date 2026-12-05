@@ -1,0 +1,689 @@
+{
+  "dwg": [
+    {
+      "filename": "acp_dr_alarm_valve_combo.dwg",
+      "url": "https://docs.amico.com/acp_dr_alarm_valve_combo.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Alarm Valve Combo Unit",
+          "path": "/products/medical-gas-pipeline/alarm-systems/combination-alarms/alarm-valve-combo-unit"
+        }
+      ],
+      "paired_pdf_candidates": [],
+      "key": "acp_dr_alarm_valve_combo",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_alarm_valve_combo.dwg",
+      "sha256": "24b13d4e02df959ec887a2556e185b37b6b5836438c4983db66fb45302285ca3",
+      "bytes": 161152,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "alarm-systems"
+    },
+    {
+      "filename": "acp_dr_chem_cons_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_chem_cons_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Chemetron Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/chemetron-compatible-console-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-console-outlet-chemetron-drawing.pdf"
+      ],
+      "key": "acp_dr_chem_cons_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_chem_cons_outlt.dwg",
+      "sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+      "bytes": 140270,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_chem_wall_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_chem_wall_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Chemetron Wall Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/wall-outlets/chemetron-wall-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-wall-outlet-chemetron-drawing.pdf"
+      ],
+      "key": "acp_dr_chem_wall_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_chem_wall_outlt.dwg",
+      "sha256": "046378fea54c422a4b426151cc565bf445565253062aba91800c329802631879",
+      "bytes": 154745,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_combo_alarm_compact_master.dwg",
+      "url": "https://docs.amico.com/acp_dr_combo_alarm_compact_master.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Combination Alarm Systems Compact/Master",
+          "path": "/products/medical-gas-pipeline/alarm-systems/combination-alarms/combination-alarm-systems-compact-master"
+        }
+      ],
+      "paired_pdf_candidates": [],
+      "key": "acp_dr_combo_alarm_compact_master",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_combo_alarm_compact_master.dwg",
+      "sha256": "6ae219e030a30aaaf099370d9509272c17d440cfab00c227dd0f8bf778bf2e05",
+      "bytes": 212800,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "alarm-systems"
+    },
+    {
+      "filename": "acp_dr_diss_ceil_col_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_diss_ceil_col_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "DISS Compatible Ceiling Column Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/ceiling-column-pendant-outlets/diss-compatible-ceiling-column-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ceiling-column-outlet-diss-drawing.pdf"
+      ],
+      "key": "acp_dr_diss_ceil_col_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_diss_ceil_col_outlt.dwg",
+      "sha256": "e08617043bde3c8242a7043f255dcc38f2ce8b4a229330ec0037a3b12fffb22c",
+      "bytes": 168986,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_diss_ceil_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_diss_ceil_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "DISS Compatible Ceiling Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/ceiling-outlets/diss-compatible-ceiling-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ceiling-outlet-diss-drawing.pdf"
+      ],
+      "key": "acp_dr_diss_ceil_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_diss_ceil_outlt.dwg",
+      "sha256": "915ec625848fd9d72095770678ff3eac1a0058c5e79769f7bee251217469a7b3",
+      "bytes": 188319,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_diss_cons_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_diss_cons_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "DISS Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/diss-compatible-console-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-console-outlet-diss-drawing.pdf"
+      ],
+      "key": "acp_dr_diss_cons_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_diss_cons_outlt.dwg",
+      "sha256": "c49e1365e83de355543a445cc9e75aaf47d1ae5512854c4a9dff61c92075a505",
+      "bytes": 154122,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_diss_wall_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_diss_wall_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "DISS Wall Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/wall-outlets/diss-wall-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [],
+      "key": "acp_dr_diss_wall_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_diss_wall_outlt.dwg",
+      "sha256": "cd14750847a3c9f64408472740b58732c7af22c3f65a7a6d032e75692d5a6dce",
+      "bytes": 186046,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_gas_cntrl_panl_gcp.dwg",
+      "url": "https://docs.amico.com/acp_dr_gas_cntrl_panl_gcp.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Gas Control Panel",
+          "path": "/products/medical-gas-pipeline/gas-control-panels/gas-control-panel"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-gas-control-panel-drawing.pdf"
+      ],
+      "key": "acp_dr_gas_cntrl_panl_gcp",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_gas_cntrl_panl_gcp.dwg",
+      "sha256": "259ebb3fa2f62ace4c44243d7e4a20993c6fe85df66831fcccab292fe79387c6",
+      "bytes": 150906,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "gas-control-panels"
+    },
+    {
+      "filename": "acp_dr_isovlv_bvlv_ext_dual_purg_prt.dwg",
+      "url": "https://docs.amico.com/acp_dr_isovlv_bvlv_ext_dual_purg_prt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Ball Valve with Extensions and Dual Purge Port",
+          "path": "/products/medical-gas-pipeline/valves/isolation-valves/ball-valve-extensions-and-dual-purge-port"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ball-valve-with-extensions-dual-purge-port-drawing.pdf"
+      ],
+      "key": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_isovlv_bvlv_ext_dual_purg_prt.dwg",
+      "sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "bytes": 134846,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "valves"
+    },
+    {
+      "filename": "acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4.dwg",
+      "url": "https://docs.amico.com/acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Ball Valve with Extensions and Dual Purge Port",
+          "path": "/products/medical-gas-pipeline/valves/isolation-valves/ball-valve-extensions-and-dual-purge-port"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ball-valve-with-extensions-dual-purge-port-drawing.pdf"
+      ],
+      "key": "acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4.dwg",
+      "sha256": "8b4763cfa5f558fd81b657ed878c319c71dca3f8b695f840e4f64a89ab52517d",
+      "bytes": 161678,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "valves"
+    },
+    {
+      "filename": "acp_dr_isovlv_gaug_vlvbx_isovlv.dwg",
+      "url": "https://docs.amico.com/acp_dr_isovlv_gaug_vlvbx_isovlv.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Gauge for Zone Indicator Panel and Isolation Valve",
+          "path": "/products/medical-gas-pipeline/valves/isolation-valves/gauge-zone-indicator-panel-and-isolation-valve"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf"
+      ],
+      "key": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_isovlv_gaug_vlvbx_isovlv.dwg",
+      "sha256": "c1a355701e3e124fd6a8fe412b29c5d33873ac91791b520cba534b21368a9a39",
+      "bytes": 124715,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "valves"
+    },
+    {
+      "filename": "acp_dr_man_dual_line_reg_stns_nfpa.dwg",
+      "url": "https://docs.amico.com/acp_dr_man_dual_line_reg_stns_nfpa.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Dual Line Regulating Station NFPA",
+          "path": "/products/medical-gas-pipeline/manifolds/dual-line-regulating-stations/dual-line-regulating-station-nfpa"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf"
+      ],
+      "key": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_man_dual_line_reg_stns_nfpa.dwg",
+      "sha256": "5d270f7971fda9980a53c539eecbe7051f3f88ed95eff35d9beb4b5e7fba4875",
+      "bytes": 128458,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "manifolds"
+    },
+    {
+      "filename": "acp_dr_man_pip_simplx_rsrv.dwg",
+      "url": "https://docs.amico.com/acp_dr_man_pip_simplx_rsrv.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Simplex Manifold (Reserve Manifold)",
+          "path": "/products/medical-gas-pipeline/manifolds/semi-automatic-manifolds/simplex-manifold-reserve-manifold"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-simplex-reserve-manifold-drawing.pdf"
+      ],
+      "key": "acp_dr_man_pip_simplx_rsrv",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_man_pip_simplx_rsrv.dwg",
+      "sha256": "7a7b35fe709d659c37057766ac6054f28c3e88951eff36db5fedbc0fd9cb94f7",
+      "bytes": 147601,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "manifolds"
+    },
+    {
+      "filename": "acp_dr_mast_alrm.dwg",
+      "url": "https://docs.amico.com/acp_dr_mast_alrm.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Master Alarm Systems",
+          "path": "/products/medical-gas-pipeline/alarm-systems/master-alarms/master-alarm-systems"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-alert-2-master-alarm-drawing.pdf"
+      ],
+      "key": "acp_dr_mast_alrm",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_mast_alrm.dwg",
+      "sha256": "45d0951348267fcb4b6c31950be97c400e0901a2c78693262db691e6cc22e64a",
+      "bytes": 143758,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "alarm-systems"
+    },
+    {
+      "filename": "acp_dr_ohm_cons_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_ohm_cons_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Ohmeda Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/ohmeda-compatible-console-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ceiling-console-outlet-ohmeda-drawing.pdf"
+      ],
+      "key": "acp_dr_ohm_cons_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_ohm_cons_outlt.dwg",
+      "sha256": "6f4f1ec1fedb3d01969b9f7a50ba2d40aafc39f9bbed982442adf6279437a60a",
+      "bytes": 138702,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_ohm_wall_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_ohm_wall_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Ohmeda Compatible Wall Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/wall-outlets/ohmeda-compatible-wall-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ceiling-wall-outlet-ohmeda-drawing.pdf"
+      ],
+      "key": "acp_dr_ohm_wall_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_ohm_wall_outlt.dwg",
+      "sha256": "1a0a424e7eeed577daa8878109f1f83ebe6f14353741ee5ebd865704fc08f3aa",
+      "bytes": 153294,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_pb_cons_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_pb_cons_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Puritan Bennett Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/puritan-bennett-compatible-console-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ceiling-console-outlet-puritan-bennett-drawing.pdf"
+      ],
+      "key": "acp_dr_pb_cons_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_pb_cons_outlt.dwg",
+      "sha256": "9bbfec17159215fef853b5fad70568d25a4f33e5954623d9e57e9aa76695f66e",
+      "bytes": 139949,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    },
+    {
+      "filename": "acp_dr_pb_wall_outlt.dwg",
+      "url": "https://docs.amico.com/acp_dr_pb_wall_outlt.dwg",
+      "type": "Auto CAD",
+      "products": [
+        {
+          "title": "Puritan Bennett Wall Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/wall-outlets/puritan-bennett-wall-outlet"
+        }
+      ],
+      "paired_pdf_candidates": [
+        "amico-acp-ceiling-wall-outlet-puritan-bennett-drawing.pdf"
+      ],
+      "key": "acp_dr_pb_wall_outlt",
+      "publisher": "Amico",
+      "path": "corpus/medtech_cad/acp_dr_pb_wall_outlt.dwg",
+      "sha256": "1c234bc093bc3f529be6dcfc3fcb396cfc9ea2c9b2db0aa4bd25589853401bd3",
+      "bytes": 155001,
+      "status": "acquired",
+      "source_page": "https://www.amico.com/downloads",
+      "family": "outlets"
+    }
+  ],
+  "reference_pdfs": [
+    {
+      "filename": "amico-acp-console-outlet-chemetron-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-console-outlet-chemetron-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Chemetron Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/chemetron-compatible-console-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-console-outlet-chemetron-drawing.pdf",
+      "sha256": "c4273ac5aad02484015d3c4420554f979f87dc2bef8b1cbfe8521d18041b9cca",
+      "bytes": 67918,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-wall-outlet-chemetron-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-wall-outlet-chemetron-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Chemetron Wall Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/wall-outlets/chemetron-wall-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-wall-outlet-chemetron-drawing.pdf",
+      "sha256": "8939e8b7b62bec280a2b836baf4e647606b16bfae9f401f294bad89689fc4901",
+      "bytes": 116516,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-ceiling-column-outlet-diss-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-ceiling-column-outlet-diss-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "DISS Compatible Ceiling Column Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/ceiling-column-pendant-outlets/diss-compatible-ceiling-column-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-ceiling-column-outlet-diss-drawing.pdf",
+      "sha256": "8c1133fa00f3f340743bb7bf3d19499a8feefa256c921d3ad5a4aacf6ddbe73d",
+      "bytes": 87896,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-ceiling-outlet-diss-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-ceiling-outlet-diss-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "DISS Compatible Ceiling Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/ceiling-outlets/diss-compatible-ceiling-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-ceiling-outlet-diss-drawing.pdf",
+      "sha256": "1024eefda6c8584cac5f1ea578f236410390e3bb33c3c7f358802b52f1fbf3d5",
+      "bytes": 100598,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-console-outlet-diss-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-console-outlet-diss-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "DISS Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/diss-compatible-console-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-console-outlet-diss-drawing.pdf",
+      "sha256": "44b8e56a692f8ceef2cc7c71d6d9069f4864289d9accbc1a95bc37f0601cd7b4",
+      "bytes": 88297,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-gas-control-panel-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-gas-control-panel-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Gas Control Panel",
+          "path": "/products/medical-gas-pipeline/gas-control-panels/gas-control-panel"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-gas-control-panel-drawing.pdf",
+      "sha256": "fee89790933be4687f3a4954052f417a49f5bbbf8077de7984f22881bf63742f",
+      "bytes": 80230,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-ball-valve-with-extensions-dual-purge-port-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-ball-valve-with-extensions-dual-purge-port-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Ball Valve with Extensions and Dual Purge Port",
+          "path": "/products/medical-gas-pipeline/valves/isolation-valves/ball-valve-extensions-and-dual-purge-port"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-ball-valve-with-extensions-dual-purge-port-drawing.pdf",
+      "sha256": "c57e7f79add01113ed7dab234dd55ddd55569739dd5255a3fa025bbf698b2548",
+      "bytes": 335225,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision.",
+      "known_difference": "Published PDF includes USValve model numbers, J column and different dimension values. Not a same-revision whole-table oracle for the older DWG."
+    },
+    {
+      "filename": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Gauge for Zone Indicator Panel and Isolation Valve",
+          "path": "/products/medical-gas-pipeline/valves/isolation-valves/gauge-zone-indicator-panel-and-isolation-valve"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+      "sha256": "ad60817ab923b1067fd36df58d209334cef8043ed6778e418e9b1834143d8b4f",
+      "bytes": 85913,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Dual Line Regulating Station NFPA",
+          "path": "/products/medical-gas-pipeline/manifolds/dual-line-regulating-stations/dual-line-regulating-station-nfpa"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+      "sha256": "37ed7a2852b57f3dc84073bab0cd37beb2a165bf5ccbc2a4cfefa19fa961cdb4",
+      "bytes": 117204,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Simplex Manifold (Reserve Manifold)",
+          "path": "/products/medical-gas-pipeline/manifolds/semi-automatic-manifolds/simplex-manifold-reserve-manifold"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-simplex-reserve-manifold-drawing.pdf",
+      "sha256": "4596c350897f2f82eac437d0ddb2f46a54fdb2e80aee0596a12a2202b9ad53cd",
+      "bytes": 62554,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-alert-2-master-alarm-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-alert-2-master-alarm-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Master Alarm Systems",
+          "path": "/products/medical-gas-pipeline/alarm-systems/master-alarms/master-alarm-systems"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-alert-2-master-alarm-drawing.pdf",
+      "sha256": "4a3554d2854bfbc226f24158f82e7733d8b095b6e8d268f38629b20cbacc77c8",
+      "bytes": 94626,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-ceiling-console-outlet-ohmeda-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-ceiling-console-outlet-ohmeda-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Ohmeda Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/ohmeda-compatible-console-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-ceiling-console-outlet-ohmeda-drawing.pdf",
+      "sha256": "fac8d67a0fb5929282d66356bd9acf78b240312df14d9d501a828b92af8a0bcd",
+      "bytes": 64799,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-ceiling-wall-outlet-ohmeda-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-ceiling-wall-outlet-ohmeda-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Ohmeda Compatible Wall Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/wall-outlets/ohmeda-compatible-wall-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-ceiling-wall-outlet-ohmeda-drawing.pdf",
+      "sha256": "8c133a13409b101792f065006e7b1b39ab396b006a268a044a33b5550507ea1a",
+      "bytes": 79619,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-ceiling-console-outlet-puritan-bennett-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-ceiling-console-outlet-puritan-bennett-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Puritan Bennett Compatible Console Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/console-outlets/puritan-bennett-compatible-console-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-ceiling-console-outlet-puritan-bennett-drawing.pdf",
+      "sha256": "71bac39416e28174fcc202c356367a06fea38e01e681f4e29d8379c19c138006",
+      "bytes": 65127,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    },
+    {
+      "filename": "amico-acp-ceiling-wall-outlet-puritan-bennett-drawing.pdf",
+      "url": "https://docs.amico.com/amico-acp-ceiling-wall-outlet-puritan-bennett-drawing.pdf",
+      "type": "Drawing",
+      "products": [
+        {
+          "title": "Puritan Bennett Wall Outlet",
+          "path": "/products/medical-gas-pipeline/outlets/wall-outlets/puritan-bennett-wall-outlet"
+        }
+      ],
+      "path": "corpus/medtech_cad/amico-acp-ceiling-wall-outlet-puritan-bennett-drawing.pdf",
+      "sha256": "5bfe314f10c152b52255335abbe13c3d73be9990bc50188f392c59695e78b826",
+      "bytes": 79799,
+      "status": "acquired",
+      "publisher": "Amico",
+      "source_page": "https://www.amico.com/downloads",
+      "comparison_scope": "Same-product reference only. Matching product is not evidence of matching revision."
+    }
+  ]
+}

@@ -8,7 +8,7 @@ citations, native attribute tags, layout names and entity handle chains.
 
 The PDF is a **reflowed annotation text rendition**. Original drawing geometry,
 sheet positions, columns, rotations, fonts and plot appearance are not reproduced.
-Native insertion points, rotation, text height and layer are recorded separately.
+Native insertion points, extrusion, rotation, text height and layer are recorded separately.
 This matches a text-only ingestion use case; it is not a CAD plotting service.
 
 ## Accepted files
@@ -89,6 +89,8 @@ The adapter keeps these operations separate:
 | `cad.contracts` | Typed annotations, diagnostics, quotas and versioned manifest |
 | `cad.worker` | Byte identification, resource limits, DWG subprocess, audit and artifact hashes |
 | `cad.inventory` | Native TEXT/MTEXT/ATTRIB/constant ATTDEF, nested blocks, arrays and available cached dimension/leader annotations |
+| `cad.text` | Native stack-token serialization with fraction boundaries and explicit unsupported-stack evidence |
+| `cad.ordering` | Local numbered-note ordering when numbering, orientation and aligned native geometry agree |
 | `cad.rendition` | Unicode PDF, word wrapping, page allocation and exact source string spans |
 | `cad.projection` | Native strings as canonical text, retained inactive Docling predictions, provenance and known-risk findings |
 
@@ -99,11 +101,21 @@ without opening external files or making network requests. Fields are never
 executed. Block cycles and expansion limits stop conversion.
 
 `raw_text` retains the native source representation, including MTEXT codes.
-`text` is ezdxf's plain-text representation. They are distinct: formatting can
-carry mathematical meaning. Stacked fractions and tolerances consequently emit
-`CAD_STACKED_TEXT_UNINTERPRETED` and block affected output until their
-interpretation is established. Dynamic expressions and undecoded Unicode escapes
-are also explicit errors. This adapter does not certify all formatting semantics.
+`text` retains ezdxf's plain-text representation except for explicit stack-token
+serialization. Flattening `3` followed by a stacked `9/32` into `39/32` changes
+the value. `cad-text-2` inserts a token boundary and emits `3 9/32`. Unsigned
+proper integer fractions with `/` or `#` dividers are serialized using `/`,
+without arithmetic, rounding or unit conversion. Numerators and denominators
+are retained verbatim and are limited to 16 ASCII digits each. Zero denominators,
+signed/decimal/improper stacks and caret-style tolerances remain unresolved and
+emit blocking `CAD_STACKED_TEXT_UNINTERPRETED`. This intentionally narrow rule
+does not establish arbitrary mathematical semantics.
+
+`text_derivation` retains the prior parser string and each native stack's
+numerator, denominator, divider and exact span in the serialized annotation.
+Original MTEXT codes are never overwritten. Ordinary literal text such as
+`39/32` is not changed by guessing that it means a mixed number. Dynamic
+expressions and undecoded Unicode escapes remain explicit errors.
 
 Each rendered annotation keeps a generated page, PDF box and character span.
 The projection compares its native string to the PDF text layer in that region.
@@ -125,10 +137,22 @@ roles may come from an exact-text, overlapping Docling prediction on the text
 rendition. All such roles retain their method and `role_verified=false`.
 
 `CAD_HIERARCHY_UNVERIFIED` remains a warning. Original drawing hierarchy and
-reading order are not established by reflowing entity text. Plain text without
+general reading order are not established by reflowing entity text. Plain text without
 usable structure stays plain text. Layer names, heights and entity references
 are retained for a future drawing-specific structure adapter. Sectioned output
 is useful when these hints exist; arbitrary title-block recognition is not solved.
+
+A local numbered-note repair handles 3 to 64 contiguous visible single-line
+TEXT objects from the same owner, layout and layer, with equal positive text
+height, zero rotation and default extrusion. Numbers must be exactly `1..N`
+in the native top-down geometry, within half a text height horizontally and
+one hundredth of a text height in depth. Vertical gaps must be half to four
+text heights. Only agreement of these checks permits reordering. Duplicated
+numbers, missing numbers, multiple columns, incompatible orientations or
+contradicting coordinates keep storage order. The source inventory keeps its
+original sequence and IDs. `order_derivation` records source and rendition
+ordering, and `CAD_NUMBERED_NOTES_ORDERED` explains the local change. The rule
+does not merge notes, correct source spelling or establish their parent section.
 
 Different native annotation objects do not merge into a single RAG passage.
 An individual long annotation can span generated pages; its page-specific blocks
@@ -143,8 +167,9 @@ and can produce small records for short labels.
 - `page_reference_kind=generated_cad_text_rendition` prevents confusing it with
   original sheet pagination; `printed_label` is unset.
 - `cad_layout` and `cad_entity_handles` identify the native CAD origin.
-- `payload.cad_annotations` includes annotation IDs, attribute tags and character
-  ranges. Original text and raw codes remain in `cad_manifest.json`.
+- `payload.cad_annotations` includes annotation IDs, attribute tags, character
+  ranges and text/order derivations. Original text and raw codes remain in
+  `cad_manifest.json`.
 
 The ZIP includes original CAD bytes, the text PDF, intermediate DXF for DWG,
 converter diagnostics, the CAD manifest and native Docling evidence. Citations
@@ -177,7 +202,8 @@ corner case has been tested:
 | MINSERT arrays | Public 75-annotation test with distinct instance chains |
 | Cached dimension text | Public nested-dimension test; unresolved geometry emits an error |
 | Multicolumn and multi-page MTEXT | Public R2000/R2007/R2018 files; text rendition reflows content |
-| Fractions and stacked tolerances | Original codes retained; mathematical interpretation is gated |
+| Fractions and stacked tolerances | Proper unsigned integer fractions keep token boundaries; unsupported stacks remain gated |
+| Numbered note storage order | Narrow planar geometry/numbering agreement repairs local lists; ambiguous groups remain unchanged |
 | Unicode/codepages | Native decoding and font coverage checked; unresolved escapes are gated |
 | Hidden/frozen layers and invisible attributes | Inventory retains hidden text; visible output excludes it |
 | Paper layouts and viewports | Layouts mapped; viewport sheet content/visibility is unresolved and gated |
@@ -199,3 +225,11 @@ See [the measured public CAD run](../benchmarks/cad/README.md). Comparing a
 native inventory with its own PDF rendition tests preservation, not independent
 correctness of every source annotation. An empty findings list cannot prove
 completeness, hierarchy or mathematical correctness.
+
+The [manufacturer MedTech evaluation](../benchmarks/medtech_cad/README.md)
+adds 19 real DWGs and selected independent facts from five public drawing PDFs.
+Its source files cover one medical gas equipment portfolio. Same-product DWG
+and PDF downloads can describe different revisions; the later valve table is
+explicitly excluded as a whole-table ground truth for its older DWG. Original
+sheet reconstruction and spatial relationships between separate table-cell
+entities remain unresolved. The evaluation keeps converter errors blocking.

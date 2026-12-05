@@ -1,0 +1,309 @@
+{
+  "measured_on": "2026-12-05",
+  "before_commit": "686b423ef782e5fe76eabdc7888467292d18bdfb",
+  "before_version": "0.5.1a1",
+  "after_version": "0.5.1a2",
+  "accuracy_claim": false,
+  "documents": 19,
+  "reference_pdfs_acquired": 15,
+  "independently_checked_pdf_count": 5,
+  "raw_native_annotations_unchanged": 1058,
+  "serialized_annotation_text_changed": 84,
+  "numeric_fraction_tokens_serialized": 99,
+  "leading_fraction_boundaries_inserted": 84,
+  "selected_values_checked": 52,
+  "before_selected_values_passed": 43,
+  "after_selected_values_passed": 52,
+  "after_selected_citation_checks_passed": 52,
+  "before_order_checks_passed": 0,
+  "after_order_checks_passed": 1,
+  "generated_pdf_pages": 69,
+  "exact_native_text_pieces_checked": 1068,
+  "passage_range_citations_checked": 1107,
+  "native_docling_references_checked": 656,
+  "citation_contract_failures": 0,
+  "before_records": 1097,
+  "before_blocked_records": 1097,
+  "after_records": 1097,
+  "after_blocked_records": 1077,
+  "scope": "Selected independent facts from five PDFs; all other equality and citation checks are preservation checks. One manufacturer portfolio, not all MedTech CAD types. A completed run with blocked records is not certified for Q/A.",
+  "per_document": [
+    {
+      "source": "acp_dr_alarm_valve_combo",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_chem_cons_outlt",
+      "before_selected_values_passed": 6,
+      "after_selected_values_passed": 12,
+      "selected_values_checked": 12,
+      "after_citation_checks_passed": 12,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_chem_wall_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_combo_alarm_compact_master",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_diss_ceil_col_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_diss_ceil_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_diss_cons_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_diss_wall_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "before_selected_values_passed": 10,
+      "after_selected_values_passed": 13,
+      "selected_values_checked": 13,
+      "after_citation_checks_passed": 13,
+      "before_order_checks": [
+        {
+          "check_id": "gas_control_panel_numbered_instructions",
+          "passed": false,
+          "expected_handles": [
+            [
+              "1128"
+            ],
+            [
+              "1129"
+            ],
+            [
+              "112B"
+            ],
+            [
+              "112A"
+            ],
+            [
+              "112F"
+            ],
+            [
+              "112E"
+            ],
+            [
+              "112C"
+            ]
+          ],
+          "observed_handles": [
+            [
+              "1128"
+            ],
+            [
+              "1129"
+            ],
+            [
+              "112A"
+            ],
+            [
+              "112B"
+            ],
+            [
+              "112C"
+            ],
+            [
+              "112E"
+            ],
+            [
+              "112F"
+            ]
+          ],
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1
+        }
+      ],
+      "after_order_checks": [
+        {
+          "check_id": "gas_control_panel_numbered_instructions",
+          "passed": true,
+          "expected_handles": [
+            [
+              "1128"
+            ],
+            [
+              "1129"
+            ],
+            [
+              "112B"
+            ],
+            [
+              "112A"
+            ],
+            [
+              "112F"
+            ],
+            [
+              "112E"
+            ],
+            [
+              "112C"
+            ]
+          ],
+          "observed_handles": [
+            [
+              "1128"
+            ],
+            [
+              "1129"
+            ],
+            [
+              "112B"
+            ],
+            [
+              "112A"
+            ],
+            [
+              "112F"
+            ],
+            [
+              "112E"
+            ],
+            [
+              "112C"
+            ]
+          ],
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1
+        }
+      ]
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "before_selected_values_passed": 6,
+      "after_selected_values_passed": 6,
+      "selected_values_checked": 6,
+      "after_citation_checks_passed": 6,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "before_selected_values_passed": 4,
+      "after_selected_values_passed": 4,
+      "selected_values_checked": 4,
+      "after_citation_checks_passed": 4,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "before_selected_values_passed": 17,
+      "after_selected_values_passed": 17,
+      "selected_values_checked": 17,
+      "after_citation_checks_passed": 17,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_mast_alrm",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_ohm_cons_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_ohm_wall_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_pb_cons_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    },
+    {
+      "source": "acp_dr_pb_wall_outlt",
+      "before_selected_values_passed": 0,
+      "after_selected_values_passed": 0,
+      "selected_values_checked": 0,
+      "after_citation_checks_passed": 0,
+      "before_order_checks": [],
+      "after_order_checks": []
+    }
+  ]
+}

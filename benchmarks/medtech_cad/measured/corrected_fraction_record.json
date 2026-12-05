@@ -1,0 +1,196 @@
+{
+  "schema_version": "retrieval-1.1",
+  "exporter_version": "0.5.1a2",
+  "chunk_id": "chunk:89ff5da5703e29d95622dc7415a1637f3476cab6",
+  "document_id": "79cde4a6ef5cdd7049b110ba",
+  "document_sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+  "source_derivation": {
+    "schema_version": "cad-text-2",
+    "kind": "cad_annotation_text_rendition",
+    "source_format": "dwg",
+    "source_sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+    "rendition_sha256": "2ddf6c21d61d45c9438b5069935e9e0c91a0f466ed97769a8ada8403bda6a5e7",
+    "dxf_sha256": "a9992e0c43603525329e25df5db0d3b3ab5a8f62f72126fb9f6c00242117a410",
+    "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "manifest": "cad/manifest.json",
+    "pdf": "source.pdf",
+    "page_reference_kind": "generated_cad_text_rendition"
+  },
+  "extraction_id": "8aeea02b1f778ece36f72af40e6105e6",
+  "retrieval_generation": "1f9ec47539d66e24667fe97d68aa8be4",
+  "sequence": 29,
+  "record_type": "section_passage",
+  "document_title": "acp_dr_chem_cons_outlt",
+  "title_source": "fallback",
+  "original_filename": "acp_dr_chem_cons_outlt.dwg",
+  "section_id": "section:cad:layout:2",
+  "section_title": "Layout: Model",
+  "section_path": [
+    "acp_dr_chem_cons_outlt",
+    "Layout: Model"
+  ],
+  "table_id": null,
+  "table_row_id": null,
+  "table_caption": null,
+  "row_index": null,
+  "part_index": 0,
+  "text": "3 9/32\n [83]",
+  "embedding_text": "Document: acp_dr_chem_cons_outlt\nSection: acp_dr_chem_cons_outlt > Layout: Model\n\n3 9/32\n [83]",
+  "embedding_text_sha256": "41ff422afcce0660012937a03d49d0eef9f550e5bcec6d22540debb73a83fac4",
+  "embedding_char_count": 94,
+  "embedding_ready": true,
+  "physical_pages": [
+    2
+  ],
+  "pdf_labels": [],
+  "printed_labels": [],
+  "citations": [
+    {
+      "physical_page": 2,
+      "physical_index": 1,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 2",
+      "document_title": "acp_dr_chem_cons_outlt",
+      "section_path": [
+        "acp_dr_chem_cons_outlt",
+        "Layout: Model"
+      ],
+      "table_caption": null,
+      "element_id": "cad:annotation:000027:part:0",
+      "bbox": [
+        40.0,
+        638.89,
+        71.9970703125,
+        668.39
+      ],
+      "native_ref": "cad:annotation:000027",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        0,
+        12
+      ],
+      "source_text_span": [
+        0,
+        12
+      ],
+      "source_quote": "3 9/32\n [83]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        82,
+        94
+      ],
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "2ddf6c21d61d45c9438b5069935e9e0c91a0f466ed97769a8ada8403bda6a5e7",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "3DBB",
+        "3DC3"
+      ],
+      "citation_id": "cite:1e3401326101faf57af0ecb6"
+    }
+  ],
+  "element_ids": [
+    "cad:annotation:000027:part:0"
+  ],
+  "payload": {
+    "block_ids": [
+      "cad:annotation:000027:part:0"
+    ],
+    "segments": [
+      {
+        "element_id": "cad:annotation:000027:part:0",
+        "text_span": [
+          0,
+          12
+        ],
+        "source_text_span": [
+          0,
+          12
+        ]
+      }
+    ],
+    "context_sources": [
+      {
+        "element_id": "cad:layout:2",
+        "text": "Layout: Model",
+        "sources": [
+          {
+            "page": 2,
+            "bbox": [
+              40.0,
+              43.0,
+              555.0,
+              68.0
+            ],
+            "native_ref": "cad:layout:Model",
+            "native_document_id": null,
+            "native_charspan": null,
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ]
+      }
+    ],
+    "cad_annotations": [
+      {
+        "element_id": "cad:annotation:000027:part:0",
+        "annotation_id": "cad:annotation:000027",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          12
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "3DBB",
+          "3DC3"
+        ],
+        "text_derivation": {
+          "method": "mtext_stack_tokens_v1",
+          "parser_plain_text": "39/32\n [83]",
+          "stacks": [
+            {
+              "numerator": "9",
+              "denominator": "32",
+              "native_divider": "/",
+              "text_span": [
+                2,
+                6
+              ],
+              "serialization": "numeric_fraction",
+              "leading_boundary_inserted": true
+            }
+          ]
+        },
+        "order_derivation": {}
+      }
+    ]
+  },
+  "review_state": "unverified",
+  "blocked_for_qa": true,
+  "extraction_risks": [
+    "CAD_DWG_CONVERSION_DIAGNOSTICS",
+    "CAD_HIERARCHY_UNVERIFIED",
+    "CAD_TEXT_RENDITION",
+    "NATIVE_TEXT_GAP"
+  ],
+  "observed_status_marks": [],
+  "source_uri": null,
+  "source_version_id": null,
+  "coverage_scope": "full_document"
+}

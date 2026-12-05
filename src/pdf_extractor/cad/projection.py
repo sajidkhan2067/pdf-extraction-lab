@@ -103,6 +103,8 @@ def apply(result, manifest):
                     "cad_layer": annotation.layer,
                     "cad_attribute_tag": annotation.tag,
                     "cad_source_text_span": [a, b],
+                    "cad_text_derivation": annotation.text_derivation,
+                    "cad_order_derivation": annotation.order_derivation,
                     "role_evidence": evidence,
                     "role_verified": False,
                     "docling_prediction_ids": [p.id for p in predictions],

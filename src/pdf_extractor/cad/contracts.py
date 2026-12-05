@@ -4,7 +4,7 @@ from typing import Any
 
 from pydantic import BaseModel, Field
 
-VERSION = "cad-text-1"
+VERSION = "cad-text-2"
 SUFFIXES = frozenset({".dwg", ".dxf", ".dws", ".dwt", ".dsw"})
 MAX_BYTES = 100 * 1024 * 1024
 MAX_ENTITIES = 100_000
@@ -25,8 +25,11 @@ class Annotation(BaseModel):
     layer: str
     raw_text: str
     text: str
+    text_derivation: dict[str, Any] = Field(default_factory=dict)
+    order_derivation: dict[str, Any] = Field(default_factory=dict)
     tag: str = ""
     insert: list[float] = Field(default_factory=list)
+    extrusion: list[float] = Field(default_factory=list)
     height: float | None = None
     rotation: float | None = None
     visible: bool = True

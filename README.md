@@ -1,9 +1,13 @@
 # PDF Extraction Lab
 
-The Docling citation branch (`0.5.1a1`) adds optional **DWG/DXF native annotation
+The Docling citation branch (`0.5.1a2`) adds optional **DWG/DXF native annotation
 extraction through a searchable text PDF**, with CAD layout/entity references.
 Drawing geometry is omitted. See [CAD setup, provenance and limitations](docs/CAD_TEXT_EXTRACTION.md)
-and the [public CAD checks](benchmarks/cad/README.md).
+and the [public CAD checks](benchmarks/cad/README.md). The
+[manufacturer MedTech DWG evaluation](benchmarks/medtech_cad/README.md) adds
+19 original drawings, independent selected PDF facts, fraction-boundary fixes
+and a constrained native note-order repair. Converter and viewport risks remain
+blocking where unresolved.
 
 Version 0.5.0. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
