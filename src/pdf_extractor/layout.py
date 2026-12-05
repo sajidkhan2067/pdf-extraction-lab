@@ -184,15 +184,24 @@ def order_blocks(blocks, pages):
             key=lambda b: bounds(b)[1],
         )
         remaining = [b for b in body if b not in full]
-        primary = [b for b in body if b.attributes.get("parser_ref")]
+        primary = [
+            b
+            for b in body
+            if b.attributes.get("parser_ref") or b.attributes.get("derived_structure")
+        ]
         if primary:
             # Docling's body traversal already carries reading order. Author
             # banners, floats and short equations can bridge a column gutter and
             # defeat a second global XY cut. Preserve that explicit ordering.
-            supplements = [b for b in body if not b.attributes.get("parser_ref")]
+            primary_ids = {b.id for b in primary}
+            supplements = [b for b in body if b.id not in primary_ids]
             arranged = primary + supplements
             for b in primary:
-                b.attributes["reading_order_method"] = "docling_body_traversal"
+                b.attributes["reading_order_method"] = (
+                    "source_supported_form_projection"
+                    if b.attributes.get("derived_structure")
+                    else "docling_body_traversal"
+                )
             for b in supplements:
                 if b.kind != "document_status":
                     b.attributes["scope_unverified"] = True

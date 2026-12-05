@@ -326,23 +326,30 @@ def test_registry_connects_ids_to_supporting_retrieval_records():
     assert registry[0]["supporting_chunk_ids"] == [records[0]["chunk_id"]]
 
 
-def test_native_group_flows_do_not_merge_into_unrelated_passages(tmp_path):
+def test_native_section_flows_remain_separate_while_list_groups_share_passages(tmp_path):
     result, _, path = original("clinical_evaluation", tmp_path)
     assemble(result, path, Options(office_engine="docling"), False)
     blocks = {b.id: b for b in result.blocks}
     records = retrieval.build(result)
-    grouped = 0
+    grouped, combined_soft_groups = 0, 0
     for record in records:
         if record["record_type"] != "section_passage":
             continue
-        paths = set()
+        paths, section_paths = set(), set()
         for id in record["element_ids"]:
             info = blocks[id].attributes["native_structure"]
             group = tuple(a["ref"] for a in info["ancestors"] if a["ref"].startswith("#/groups/"))
             paths.add(group)
+            section_paths.add(
+                tuple(a["ref"] for a in info["ancestors"] if a.get("label") == "section")
+            )
             grouped += bool(group)
-        assert len(paths) <= 1
+        assert len(section_paths) <= 1
+        combined_soft_groups += len(paths) > 1
+        for segment in record["payload"]["segments"]:
+            assert "native_group_path" in segment
     assert grouped > 0
+    assert combined_soft_groups > 0
 
 
 def test_changed_page_metadata_cannot_reuse_an_old_citation_id():

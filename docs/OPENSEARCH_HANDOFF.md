@@ -16,6 +16,39 @@ under Exports, and the portable ZIP includes it. It makes no embedding or AWS
 calls. The existing `chunks.jsonl` remains available for compatibility and
 fine-grained diagnostics; the new export supplies contextual passages and rows.
 
+The `0.6.0a2` exporter packs ordinary paragraph/list groups within the same section
+and repeats a detected list lead-in with its exact citations when the list spills
+into another passage. Parent headings that only introduce child sections or
+tables remain in context instead of becoming standalone embeddings. Section,
+sidebar, processing-mode and missing-page boundaries still separate passages.
+A true short section can remain short; no arbitrary character floor overrides
+its scope. See [the measured regression checks](../benchmarks/structure_fixes/README.md).
+
+Unverified figure text is excluded from the normal RAG export and retained in
+canonical extraction evidence. `retrieval_manifest.json` lists excluded IDs.
+An explicit audit export can include it with
+`pdf-lab export-retrieval document.json --include-unverified-figure-text`;
+the included alternatives stay blocked for automatic answers.
+
+Form headings are derived only when native source typography and literal field
+labels support them. `payload.form_evidence` records that inference, and
+`payload.form_value_status="not_established"` distinguishes a label without a
+transcribed value. It does not certify that the visible source is blank. Raw
+cells, dimensions and original native documents remain available. Grid conflicts
+still block affected rows. Element-specific findings are scoped to their targets;
+uncertain headings affect dependent section content, while page/document failures
+remain broad gates.
+
+For the form changes, first rebuild the canonical result with the updated pipeline,
+using retained native parser output or rerunning extraction with its checkpoints.
+Re-exporting an old canonical JSON alone does not reconstruct its missing headings.
+Retrieval eligibility is recomputed from canonical findings and processing modes;
+stale gates stored in compatibility chunks do not override the current policy.
+Regenerate and re-embed `retrieval.jsonl` when adopting this exporter. Use the new
+`retrieval_generation` to replace older records for the same source version so
+old and new passages cannot mix. The top-level `retrieval-1.1` contract and
+OpenSearch mapping remain unchanged; additional form evidence stays in `payload`.
+
 ## What is generated
 
 | Output | Purpose |

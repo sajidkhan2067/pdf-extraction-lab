@@ -1,0 +1,124 @@
+{
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "source": "thorecon_ifu",
+      "engine": "docling",
+      "identical_native_predictions": true,
+      "before": {
+        "records": 42,
+        "prose_passages": 35,
+        "tiny_prose_under_200_chars": 8,
+        "median_prose_chars": 404,
+        "heading_only_passages": 1,
+        "blocked_for_qa": 1,
+        "form_headings": [],
+        "checks": [
+          {
+            "kind": "list_qualifier_at_700_char_limit",
+            "item": "Active infection.",
+            "item_present": true,
+            "lead_retained_in_each_matching_record": false
+          },
+          {
+            "kind": "list_qualifier_at_700_char_limit",
+            "item": "Inadequate tissue coverage of implant site.",
+            "item_present": true,
+            "lead_retained_in_each_matching_record": false
+          }
+        ]
+      },
+      "after": {
+        "records": 29,
+        "prose_passages": 22,
+        "tiny_prose_under_200_chars": 2,
+        "median_prose_chars": 708.5,
+        "heading_only_passages": 0,
+        "blocked_for_qa": 0,
+        "form_headings": [],
+        "checks": [
+          {
+            "kind": "list_qualifier_at_700_char_limit",
+            "item": "Active infection.",
+            "item_present": true,
+            "lead_retained_in_each_matching_record": true
+          },
+          {
+            "kind": "list_qualifier_at_700_char_limit",
+            "item": "Inadequate tissue coverage of implant site.",
+            "item_present": true,
+            "lead_retained_in_each_matching_record": true
+          }
+        ]
+      }
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "docling",
+      "identical_native_predictions": true,
+      "before": {
+        "records": 24,
+        "prose_passages": 5,
+        "tiny_prose_under_200_chars": 3,
+        "median_prose_chars": 70,
+        "heading_only_passages": 1,
+        "blocked_for_qa": 21,
+        "form_headings": [],
+        "checks": []
+      },
+      "after": {
+        "records": 22,
+        "prose_passages": 4,
+        "tiny_prose_under_200_chars": 2,
+        "median_prose_chars": 285.5,
+        "heading_only_passages": 0,
+        "blocked_for_qa": 5,
+        "form_headings": [
+          {
+            "text": "Section A. Manufacturer contact details",
+            "page": 5,
+            "method": {
+              "method": "explicit_form_label_and_native_typography",
+              "anchor_block_id": "p5:#/tables/1",
+              "heading_cell_id": "p5:#/tables/1:cell:0",
+              "source_bbox": [
+                56.95940017700195,
+                284.8601379394531,
+                285.5170593261719,
+                294.0264587402344
+              ],
+              "verified": false,
+              "field_values_verified": false
+            }
+          }
+        ],
+        "checks": []
+      }
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "granite",
+      "identical_native_predictions": true,
+      "before": {
+        "records": 2,
+        "prose_passages": 2,
+        "tiny_prose_under_200_chars": 1,
+        "median_prose_chars": 543.0,
+        "heading_only_passages": 0,
+        "blocked_for_qa": 0,
+        "form_headings": [],
+        "checks": []
+      },
+      "after": {
+        "records": 2,
+        "prose_passages": 2,
+        "tiny_prose_under_200_chars": 1,
+        "median_prose_chars": 543.0,
+        "heading_only_passages": 0,
+        "blocked_for_qa": 0,
+        "form_headings": [],
+        "checks": []
+      }
+    }
+  ]
+}

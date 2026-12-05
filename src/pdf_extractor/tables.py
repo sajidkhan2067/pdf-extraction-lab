@@ -91,6 +91,8 @@ def normalize(t):
                 grid[r][c] = cell.raw_text
                 refs[r][c].append(cell.id)
     depth = max((c.row + c.row_span for c in t.cells if c.column_header), default=0)
+    if t.form_evidence:
+        depth = 1
     contents = (
         t.num_cols == 3
         and len(grid) >= 2
@@ -150,6 +152,10 @@ def normalize(t):
             ["Entry", "Page", "Title"][col]
             if contents
             else ["Field", "Value"][col]
+            if t.form_evidence and t.num_cols == 2
+            else "Form text"
+            if t.form_evidence and t.num_cols == 1
+            else ["Field", "Value"][col]
             if key_value
             else " / ".join(labels) or f"Column {col + 1}"
         )
@@ -158,7 +164,7 @@ def normalize(t):
             continue
         t.rows.append(grid[r])
         t.row_cell_ids.append(refs[r])
-    if not t.header_depth and not contents and not key_value:
+    if not t.header_depth and not contents and not key_value and not t.form_evidence:
         findings.append(
             Finding(
                 code="TABLE_HEADERS_UNKNOWN",

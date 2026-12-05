@@ -1,0 +1,20 @@
+[
+  {
+    "key": "pmcf_plan",
+    "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+    "final_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+    "path": "corpus/structure_public/pmcf_plan.pdf",
+    "sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+    "pages": 12,
+    "synthetic": false
+  },
+  {
+    "key": "thorecon_ifu",
+    "url": "https://zbthoracic.com/wp-content/themes/zimmer-bio/documents/436-502-B.pdf",
+    "final_url": "https://zbthoracic.com/wp-content/themes/zimmer-bio/documents/436-502-B.pdf",
+    "path": "corpus/structure_public/thorecon_ifu.pdf",
+    "sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+    "pages": 2,
+    "synthetic": false
+  }
+]

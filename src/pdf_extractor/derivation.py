@@ -2,6 +2,7 @@
 
 from . import (
     chunking,
+    forms,
     headings,
     layout,
     quality,
@@ -19,6 +20,7 @@ def assemble(result, working, options, is_pdf=True):
     result.findings.extend(
         layout.restore_native(result.blocks, result.table_fragments, result.pages)
     )
+    result.findings.extend(forms.project(result.blocks, result.table_fragments, result.pages))
     if is_pdf:
         result.findings.extend(
             source_grid.reconcile(

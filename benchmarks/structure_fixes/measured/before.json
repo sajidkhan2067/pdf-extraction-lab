@@ -1,0 +1,1062 @@
+{
+  "scope": "Selected source-reviewed form headings and list-context contracts. Development regression checks, not whole-document or RAG-answer accuracy.",
+  "stage": "project",
+  "application_version": "0.6.0a1",
+  "core_files_sha256": {
+    "retrieval.py": "d8612d70d9612166a9579842e338ee7cb60fae9c6f079f2d28b709d23384856a",
+    "chunking.py": "a0da296a4e9fd5536b06677aae75b57d9d3a36dc057d5c35d8c7a29958f2a464",
+    "layout.py": "cc935508e3d4925138d72d3228b75f328780e55c8b6782980418a0e7f376f46b",
+    "models.py": "c9b96b6b3180948a84b31a6b5c10fd5efe4666ac416d854d5837961b1826efdc",
+    "tables.py": "b0504db3cc080394b48f5fa02e59ea246ae9529fe61436a4953fdf4cc7f99a1f",
+    "derivation.py": "619983ffb985248ab78ad632cb3513b78a376332aafd24582a610c2b9afa010f",
+    "quality.py": "42fb2404ebbaf834cacd051ca5c326883d693de227333fbc9d84f71c81df8090"
+  },
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "source": "thorecon_ifu",
+      "engine": "docling",
+      "pages": [
+        1,
+        2
+      ],
+      "source_url": "https://zbthoracic.com/wp-content/themes/zimmer-bio/documents/436-502-B.pdf",
+      "source_sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+      "status": "completed",
+      "application_version": "0.6.0a1",
+      "records": 42,
+      "prose_passages": 35,
+      "tiny_prose_under_200_chars": 8,
+      "median_prose_chars": 404,
+      "heading_only_passages": 1,
+      "blocked_for_qa": 1,
+      "manifest": {
+        "schema_version": "retrieval-1.1",
+        "exporter_version": "0.6.0a1",
+        "document_id": "7e9d43859dd67f869a2c46ce",
+        "document_sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+        "extraction_id": "449f429b144203af43bfe66eb202a1a9",
+        "retrieval_generation": "73dc628a0675aa3bf42f681b5debcd13",
+        "records": 42,
+        "blocked_for_qa": 1,
+        "embedding_ready": 42,
+        "embedding_generated": false,
+        "vectors_generated": 0,
+        "notice": "Embed embedding_text with your selected model after checking its token limit. Preserve citations and apply review/access filters during retrieval. Known-risk gates do not certify correctness."
+      },
+      "native_documents": [
+        {
+          "id": "docling:ba4abd68062e26b014dc78804b5754ae",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "47a0eaaadeb7fd55b7582e6af2933cc015d5e10a8446e468aa2a63b5964e859e",
+          "source_sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:44e29f654e9c4e81029d7490d0508769",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "4c991b6d77e4f7ff9bdf5d37e54ca96f56ca2f8222676ad27b9c736400ffcb82",
+          "source_sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+          "page_map": [
+            2
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "processed_physical_pages": [
+        1,
+        2
+      ],
+      "citation_physical_pages": [
+        1,
+        2
+      ],
+      "findings": [
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/52"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/53"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/54"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/55"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/56"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/57"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/58"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/59"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/60"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/61"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/62"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/63"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/64"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/65"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/66"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/67"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/68"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/69"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/70"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/71"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/72"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/73"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/74"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/75"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/76"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/77"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/78"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/79"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/80"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/81"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/82"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/83"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/84"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/85"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/86"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/87"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/88"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/89"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/90"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/91"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/92"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/93"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/94"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/95"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/96"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/97"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/98"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/99"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/100"
+          ]
+        },
+        {
+          "code": "FIGURE_TEXT_ISOLATED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/101"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/18"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/19"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/20"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/21"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/22"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/23"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/26"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/27"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/28"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/29"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/30"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/31"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/32"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/34"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/35"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/36"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/37"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/38"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/39"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/44"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/47"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/54"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/57"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/58"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/59"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/60"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/61"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/62"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/63"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/64"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/65"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/texts/66"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/0"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/1"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/2"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/5"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/6"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/7"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/11"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/12"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/13"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/14"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/15"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/16"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/17"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/18"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/19"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/22"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/23"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/33"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/34"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/35"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/37"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/42"
+          ]
+        },
+        {
+          "code": "SOURCE_GLYPHS_RESTORED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/texts/43"
+          ]
+        },
+        {
+          "code": "VISUAL_CONTENT_UNVERIFIED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/pictures/0"
+          ]
+        },
+        {
+          "code": "VISUAL_CONTENT_UNVERIFIED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/pictures/1"
+          ]
+        },
+        {
+          "code": "VISUAL_CONTENT_UNVERIFIED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/pictures/2"
+          ]
+        },
+        {
+          "code": "VISUAL_CONTENT_UNVERIFIED",
+          "severity": "info",
+          "element_ids": [
+            "p1:#/pictures/3"
+          ]
+        },
+        {
+          "code": "VISUAL_CONTENT_UNVERIFIED",
+          "severity": "info",
+          "element_ids": [
+            "p2:#/pictures/0"
+          ]
+        }
+      ],
+      "form_headings": [],
+      "duplicate_prose_retained_inactive": 0,
+      "checks": [
+        {
+          "kind": "list_qualifier_at_700_char_limit",
+          "item": "Active infection.",
+          "item_present": true,
+          "lead_retained_in_each_matching_record": false
+        },
+        {
+          "kind": "list_qualifier_at_700_char_limit",
+          "item": "Inadequate tissue coverage of implant site.",
+          "item_present": true,
+          "lead_retained_in_each_matching_record": false
+        }
+      ],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 208,
+        "passage_range_citations_checked": 169,
+        "retrieval_records": 42,
+        "unique_citation_ids": 203,
+        "blocked_records": 1,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 0.491
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "docling",
+      "pages": [
+        5,
+        6
+      ],
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "status": "completed",
+      "application_version": "0.6.0a1",
+      "records": 24,
+      "prose_passages": 5,
+      "tiny_prose_under_200_chars": 3,
+      "median_prose_chars": 70,
+      "heading_only_passages": 1,
+      "blocked_for_qa": 21,
+      "manifest": {
+        "schema_version": "retrieval-1.1",
+        "exporter_version": "0.6.0a1",
+        "document_id": "0ee38768ed9d2843018cb8d9",
+        "document_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+        "extraction_id": "ccbd39ea24e11d524aa469d0893f71bf",
+        "retrieval_generation": "cacf43dae0cfa41f11f84784d30b252d",
+        "records": 24,
+        "blocked_for_qa": 21,
+        "embedding_ready": 24,
+        "embedding_generated": false,
+        "vectors_generated": 0,
+        "notice": "Embed embedding_text with your selected model after checking its token limit. Preserve citations and apply review/access filters during retrieval. Known-risk gates do not certify correctness."
+      },
+      "native_documents": [
+        {
+          "id": "docling:7f9eda0163ac723e6f53c65da9e065ba",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "8e9f9560885586f1f5cacd2cddaeaff733eaaccf061d2db9a59f5092aac1e96d",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:5a43e1dec4d1252e7f02f985859c4f00",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "86525d43f7524e99acbeddb21b9947a4cbb37ef45147f9b768345cdddd56d3dd",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            6
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "processed_physical_pages": [
+        5,
+        6
+      ],
+      "citation_physical_pages": [
+        5,
+        6
+      ],
+      "findings": [
+        {
+          "code": "TABLE_VECTOR_GRID_DISAGREEMENT",
+          "severity": "error",
+          "element_ids": [
+            "p5:#/tables/0"
+          ]
+        },
+        {
+          "code": "TABLE_HEADERS_UNKNOWN",
+          "severity": "warning",
+          "element_ids": [
+            "p5:#/tables/0"
+          ]
+        },
+        {
+          "code": "TABLE_HEADERS_UNKNOWN",
+          "severity": "warning",
+          "element_ids": [
+            "p5:#/tables/1"
+          ]
+        },
+        {
+          "code": "SECTION_LABEL_INSIDE_TABLE",
+          "severity": "warning",
+          "element_ids": [
+            "p5:#/tables/1",
+            "p5:#/tables/1:cell:0"
+          ]
+        }
+      ],
+      "form_headings": [],
+      "duplicate_prose_retained_inactive": 0,
+      "checks": [],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 55,
+        "passage_range_citations_checked": 29,
+        "retrieval_records": 24,
+        "unique_citation_ids": 63,
+        "blocked_records": 21,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 0.155
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "granite",
+      "pages": [
+        6
+      ],
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "status": "completed",
+      "application_version": "0.6.0a1",
+      "records": 2,
+      "prose_passages": 2,
+      "tiny_prose_under_200_chars": 1,
+      "median_prose_chars": 543.0,
+      "heading_only_passages": 0,
+      "blocked_for_qa": 0,
+      "manifest": {
+        "schema_version": "retrieval-1.1",
+        "exporter_version": "0.6.0a1",
+        "document_id": "0ee38768ed9d2843018cb8d9",
+        "document_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+        "extraction_id": "e22e0d41cd746f8124db47d24796dfee",
+        "retrieval_generation": "1ac283809064e0e0c31bd52c70079aac",
+        "records": 2,
+        "blocked_for_qa": 0,
+        "embedding_ready": 2,
+        "embedding_generated": false,
+        "vectors_generated": 0,
+        "notice": "Embed embedding_text with your selected model after checking its token limit. Preserve citations and apply review/access filters during retrieval. Known-risk gates do not certify correctness."
+      },
+      "native_documents": [
+        {
+          "id": "docling:e027fc831c49ee91506d572c9dddc2a8",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "aa97d722c6b89b54a20d1e5a857c5f2f387ff241e1e4bf7d852c0e0c92176129",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            6
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "processed_physical_pages": [
+        6
+      ],
+      "citation_physical_pages": [
+        6
+      ],
+      "findings": [],
+      "form_headings": [],
+      "duplicate_prose_retained_inactive": 0,
+      "checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 26,
+        "passage_range_citations_checked": 25,
+        "retrieval_records": 2,
+        "unique_citation_ids": 25,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "wall_seconds": 0.082
+    }
+  ]
+}

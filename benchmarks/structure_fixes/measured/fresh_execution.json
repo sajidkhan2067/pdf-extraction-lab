@@ -1,0 +1,142 @@
+{
+  "scope": "Fresh inference facts only; final application checks use retained predictions in after.json",
+  "runs": [
+    {
+      "source": "thorecon_ifu",
+      "engine": "docling",
+      "pages": [
+        1,
+        2
+      ],
+      "source_url": "https://zbthoracic.com/wp-content/themes/zimmer-bio/documents/436-502-B.pdf",
+      "source_sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+      "status": "completed",
+      "wall_seconds": 10.493,
+      "native_documents": [
+        {
+          "id": "docling:ba4abd68062e26b014dc78804b5754ae",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "47a0eaaadeb7fd55b7582e6af2933cc015d5e10a8446e468aa2a63b5964e859e",
+          "source_sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:44e29f654e9c4e81029d7490d0508769",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "4c991b6d77e4f7ff9bdf5d37e54ca96f56ca2f8222676ad27b9c736400ffcb82",
+          "source_sha256": "7e9d43859dd67f869a2c46ce3da474682ff84bebf6c2dd4b8a08b6b3187f9be7",
+          "page_map": [
+            2
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ]
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "docling",
+      "pages": [
+        5,
+        6
+      ],
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "status": "completed",
+      "wall_seconds": 7.118,
+      "native_documents": [
+        {
+          "id": "docling:7f9eda0163ac723e6f53c65da9e065ba",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "8e9f9560885586f1f5cacd2cddaeaff733eaaccf061d2db9a59f5092aac1e96d",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:5a43e1dec4d1252e7f02f985859c4f00",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "86525d43f7524e99acbeddb21b9947a4cbb37ef45147f9b768345cdddd56d3dd",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            6
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ]
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "granite",
+      "pages": [
+        6
+      ],
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "status": "completed",
+      "wall_seconds": 89.681,
+      "native_documents": [
+        {
+          "id": "docling:e027fc831c49ee91506d572c9dddc2a8",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "aa97d722c6b89b54a20d1e5a857c5f2f387ff241e1e4bf7d852c0e0c92176129",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            6
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "29fdc3b7b4fc3d85d69c3691e38c1c0b558e7274a0948ad6e958dab0c815bda4",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "d7a093df782d43a16003556fc375a5f103180bb99cb44959a2672fd860624bdc",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "worker_runtime": [
+        {
+          "device": "cpu",
+          "wall_seconds": 86.945,
+          "peak_process_rss_kib": 3890896,
+          "peak_rss_platform": "Linux KiB; macOS reports bytes",
+          "pages": 1
+        }
+      ]
+    }
+  ]
+}

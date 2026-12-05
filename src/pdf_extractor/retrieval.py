@@ -10,11 +10,11 @@ import json
 import re
 from dataclasses import dataclass
 
-from . import chunking, pagination
+from . import chunking, pagination, passage_flows, risks
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.6.0a1"
+EXPORTER_VERSION = "0.6.0a2"
 
 
 @dataclass(frozen=True)
@@ -25,6 +25,7 @@ class Config:
     source_version_id: str | None = None
     document_title: str | None = None
     metadata_only: bool = False
+    include_unverified_figure_text: bool = False
 
 
 def digest(value):
@@ -146,32 +147,20 @@ def build(result, config=None):
             overlap,
             title,
             config.metadata_only,
+            config.include_unverified_figure_text,
             config.source_uri,
             config.source_version_id,
             SCHEMA,
         ]
     )[:32]
     records, risk_index = [], {}
-    for chunk in result.chunks or chunking.build(result, config.max_chars):
-        for element in chunk.element_ids:
-            entry = risk_index.setdefault(element, {"blocked": False, "risks": set()})
-            entry["blocked"] |= chunk.blocked_for_qa
-            entry["risks"].update(chunk.extraction_risks)
-    page_risks, document_risks, document_blocked = {}, set(), False
-    for finding in result.findings:
-        severe = finding.severity == "error" or finding.code in chunking.BLOCKING_CODES
-        if not finding.element_ids and not any(source.page for source in finding.sources):
-            document_risks.add(finding.code)
-            document_blocked |= severe
-        for element in finding.element_ids:
-            entry = risk_index.setdefault(element, {"blocked": False, "risks": set()})
-            entry["blocked"] |= severe
-            entry["risks"].add(finding.code)
-        for source in finding.sources:
-            if source.page:
-                entry = page_risks.setdefault(source.page, {"blocked": False, "risks": set()})
-                entry["blocked"] |= severe
-                entry["risks"].add(finding.code)
+    # Compatibility chunks are derived snapshots, possibly from an older policy.
+    # Recompute eligibility from canonical findings and processing modes instead.
+    for block in result.blocks:
+        mode = block.attributes.get("processing_mode", "content")
+        if mode != "content":
+            risk_index[block.id] = {"blocked": True, "risks": {chunking.processing_risk(mode)}}
+    finding_index = risks.Index(result)
     page_index = {p.page: p for p in result.pages}
     owner = {c.id: (t, c) for t in result.table_fragments for c in t.cells}
     native_ids = {d.id for d in result.native_documents}
@@ -298,15 +287,12 @@ def build(result, config=None):
             ref["citation_id"] = "cite:" + digest([result.sha256, extraction_id, ref])[:24]
             citations.append(ref)
         citations = list({c["citation_id"]: c for c in citations}.values())
-        risks = set().union(*(risk_index.get(e, {}).get("risks", set()) for e in elements))
-        risks.update(document_risks)
-        blocked = document_blocked or any(
+        state = finding_index.assess(elements, {c["physical_page"] for c in citations})
+        risks = state.codes
+        risks.update(set().union(*(risk_index.get(e, {}).get("risks", set()) for e in elements)))
+        blocked = state.blocked or any(
             risk_index.get(e, {}).get("blocked", False) for e in elements
         )
-        for page in {c["physical_page"] for c in citations}:
-            entry = page_risks.get(page, {})
-            blocked |= entry.get("blocked", False)
-            risks.update(entry.get("risks", set()))
         if not citations:
             risks.add("SOURCE_CITATION_MISSING")
             blocked = True
@@ -405,8 +391,13 @@ def build(result, config=None):
 
     buffer = []
 
-    def flush():
+    def flush(keep_heading_only=False):
         if not buffer:
+            return
+        if not (keep_heading_only or config.metadata_only) and all(
+            b.kind in {"title", "section_header"} for b, _, _, _ in buffer
+        ):
+            buffer.clear()
             return
         first = buffer[0][0]
         evidence, segments, cursor = [], [], 0
@@ -415,6 +406,8 @@ def build(result, config=None):
                 "element_id": block.id,
                 "text_span": [cursor, cursor + len(text)],
                 "source_text_span": [start, end],
+                "kind": block.kind,
+                "native_group_path": group_path_for_export(block),
             }
             segments.append(segment)
             evidence.extend(
@@ -474,7 +467,7 @@ def build(result, config=None):
         )
 
     def emit_table(table):
-        if not table.rows:
+        if not table.rows or not any(value.strip() for row in table.rows for value in row):
             empty_table(
                 table, [fragment_index[f] for f in table.fragment_ids if f in fragment_index]
             )
@@ -617,6 +610,24 @@ def build(result, config=None):
                         "columns_in_window": sorted(set(columns)),
                         "partial_columns": partial_columns,
                         "associated_items": associated_payload,
+                        "form_evidence": [
+                            fragment_index[f].form_evidence
+                            for f in table.fragment_ids
+                            if f in fragment_index and fragment_index[f].form_evidence
+                        ],
+                        "form_value_status": (
+                            "not_established"
+                            if values
+                            and values[0].rstrip().endswith(":")
+                            and not any(value.strip() for value in values[1:])
+                            else "parser_text_unverified"
+                        )
+                        if any(
+                            fragment_index[f].form_evidence
+                            for f in table.fragment_ids
+                            if f in fragment_index
+                        )
+                        else None,
                         "section_scope_evidence": {
                             "method": block_index[table.fragment_ids[0]].attributes.get(
                                 "section_scope_evidence", "inferred_from_heading_order"
@@ -644,8 +655,15 @@ def build(result, config=None):
                         set(records[-1]["extraction_risks"]) | {"ASSOCIATED_CONTENT_NOT_PROJECTED"}
                     )
 
+    leads = passage_flows.list_contexts(result.blocks)
     for block in result.blocks:
         if not block.active or block.furniture:
+            continue
+        if (
+            block.attributes.get("processing_mode") == "figure_text_unverified"
+            and not config.include_unverified_figure_text
+        ):
+            flush()
             continue
         if block.kind == "table_detail":
             flush()
@@ -665,37 +683,47 @@ def build(result, config=None):
         budget = max(64, config.max_chars - len(prefix) - 2)
         if buffer:
             prior = buffer[-1][0]
-            previous_pages = [s.page for s in prior.sources if s.page]
-            next_pages = [s.page for s in block.sources if s.page]
-            gap = previous_pages and next_pages and min(next_pages) > max(previous_pages) + 1
+            current_risk = finding_index.assess([block.id], [s.page for s in block.sources])
+            prior_risk = finding_index.assess([prior.id], [s.page for s in prior.sources])
             if (
-                block.section_id != prior.section_id
-                or gap
+                not passage_flows.compatible(prior, block)
                 or block.kind in {"title", "section_header"}
-                or block.attributes.get("processing_mode", "content")
-                != prior.attributes.get("processing_mode", "content")
-                or _group_path(block) != _group_path(prior)
+                or current_risk.blocked != prior_risk.blocked
             ):
                 flush()
-        for start, end in split_spans(block.raw_text, budget, overlap):
+        context_blocks = leads.get(block.id, [])
+        reserved = sum(len(b.raw_text) + 2 for b in context_blocks)
+        if buffer and any(
+            not any(
+                item.id == lead.id and start == 0 and end == len(lead.raw_text)
+                for item, _, start, end in buffer
+            )
+            for lead in context_blocks
+        ):
+            flush()
+        portion_budget = budget if reserved >= budget else max(64, budget - reserved)
+        for start, end in split_spans(block.raw_text, portion_budget, overlap):
             portion = block.raw_text[start:end]
             if buffer and sum(len(text) + 2 for _, text, _, _ in buffer) + len(portion) > budget:
                 flush()
+            if not buffer:
+                buffer.extend((b, b.raw_text, 0, len(b.raw_text)) for b in context_blocks)
             buffer.append((block, portion, start, end))
-    flush()
+    flush(keep_heading_only=not records)
     return records
 
 
-def _group_path(block):
+def group_path_for_export(block):
     native = block.attributes.get("native_structure", {})
-    return tuple(
-        (native.get("document_id"), a["ref"])
+    return [
+        {"native_document_id": native.get("document_id"), **a}
         for a in native.get("ancestors", [])
         if a["ref"].startswith("#/groups/")
-    )
+    ]
 
 
 def manifest(result, records):
+    emitted = {identifier for r in records for identifier in r["element_ids"]}
     return {
         "schema_version": SCHEMA,
         "exporter_version": EXPORTER_VERSION,
@@ -708,5 +736,15 @@ def manifest(result, records):
         "embedding_ready": sum(r["embedding_ready"] for r in records),
         "embedding_generated": False,
         "vectors_generated": 0,
+        "embedding_input": "retrieval.jsonl",
+        "legacy_chunks_use": "diagnostics_and_compatibility",
+        "excluded_unverified_figure_block_ids": [
+            b.id
+            for b in result.blocks
+            if b.active
+            and not b.furniture
+            and b.attributes.get("processing_mode") == "figure_text_unverified"
+            and b.id not in emitted
+        ],
         "notice": "Embed embedding_text with your selected model after checking its token limit. Preserve citations and apply review/access filters during retrieval. Known-risk gates do not certify correctness.",
     }

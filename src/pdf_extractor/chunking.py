@@ -1,23 +1,13 @@
 """Retrieval records retain title, heading path, header roles and cell evidence."""
 
 import re
-from collections import defaultdict
 from decimal import Decimal
 
+from . import risks
 from .models import Chunk
 from .pagination import citation
 
-BLOCKING_CODES = frozenset(
-    {
-        "OCR_LOW_QUALITY",
-        "NATIVE_OCR_NUMERIC_DISAGREEMENT",
-        "BLACK_BANDS_REVIEW",
-        "OCR_HEADING_UNCERTAIN",
-        "TABLE_NATIVE_SUBROWS_RECOVERED",
-        "CALLOUT_SECTION_SCOPE_UNVERIFIED",
-        "EXTRACTED_CHARACTER_UNCERTAIN",
-    }
-)
+BLOCKING_CODES = risks.BLOCKING_CODES
 
 
 def processing_risk(mode):
@@ -101,33 +91,16 @@ def build(result, limit):
                         "row_key": row[0],
                     },
                 )
-    page_risks, element_risks = defaultdict(set), defaultdict(set)
-    blocked_pages, blocked_elements = set(), set()
-    for finding in result.findings:
-        for element in finding.element_ids:
-            element_risks[element].add(finding.code)
-        severe = finding.severity == "error" or finding.code in BLOCKING_CODES
-        if severe:
-            blocked_elements.update(finding.element_ids)
-        for source in finding.sources:
-            if source.page:
-                page_risks[source.page].add(finding.code)
-                if severe:
-                    blocked_pages.add(source.page)
+    index = risks.Index(result)
     for chunk in chunks:
         pages = {s.page for s in chunk.sources if s.page}
         chunk.page_references = [citation(p) for p in result.pages if p.page in pages]
-        risks = set().union(*(element_risks[e] for e in chunk.element_ids))
-        for page in pages:
-            risks.update(page_risks[page])
-        chunk.blocked_for_qa = bool(
-            pages & blocked_pages
-            or set(chunk.element_ids) & blocked_elements
-            or chunk.processing_mode != "content"
-        )
+        state = index.assess(chunk.element_ids, pages)
+        codes = state.codes
+        chunk.blocked_for_qa = state.blocked or chunk.processing_mode != "content"
         if chunk.processing_mode != "content":
-            risks.add(processing_risk(chunk.processing_mode))
-        chunk.extraction_risks = sorted(risks)
+            codes.add(processing_risk(chunk.processing_mode))
+        chunk.extraction_risks = sorted(codes)
         marks = sorted(
             {
                 b.raw_text

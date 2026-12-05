@@ -1,6 +1,6 @@
 # PDF Extraction Lab
 
-Experimental Granite branch (`0.6.0a1`): see [the local Granite guide](docs/GRANITE_EXPERIMENT.md) and [selected public-page comparison](benchmarks/granite/README.md). The standard parser remains the default. The v0.5.0 notes below are historical.
+Experimental Granite branch (`0.6.0a2`): see [the local Granite guide](docs/GRANITE_EXPERIMENT.md), [original model comparison](benchmarks/granite/README.md), and [form and passage fixes](benchmarks/structure_fixes/README.md). The standard parser remains the default. The v0.5.0 notes below are historical.
 
 Version 0.5.0. A modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
@@ -129,8 +129,9 @@ manifest. Embedding and AWS ingestion belong to your next pipeline stage.
 - `document.md`: convenient readable text and page-local table views.
 - `tables/*.csv`: logical tables with spreadsheet formula-like values escaped.
   Exact original strings remain available in JSON.
-- `chunks.jsonl`: document title, heading path, table caption, header, row key,
-  raw value, source references, review state and detected risks.
+- `chunks.jsonl`: legacy diagnostics and compatibility records. Use
+  `retrieval.jsonl` and its `embedding_text` for OpenSearch embeddings; the new
+  passage-packing policy applies to that export.
 - `issues.json`, `review.json`: diagnostics and reviewer decisions.
 - `pagination.json`, `page_map.csv`: separately named physical positions, PDF
   labels and observed printed labels, with evidence and unresolved states.

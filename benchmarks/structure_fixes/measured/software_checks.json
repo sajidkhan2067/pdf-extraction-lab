@@ -1,0 +1,44 @@
+{
+  "recorded_at_utc": "2026-12-05T00:55:14.638610+00:00",
+  "pytest": {
+    "tests": 345,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 129,
+    "passed": 216
+  },
+  "skip_reasons": {
+    "Fetch the original public corpus manifest first": 3,
+    "Fetch the public source manifest first": 8,
+    "Fetch results/office_sources.json with the Office downloader": 4,
+    "Fetch and evaluate the original public corpus first": 11,
+    "Download the manifest's public corpus first": 98,
+    "Run the public corpus evaluation first": 4,
+    "Download a public eSTAR form first": 1
+  },
+  "checks": [
+    {
+      "command": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/.venv/bin/ruff check src scripts tests benchmarks/structure_fixes benchmarks/granite",
+      "exit_code": 0,
+      "output": "All checks passed!"
+    },
+    {
+      "command": "node --check src/pdf_extractor/static/app.js",
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "new_granite_inference": "500M, CPU, PMCF plan physical page 6",
+  "not_tested": [
+    "2B inference",
+    "CUDA inference",
+    "AWS deployment",
+    "complete corpus accuracy",
+    "RAG retrieval/answer accuracy"
+  ]
+}

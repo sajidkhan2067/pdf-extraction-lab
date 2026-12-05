@@ -1,0 +1,539 @@
+{
+  "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+  "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+  "physical_page": 5,
+  "document_title_note": "The example supplies the publisher title as an explicit override. The selected-page extraction retained a filename fallback.",
+  "scope": "Derived form headings and an actual row, with unresolved grid errors preserved. Empty parser values do not certify a blank source.",
+  "headings": [
+    {
+      "id": "p5:#/texts/3",
+      "kind": "section_header",
+      "raw_text": "Section A. Manufacturer contact details",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            74.25,
+            180.4921875,
+            303.1875,
+            191.25
+          ],
+          "native_ref": "#/texts/3",
+          "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+          "native_charspan": [
+            0,
+            39
+          ],
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 1,
+      "section_id": "section:p5:#/texts/3",
+      "section_path": [
+        "f04e7dc40939a26f",
+        "Section A. Manufacturer contact details"
+      ],
+      "language": "und",
+      "attributes": {
+        "parser_text": "Section A. Manufacturer contact details",
+        "parser_ref": "#/texts/3",
+        "caption_refs": [],
+        "native_structure": {
+          "document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+          "self_ref": "#/texts/3",
+          "parent_ref": "#/body",
+          "parent_consistent": true,
+          "child_refs": [],
+          "caption_refs": [],
+          "footnote_refs": [],
+          "reference_refs": [],
+          "ancestors": [
+            {
+              "ref": "#/body",
+              "label": "unspecified",
+              "text": "",
+              "name": "_root_",
+              "level": null
+            }
+          ],
+          "content_layer": "body",
+          "reading_order": 4,
+          "parser_level": 1
+        },
+        "font_size": 16.27400016784668,
+        "bold": false,
+        "parser_label": "section_header",
+        "derived_structure": {
+          "method": "explicit_form_label_and_native_typography",
+          "anchor_block_id": "p5:#/tables/1",
+          "heading_cell_id": "p5:#/tables/1:cell:0",
+          "source_bbox": [
+            74.03047180175781,
+            180.70013427734375,
+            302.4085388183594,
+            189.866455078125
+          ],
+          "verified": false,
+          "field_values_verified": false
+        },
+        "reading_order_method": "source_supported_form_projection",
+        "document_heading_level": 1,
+        "section_level_evidence": "docling_level"
+      }
+    },
+    {
+      "id": "p5:#/tables/2:form-heading",
+      "kind": "section_header",
+      "raw_text": "Section B. Medical Device description and specification",
+      "sources": [
+        {
+          "page": 5,
+          "bbox": [
+            70.87940216064453,
+            410.9801330566406,
+            393.04486083984375,
+            422.39227294921875
+          ],
+          "native_ref": "#/tables/2/data/table_cells/0",
+          "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+          "native_charspan": null,
+          "coordinate_space": "display_page_points_top_left"
+        }
+      ],
+      "active": true,
+      "furniture": false,
+      "level": 1,
+      "section_id": "section:p5:#/tables/2:form-heading",
+      "section_path": [
+        "f04e7dc40939a26f",
+        "Section B. Medical Device description and specification"
+      ],
+      "language": "en",
+      "attributes": {
+        "derived_structure": {
+          "method": "explicit_form_label_and_native_typography",
+          "anchor_block_id": "p5:#/tables/2",
+          "heading_cell_id": "p5:#/tables/2:cell:0",
+          "source_bbox": [
+            70.87940216064453,
+            410.9801330566406,
+            393.04486083984375,
+            422.39227294921875
+          ],
+          "verified": false,
+          "field_values_verified": false
+        },
+        "reading_order_method": "source_supported_form_projection",
+        "section_level_evidence": "fallback"
+      }
+    }
+  ],
+  "row": {
+    "schema_version": "retrieval-1.1",
+    "exporter_version": "0.6.0a2",
+    "chunk_id": "chunk:ed71b0431d611058c7309d31c87fc8f5f368edf8",
+    "document_id": "3ea53b2ed18ff2f160c8501b",
+    "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+    "extraction_id": "41826f137dfed8e7bf1f1cf012359729",
+    "retrieval_generation": "35232f6098db9cc5b5045890e83da232",
+    "sequence": 16,
+    "record_type": "table_row",
+    "document_title": "PMCF evaluation report template",
+    "title_source": "override",
+    "original_filename": "f04e7dc40939a26f.pdf",
+    "section_id": "section:p5:#/tables/2:form-heading",
+    "section_title": "Section B. Medical Device description and specification",
+    "section_path": [
+      "PMCF evaluation report template",
+      "Section B. Medical Device description and specification"
+    ],
+    "table_id": "logical:p5:#/tables/2",
+    "table_row_id": "3ea53b2ed18ff2f160c8501b:logical:p5:#/tables/2:row:1",
+    "table_caption": "Untitled table",
+    "row_index": 1,
+    "part_index": 0,
+    "text": "Row: Product or trade name:\nField: Product or trade name:\nValue: ",
+    "embedding_text": "Document: PMCF evaluation report template\nSection: PMCF evaluation report template > Section B. Medical Device description and specification\nTable: Untitled table\n\nRow: Product or trade name:\nField: Product or trade name:\nValue: ",
+    "embedding_text_sha256": "6b52f61068d948e48eea6fea23eeb48f6842db6104fbc07214a66852b45cf3d4",
+    "embedding_char_count": 229,
+    "embedding_ready": true,
+    "physical_pages": [
+      5
+    ],
+    "pdf_labels": [],
+    "printed_labels": [
+      "5"
+    ],
+    "citations": [
+      {
+        "physical_page": 5,
+        "physical_index": 4,
+        "pdf_label": null,
+        "printed_label": "5",
+        "printed_status": "observed",
+        "printed_confidence": "medium",
+        "display": "PDF page 5 (printed 5)",
+        "document_title": "PMCF evaluation report template",
+        "section_path": [
+          "PMCF evaluation report template",
+          "Section B. Medical Device description and specification"
+        ],
+        "table_caption": "Untitled table",
+        "element_id": "p5:#/tables/2:cell:2",
+        "bbox": [
+          66.515625,
+          406.40625,
+          767.25,
+          504.421875
+        ],
+        "native_ref": "#/tables/2/data/table_cells/2",
+        "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+        "source_uri": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "value",
+        "resolution": "table_region",
+        "column_index": 0,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Product or trade name:",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:5e8fd70044419e21d01fab9c"
+      },
+      {
+        "physical_page": 5,
+        "physical_index": 4,
+        "pdf_label": null,
+        "printed_label": "5",
+        "printed_status": "observed",
+        "printed_confidence": "medium",
+        "display": "PDF page 5 (printed 5)",
+        "document_title": "PMCF evaluation report template",
+        "section_path": [
+          "PMCF evaluation report template",
+          "Section B. Medical Device description and specification"
+        ],
+        "table_caption": "Untitled table",
+        "element_id": "p5:#/tables/2:cell:0",
+        "bbox": [
+          66.515625,
+          406.40625,
+          767.25,
+          504.421875
+        ],
+        "native_ref": "#/tables/2/data/table_cells/0",
+        "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+        "source_uri": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 0,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Section B. Medical Device description and specification",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:c78fffc9ce714d0332b7ac5a"
+      },
+      {
+        "physical_page": 5,
+        "physical_index": 4,
+        "pdf_label": null,
+        "printed_label": "5",
+        "printed_status": "observed",
+        "printed_confidence": "medium",
+        "display": "PDF page 5 (printed 5)",
+        "document_title": "PMCF evaluation report template",
+        "section_path": [
+          "PMCF evaluation report template",
+          "Section B. Medical Device description and specification"
+        ],
+        "table_caption": "Untitled table",
+        "element_id": "p5:#/tables/2:cell:1",
+        "bbox": [
+          66.515625,
+          406.40625,
+          767.25,
+          504.421875
+        ],
+        "native_ref": "#/tables/2/data/table_cells/1",
+        "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+        "source_uri": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 0,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Refer to section B from PMCF plan, if there are no changes. If there are changes from PMCF plan, please fill in the different requested fields highlighting those changes.",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:bf350e2edbc99bec725ce4fd"
+      },
+      {
+        "physical_page": 5,
+        "physical_index": 4,
+        "pdf_label": null,
+        "printed_label": "5",
+        "printed_status": "observed",
+        "printed_confidence": "medium",
+        "display": "PDF page 5 (printed 5)",
+        "document_title": "PMCF evaluation report template",
+        "section_path": [
+          "PMCF evaluation report template",
+          "Section B. Medical Device description and specification"
+        ],
+        "table_caption": "Untitled table",
+        "element_id": "p5:#/tables/2:cell:3",
+        "bbox": [
+          66.515625,
+          406.40625,
+          767.25,
+          504.421875
+        ],
+        "native_ref": "#/tables/2/data/table_cells/3",
+        "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+        "source_uri": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "value",
+        "resolution": "table_region",
+        "column_index": 1,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:fae636ff7b3a7c9384be8d03"
+      },
+      {
+        "physical_page": 5,
+        "physical_index": 4,
+        "pdf_label": null,
+        "printed_label": "5",
+        "printed_status": "observed",
+        "printed_confidence": "medium",
+        "display": "PDF page 5 (printed 5)",
+        "document_title": "PMCF evaluation report template",
+        "section_path": [
+          "PMCF evaluation report template",
+          "Section B. Medical Device description and specification"
+        ],
+        "table_caption": "Untitled table",
+        "element_id": "p5:#/tables/2:cell:0",
+        "bbox": [
+          66.515625,
+          406.40625,
+          767.25,
+          504.421875
+        ],
+        "native_ref": "#/tables/2/data/table_cells/0",
+        "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+        "source_uri": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 1,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Section B. Medical Device description and specification",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:b1ea3855587a0ef1d3635d63"
+      },
+      {
+        "physical_page": 5,
+        "physical_index": 4,
+        "pdf_label": null,
+        "printed_label": "5",
+        "printed_status": "observed",
+        "printed_confidence": "medium",
+        "display": "PDF page 5 (printed 5)",
+        "document_title": "PMCF evaluation report template",
+        "section_path": [
+          "PMCF evaluation report template",
+          "Section B. Medical Device description and specification"
+        ],
+        "table_caption": "Untitled table",
+        "element_id": "p5:#/tables/2:cell:1",
+        "bbox": [
+          66.515625,
+          406.40625,
+          767.25,
+          504.421875
+        ],
+        "native_ref": "#/tables/2/data/table_cells/1",
+        "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+        "native_charspan": null,
+        "native_charspan_space": "native_parser_item",
+        "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+        "source_uri": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+        "source_version_id": null,
+        "coordinate_space": "display_page_points_top_left",
+        "role": "header",
+        "resolution": "table_region",
+        "column_index": 1,
+        "text_span": null,
+        "source_text_span": null,
+        "source_quote": "Refer to section B from PMCF plan, if there are no changes. If there are changes from PMCF plan, please fill in the different requested fields highlighting those changes.",
+        "quote_truncated": false,
+        "quote_kind": "extracted_text_unverified",
+        "span_unit": "unicode_codepoints",
+        "span_end": "exclusive",
+        "source_alignment": "table_region",
+        "embedding_text_span": null,
+        "citation_id": "cite:2ca83b06cf984a618b654fc6"
+      }
+    ],
+    "element_ids": [
+      "logical:p5:#/tables/2",
+      "p5:#/tables/2",
+      "p5:#/tables/2:cell:2",
+      "p5:#/tables/2:cell:3"
+    ],
+    "payload": {
+      "headers": [
+        "Field",
+        "Value"
+      ],
+      "raw_values": [
+        "Product or trade name:",
+        ""
+      ],
+      "raw_values_in_canonical": false,
+      "canonical_row": {
+        "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+        "table_id": "logical:p5:#/tables/2",
+        "row_index": 1
+      },
+      "cell_ids": [
+        [
+          "p5:#/tables/2:cell:2"
+        ],
+        [
+          "p5:#/tables/2:cell:3"
+        ]
+      ],
+      "row_group_id": "logical:p5:#/tables/2:row:1",
+      "window_is_partial_row": false,
+      "part_count": 1,
+      "columns_in_window": [
+        0,
+        1
+      ],
+      "partial_columns": [],
+      "associated_items": [],
+      "form_evidence": [
+        {
+          "method": "explicit_form_label_and_native_typography",
+          "anchor_block_id": "p5:#/tables/2",
+          "heading_cell_id": "p5:#/tables/2:cell:0",
+          "source_bbox": [
+            70.87940216064453,
+            410.9801330566406,
+            393.04486083984375,
+            422.39227294921875
+          ],
+          "verified": false,
+          "field_values_verified": false
+        }
+      ],
+      "form_value_status": "not_established",
+      "section_scope_evidence": {
+        "method": "inferred_from_heading_order",
+        "verified": false
+      },
+      "caption_link_evidence": {
+        "method": "native_or_existing",
+        "verified": false
+      },
+      "unprojected_footnote_refs": [],
+      "context_sources": [
+        {
+          "element_id": "p5:#/tables/2:form-heading",
+          "text": "Section B. Medical Device description and specification",
+          "sources": [
+            {
+              "page": 5,
+              "bbox": [
+                70.87940216064453,
+                410.9801330566406,
+                393.04486083984375,
+                422.39227294921875
+              ],
+              "native_ref": "#/tables/2/data/table_cells/0",
+              "native_document_id": "docling:cd53a76e3c5aaf97b3d9f921c40ff3e4",
+              "native_charspan": null,
+              "coordinate_space": "display_page_points_top_left"
+            }
+          ]
+        }
+      ]
+    },
+    "review_state": "unverified",
+    "blocked_for_qa": true,
+    "extraction_risks": [
+      "FORM_SECTION_PROJECTED",
+      "TABLE_VECTOR_GRID_DISAGREEMENT"
+    ],
+    "observed_status_marks": [],
+    "source_uri": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+    "source_version_id": null,
+    "coverage_scope": "selected_pages"
+  },
+  "remaining_errors": [
+    {
+      "code": "TABLE_VECTOR_GRID_DISAGREEMENT",
+      "element_ids": [
+        "p5:#/tables/1"
+      ]
+    },
+    {
+      "code": "TABLE_VECTOR_GRID_DISAGREEMENT",
+      "element_ids": [
+        "p5:#/tables/2"
+      ]
+    }
+  ]
+}

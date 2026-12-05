@@ -1,0 +1,1456 @@
+{
+  "source": {
+    "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+    "sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+    "physical_pages": [
+      5
+    ],
+    "synthetic": false,
+    "engine": "docling"
+  },
+  "page": {
+    "page": 5,
+    "width": 792.0,
+    "height": 612.0,
+    "rotation": 0,
+    "pdf_crop_box": [
+      0.0,
+      0.0,
+      792.0,
+      612.0
+    ],
+    "label": "",
+    "native_text": "Medical Device \nMedical Device Coordination Group Document MDCG 2020-8\n5 \n \n Section A. Manufacturer contact details \nLegal manufacturer name: \nAddress: \nSRN: \nPerson responsible for regulatory compliance: \nE-mail: \nPhone: \nFax: \nAuthorised representative (if applicable): \nAddress: \nContact person: \nE-mail: \nPhone: \nFax: \nSection B. Medical Device description and specification \nRefer to section B from PMCF plan, if there are no changes. \nIf there are changes from PMCF plan, please fill in the different requested fields highlighting those changes. \nProduct or trade name: \nModel and type: \nGeneral description of the device: ",
+    "native_lines": [
+      {
+        "text": "Medical Device",
+        "bbox": [
+          67.94001770019531,
+          62.83905029296875,
+          200.71405029296875,
+          76.767578125
+        ],
+        "size": 25.164499282836914,
+        "bold": false
+      },
+      {
+        "text": "Medical Device Coordination Group Document",
+        "bbox": [
+          67.43630981445312,
+          86.0882568359375,
+          299.1145324707031,
+          96.67767333984375
+        ],
+        "size": 17.630199432373047,
+        "bold": false
+      },
+      {
+        "text": "MDCG 2020-8",
+        "bbox": [
+          647.9526977539062,
+          84.66845703125,
+          735.065185546875,
+          94.58544921875
+        ],
+        "size": 17.630199432373047,
+        "bold": false
+      },
+      {
+        "text": "5",
+        "bbox": [
+          733.3494262695312,
+          530.0953216552734,
+          737.4979858398438,
+          536.8431854248047
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Section A. Manufacturer contact details",
+        "bbox": [
+          74.03047180175781,
+          180.70013427734375,
+          302.4085388183594,
+          189.866455078125
+        ],
+        "size": 16.27400016784668,
+        "bold": false
+      },
+      {
+        "text": "Legal manufacturer name:",
+        "bbox": [
+          70.95899963378906,
+          195.95635986328125,
+          190.1378173828125,
+          205.81301879882812
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Address:",
+        "bbox": [
+          70.19999694824219,
+          210.72113037109375,
+          110.0857162475586,
+          218.39437866210938
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "SRN:",
+        "bbox": [
+          70.66787719726562,
+          225.11636352539062,
+          93.92843627929688,
+          232.91436767578125
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Person responsible for regulatory compliance:",
+        "bbox": [
+          71.0005874633789,
+          239.75637817382812,
+          279.760498046875,
+          249.613037109375
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "E-mail:",
+        "bbox": [
+          71.0213851928711,
+          254.401123046875,
+          101.51847839355469,
+          262.0743713378906
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Phone:",
+        "bbox": [
+          71.0005874633789,
+          269.0411071777344,
+          102.0397720336914,
+          276.71435546875
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Fax:",
+        "bbox": [
+          71.05257415771484,
+          283.5611267089844,
+          89.43505096435547,
+          291.234375
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Authorised representative (if applicable):",
+        "bbox": [
+          70.19999694824219,
+          297.95635986328125,
+          254.65789794921875,
+          307.8130187988281
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Address:",
+        "bbox": [
+          70.19999694824219,
+          314.5211486816406,
+          110.0857162475586,
+          322.19439697265625
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Contact person:",
+        "bbox": [
+          70.71986389160156,
+          329.036376953125,
+          142.29629516601562,
+          338.7786865234375
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "E-mail:",
+        "bbox": [
+          71.0213851928711,
+          343.6811218261719,
+          101.51847839355469,
+          351.3543701171875
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Phone:",
+        "bbox": [
+          71.0005874633789,
+          358.20115661621094,
+          102.0397720336914,
+          365.87437438964844
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Fax:",
+        "bbox": [
+          71.05257415771484,
+          372.84117126464844,
+          89.43505096435547,
+          380.51438903808594
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Section B. Medical Device description and specification",
+        "bbox": [
+          70.87940216064453,
+          410.9801330566406,
+          393.04486083984375,
+          422.39227294921875
+        ],
+        "size": 16.27400016784668,
+        "bold": false
+      },
+      {
+        "text": "Refer to section B from PMCF plan, if there are no changes.",
+        "bbox": [
+          71.19900512695312,
+          427.79638671875,
+          362.5346984863281,
+          437.6530456542969
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "If there are changes from PMCF plan, please fill in the different requested fields highlighting those changes.",
+        "bbox": [
+          71.14701843261719,
+          439.6763610839844,
+          599.8681640625,
+          449.53302001953125
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Product or trade name:",
+        "bbox": [
+          71.24059295654297,
+          452.1611785888672,
+          175.42315673828125,
+          459.8343963623047
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "Model and type:",
+        "bbox": [
+          71.20940399169922,
+          470.28114318847656,
+          142.99871826171875,
+          480.0130310058594
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      },
+      {
+        "text": "General description of the device:",
+        "bbox": [
+          70.99105834960938,
+          488.2763977050781,
+          223.69573974609375,
+          498.01869201660156
+        ],
+        "size": 13.863100051879883,
+        "bold": false
+      }
+    ],
+    "image_coverage": 0.0,
+    "image_count": 0,
+    "invisible_text": false,
+    "bad_character_fraction": 0.0,
+    "status": "processed",
+    "engine": "docling",
+    "native_token_recall": null,
+    "numbering": {
+      "status": "observed",
+      "selected": {
+        "label": "5",
+        "raw_text": "5",
+        "scheme": "decimal",
+        "value": 5,
+        "prefix": "",
+        "total": null,
+        "source": {
+          "page": 5,
+          "bbox": [
+            733.3494262695312,
+            530.0953216552734,
+            737.4979858398438,
+            536.8431854248047
+          ],
+          "native_ref": null,
+          "native_document_id": null,
+          "native_charspan": null,
+          "coordinate_space": "display_page_points_top_left"
+        },
+        "region": "footer",
+        "method": "native_text",
+        "explicit": false,
+        "reliable": true,
+        "ocr_confidence": null,
+        "score": 0.66,
+        "evidence": [
+          "isolated_margin_label",
+          "adjacent_number_sequence"
+        ]
+      },
+      "candidates": [
+        {
+          "label": "5",
+          "raw_text": "5",
+          "scheme": "decimal",
+          "value": 5,
+          "prefix": "",
+          "total": null,
+          "source": {
+            "page": 5,
+            "bbox": [
+              733.3494262695312,
+              530.0953216552734,
+              737.4979858398438,
+              536.8431854248047
+            ],
+            "native_ref": null,
+            "native_document_id": null,
+            "native_charspan": null,
+            "coordinate_space": "display_page_points_top_left"
+          },
+          "region": "footer",
+          "method": "native_text",
+          "explicit": false,
+          "reliable": true,
+          "ocr_confidence": null,
+          "score": 0.66,
+          "evidence": [
+            "isolated_margin_label",
+            "adjacent_number_sequence"
+          ]
+        }
+      ],
+      "confidence": "medium",
+      "pdf_label_agrees": null,
+      "ocr_status": "not_needed",
+      "review_state": "unverified"
+    },
+    "physical_page": 5,
+    "physical_index": 4,
+    "pdf_label": null
+  },
+  "docling": {
+    "schema_name": "DoclingDocument",
+    "version": "1.12.0",
+    "name": "batch",
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 9288303245461175234,
+      "filename": "batch.pdf"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/texts/2"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [
+      {
+        "self_ref": "#/groups/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/1"
+          },
+          {
+            "$ref": "#/tables/0"
+          },
+          {
+            "$ref": "#/tables/1"
+          },
+          {
+            "$ref": "#/tables/2"
+          }
+        ],
+        "content_layer": "body",
+        "name": "group",
+        "label": "form_area"
+      }
+    ],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 66.60000225,
+              "t": 548.93446108875,
+              "r": 201.41236707895035,
+              "b": 532.2937757306893,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ],
+        "orig": "Medical Device",
+        "text": "Medical Device",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 66.60000225,
+              "t": 525.651786,
+              "r": 299.1823880589442,
+              "b": 515.6734086497238,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              42
+            ]
+          },
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 646.9741301289846,
+              "t": 527.027418363,
+              "r": 735.64702380009,
+              "b": 515.3526811043171,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              43,
+              54
+            ]
+          }
+        ],
+        "orig": "Medical Device Coordination Group Document MDCG 2020-8",
+        "text": "Medical Device Coordination Group Document MDCG 2020-8"
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "furniture",
+        "label": "page_footer",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 732.83999625,
+              "t": 81.80071732500005,
+              "r": 738.1010427,
+              "b": 73.39308210283616,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ],
+        "orig": "5",
+        "text": "5"
+      }
+    ],
+    "pictures": [],
+    "tables": [
+      {
+        "self_ref": "#/tables/0",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 65.8347396850586,
+              "t": 490.0404052734375,
+              "r": 767.4390258789062,
+              "b": 475.87843322753906,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [],
+          "num_rows": 0,
+          "num_cols": 0,
+          "orientation": "rot_0",
+          "grid": []
+        },
+        "annotations": []
+      },
+      {
+        "self_ref": "#/tables/1",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 66.20323181152344,
+              "t": 435.8898468017578,
+              "r": 766.9140014648438,
+              "b": 226.24819946289062,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 73.5910773543705,
+                "t": 180.99307275,
+                "r": 302.9944143375224,
+                "b": 191.75468233011048,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Section A. Manufacturer contact details",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 196.19550705,
+                "r": 191.04238034673384,
+                "b": 205.3756671883425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Legal manufacturer name:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 210.83552205,
+                "r": 110.9902884450798,
+                "b": 220.0156821883425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Address:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 225.3555108,
+                "r": 94.83300785328294,
+                "b": 234.5356709383425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "SRN:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 239.99552504999997,
+                "r": 280.6650880438414,
+                "b": 249.17568518834253,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Person responsible for regulatory compliance:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 254.51551454999998,
+                "r": 102.4230551032829,
+                "b": 263.6956746883425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "E-mail:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 269.15550629999996,
+                "r": 102.9443428651596,
+                "b": 278.3356664383425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Phone:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 283.6755183,
+                "r": 90.33961702500001,
+                "b": 292.8556784383425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Fax:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 298.19550705,
+                "r": 255.56245263727556,
+                "b": 307.3756671883425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 8,
+              "end_row_offset_idx": 9,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Authorised representative (if applicable):",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 314.6355168,
+                "r": 110.9902884450798,
+                "b": 323.8156769383425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 9,
+              "end_row_offset_idx": 10,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Address:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 329.27550855,
+                "r": 143.2008763786735,
+                "b": 338.45566868834254,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 10,
+              "end_row_offset_idx": 11,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Contact person:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 343.79552055,
+                "r": 102.4230551032829,
+                "b": 352.9756806883425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 11,
+              "end_row_offset_idx": 12,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "E-mail:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 358.31551005,
+                "r": 102.9443428651596,
+                "b": 367.49567018834256,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 12,
+              "end_row_offset_idx": 13,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Phone:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.19999849999999,
+                "t": 372.9555243,
+                "r": 90.33961702500001,
+                "b": 382.13568443834254,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 13,
+              "end_row_offset_idx": 14,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Fax:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 14,
+          "num_cols": 1,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 73.5910773543705,
+                  "t": 180.99307275,
+                  "r": 302.9944143375224,
+                  "b": 191.75468233011048,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Section A. Manufacturer contact details",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 196.19550705,
+                  "r": 191.04238034673384,
+                  "b": 205.3756671883425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Legal manufacturer name:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 210.83552205,
+                  "r": 110.9902884450798,
+                  "b": 220.0156821883425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Address:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 225.3555108,
+                  "r": 94.83300785328294,
+                  "b": 234.5356709383425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 3,
+                "end_row_offset_idx": 4,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "SRN:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 239.99552504999997,
+                  "r": 280.6650880438414,
+                  "b": 249.17568518834253,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 4,
+                "end_row_offset_idx": 5,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Person responsible for regulatory compliance:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 254.51551454999998,
+                  "r": 102.4230551032829,
+                  "b": 263.6956746883425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 5,
+                "end_row_offset_idx": 6,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "E-mail:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 269.15550629999996,
+                  "r": 102.9443428651596,
+                  "b": 278.3356664383425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 6,
+                "end_row_offset_idx": 7,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Phone:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 283.6755183,
+                  "r": 90.33961702500001,
+                  "b": 292.8556784383425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 7,
+                "end_row_offset_idx": 8,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Fax:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 298.19550705,
+                  "r": 255.56245263727556,
+                  "b": 307.3756671883425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 8,
+                "end_row_offset_idx": 9,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Authorised representative (if applicable):",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 314.6355168,
+                  "r": 110.9902884450798,
+                  "b": 323.8156769383425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 9,
+                "end_row_offset_idx": 10,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Address:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 329.27550855,
+                  "r": 143.2008763786735,
+                  "b": 338.45566868834254,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 10,
+                "end_row_offset_idx": 11,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Contact person:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 343.79552055,
+                  "r": 102.4230551032829,
+                  "b": 352.9756806883425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 11,
+                "end_row_offset_idx": 12,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "E-mail:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 358.31551005,
+                  "r": 102.9443428651596,
+                  "b": 367.49567018834256,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 12,
+                "end_row_offset_idx": 13,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Phone:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.19999849999999,
+                  "t": 372.9555243,
+                  "r": 90.33961702500001,
+                  "b": 382.13568443834254,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 13,
+                "end_row_offset_idx": 14,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Fax:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      },
+      {
+        "self_ref": "#/tables/2",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 65.28203582763672,
+              "t": 205.8795166015625,
+              "r": 767.082763671875,
+              "b": 107.28811645507812,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 70.4399985,
+                "t": 411.2730675,
+                "r": 393.862624838496,
+                "b": 422.0346770801105,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Section B. Medical Device description and specification",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.4399985,
+                "t": 428.04592387499997,
+                "r": 600.5749066655086,
+                "b": 449.09323631063535,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Refer to section B from PMCF plan, if there are no changes. If there are changes from PMCF plan, please fill in the different requested fields highlighting those changes.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.4399985,
+                "t": 452.27553179999995,
+                "r": 176.3276965983711,
+                "b": 461.4556919383425,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Product or trade name:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.4399985,
+                "t": 470.39551155000004,
+                "r": 143.90327304711604,
+                "b": 479.57567168834254,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Model and type:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 70.4399985,
+                "t": 488.51553705000003,
+                "r": 224.600324004779,
+                "b": 497.69569718834254,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "General description of the device:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 5,
+          "num_cols": 1,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 70.4399985,
+                  "t": 411.2730675,
+                  "r": 393.862624838496,
+                  "b": 422.0346770801105,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Section B. Medical Device description and specification",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.4399985,
+                  "t": 428.04592387499997,
+                  "r": 600.5749066655086,
+                  "b": 449.09323631063535,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Refer to section B from PMCF plan, if there are no changes. If there are changes from PMCF plan, please fill in the different requested fields highlighting those changes.",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.4399985,
+                  "t": 452.27553179999995,
+                  "r": 176.3276965983711,
+                  "b": 461.4556919383425,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Product or trade name:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.4399985,
+                  "t": 470.39551155000004,
+                  "r": 143.90327304711604,
+                  "b": 479.57567168834254,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 3,
+                "end_row_offset_idx": 4,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Model and type:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 70.4399985,
+                  "t": 488.51553705000003,
+                  "r": 224.600324004779,
+                  "b": 497.69569718834254,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 4,
+                "end_row_offset_idx": 5,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "General description of the device:",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      }
+    ],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {
+      "1": {
+        "size": {
+          "width": 792.0,
+          "height": 612.0
+        },
+        "page_no": 1
+      }
+    },
+    "_pdf_lab": {
+      "formula_enrichment": false
+    }
+  }
+}

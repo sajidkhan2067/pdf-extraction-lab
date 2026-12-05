@@ -46,6 +46,7 @@ def main():
     retrieval.add_argument("--document-title")
     retrieval.add_argument("--max-chars", type=int, default=3000)
     retrieval.add_argument("--metadata-only", action="store_true")
+    retrieval.add_argument("--include-unverified-figure-text", action="store_true")
     index_mapping = commands.add_parser("aoss-mapping")
     index_mapping.add_argument("--dimension", type=int, required=True)
     index_mapping.add_argument("--profile", choices=["classic", "nextgen"], required=True)
@@ -109,6 +110,7 @@ def main():
             source_uri=args.source_uri,
             source_version_id=args.source_version_id,
             metadata_only=args.metadata_only,
+            include_unverified_figure_text=args.include_unverified_figure_text,
         )
         records = build(result, config)
         args.output.mkdir(parents=True, exist_ok=True)

@@ -1,8 +1,10 @@
 # Optional local Granite Docling V2 backend
 
 This branch adds an experimental PDF engine to the v0.5.0 citation implementation.
-It does not replace the standard Docling default or fix the previously reported
-retrieval chunk-packing regression. Application/export version is `0.6.0a1`;
+The standard Docling engine remains the default. The `0.6.0a2` update adds
+source-supported form headings, scoped risk gates and revised RAG passage packing.
+See [the measured changes](../benchmarks/structure_fixes/README.md).
+Application/export version is `0.6.0a2`;
 canonical schema remains `2.3` and retrieval schema remains `retrieval-1.1`.
 
 ## Implemented behavior
@@ -103,8 +105,9 @@ the presence of files alone is not a runtime-health guarantee.
 
 See [the reproducible benchmark](../benchmarks/granite/README.md) and its measured
 records, including the [comparison report](../benchmarks/granite/REPORT.md).
-Actual local inference is distinct from projection replay. Scope is four
-selected original public pages, selected rows/anchors, and software contracts.
+Actual local inference is distinct from projection replay. The original model
+comparison covered four selected public pages and selected rows/anchors. The
+subsequent structure update adds the separately recorded public form/IFU runs.
 This is not a complete extraction/answer accuracy evaluation or a held-out set.
 Cell values are checked separately in native output and final app projection so
 an application repair cannot be presented as raw-model accuracy.

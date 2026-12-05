@@ -261,6 +261,8 @@ def validate(result):
                     )
                 )
         for cell in table.cells:
+            if cell.id == table.form_evidence.get("heading_cell_id"):
+                continue
             if re.match(r"^Section\s+[A-Z0-9]+[.: ]", cell.raw_text, re.I):
                 result.findings.append(
                     Finding(
