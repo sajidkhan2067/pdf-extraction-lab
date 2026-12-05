@@ -181,6 +181,7 @@ class Table(BaseModel):
     cells: list[Cell] = Field(default_factory=list)
     parser_cells: list[Cell] = Field(default_factory=list)
     geometry_method: str = "layout_model"
+    geometry_evidence: dict[str, Any] = Field(default_factory=dict)
     form_evidence: dict[str, Any] = Field(default_factory=dict)
     caption: str = ""
     identity: str | None = None

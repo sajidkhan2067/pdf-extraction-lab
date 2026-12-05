@@ -97,6 +97,22 @@ and `payload.canonical_row` point to the complete row in `document.json`; this
 avoids copying a huge row into every window. Numeric strings, missing dashes,
 zeros and unit-bearing values are not converted into approximate numbers.
 
+With exporter `0.6.0a3`, a source-supported painted grid records its full
+`geometry_evidence` and original `parser_cells` in `document.json`. Retrieval
+rows carry a compact `payload.geometry_sources` list for cited cells, including
+the derivation method and original parser-cell IDs. A source grid can provide
+cell boxes where Granite supplied only a table region; this remains derived
+evidence with `verified=false`. Page citations still refer to the original
+physical PDF page. Empty physical rows stay in canonical JSON and are omitted
+from row embeddings; remaining row indices are not renumbered. Zeros, dashes
+and `N/A` remain values.
+
+Regenerate records and embeddings after this update. Extraction and citation
+IDs can change when geometry changes even though the source PDF hash does not.
+Use `blocked_for_qa` to exclude detected conflicts, but do not treat an unblocked
+record as accuracy certified. The [expanded public checks](../benchmarks/pmcf_grid/README.md)
+include a remaining, currently unblocked FDA date/header-role error.
+
 ## Record contract
 
 | Field group | Fields |

@@ -1,0 +1,83 @@
+[
+  {
+    "source": "pmcf_report",
+    "pages": [
+      5
+    ],
+    "engines": [
+      "docling",
+      "granite"
+    ]
+  },
+  {
+    "source": "pmcf_plan",
+    "pages": [
+      5
+    ],
+    "engines": [
+      "docling",
+      "granite"
+    ]
+  },
+  {
+    "source": "clinical_assessment",
+    "pages": [
+      7,
+      8
+    ],
+    "engines": [
+      "docling",
+      "granite"
+    ]
+  },
+  {
+    "source": "darco",
+    "pages": [
+      5
+    ],
+    "engines": [
+      "docling",
+      "granite"
+    ]
+  },
+  {
+    "source": "amulet_ifu",
+    "pages": [
+      9
+    ],
+    "engines": [
+      "docling",
+      "granite"
+    ]
+  },
+  {
+    "source": "knee_prices",
+    "pages": [
+      1,
+      2
+    ],
+    "engines": [
+      "docling"
+    ]
+  },
+  {
+    "source": "protocol_predict",
+    "pages": [
+      1,
+      13
+    ],
+    "engines": [
+      "docling"
+    ]
+  },
+  {
+    "source": "fda_zipfix",
+    "pages": [
+      1,
+      6
+    ],
+    "engines": [
+      "docling"
+    ]
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "schema_version": "retrieval-1.1",
+  "exporter_version": "0.6.0a3",
+  "chunk_id": "chunk:1a057698b4263d642c98be9efbe0168ebebf1a0e",
+  "document_id": "3ea53b2ed18ff2f160c8501b",
+  "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+  "extraction_id": "c12b286de8e7069967aa905f939e8413",
+  "retrieval_generation": "679699f9b636c8759b91569f8b017bf3",
+  "sequence": 16,
+  "record_type": "table_row",
+  "document_title": "pmcf_report",
+  "title_source": "fallback",
+  "original_filename": "pmcf_report.pdf",
+  "section_id": "section:p5:#/tables/2:form-heading",
+  "section_title": "Section B. Medical Device description and specification",
+  "section_path": [
+    "pmcf_report",
+    "Section B. Medical Device description and specification"
+  ],
+  "table_id": "logical:p5:#/tables/2",
+  "table_row_id": "3ea53b2ed18ff2f160c8501b:logical:p5:#/tables/2:row:1",
+  "table_caption": "Untitled table",
+  "row_index": 1,
+  "part_index": 0,
+  "text": "Row: Product or trade name:\nForm text: Product or trade name:",
+  "embedding_text": "Document: pmcf_report\nSection: pmcf_report > Section B. Medical Device description and specification\nTable: Untitled table\n\nRow: Product or trade name:\nForm text: Product or trade name:",
+  "embedding_text_sha256": "0d2f7cbfc197e89f2a2db96cbc799148b396ef3cf19ce1ea2a89e9da4e086d96",
+  "embedding_char_count": 185,
+  "embedding_ready": true,
+  "physical_pages": [
+    5
+  ],
+  "pdf_labels": [],
+  "printed_labels": [
+    "5"
+  ],
+  "citations": [
+    {
+      "physical_page": 5,
+      "physical_index": 4,
+      "pdf_label": null,
+      "printed_label": "5",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 5 (printed 5)",
+      "document_title": "pmcf_report",
+      "section_path": [
+        "pmcf_report",
+        "Section B. Medical Device description and specification"
+      ],
+      "table_caption": "Untitled table",
+      "element_id": "p5:#/tables/2:grid:r2c0",
+      "bbox": [
+        66.84000065625,
+        449.93998725,
+        766.140014625,
+        468.0
+      ],
+      "native_ref": "pdfplumber:painted-grid:p5:b406.74:r2c0",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 0,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "Product or trade name:",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "citation_id": "cite:71951224a160ed869ed7a0e2"
+    },
+    {
+      "physical_page": 5,
+      "physical_index": 4,
+      "pdf_label": null,
+      "printed_label": "5",
+      "printed_status": "observed",
+      "printed_confidence": "medium",
+      "display": "PDF page 5 (printed 5)",
+      "document_title": "pmcf_report",
+      "section_path": [
+        "pmcf_report",
+        "Section B. Medical Device description and specification"
+      ],
+      "table_caption": "Untitled table",
+      "element_id": "p5:#/tables/2:grid:r0c0",
+      "bbox": [
+        66.84000065625,
+        406.740005625,
+        766.140014625,
+        425.7000045
+      ],
+      "native_ref": "pdfplumber:painted-grid:p5:b406.74:r0c0",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 0,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "Section B. Medical Device description and specification",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "citation_id": "cite:33ea902eb65f0f379f42dada"
+    }
+  ],
+  "element_ids": [
+    "logical:p5:#/tables/2",
+    "p5:#/tables/2",
+    "p5:#/tables/2:grid:r2c0"
+  ],
+  "payload": {
+    "headers": [
+      "Form text"
+    ],
+    "raw_values": [
+      "Product or trade name:"
+    ],
+    "raw_values_in_canonical": false,
+    "canonical_row": {
+      "document_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "table_id": "logical:p5:#/tables/2",
+      "row_index": 1
+    },
+    "cell_ids": [
+      [
+        "p5:#/tables/2:grid:r2c0"
+      ]
+    ],
+    "row_group_id": "logical:p5:#/tables/2:row:1",
+    "window_is_partial_row": false,
+    "part_count": 1,
+    "columns_in_window": [
+      0
+    ],
+    "partial_columns": [],
+    "associated_items": [],
+    "geometry_sources": [
+      {
+        "cell_id": "p5:#/tables/2:grid:r2c0",
+        "fragment_id": "p5:#/tables/2",
+        "method": "native_ruled_grid_exact_row_agreement",
+        "parser_cell_ids": [
+          "p5:#/tables/2:cell:2"
+        ],
+        "verified": false
+      },
+      {
+        "cell_id": "p5:#/tables/2:grid:r0c0",
+        "fragment_id": "p5:#/tables/2",
+        "method": "native_ruled_grid_exact_row_agreement",
+        "parser_cell_ids": [
+          "p5:#/tables/2:cell:0"
+        ],
+        "verified": false
+      }
+    ],
+    "form_evidence": [
+      {
+        "method": "explicit_form_label_and_native_typography",
+        "anchor_block_id": "p5:#/tables/2",
+        "heading_cell_id": "p5:#/tables/2:grid:r0c0",
+        "source_bbox": [
+          70.87940216064453,
+          410.9801330566406,
+          393.04486083984375,
+          422.39227294921875
+        ],
+        "verified": false,
+        "field_values_verified": false,
+        "parser_heading_cell_id": "p5:#/tables/2:cell:0"
+      }
+    ],
+    "form_value_status": "not_established",
+    "section_scope_evidence": {
+      "method": "inferred_from_heading_order",
+      "verified": false
+    },
+    "caption_link_evidence": {
+      "method": "native_or_existing",
+      "verified": false
+    },
+    "unprojected_footnote_refs": [],
+    "context_sources": [
+      {
+        "element_id": "p5:#/tables/2:form-heading",
+        "text": "Section B. Medical Device description and specification",
+        "sources": [
+          {
+            "page": 5,
+            "bbox": [
+              70.87940216064453,
+              410.9801330566406,
+              393.04486083984375,
+              422.39227294921875
+            ],
+            "native_ref": "#/tables/2/data/table_cells/0",
+            "native_document_id": "docling:91f352e12ce8e36a8ba67f851798d6f1",
+            "native_charspan": null,
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ]
+      }
+    ]
+  },
+  "review_state": "unverified",
+  "blocked_for_qa": false,
+  "extraction_risks": [
+    "FORM_SECTION_PROJECTED",
+    "TABLE_VECTOR_GRID_RECONCILED"
+  ],
+  "observed_status_marks": [],
+  "source_uri": null,
+  "source_version_id": null,
+  "coverage_scope": "selected_pages"
+}

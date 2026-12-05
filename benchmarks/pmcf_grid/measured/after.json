@@ -1,0 +1,1071 @@
+{
+  "scope": "Identical raw predictions on selected original public PDF pages. Citation and grid contracts, not full-document or answer accuracy.",
+  "application_version": "0.6.0a3",
+  "accuracy_claim": false,
+  "runs": [
+    {
+      "source": "pmcf_report",
+      "engine": "docling",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "selected_physical_pages": [
+        5
+      ],
+      "citation_physical_pages": [
+        5
+      ],
+      "records": 19,
+      "blocked_for_qa": 1,
+      "findings": {
+        "FORM_SECTION_PROJECTED": 2,
+        "TABLE_VECTOR_GRID_RECONCILED": 2,
+        "TABLE_REGION_WITHOUT_CELLS": 1
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:d1296ade6a9ae5acf2c7d41c15d89fd4",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "c36940e6285f824f4ae1e4a77e9ec2975d732edc91deb556c9752b8b4fcef49c",
+          "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p5:#/tables/0",
+          "page": 5,
+          "shape": [
+            0,
+            0
+          ],
+          "geometry_method": "layout_model"
+        },
+        {
+          "id": "p5:#/tables/1",
+          "page": 5,
+          "shape": [
+            14,
+            1
+          ],
+          "geometry_method": "native_ruled_grid_exact_row_agreement"
+        },
+        {
+          "id": "p5:#/tables/2",
+          "page": 5,
+          "shape": [
+            5,
+            1
+          ],
+          "geometry_method": "native_ruled_grid_exact_row_agreement"
+        }
+      ],
+      "repairs": [
+        {
+          "table": "p5:#/tables/1",
+          "physical_page": 5,
+          "model_shape": [
+            14,
+            1
+          ],
+          "source_shape": [
+            14,
+            1
+          ],
+          "complete_ordered_rows_preserved": true,
+          "render": {
+            "supported": true,
+            "method": "pdfium_rule_contrast",
+            "dpi": 144,
+            "segments_checked": 43,
+            "minimum_coverage": 1.0,
+            "required_coverage": 0.85
+          },
+          "cells_with_lineage": 14
+        },
+        {
+          "table": "p5:#/tables/2",
+          "physical_page": 5,
+          "model_shape": [
+            5,
+            1
+          ],
+          "source_shape": [
+            5,
+            1
+          ],
+          "complete_ordered_rows_preserved": true,
+          "render": {
+            "supported": true,
+            "method": "pdfium_rule_contrast",
+            "dpi": 144,
+            "segments_checked": 16,
+            "minimum_coverage": 1.0,
+            "required_coverage": 0.85
+          },
+          "cells_with_lineage": 5
+        }
+      ],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 28,
+        "passage_range_citations_checked": 2,
+        "retrieval_records": 19,
+        "unique_citation_ids": 22,
+        "blocked_records": 1,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "pmcf_report",
+      "engine": "granite",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "selected_physical_pages": [
+        5
+      ],
+      "citation_physical_pages": [
+        5
+      ],
+      "records": 19,
+      "blocked_for_qa": 1,
+      "findings": {
+        "FORM_SECTION_PROJECTED": 2,
+        "TABLE_VECTOR_GRID_RECONCILED": 2,
+        "TABLE_HEADERS_UNKNOWN": 1
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:91f352e12ce8e36a8ba67f851798d6f1",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "dadda3e216a680a954e481e9a6ea7115a1648ef796885fadc36027c981457998",
+          "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p5:#/tables/0",
+          "page": 5,
+          "shape": [
+            1,
+            3
+          ],
+          "geometry_method": "granite_doclang_table_region_only"
+        },
+        {
+          "id": "p5:#/tables/1",
+          "page": 5,
+          "shape": [
+            14,
+            1
+          ],
+          "geometry_method": "native_ruled_grid_exact_row_agreement"
+        },
+        {
+          "id": "p5:#/tables/2",
+          "page": 5,
+          "shape": [
+            5,
+            1
+          ],
+          "geometry_method": "native_ruled_grid_exact_row_agreement"
+        }
+      ],
+      "repairs": [
+        {
+          "table": "p5:#/tables/1",
+          "physical_page": 5,
+          "model_shape": [
+            14,
+            2
+          ],
+          "source_shape": [
+            14,
+            1
+          ],
+          "complete_ordered_rows_preserved": true,
+          "render": {
+            "supported": true,
+            "method": "pdfium_rule_contrast",
+            "dpi": 144,
+            "segments_checked": 43,
+            "minimum_coverage": 1.0,
+            "required_coverage": 0.85
+          },
+          "cells_with_lineage": 14
+        },
+        {
+          "table": "p5:#/tables/2",
+          "physical_page": 5,
+          "model_shape": [
+            5,
+            2
+          ],
+          "source_shape": [
+            5,
+            1
+          ],
+          "complete_ordered_rows_preserved": true,
+          "render": {
+            "supported": true,
+            "method": "pdfium_rule_contrast",
+            "dpi": 144,
+            "segments_checked": 16,
+            "minimum_coverage": 1.0,
+            "required_coverage": 0.85
+          },
+          "cells_with_lineage": 5
+        }
+      ],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 60,
+        "passage_range_citations_checked": 3,
+        "retrieval_records": 19,
+        "unique_citation_ids": 23,
+        "blocked_records": 1,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "docling",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "selected_physical_pages": [
+        5
+      ],
+      "citation_physical_pages": [
+        5
+      ],
+      "records": 19,
+      "blocked_for_qa": 0,
+      "findings": {
+        "FORM_SECTION_PROJECTED": 1,
+        "TABLE_VECTOR_GRID_RECONCILED": 2,
+        "TABLE_HEADERS_UNKNOWN": 1
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:7f9eda0163ac723e6f53c65da9e065ba",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "8e9f9560885586f1f5cacd2cddaeaff733eaaccf061d2db9a59f5092aac1e96d",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p5:#/tables/0",
+          "page": 5,
+          "shape": [
+            7,
+            4
+          ],
+          "geometry_method": "native_ruled_grid_exact_row_agreement"
+        },
+        {
+          "id": "p5:#/tables/1",
+          "page": 5,
+          "shape": [
+            14,
+            1
+          ],
+          "geometry_method": "native_ruled_grid_exact_row_agreement"
+        }
+      ],
+      "repairs": [
+        {
+          "table": "p5:#/tables/0",
+          "physical_page": 5,
+          "model_shape": [
+            5,
+            4
+          ],
+          "source_shape": [
+            7,
+            4
+          ],
+          "complete_ordered_rows_preserved": true,
+          "render": {
+            "supported": true,
+            "method": "pdfium_rule_contrast",
+            "dpi": 144,
+            "segments_checked": 44,
+            "minimum_coverage": 1.0,
+            "required_coverage": 0.85
+          },
+          "cells_with_lineage": 8
+        },
+        {
+          "table": "p5:#/tables/1",
+          "physical_page": 5,
+          "model_shape": [
+            14,
+            1
+          ],
+          "source_shape": [
+            14,
+            1
+          ],
+          "complete_ordered_rows_preserved": true,
+          "render": {
+            "supported": true,
+            "method": "pdfium_rule_contrast",
+            "dpi": 144,
+            "segments_checked": 43,
+            "minimum_coverage": 1.0,
+            "required_coverage": 0.85
+          },
+          "cells_with_lineage": 14
+        }
+      ],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 30,
+        "passage_range_citations_checked": 3,
+        "retrieval_records": 19,
+        "unique_citation_ids": 37,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "granite",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "selected_physical_pages": [
+        5
+      ],
+      "citation_physical_pages": [
+        5
+      ],
+      "records": 7,
+      "blocked_for_qa": 0,
+      "findings": {
+        "TABLE_VECTOR_GRID_RECONCILED": 1,
+        "TABLE_HEADERS_UNKNOWN": 1
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:23fae278c934fa344d61d8aac814a73d",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "5c89604291b64595fdc531c6a82c863deeba3a1809b58b7499746bec59d12422",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p5:#/tables/0",
+          "page": 5,
+          "shape": [
+            7,
+            4
+          ],
+          "geometry_method": "native_ruled_grid_exact_row_agreement"
+        }
+      ],
+      "repairs": [
+        {
+          "table": "p5:#/tables/0",
+          "physical_page": 5,
+          "model_shape": [
+            7,
+            4
+          ],
+          "source_shape": [
+            7,
+            4
+          ],
+          "complete_ordered_rows_preserved": true,
+          "render": {
+            "supported": true,
+            "method": "pdfium_rule_contrast",
+            "dpi": 144,
+            "segments_checked": 44,
+            "minimum_coverage": 1.0,
+            "required_coverage": 0.85
+          },
+          "cells_with_lineage": 8
+        }
+      ],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 36,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 7,
+        "unique_citation_ids": 37,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "clinical_assessment",
+      "engine": "docling",
+      "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+      "selected_physical_pages": [
+        7,
+        8
+      ],
+      "citation_physical_pages": [
+        7,
+        8
+      ],
+      "records": 6,
+      "blocked_for_qa": 2,
+      "findings": {
+        "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+        "HEADING_LEVEL_GAP": 1,
+        "SECTION_LABEL_INSIDE_TABLE": 1
+      },
+      "error_findings": [
+        {
+          "code": "TABLE_VECTOR_TEXT_DISAGREEMENT",
+          "element_ids": [
+            "p7:#/tables/0"
+          ],
+          "evidence": {
+            "model_shape": [
+              3,
+              4
+            ],
+            "source_shape": [
+              3,
+              4
+            ],
+            "reason": "exact_row_text_mismatch"
+          }
+        }
+      ],
+      "native_documents": [
+        {
+          "id": "docling:1cbccc6a818843b3c5004ffe71844315",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "e0b07aae233cfe3bc93267dd2e01f55f3aa0e9b09fa60cdf2405999863521337",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            7
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:4b125bf2857f3588a14148f721738723",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "7a7bf7e75aa816044863869692ba1c736b9d59986eb4478940d619837e50e3f4",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            8
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p7:#/tables/0",
+          "page": 7,
+          "shape": [
+            3,
+            4
+          ],
+          "geometry_method": "layout_model"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 38,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 6,
+        "unique_citation_ids": 32,
+        "blocked_records": 2,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "clinical_assessment",
+      "engine": "granite",
+      "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+      "selected_physical_pages": [
+        7,
+        8
+      ],
+      "citation_physical_pages": [
+        7,
+        8
+      ],
+      "records": 12,
+      "blocked_for_qa": 10,
+      "findings": {
+        "SOURCE_GLYPHS_RESTORED": 4,
+        "TABLE_VECTOR_TEXT_DISAGREEMENT": 1,
+        "NATIVE_TEXT_GAP": 1,
+        "SECTION_LABEL_INSIDE_TABLE": 1
+      },
+      "error_findings": [
+        {
+          "code": "TABLE_VECTOR_TEXT_DISAGREEMENT",
+          "element_ids": [
+            "p7:#/tables/0"
+          ],
+          "evidence": {
+            "model_shape": [
+              11,
+              5
+            ],
+            "source_shape": [
+              3,
+              4
+            ],
+            "reason": "exact_row_text_mismatch"
+          }
+        }
+      ],
+      "native_documents": [
+        {
+          "id": "docling:9742f7ecd2374432744b840c1d912632",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "4f58e03f9521fbee8f8b196e2e7661ede6367a481000108ce818d9c582220124",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            7
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:11410adf324de28b15e515de6a17dd3c",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "4e87a76291f53dd7eb02d9e977c40a9dbbf620e9edb0976cce6574763c25e9ea",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            8
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p7:#/tables/0",
+          "page": 7,
+          "shape": [
+            11,
+            5
+          ],
+          "geometry_method": "granite_doclang_table_region_only"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 72,
+        "passage_range_citations_checked": 24,
+        "retrieval_records": 12,
+        "unique_citation_ids": 79,
+        "blocked_records": 10,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "darco",
+      "engine": "docling",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "selected_physical_pages": [
+        5
+      ],
+      "citation_physical_pages": [
+        5
+      ],
+      "records": 8,
+      "blocked_for_qa": 0,
+      "findings": {
+        "VISUAL_CONTENT_UNVERIFIED": 1
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:7dbe266ccbe9504fe6e3212595dc467b",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "c8d527fdc8a4029e8dcd2e8dde79b3ad38c1fd664a730360bf97d6ad4ef06832",
+          "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p5:#/tables/0",
+          "page": 5,
+          "shape": [
+            7,
+            2
+          ],
+          "geometry_method": "layout_model"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 26,
+        "passage_range_citations_checked": 4,
+        "retrieval_records": 8,
+        "unique_citation_ids": 18,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "darco",
+      "engine": "granite",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "selected_physical_pages": [
+        5
+      ],
+      "citation_physical_pages": [
+        5
+      ],
+      "records": 8,
+      "blocked_for_qa": 0,
+      "findings": {
+        "VISUAL_CONTENT_UNVERIFIED": 1
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:b0e9435da699cf4df4d93bf2a5ec3edf",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "7fc89f9ff27ff704a1830bb9819b57f5caa3a33e038a3a48908ca19d76b36e09",
+          "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p5:#/tables/0",
+          "page": 5,
+          "shape": [
+            7,
+            2
+          ],
+          "geometry_method": "granite_doclang_table_region_only"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 26,
+        "passage_range_citations_checked": 4,
+        "retrieval_records": 8,
+        "unique_citation_ids": 18,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "amulet_ifu",
+      "engine": "docling",
+      "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+      "selected_physical_pages": [
+        9
+      ],
+      "citation_physical_pages": [
+        9
+      ],
+      "records": 9,
+      "blocked_for_qa": 0,
+      "findings": {
+        "HEADING_LEVEL_GAP": 6
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:807d432e5121d103b3f137897e196b87",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "b060c6c09d4d8543537cbe04e9b668ea18706fe0ce61581c63909f20fb750fcd",
+          "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+          "page_map": [
+            9
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p9:#/tables/0",
+          "page": 9,
+          "shape": [
+            5,
+            3
+          ],
+          "geometry_method": "layout_model"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 30,
+        "passage_range_citations_checked": 12,
+        "retrieval_records": 9,
+        "unique_citation_ids": 27,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "amulet_ifu",
+      "engine": "granite",
+      "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+      "selected_physical_pages": [
+        9
+      ],
+      "citation_physical_pages": [
+        9
+      ],
+      "records": 8,
+      "blocked_for_qa": 0,
+      "findings": {
+        "CAPTION_ROLE_REPAIRED": 1,
+        "HEADING_LEVEL_GAP": 6
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:42226bee28373c762f17bf72d7ae3353",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "1120b8a3954871f45ead7736c8888882088fdabc8c84f058fcd8832884c4a106",
+          "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+          "page_map": [
+            9
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p9:#/tables/0",
+          "page": 9,
+          "shape": [
+            5,
+            3
+          ],
+          "geometry_method": "granite_doclang_table_region_only"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 31,
+        "passage_range_citations_checked": 9,
+        "retrieval_records": 8,
+        "unique_citation_ids": 24,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "knee_prices",
+      "engine": "docling",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "selected_physical_pages": [
+        1,
+        2
+      ],
+      "citation_physical_pages": [
+        1,
+        2
+      ],
+      "records": 214,
+      "blocked_for_qa": 214,
+      "findings": {
+        "TABLE_VECTOR_TEXT_DISAGREEMENT": 2,
+        "TABLE_NATIVE_SUBROWS_RECOVERED": 1
+      },
+      "error_findings": [
+        {
+          "code": "TABLE_VECTOR_TEXT_DISAGREEMENT",
+          "element_ids": [
+            "p1:#/tables/0"
+          ],
+          "evidence": {
+            "model_shape": [
+              53,
+              13
+            ],
+            "source_shape": [
+              56,
+              14
+            ],
+            "reason": "exact_row_text_mismatch"
+          }
+        },
+        {
+          "code": "TABLE_VECTOR_TEXT_DISAGREEMENT",
+          "element_ids": [
+            "p2:#/tables/0"
+          ],
+          "evidence": {
+            "model_shape": [
+              62,
+              11
+            ],
+            "source_shape": [
+              78,
+              14
+            ],
+            "reason": "exact_row_text_mismatch"
+          }
+        }
+      ],
+      "native_documents": [
+        {
+          "id": "docling:c39c5ccc0233fd3c695f35f1ee09487e",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "466381638b12f49cb7894b71f32252d2248c3eada26469e9f78b85ef706319e5",
+          "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:b097076d8438bde0f29c1f49b9bbc741",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "4928cd40c25f68b73731fcea825bafe52c2efe486394fc45bf22bc034b0179b1",
+          "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+          "page_map": [
+            2
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p1:#/tables/0",
+          "page": 1,
+          "shape": [
+            53,
+            13
+          ],
+          "geometry_method": "native_text_row_alignment"
+        },
+        {
+          "id": "p2:#/tables/0",
+          "page": 2,
+          "shape": [
+            62,
+            11
+          ],
+          "geometry_method": "layout_model"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 1967,
+        "passage_range_citations_checked": 0,
+        "retrieval_records": 214,
+        "unique_citation_ids": 1369,
+        "blocked_records": 214,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "protocol_predict",
+      "engine": "docling",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "selected_physical_pages": [
+        1,
+        13
+      ],
+      "citation_physical_pages": [
+        1,
+        13
+      ],
+      "records": 3,
+      "blocked_for_qa": 0,
+      "findings": {
+        "BLACK_BANDS_REVIEW": 4,
+        "SECTION_CONTEXT_GAP": 1,
+        "HEADING_LEVEL_GAP": 2,
+        "VISUAL_CONTENT_UNVERIFIED": 1
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:02f001654ba131148fd843ea3d081fff",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "20432fbc9ac438cd62a0c4eef746547b2f6b89eb5efb43aecb543c779b59dd91",
+          "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:1d507f075c0da6e0e4cfd5f7f2fa2688",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "244a6693e8a8dfdcf6bfbc5a9de63a538eba306cfce8b6658a275e873c224657",
+          "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+          "page_map": [
+            13
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 28,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 3,
+        "unique_citation_ids": 17,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    },
+    {
+      "source": "fda_zipfix",
+      "engine": "docling",
+      "source_sha256": "b8d75972736b6d0c4ea872c8d5ae069da31ec023cf1467a3951dd28fa35f06b0",
+      "selected_physical_pages": [
+        1,
+        6
+      ],
+      "citation_physical_pages": [
+        1,
+        6
+      ],
+      "records": 17,
+      "blocked_for_qa": 0,
+      "findings": {
+        "FIGURE_TEXT_ISOLATED": 3,
+        "SECTION_CONTEXT_GAP": 1,
+        "VISUAL_CONTENT_UNVERIFIED": 2
+      },
+      "error_findings": [],
+      "native_documents": [
+        {
+          "id": "docling:ea20dc906800891109ec55f9cbfae74d",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "167a35188c1495ab6e3bff52c08f09bdcdfa45c799609c13efc07183b0b4ca27",
+          "source_sha256": "b8d75972736b6d0c4ea872c8d5ae069da31ec023cf1467a3951dd28fa35f06b0",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:257b19ca362b4b111179449086e795b1",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "e81376b89ee438a191549544f17af7300aff28c27e9a597206d180367ee71625",
+          "source_sha256": "b8d75972736b6d0c4ea872c8d5ae069da31ec023cf1467a3951dd28fa35f06b0",
+          "page_map": [
+            6
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "tables": [
+        {
+          "id": "p1:#/tables/0",
+          "page": 1,
+          "shape": [
+            13,
+            2
+          ],
+          "geometry_method": "layout_model"
+        }
+      ],
+      "repairs": [],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 55,
+        "passage_range_citations_checked": 17,
+        "retrieval_records": 17,
+        "unique_citation_ids": 44,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      }
+    }
+  ]
+}

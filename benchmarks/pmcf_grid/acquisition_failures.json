@@ -1,0 +1,7 @@
+[
+  {
+    "key": "stryker_doc",
+    "url": "https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-72RevD_1115.pdf",
+    "error": "Client error '404 Not Found' for url 'https://techweb.stryker.com/EU_Declaration_of_Conformity/DOC-72RevD_1115.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  }
+]

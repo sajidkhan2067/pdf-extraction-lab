@@ -4,7 +4,12 @@ This branch adds an experimental PDF engine to the v0.5.0 citation implementatio
 The standard Docling engine remains the default. The `0.6.0a2` update adds
 source-supported form headings, scoped risk gates and revised RAG passage packing.
 See [the measured changes](../benchmarks/structure_fixes/README.md).
-Application/export version is `0.6.0a2`;
+The `0.6.0a3` update resolves the remaining source-supported PMCF grid conflicts.
+It excludes unpainted/background edges, checks visible borders, and requires
+complete ordered row agreement before replacing geometry. Original model cells,
+native JSON and original page maps remain available. See [the measured public
+PDF checks and remaining failures](../benchmarks/pmcf_grid/README.md).
+Application/export version is `0.6.0a3`;
 canonical schema remains `2.3` and retrieval schema remains `retrieval-1.1`.
 
 ## Implemented behavior

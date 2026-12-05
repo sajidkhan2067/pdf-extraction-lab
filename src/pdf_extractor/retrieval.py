@@ -14,7 +14,7 @@ from . import chunking, pagination, passage_flows, risks
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.6.0a2"
+EXPORTER_VERSION = "0.6.0a3"
 
 
 @dataclass(frozen=True)
@@ -521,6 +521,8 @@ def build(result, config=None):
         for row_index, (values, references) in enumerate(
             zip(table.rows, table.row_cell_ids, strict=True)
         ):
+            if not any(value.strip() for value in values):
+                continue  # Empty physical rows remain in the canonical grid.
             evidence_by_col, elements = (
                 {},
                 [table.id, *table.fragment_ids, *[b.id for b in associated.values()]],
@@ -610,6 +612,19 @@ def build(result, config=None):
                         "columns_in_window": sorted(set(columns)),
                         "partial_columns": partial_columns,
                         "associated_items": associated_payload,
+                        "geometry_sources": [
+                            {
+                                "cell_id": ref,
+                                "fragment_id": owner[ref][0].id,
+                                "method": owner[ref][0].geometry_method,
+                                "parser_cell_ids": owner[ref][0]
+                                .geometry_evidence.get("cell_lineage", {})
+                                .get(ref, []),
+                                "verified": False,
+                            }
+                            for ref in dict.fromkeys(entry[0] for entry in evidence)
+                            if ref in owner and owner[ref][0].geometry_evidence
+                        ],
                         "form_evidence": [
                             fragment_index[f].form_evidence
                             for f in table.fragment_ids
@@ -738,6 +753,9 @@ def manifest(result, records):
         "vectors_generated": 0,
         "embedding_input": "retrieval.jsonl",
         "legacy_chunks_use": "diagnostics_and_compatibility",
+        "empty_table_rows_kept_in_canonical": sum(
+            not any(value.strip() for value in row) for table in result.tables for row in table.rows
+        ),
         "excluded_unverified_figure_block_ids": [
             b.id
             for b in result.blocks

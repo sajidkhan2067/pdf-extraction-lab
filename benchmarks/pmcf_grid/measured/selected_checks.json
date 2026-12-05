@@ -1,0 +1,481 @@
+{
+  "basis": "Manually transcribed selected facts from PDFium renderings of the pinned publisher originals. These are development checks, not a complete independent ground truth.",
+  "accuracy_claim": false,
+  "checks": [
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "shape",
+      "table": "p5:#/tables/1",
+      "shape": [
+        14,
+        1
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "shape",
+      "table": "p5:#/tables/2",
+      "shape": [
+        5,
+        1
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "Legal manufacturer name:"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "Product or trade name:"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "shape",
+      "table": "p5:#/tables/1",
+      "shape": [
+        14,
+        1
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "shape",
+      "table": "p5:#/tables/2",
+      "shape": [
+        5,
+        1
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "Legal manufacturer name:"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "pmcf_report",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "Product or trade name:"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "pmcf_plan",
+      "page": 5,
+      "kind": "shape",
+      "table": "p5:#/tables/0",
+      "shape": [
+        7,
+        4
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "pmcf_plan",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "Rev",
+        "Revision date",
+        "Description of change",
+        "Revised by"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "pmcf_plan",
+      "page": 5,
+      "kind": "blank_rows",
+      "table": "p5:#/tables/0",
+      "count": 2,
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "pmcf_plan",
+      "page": 5,
+      "kind": "shape",
+      "table": "p5:#/tables/0",
+      "shape": [
+        7,
+        4
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "pmcf_plan",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "Rev",
+        "Revision date",
+        "Description of change",
+        "Revised by"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "pmcf_plan",
+      "page": 5,
+      "kind": "blank_rows",
+      "table": "p5:#/tables/0",
+      "count": 2,
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "clinical_assessment",
+      "page": 7,
+      "kind": "unresolved_conflict_blocked",
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "clinical_assessment",
+      "page": 8,
+      "kind": "text",
+      "text": "Relevant clinical expertise:",
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "clinical_assessment",
+      "page": 7,
+      "kind": "unresolved_conflict_blocked",
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "clinical_assessment",
+      "page": 8,
+      "kind": "text",
+      "text": "Relevant clinical expertise:",
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "2.7mm",
+        "1.2mm"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "3.5mm",
+        "1.2mm"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "4.0mm",
+        "1.2mm"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "4.5mm",
+        "1.6mm"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "6.5mm",
+        "2.5mm"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "7.5mm",
+        "3.0mm"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "2.7mm",
+        "1.2mm"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "3.5mm",
+        "1.2mm"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "4.0mm",
+        "1.2mm"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "4.5mm",
+        "1.6mm"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "6.5mm",
+        "2.5mm"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "darco",
+      "page": 5,
+      "kind": "row",
+      "values": [
+        "7.5mm",
+        "3.0mm"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Randomized (ITT)",
+        "934",
+        "944"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Implant Attempt as Randomized",
+        "915",
+        "916"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Per Protocol (PP)",
+        "903",
+        "896"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Successful Implant as Randomized",
+        "903",
+        "885"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Randomized (ITT)",
+        "934",
+        "944"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Implant Attempt as Randomized",
+        "915",
+        "916"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Per Protocol (PP)",
+        "903",
+        "896"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "amulet_ifu",
+      "page": 9,
+      "kind": "row",
+      "values": [
+        "Successful Implant as Randomized",
+        "903",
+        "885"
+      ],
+      "engine": "granite",
+      "passed": true
+    },
+    {
+      "source": "knee_prices",
+      "page": 1,
+      "kind": "unresolved_conflict_blocked",
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "knee_prices",
+      "page": 2,
+      "kind": "unresolved_conflict_blocked",
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "protocol_predict",
+      "page": 13,
+      "kind": "text",
+      "text": "11) Subject has been diagnosed with cancer in the past 2 years",
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "protocol_predict",
+      "page": 13,
+      "kind": "no_native_grid_repair",
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "fda_zipfix",
+      "page": 1,
+      "kind": "row",
+      "values": [
+        "Date Prepared",
+        "May 24, 2011"
+      ],
+      "engine": "docling",
+      "passed": false
+    },
+    {
+      "source": "fda_zipfix",
+      "page": 1,
+      "kind": "row",
+      "values": [
+        "Device Class",
+        "2"
+      ],
+      "engine": "docling",
+      "passed": true
+    },
+    {
+      "source": "fda_zipfix",
+      "page": 6,
+      "kind": "text",
+      "text": "Synthes Sternal ZipFix\u2122 System",
+      "engine": "docling",
+      "passed": true
+    }
+  ],
+  "passed": 44,
+  "total": 45
+}

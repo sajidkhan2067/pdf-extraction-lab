@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "application_version": "0.6.0a3",
+  "scope": "Selected pages from eight original public PDFs. No whole-document, independent held-out, or answer-accuracy claim.",
+  "source_pdfs": 8,
+  "unique_selected_physical_pages": 12,
+  "page_conversions": 18,
+  "granite_500m_cpu_pages": 6,
+  "standard_docling_pages": 12,
+  "runs": 13,
+  "raw_predictions_identical_before_after": [
+    {
+      "source": "pmcf_report",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "pmcf_report",
+      "engine": "granite",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "pmcf_plan",
+      "engine": "granite",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "clinical_assessment",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "clinical_assessment",
+      "engine": "granite",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "darco",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "darco",
+      "engine": "granite",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "amulet_ifu",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "amulet_ifu",
+      "engine": "granite",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "knee_prices",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "protocol_predict",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    },
+    {
+      "source": "fda_zipfix",
+      "engine": "docling",
+      "raw_artifacts_and_original_page_map_identical": true
+    }
+  ],
+  "native_documents_checked": 18,
+  "native_item_references_checked": 2427,
+  "exact_passage_range_citations_checked": 129,
+  "citation_contract_failures": 0,
+  "repaired_tables": 7,
+  "software_tests": {
+    "passed": 255,
+    "skipped": 126,
+    "reason_for_skips": "Missing older corpus files or optional engines/assets in this recovered environment; skips are not passing checks."
+  },
+  "selected_source_contracts": {
+    "passed": 44,
+    "total": 45,
+    "failed": "FDA K110789 physical page 1: Date Prepared / May 24, 2011 is retained in raw cells but misclassified as column headers, not emitted as a date/value row."
+  },
+  "limitations": [
+    "Clinical assessment p7 and knee pricing p1/p2 retain blocking text/grid conflicts.",
+    "FDA date/header role error remains unblocked by existing automatic gates. Do not treat the generic PDF output as accuracy certified.",
+    "FDA handwriting/OCR artefacts remain in some extracted text.",
+    "Granite renders some clinical assessment page-8 form headings as plain text.",
+    "Printed labels are not guaranteed: Amulet physical page 9 visibly shows printed 5, but selected-page detection retains an unresolved candidate.",
+    "2B, CUDA, AWS and full-document inference are not tested in this update."
+  ]
+}

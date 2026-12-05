@@ -17,6 +17,13 @@ def tokens(text):
     return Counter(re.findall(r"\w+", unicodedata.normalize("NFKC", text).casefold()))
 
 
+def value_tokens(text):
+    """Protect digit-bearing IDs, signs, decimal marks and case-sensitive units."""
+    normalized = unicodedata.normalize("NFKC", text)
+    normalized = re.sub(r"(?<=\d)\s+(?=[^\W\d_]|[°%])", "", normalized)
+    return re.findall(r"\S*\d\S*", normalized)
+
+
 def bounds(block):
     return next((s.bbox for s in block.sources if s.bbox), (0, 0, 0, 0))
 
@@ -73,6 +80,7 @@ def restore_native(blocks, tables, pages):
             and not wrapped_word
             and not spacing_only
             and alnum(raw) == alnum(obj.raw_text)
+            and value_tokens(raw) == value_tokens(obj.raw_text)
             and raw != obj.raw_text
         ):
             if isinstance(obj, Block):

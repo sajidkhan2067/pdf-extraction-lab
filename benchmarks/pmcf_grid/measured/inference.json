@@ -1,0 +1,531 @@
+{
+  "scope": "Fresh local inference facts; selected pages, not full-document accuracy",
+  "application_version": "0.6.0a2",
+  "runs": [
+    {
+      "source": "pmcf_report",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "pages": [
+        5
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:d1296ade6a9ae5acf2c7d41c15d89fd4",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "c36940e6285f824f4ae1e4a77e9ec2975d732edc91deb556c9752b8b4fcef49c",
+          "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 18.672
+    },
+    {
+      "source": "pmcf_report",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+      "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+      "pages": [
+        5
+      ],
+      "engine": "granite",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:91f352e12ce8e36a8ba67f851798d6f1",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "dadda3e216a680a954e481e9a6ea7115a1648ef796885fadc36027c981457998",
+          "source_sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "5d3770559341114403bfcc2592dc1aab6feb0cc979ed151a2254441e60305302",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "6696dd0fcf3fb9ce9e913b8e9f446ebfa4afc8760675eeefeffab079ab44489a",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 88.27
+    },
+    {
+      "source": "pmcf_plan",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "pages": [
+        5
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:7f9eda0163ac723e6f53c65da9e065ba",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "8e9f9560885586f1f5cacd2cddaeaff733eaaccf061d2db9a59f5092aac1e96d",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 6.74
+    },
+    {
+      "source": "pmcf_plan",
+      "source_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+      "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+      "pages": [
+        5
+      ],
+      "engine": "granite",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:23fae278c934fa344d61d8aac814a73d",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "5c89604291b64595fdc531c6a82c863deeba3a1809b58b7499746bec59d12422",
+          "source_sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "5d3770559341114403bfcc2592dc1aab6feb0cc979ed151a2254441e60305302",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "6696dd0fcf3fb9ce9e913b8e9f446ebfa4afc8760675eeefeffab079ab44489a",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 71.19
+    },
+    {
+      "source": "clinical_assessment",
+      "source_url": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf",
+      "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+      "pages": [
+        7,
+        8
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:1cbccc6a818843b3c5004ffe71844315",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "e0b07aae233cfe3bc93267dd2e01f55f3aa0e9b09fa60cdf2405999863521337",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            7
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:4b125bf2857f3588a14148f721738723",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "7a7bf7e75aa816044863869692ba1c736b9d59986eb4478940d619837e50e3f4",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            8
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 5.788
+    },
+    {
+      "source": "clinical_assessment",
+      "source_url": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf",
+      "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+      "pages": [
+        7,
+        8
+      ],
+      "engine": "granite",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:9742f7ecd2374432744b840c1d912632",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "4f58e03f9521fbee8f8b196e2e7661ede6367a481000108ce818d9c582220124",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            7
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:11410adf324de28b15e515de6a17dd3c",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "4e87a76291f53dd7eb02d9e977c40a9dbbf620e9edb0976cce6574763c25e9ea",
+          "source_sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+          "page_map": [
+            8
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "5d3770559341114403bfcc2592dc1aab6feb0cc979ed151a2254441e60305302",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "6696dd0fcf3fb9ce9e913b8e9f446ebfa4afc8760675eeefeffab079ab44489a",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 214.006
+    },
+    {
+      "source": "darco",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "pages": [
+        5
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:7dbe266ccbe9504fe6e3212595dc467b",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "c8d527fdc8a4029e8dcd2e8dde79b3ad38c1fd664a730360bf97d6ad4ef06832",
+          "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 2.922
+    },
+    {
+      "source": "darco",
+      "source_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+      "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+      "pages": [
+        5
+      ],
+      "engine": "granite",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:b0e9435da699cf4df4d93bf2a5ec3edf",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "7fc89f9ff27ff704a1830bb9819b57f5caa3a33e038a3a48908ca19d76b36e09",
+          "source_sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+          "page_map": [
+            5
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "5d3770559341114403bfcc2592dc1aab6feb0cc979ed151a2254441e60305302",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "6696dd0fcf3fb9ce9e913b8e9f446ebfa4afc8760675eeefeffab079ab44489a",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 72.549
+    },
+    {
+      "source": "amulet_ifu",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+      "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+      "pages": [
+        9
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:807d432e5121d103b3f137897e196b87",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "b060c6c09d4d8543537cbe04e9b668ea18706fe0ce61581c63909f20fb750fcd",
+          "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+          "page_map": [
+            9
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 8.53
+    },
+    {
+      "source": "amulet_ifu",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+      "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+      "pages": [
+        9
+      ],
+      "engine": "granite",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:42226bee28373c762f17bf72d7ae3353",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "1120b8a3954871f45ead7736c8888882088fdabc8c84f058fcd8832884c4a106",
+          "source_sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+          "page_map": [
+            9
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "model": {
+        "adapter_version": "granite-v2-1",
+        "repo_id": "ibm-granite/granite-docling-v2-500m",
+        "artifacts_path": "/workspace/scratch/19b6de5a74da/pdf_extraction_lab/models/granite",
+        "model_sha256": "5d3770559341114403bfcc2592dc1aab6feb0cc979ed151a2254441e60305302",
+        "file_sha256": {
+          "chat_template.jinja": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+          "config.json": "95410800f2199a6df5b83199712888c8384690f658edc8b8014997a97371b4c9",
+          "generation_config.json": "a9841f04a9bdc454da2b014adabe9af0e2a8fa7b6a2672db28b61748628badc0",
+          "model.safetensors": "eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338",
+          "processor_config.json": "cf36736a8c0cdc9cb2e357f293747d8d777e7b96b01c952e5eb569834ef259cd",
+          "source_revision.json": "6696dd0fcf3fb9ce9e913b8e9f446ebfa4afc8760675eeefeffab079ab44489a",
+          "tokenizer.json": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461",
+          "tokenizer_config.json": "3dbc3e8ffeec5820216ad7dbcf2aadb9c39e2d532ddc95d561693435df444924"
+        },
+        "device": "cpu",
+        "fine_route": true,
+        "max_new_tokens": 8192,
+        "threads": 4,
+        "timeout": 1200.0,
+        "versions": {
+          "docling": "2.151.1",
+          "docling-core": "2.109.0",
+          "torch": "2.15.0+cpu",
+          "transformers": "5.26.0"
+        }
+      },
+      "wall_seconds": 196.388
+    },
+    {
+      "source": "knee_prices",
+      "source_url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+      "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+      "pages": [
+        1,
+        2
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:c39c5ccc0233fd3c695f35f1ee09487e",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "466381638b12f49cb7894b71f32252d2248c3eada26469e9f78b85ef706319e5",
+          "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:b097076d8438bde0f29c1f49b9bbc741",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "4928cd40c25f68b73731fcea825bafe52c2efe486394fc45bf22bc034b0179b1",
+          "source_sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+          "page_map": [
+            2
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 99.402
+    },
+    {
+      "source": "protocol_predict",
+      "source_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+      "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+      "pages": [
+        1,
+        13
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:02f001654ba131148fd843ea3d081fff",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "20432fbc9ac438cd62a0c4eef746547b2f6b89eb5efb43aecb543c779b59dd91",
+          "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:1d507f075c0da6e0e4cfd5f7f2fa2688",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "244a6693e8a8dfdcf6bfbc5a9de63a538eba306cfce8b6658a275e873c224657",
+          "source_sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+          "page_map": [
+            13
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 9.142
+    },
+    {
+      "source": "fda_zipfix",
+      "source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/K110789.pdf",
+      "source_sha256": "b8d75972736b6d0c4ea872c8d5ae069da31ec023cf1467a3951dd28fa35f06b0",
+      "pages": [
+        1,
+        6
+      ],
+      "engine": "docling",
+      "status": "completed",
+      "native_documents": [
+        {
+          "id": "docling:ea20dc906800891109ec55f9cbfae74d",
+          "engine": "docling",
+          "artifact": "raw/batch_0000.json",
+          "artifact_sha256": "167a35188c1495ab6e3bff52c08f09bdcdfa45c799609c13efc07183b0b4ca27",
+          "source_sha256": "b8d75972736b6d0c4ea872c8d5ae069da31ec023cf1467a3951dd28fa35f06b0",
+          "page_map": [
+            1
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        },
+        {
+          "id": "docling:257b19ca362b4b111179449086e795b1",
+          "engine": "docling",
+          "artifact": "raw/batch_0001.json",
+          "artifact_sha256": "e81376b89ee438a191549544f17af7300aff28c27e9a597206d180367ee71625",
+          "source_sha256": "b8d75972736b6d0c4ea872c8d5ae069da31ec023cf1467a3951dd28fa35f06b0",
+          "page_map": [
+            6
+          ],
+          "native_schema": "DoclingDocument",
+          "native_version": "1.12.0"
+        }
+      ],
+      "wall_seconds": 8.559
+    }
+  ]
+}

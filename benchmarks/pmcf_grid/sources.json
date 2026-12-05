@@ -1,0 +1,74 @@
+[
+  {
+    "key": "pmcf_report",
+    "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+    "final_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_8_guidance_pmcf_evaluation_report_en_0.pdf",
+    "path": "corpus/grid_public/pmcf_report.pdf",
+    "sha256": "3ea53b2ed18ff2f160c8501b3cb738ccd9876d233080a7b98de001e8bf2f3f21",
+    "pages": 10,
+    "synthetic": false
+  },
+  {
+    "key": "pmcf_plan",
+    "url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+    "final_url": "https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2020_7_guidance_pmcf_plan_template_en_0.pdf",
+    "path": "corpus/grid_public/pmcf_plan.pdf",
+    "sha256": "0ee38768ed9d2843018cb8d959b8bcefc9940560dfeb4046e920f792cf5d9f1e",
+    "pages": 12,
+    "synthetic": false
+  },
+  {
+    "key": "clinical_assessment",
+    "url": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf",
+    "final_url": "https://health.ec.europa.eu/document/download/02f50abc-91db-4ad9-b137-6ffedb690716_en?filename=md_2020-13-cea-report-template_en.pdf",
+    "path": "corpus/grid_public/clinical_assessment.pdf",
+    "sha256": "2f4250cf66857b3fed71446d41103bc56144b75b1df47f4a99a539f14bf38ec7",
+    "pages": 31,
+    "synthetic": false
+  },
+  {
+    "key": "fda_zipfix",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/K110789.pdf",
+    "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/K110789.pdf",
+    "path": "corpus/grid_public/fda_zipfix.pdf",
+    "sha256": "b8d75972736b6d0c4ea872c8d5ae069da31ec023cf1467a3951dd28fa35f06b0",
+    "pages": 6,
+    "synthetic": false
+  },
+  {
+    "key": "amulet_ifu",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+    "final_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200049C.pdf",
+    "path": "corpus/grid_public/amulet_ifu.pdf",
+    "sha256": "91c592b74067223bbde40735fb8b728978b0845aa5947d884713719d08bef85b",
+    "pages": 27,
+    "synthetic": false
+  },
+  {
+    "key": "darco",
+    "url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+    "final_url": "https://www.stryker.com/content/dam/stryker/foot-and-ankle/products/darco/resources/Darco-Headed-Cannulated-Screw-Operative-Technique.pdf",
+    "path": "corpus/grid_public/darco.pdf",
+    "sha256": "357f7e6b1cfed782cee108eeb885dabc27bdbcb61f04aa1eebf8189c05622573",
+    "pages": 8,
+    "synthetic": false
+  },
+  {
+    "key": "knee_prices",
+    "url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+    "final_url": "https://www.stryker.com/content/dam/stryker/in/legal/Knee%20final%20form%20VI%20dt.%2001.12.2023.pdf",
+    "path": "corpus/grid_public/knee_prices.pdf",
+    "sha256": "6e4e4c6f4590252d685b8efdfad82d7e5ea50b68abf79d9d8aa9c6e8d20f8c48",
+    "pages": 21,
+    "synthetic": false
+  },
+  {
+    "key": "protocol_predict",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+    "final_url": "https://cdn.clinicaltrials.gov/large-docs/01/NCT02169401/Prot_000.pdf",
+    "path": "corpus/grid_public/protocol_predict.pdf",
+    "sha256": "b4271ef45bed7f0df1c718e0890858edeb81f1c22e285de6cd7cc817e02e283f",
+    "pages": 28,
+    "synthetic": false
+  }
+]

@@ -39,6 +39,7 @@ Docling legacy-Word path.
 | Parser interface | `parsing` | Replaceable `Parser` protocol returning typed blocks and table fragments |
 | Relationship reconstruction | `layout`, `roles`, `tables` | Explicit parser order, geometric fallback, heading paths, visual roles and logical tables |
 | Source comparison | `source_grid`, `source_subrows`, `ocr`, `quality` | Evidence, conservative repairs and explicit findings |
+| Painted-grid evidence | `painted_rules`, `grid_alignment` | Actual painted rules, rendered border contrast, complete ordered row agreement and cell lineage |
 | Partial form recovery | `xfa` | XML-backed text with XPath references rather than invented page coordinates |
 | Page identity | `page_labels`, `pagination` | Explicit PDF metadata, printed-number observations, typed citation lookup and conflicts |
 | Retrieval records | `chunking` | Raw values, contextual metadata, source references and known-risk gate |
@@ -49,6 +50,16 @@ Docling legacy-Word path.
 Derived tables retain references to original cells. Supported cell repairs retain
 the original parser cells too. Strings and exact raw values remain available
 even when a readable Markdown or CSV representation simplifies their layout.
+
+The `0.6.0a3` grid projection filters white fills and large shading rectangles
+out of ruling-line candidates. It accepts a unique source grid only after
+complete nonempty rows agree, preserving signs, decimal marks, unit case and
+the separation of adjacent numbers. PDFium-rendered borders independently
+corroborate the geometry. The projection retains `parser_cells`, exact native
+artifacts, `geometry_evidence` and original physical-page identities. Conflicts
+remain blocking errors. Raster evidence is bounded to one page and 12 megapixels;
+cell validation has a 20,000-cell limit. These checks do not establish semantic
+correctness or certify the source text. See the [measured PMCF checks](benchmarks/pmcf_grid/README.md).
 
 Version 0.5 retains successful native Docling documents as immutable evidence
 with qualified IDs and original physical-page maps. `native.py` verifies these
