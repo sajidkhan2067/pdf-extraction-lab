@@ -1,6 +1,10 @@
 # PDF Extraction Lab
 
-The Docling citation branch (`0.5.1a3`) adds optional **DWG/DXF native annotation
+The Docling citation branch is now `0.5.2a1`. It adds native Excel cell inventories,
+scan-image wrappers and ZIP document batches. See the
+[multi-format validation and limitations](docs/MULTI_FORMAT_VALIDATION.md).
+
+The earlier `0.5.1a3` update adds optional **DWG/DXF native annotation
 extraction through a searchable text PDF**, with CAD layout/entity references.
 Drawing geometry is omitted. See [CAD setup, provenance and limitations](docs/CAD_TEXT_EXTRACTION.md)
 and the [public CAD checks](benchmarks/cad/README.md). The
@@ -14,11 +18,11 @@ an optional local ACadSharp bridge, native export checks, supported sheet text
 instances and explicit CAD table grids. Configure the bridge on the server to
 use that reader; legacy LibreDWG configuration remains available with its risks.
 
-Version 0.5.0. A modular Python extraction and review application. Upload a PDF, inspect text,
+A modular Python extraction and review application. Upload a document, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.
 
-The current evaluation uses **100 actual public MedTech PDFs**. No generated
+The historical PDF evaluation uses **100 actual public MedTech PDFs**. No generated
 PDF fixtures are used. These are public proxies for document diversity, not
 verified matches to your private set of approximately 100 templates.
 
@@ -61,9 +65,11 @@ docker compose up --build
 Docker files are provided but were not built in this environment. The Python
 service, browser interface and API were exercised directly.
 
-DOC and DOCX use Anydoc locally by default. Four original public Office files,
-including one legacy DOC, have end-to-end checks. The optional Docling legacy-DOC
-path still requires LibreOffice. English OCR is the default. Other scans need the matching
+DOC and DOCX use Anydoc locally by default. The latest public tests found missing
+visible content in a binary DOC form, so that path now retains body data with an
+explicit Q/A block. Export DOC to DOCX or a published PDF for a fuller pass;
+complex Word structures can still require a block. The optional Docling legacy-DOC
+path requires LibreOffice. English OCR is the default. Other scans need the matching
 Tesseract language packs. Original non-English text is retained without translation;
 language hints are approximate and are not a complete language classifier.
 

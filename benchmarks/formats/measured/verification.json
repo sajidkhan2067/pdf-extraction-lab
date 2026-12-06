@@ -1,0 +1,33 @@
+{
+  "application_version": "0.5.2a1",
+  "python_validation": {
+    "command": "PYTHONPATH=src:. python -m pytest -q",
+    "passed": 317,
+    "skipped": 124,
+    "seconds": 9.78,
+    "scope": "Controlled unit/API regressions and available repository fixtures. Skipped optional/corpus-dependent checks are not treated as passed public evaluation cases."
+  },
+  "static_checks": {
+    "ruff_check": "passed for src, tests, benchmarks and the CAD build script",
+    "ruff_format_check": "127 files already formatted",
+    "javascript": "node --check src/pdf_extractor/static/app.js passed",
+    "git_diff_check": "passed"
+  },
+  "public_evaluation": {
+    "original_inputs": 18,
+    "unexpected_failures": 0,
+    "legacy_xls": "explicit expected rejection",
+    "archive_pdf_scope": "4 selected physical pages out of 620",
+    "post_export_check": "Fresh parser predictions reassembled for native printed-label cell boxes and re-exported with current code; counts unchanged and citation contracts pass.",
+    "latest_workbook_guards": "Rechecked on all 22 public worksheet declarations"
+  },
+  "cad_regression": {
+    "original_dwg_files": 19,
+    "selected_external_facts": "52/52",
+    "native_annotations_preserved": 1058,
+    "eligible_native_annotations": 999,
+    "blocked_records_retained": 215,
+    "citation_contract_failures": 0
+  },
+  "limitations": "No universal accuracy or production qualification claim. Known Word omissions, scan disagreements, workbook formula/display/visibility uncertainty, grid overlaps and unsupported formats remain explicit."
+}

@@ -230,6 +230,7 @@ class Result(BaseModel):
     sha256: str
     options: dict[str, Any]
     source_derivation: dict[str, Any] = Field(default_factory=dict)
+    container_provenance: dict[str, Any] = Field(default_factory=dict)
     native_documents: list[NativeDocument] = Field(default_factory=list)
     pages: list[Page] = Field(default_factory=list)
     blocks: list[Block] = Field(default_factory=list)

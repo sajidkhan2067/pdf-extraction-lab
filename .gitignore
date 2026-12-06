@@ -32,3 +32,4 @@ results/medtech_cad/
 tmp/
 tools/CadTextBridge/bin/
 tools/CadTextBridge/obj/
+results/formats/

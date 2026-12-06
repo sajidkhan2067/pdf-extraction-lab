@@ -69,13 +69,17 @@ def main():
             vision_timeout_seconds=args.vision_timeout,
             pages=[int(x) for x in args.pages.split(",")] if args.pages else None,
         )
-        result = extract(
-            args.document,
-            args.output,
-            options,
-            lambda message, done, total: print(message, flush=True),
-        )
-        print(result.summary)
+
+        def progress(message, done, total):
+            print(message, flush=True)
+
+        if args.document.suffix.lower() == ".zip":
+            from .archives import extract as extract_archive
+
+            print(extract_archive(args.document, args.output, options, progress))
+        else:
+            result = extract(args.document, args.output, options, progress)
+            print(result.summary)
     elif args.command == "review-visual":
         import json
 

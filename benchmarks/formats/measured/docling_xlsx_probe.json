@@ -1,0 +1,134 @@
+{
+  "scope": "Same public originals parsed directly by Docling 2.151.1 before the native cell inventory. Counts show coverage differences, including formula cells with blank cached results, not a whole-document accuracy ranking.",
+  "runs": [
+    {
+      "key": "spreadsheet_0",
+      "source": {
+        "sheets": [
+          "README",
+          "Hazard Log",
+          "Risk Matrix"
+        ],
+        "populated": 434,
+        "formulas": 198,
+        "merged_ranges": 36,
+        "hidden_sheets": []
+      },
+      "blocks": 23,
+      "tables": 18,
+      "output_cells": 238,
+      "native_refs": [
+        "#/tables/0/data/table_cells/0",
+        "#/tables/0/data/table_cells/1"
+      ]
+    },
+    {
+      "key": "spreadsheet_2",
+      "source": {
+        "sheets": [
+          "README",
+          "FMEA",
+          "Scales"
+        ],
+        "populated": 410,
+        "formulas": 198,
+        "merged_ranges": 20,
+        "hidden_sheets": []
+      },
+      "blocks": 21,
+      "tables": 16,
+      "output_cells": 212,
+      "native_refs": [
+        "#/tables/0/data/table_cells/0",
+        "#/tables/0/data/table_cells/1"
+      ]
+    },
+    {
+      "key": "spreadsheet_4",
+      "source": {
+        "sheets": [
+          "Amendments",
+          "Equipment",
+          "Participants",
+          "Study Staff"
+        ],
+        "populated": 39,
+        "formulas": 0,
+        "merged_ranges": 0,
+        "hidden_sheets": []
+      },
+      "blocks": 6,
+      "tables": 6,
+      "output_cells": 39,
+      "native_refs": [
+        "#/tables/0/data/table_cells/0",
+        "#/tables/0/data/table_cells/1"
+      ]
+    },
+    {
+      "key": "spreadsheet_5",
+      "source": {
+        "sheets": [
+          "Section 1",
+          "Sections 2-12",
+          "Section 13 & Sign off"
+        ],
+        "populated": 793,
+        "formulas": 94,
+        "merged_ranges": 340,
+        "hidden_sheets": []
+      },
+      "blocks": 19,
+      "tables": 15,
+      "output_cells": 752,
+      "native_refs": [
+        "#/tables/0/data/table_cells/0",
+        "#/tables/1/data/table_cells/0"
+      ]
+    },
+    {
+      "key": "spreadsheet_6",
+      "source": {
+        "sheets": [
+          "Introduction",
+          "System Details",
+          "Risk Assessment",
+          "Drop Downs"
+        ],
+        "populated": 229,
+        "formulas": 197,
+        "merged_ranges": 0,
+        "hidden_sheets": []
+      },
+      "blocks": 5,
+      "tables": 5,
+      "output_cells": 32,
+      "native_refs": [
+        "#/tables/0/data/table_cells/0",
+        "#/tables/0/data/table_cells/1"
+      ]
+    },
+    {
+      "key": "mhra_attributes",
+      "source": {
+        "sheets": [
+          "Organisation Details",
+          "Importer Details",
+          "General Medical Device-AIMD-SPP",
+          "IVDs"
+        ],
+        "populated": 1251,
+        "formulas": 0,
+        "merged_ranges": 0,
+        "hidden_sheets": []
+      },
+      "blocks": 4,
+      "tables": 4,
+      "output_cells": 1251,
+      "native_refs": [
+        "#/tables/0/data/table_cells/0",
+        "#/tables/0/data/table_cells/1"
+      ]
+    }
+  ]
+}

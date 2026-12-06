@@ -33,7 +33,7 @@ def csv_text(table):
 
 
 def write(result, output):
-    if result.source_derivation:
+    if result.source_derivation.get("kind") == "cad_annotation_text_rendition":
         atomic(output / "cad_manifest.json", (output / "cad/manifest.json").read_text())
     from . import citations, native, retrieval
     from .pagination import citation
@@ -225,11 +225,18 @@ def write(result, output):
         }
         retained.update(c.raw_file for c in result.visual_candidates)
         retained.update(d.artifact for d in result.native_documents)
-        if result.source_derivation:
+        if result.source_derivation.get("kind") == "cad_annotation_text_rendition":
             retained.update({"source.pdf", "cad_manifest.json"})
             retained.update(
                 str(p.relative_to(output)) for p in (output / "cad").iterdir() if p.is_file()
             )
+        if result.source_derivation.get("kind") == "scan_image_pdf_wrapper":
+            retained.add("source.pdf")
+            retained.update(
+                str(p.relative_to(output)) for p in (output / "scan").iterdir() if p.is_file()
+            )
+        retained.add("raw/workbook.json")
+        retained.update(str(p.relative_to(output)) for p in (output / "raw").glob("original.*"))
         retained.update(
             str(p.relative_to(output)) for p in (output / "raw" / "assets").glob("*.bin")
         )

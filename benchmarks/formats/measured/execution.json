@@ -1,0 +1,822 @@
+{
+  "application_version": "0.5.2a1",
+  "accuracy_claim": false,
+  "scope": "Original public files only. The CMF ZIP has two large PDFs: only physical pages 1 and 2 of each are parsed in this evaluation, with full original page metadata retained. XML/XSD/XSL archive members are inventoried as unsupported; legacy XLS rejection is explicit. Corpus checks do not certify arbitrary documents.",
+  "runs": [
+    {
+      "source": "spreadsheet_0",
+      "source_sha256": "dcf6f63d0a855d56f90cd14728dcfdf8bf0d4e01ad92f5668a34c52f59b7c817",
+      "format": ".xlsx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 437,
+      "chunks": 437,
+      "records": 34,
+      "blocked_records": 18,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "WORKSHEET_NATIVE_PROVENANCE": 1,
+        "WORKSHEET_FORMULA_UNVERIFIED": 198
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 437,
+        "retrieval_records": 34,
+        "unique_citation_ids": 437,
+        "blocked_records": 18,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 434,
+      "selected_checks": [],
+      "workbook_preservation": {
+        "method": "independent_openpyxl_decoder_of_same_original",
+        "populated_cells_checked": 434,
+        "formula_cells_retained": 198,
+        "merged_ranges_retained": 36,
+        "mismatches": [],
+        "accuracy_measure": false
+      }
+    },
+    {
+      "source": "spreadsheet_2",
+      "source_sha256": "e8e35df0f0cdfb9d764a1ad9f3818bb88e897c41c240083f5994124cb56bf17f",
+      "format": ".xlsx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 413,
+      "chunks": 413,
+      "records": 30,
+      "blocked_records": 16,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "WORKSHEET_NATIVE_PROVENANCE": 1,
+        "WORKSHEET_DRAWINGS_UNEXTRACTED": 3,
+        "WORKSHEET_FORMULA_UNVERIFIED": 198
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 413,
+        "retrieval_records": 30,
+        "unique_citation_ids": 413,
+        "blocked_records": 16,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 410,
+      "selected_checks": [],
+      "workbook_preservation": {
+        "method": "independent_openpyxl_decoder_of_same_original",
+        "populated_cells_checked": 410,
+        "formula_cells_retained": 198,
+        "merged_ranges_retained": 20,
+        "mismatches": [],
+        "accuracy_measure": false
+      }
+    },
+    {
+      "source": "spreadsheet_4",
+      "source_sha256": "5fe31fd7aeb5c5b12e148173eeec301cd6e57de36b8424753e1a8a84a06d2171",
+      "format": ".xlsx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 43,
+      "chunks": 43,
+      "records": 4,
+      "blocked_records": 0,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "WORKSHEET_NATIVE_PROVENANCE": 1
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 43,
+        "retrieval_records": 4,
+        "unique_citation_ids": 43,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 39,
+      "selected_checks": [],
+      "workbook_preservation": {
+        "method": "independent_openpyxl_decoder_of_same_original",
+        "populated_cells_checked": 39,
+        "formula_cells_retained": 0,
+        "merged_ranges_retained": 0,
+        "mismatches": [],
+        "accuracy_measure": false
+      }
+    },
+    {
+      "source": "spreadsheet_5",
+      "source_sha256": "16b487223332ed466fddda364584051445ddf9ef658f91af7295f78e97b87793",
+      "format": ".xlsx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 798,
+      "chunks": 798,
+      "records": 185,
+      "blocked_records": 92,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "WORKSHEET_NATIVE_PROVENANCE": 1,
+        "WORKSHEET_DRAWINGS_UNEXTRACTED": 2,
+        "WORKSHEET_FORMULA_UNVERIFIED": 94
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 798,
+        "retrieval_records": 185,
+        "unique_citation_ids": 798,
+        "blocked_records": 92,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 795,
+      "selected_checks": [],
+      "workbook_preservation": {
+        "method": "independent_openpyxl_decoder_of_same_original",
+        "populated_cells_checked": 793,
+        "formula_cells_retained": 94,
+        "merged_ranges_retained": 340,
+        "mismatches": [],
+        "accuracy_measure": false
+      }
+    },
+    {
+      "source": "spreadsheet_6",
+      "source_sha256": "a7b9ca07a9e5104058e3213bd2e871cf2a58763d995ec3ab39dc7cd6431568ef",
+      "format": ".xlsx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 233,
+      "chunks": 233,
+      "records": 41,
+      "blocked_records": 36,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "WORKSHEET_NATIVE_PROVENANCE": 1,
+        "WORKSHEET_HIDDEN_CONTENT": 21,
+        "WORKSHEET_FORMULA_UNVERIFIED": 197
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 233,
+        "retrieval_records": 41,
+        "unique_citation_ids": 233,
+        "blocked_records": 36,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 229,
+      "selected_checks": [],
+      "workbook_preservation": {
+        "method": "independent_openpyxl_decoder_of_same_original",
+        "populated_cells_checked": 229,
+        "formula_cells_retained": 197,
+        "merged_ranges_retained": 0,
+        "mismatches": [],
+        "accuracy_measure": false
+      }
+    },
+    {
+      "source": "mhra_attributes",
+      "source_sha256": "a62b3adfeac4bb955d475dcffd2f97b3d6b7e987e80ef4edb6a1dca2326e7e41",
+      "format": ".xlsx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 1255,
+      "chunks": 1255,
+      "records": 14,
+      "blocked_records": 0,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "WORKSHEET_NATIVE_PROVENANCE": 1
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 1255,
+        "retrieval_records": 14,
+        "unique_citation_ids": 1255,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 1251,
+      "selected_checks": [],
+      "workbook_preservation": {
+        "method": "independent_openpyxl_decoder_of_same_original",
+        "populated_cells_checked": 1251,
+        "formula_cells_retained": 0,
+        "merged_ranges_retained": 0,
+        "mismatches": [],
+        "accuracy_measure": false
+      }
+    },
+    {
+      "source": "mir_schema_zip",
+      "source_sha256": "7f230641de8df5dae7af64dcd780e081ee7ccfe86a37a11cbcf59dacdc80c839",
+      "format": ".zip",
+      "status": "archive_inventory_completed",
+      "members": [
+        {
+          "index": 0,
+          "name": "incident_in_7.3.1.xsl",
+          "bytes": 11774,
+          "status": "unsupported",
+          "sha256": "f9614d964554cb50ba94fcf8b92d2ae83273e659b40726a5342fe06c3c531ffc"
+        },
+        {
+          "index": 1,
+          "name": "incident_out_7.3.1.xsl",
+          "bytes": 23831,
+          "status": "unsupported",
+          "sha256": "377a4653f7bcce620911fed510479b1585f44084f2406316344015e1624db2f5"
+        },
+        {
+          "index": 2,
+          "name": "incident-FinalNonRep-v7.3.1.xsd",
+          "bytes": 65415,
+          "status": "unsupported",
+          "sha256": "de74292cb397b5f40295a000c48bdabc786e9e8a24de5819105d0d7816f62b75"
+        },
+        {
+          "index": 3,
+          "name": "incident-FinalRep-v7.3.1.xsd",
+          "bytes": 65331,
+          "status": "unsupported",
+          "sha256": "b2394adf8cfe67cde2e5ee3c8c828c88f7c877cefecc13f51dc2d20ed4a7e158"
+        },
+        {
+          "index": 4,
+          "name": "incident-Followup-v7.3.1.xsd",
+          "bytes": 65352,
+          "status": "unsupported",
+          "sha256": "9a1f67504dce36c16930df6d72932c7799de6410c38c480184acdaedfed05dc4"
+        },
+        {
+          "index": 5,
+          "name": "incident-InitialFinal-v7.3.1.xsd",
+          "bytes": 65369,
+          "status": "unsupported",
+          "sha256": "4006937ef791c3a0ff4dacb2c27eb8b9265171b7958389a1198a9ed2d5e8d55c"
+        },
+        {
+          "index": 6,
+          "name": "incident-Initial-v7.3.1.xsd",
+          "bytes": 65350,
+          "status": "unsupported",
+          "sha256": "9eb0dc128520f7000fb5f61eeb41b88fed8631b531ffdf3db4c9d05ab30a24a9"
+        },
+        {
+          "index": 7,
+          "name": "incident-PDFgeneric-v7.3.1.xsd",
+          "bytes": 65176,
+          "status": "unsupported",
+          "sha256": "9c67d848f7d6ea71821d985e07bcd3e6b881215231625fd11682385a73325c29"
+        }
+      ],
+      "child_evaluations": []
+    },
+    {
+      "source": "hc_ita",
+      "source_sha256": "fc47de7b3ed6d263f55f1c1bc678b853d576cd1a41f826f521e033c3f1cff0af",
+      "format": ".docx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 36,
+      "chunks": 131,
+      "records": 92,
+      "blocked_records": 0,
+      "tables": 13,
+      "rows": 86,
+      "findings": {
+        "OFFICE_HEADING_INFERRED": 7,
+        "OFFICE_NATIVE_PROVENANCE": 1,
+        "TABLE_HEADERS_UNKNOWN": 11,
+        "VISUAL_CONTENT_UNVERIFIED": 1
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 14,
+        "retrieval_records": 92,
+        "unique_citation_ids": 128,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 139,
+      "selected_checks": []
+    },
+    {
+      "source": "serious_breach",
+      "source_sha256": "b685af503e01bfdefa37fba6c1cdcc4e36828837a233d8ab90d74da2128f1985",
+      "format": ".doc",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 3,
+      "chunks": 56,
+      "records": 41,
+      "blocked_records": 41,
+      "tables": 3,
+      "rows": 41,
+      "findings": {
+        "OFFICE_NATIVE_PROVENANCE": 1,
+        "LEGACY_DOC_VISIBLE_CONTENT_UNVERIFIED": 1,
+        "TABLE_HEADERS_UNKNOWN": 3
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 0,
+        "retrieval_records": 41,
+        "unique_citation_ids": 56,
+        "blocked_records": 41,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 74,
+      "selected_checks": []
+    },
+    {
+      "source": "device_reporting",
+      "source_sha256": "afbec4f8e94a6cfccd45ab5dd482dfa6aa808c3152f680f1de500ce733b0792d",
+      "format": ".docx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 12,
+      "chunks": 29,
+      "records": 8,
+      "blocked_records": 8,
+      "tables": 1,
+      "rows": 8,
+      "findings": {
+        "OFFICE_NATIVE_PROVENANCE": 1,
+        "OFFICE_COMPLEX_CONTENT": 1,
+        "TABLE_HEADERS_UNKNOWN": 1
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 2,
+        "retrieval_records": 8,
+        "unique_citation_ids": 29,
+        "blocked_records": 8,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 29,
+      "selected_checks": []
+    },
+    {
+      "source": "nhs_letter_templates",
+      "source_sha256": "3f566654424dfe46d3622ee1ae2bce173fb9e793f39b1cf05a17bde596e49ac7",
+      "format": ".zip",
+      "status": "archive_inventory_completed",
+      "members": [
+        {
+          "index": 0,
+          "name": "WordLetterTemplates.xml",
+          "bytes": 3568136,
+          "status": "unsupported",
+          "sha256": "5e04d5b9437f54c94ef25cd065817a923e51fd70efdcd456e5ca1b760d9857db"
+        }
+      ],
+      "child_evaluations": []
+    },
+    {
+      "source": "tesseract_phototest",
+      "source_sha256": "d2241a1eb6d6cd2eb6544b8e228c2862c852b7467d16ed636caa32179b780692",
+      "format": ".tif",
+      "status": "completed",
+      "pages_total": 1,
+      "pages_processed": 1,
+      "blocks": 2,
+      "chunks": 2,
+      "records": 1,
+      "blocked_records": 0,
+      "tables": 0,
+      "rows": 0,
+      "findings": {},
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 2,
+        "passage_range_citations_checked": 2,
+        "retrieval_records": 1,
+        "unique_citation_ids": 2,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 0,
+      "selected_checks": [],
+      "published_transcript": {
+        "ground_truth_sha256": "76ef157baeb6ab275b7d90f310477a8060d5822aea2b2e05d480f459b016a6ed",
+        "whitespace_normalized_exact_match": true,
+        "expected_characters": 284,
+        "observed_characters": 284
+      }
+    },
+    {
+      "source": "fda_k080204",
+      "source_sha256": "2e707e9a175e780d3d8f4ed7181fb20546a7e1842651582be781a5b5beb94c8e",
+      "format": ".pdf",
+      "status": "completed",
+      "pages_total": 5,
+      "pages_processed": 5,
+      "blocks": 128,
+      "chunks": 106,
+      "records": 25,
+      "blocked_records": 24,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "NATIVE_OCR_NUMERIC_DISAGREEMENT": 4,
+        "FIGURE_TEXT_ISOLATED": 16,
+        "HEADING_LEVEL_GAP": 2,
+        "VISUAL_CONTENT_UNVERIFIED": 8
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 130,
+        "passage_range_citations_checked": 108,
+        "retrieval_records": 25,
+        "unique_citation_ids": 108,
+        "blocked_records": 24,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 0,
+      "selected_checks": [
+        {
+          "source": "fda_k080204",
+          "page": 1,
+          "text": "23 January, 2008",
+          "passed": true,
+          "eligible_for_qa": false,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "fda_k080204",
+          "page": 1,
+          "text": "Gary Baker, MS RAC",
+          "passed": true,
+          "eligible_for_qa": false,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "fda_k080204",
+          "page": 1,
+          "text": "K981996",
+          "passed": true,
+          "eligible_for_qa": false,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "fda_k080204",
+          "page": 1,
+          "text": "K023546",
+          "passed": true,
+          "eligible_for_qa": false,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "fda_k080204",
+          "page": 1,
+          "text": "K042757",
+          "passed": true,
+          "eligible_for_qa": false,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "fda_k080204",
+          "page": 1,
+          "text": "single-use device intended for use with bone cement",
+          "passed": true,
+          "eligible_for_qa": false,
+          "cited_pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "source": "jj_acclarent_excel",
+      "source_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "format": ".xlsx",
+      "status": "completed",
+      "pages_total": 0,
+      "pages_processed": 0,
+      "blocks": 579,
+      "chunks": 579,
+      "records": 7,
+      "blocked_records": 1,
+      "tables": 0,
+      "rows": 0,
+      "findings": {
+        "WORKSHEET_NATIVE_PROVENANCE": 1,
+        "WORKSHEET_DRAWINGS_UNEXTRACTED": 1
+      },
+      "citation_contract": {
+        "native_documents": 0,
+        "native_item_references_checked": 0,
+        "passage_range_citations_checked": 579,
+        "retrieval_records": 7,
+        "unique_citation_ids": 579,
+        "blocked_records": 1,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 578,
+      "selected_checks": [],
+      "workbook_preservation": {
+        "method": "independent_openpyxl_decoder_of_same_original",
+        "populated_cells_checked": 578,
+        "formula_cells_retained": 0,
+        "merged_ranges_retained": 9,
+        "mismatches": [],
+        "accuracy_measure": false
+      }
+    },
+    {
+      "source": "jj_acclarent_print",
+      "source_sha256": "088b75828004cdf98616033ef76f3c4a7a4aadb5bdbefefba50bc427713e0fc1",
+      "format": ".pdf",
+      "status": "completed",
+      "pages_total": 6,
+      "pages_processed": 6,
+      "blocks": 20,
+      "chunks": 691,
+      "records": 118,
+      "blocked_records": 1,
+      "tables": 1,
+      "rows": 114,
+      "findings": {
+        "FIGURE_TEXT_ISOLATED": 4,
+        "SOURCE_GLYPHS_RESTORED": 2,
+        "BARCODE_READABLE_TEXT_RESTORED": 3,
+        "TABLE_VECTOR_GRID_RECONCILED": 1,
+        "TABLE_CONTINUATION_INFERRED": 5,
+        "TABLE_JOIN_REVIEW": 5,
+        "VISUAL_CONTENT_UNVERIFIED": 1
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 956,
+        "passage_range_citations_checked": 7,
+        "retrieval_records": 118,
+        "unique_citation_ids": 727,
+        "blocked_records": 1,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 0,
+      "selected_checks": [
+        {
+          "source": "jj_acclarent_print",
+          "page": 1,
+          "text": "10705031135659",
+          "row_key": "CYE002",
+          "passed": true,
+          "eligible_for_qa": true,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "jj_acclarent_print",
+          "page": 1,
+          "text": "10705031135666",
+          "row_key": "CYE002R",
+          "passed": true,
+          "eligible_for_qa": true,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "jj_acclarent_print",
+          "page": 1,
+          "text": "10705031200258",
+          "row_key": "BC0516RU",
+          "passed": true,
+          "eligible_for_qa": true,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "jj_acclarent_print",
+          "page": 1,
+          "text": "10705031200272",
+          "row_key": "BC0616RU",
+          "passed": true,
+          "eligible_for_qa": true,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "jj_acclarent_print",
+          "page": 1,
+          "text": "20705031465586",
+          "row_key": "PVT0616LZ",
+          "passed": true,
+          "eligible_for_qa": true,
+          "cited_pages": [
+            1
+          ]
+        },
+        {
+          "source": "jj_acclarent_print",
+          "page": 1,
+          "text": "20705031464220",
+          "row_key": "TDP0705Z",
+          "passed": true,
+          "eligible_for_qa": true,
+          "cited_pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "source": "jj_cmf_archive",
+      "source_sha256": "9847b9d032946b3e4317cb72438ab9cf94817d8e38f2c2dbaa33bec0ee871c6b",
+      "format": ".zip",
+      "status": "archive_inventory_completed",
+      "members": [
+        {
+          "index": 0,
+          "name": "CMF-0.pdf",
+          "bytes": 6942630,
+          "status": "complete",
+          "sha256": "ee0488cb2b34a2409c4590cda22860cf5c31b59929c03ac5d7b13a3bde8dd1d7"
+        },
+        {
+          "index": 1,
+          "name": "CMF-1.pdf",
+          "bytes": 4649756,
+          "status": "complete",
+          "sha256": "3e977c4168755e73cd6021c8e551483554d753eae25323ae60621134125fa2bf"
+        }
+      ],
+      "child_evaluations": [
+        {
+          "member": "CMF-0.pdf",
+          "status": "completed",
+          "pages_total": 401,
+          "pages_processed": 2,
+          "blocks": 12,
+          "chunks": 234,
+          "records": 41,
+          "blocked_records": 1,
+          "tables": 1,
+          "rows": 38,
+          "findings": {
+            "FIGURE_TEXT_ISOLATED": 4,
+            "SOURCE_GLYPHS_RESTORED": 1,
+            "BARCODE_READABLE_TEXT_RESTORED": 2,
+            "TABLE_CONTINUATION_INFERRED": 1,
+            "TABLE_JOIN_REVIEW": 1,
+            "VISUAL_CONTENT_UNVERIFIED": 1
+          },
+          "citation_contract": {
+            "native_documents": 1,
+            "native_item_references_checked": 466,
+            "passage_range_citations_checked": 6,
+            "retrieval_records": 41,
+            "unique_citation_ids": 246,
+            "blocked_records": 1,
+            "native_artifacts_and_identity_verified": true,
+            "invented_id_rejected": true,
+            "failures": []
+          },
+          "additional_native_locations_checked": 0,
+          "selected_checks": []
+        },
+        {
+          "member": "CMF-1.pdf",
+          "status": "completed",
+          "pages_total": 219,
+          "pages_processed": 2,
+          "blocks": 12,
+          "chunks": 235,
+          "records": 42,
+          "blocked_records": 1,
+          "tables": 1,
+          "rows": 38,
+          "findings": {
+            "FIGURE_TEXT_ISOLATED": 4,
+            "SOURCE_GLYPHS_RESTORED": 5,
+            "BARCODE_READABLE_TEXT_RESTORED": 2,
+            "TABLE_CONTINUATION_INFERRED": 1,
+            "TABLE_JOIN_REVIEW": 1,
+            "VISUAL_CONTENT_UNVERIFIED": 1
+          },
+          "citation_contract": {
+            "native_documents": 1,
+            "native_item_references_checked": 473,
+            "passage_range_citations_checked": 7,
+            "retrieval_records": 42,
+            "unique_citation_ids": 247,
+            "blocked_records": 1,
+            "native_artifacts_and_identity_verified": true,
+            "invented_id_rejected": true,
+            "failures": []
+          },
+          "additional_native_locations_checked": 0,
+          "selected_checks": []
+        }
+      ]
+    },
+    {
+      "source": "nhs_excel_risk_print",
+      "source_sha256": "d6bf4ff34174d38cbe783dd262d0465267bb8a0974968231897605bbca67428a",
+      "format": ".pdf",
+      "status": "completed",
+      "pages_total": 8,
+      "pages_processed": 8,
+      "blocks": 316,
+      "chunks": 802,
+      "records": 45,
+      "blocked_records": 11,
+      "tables": 8,
+      "rows": 37,
+      "findings": {
+        "FIGURE_TEXT_ISOLATED": 291,
+        "SOURCE_GLYPHS_RESTORED": 21,
+        "OVERLAPPING_CELLS": 2,
+        "POSSIBLE_TABLE_CONTINUATION": 2,
+        "VISUAL_CONTENT_UNVERIFIED": 1
+      },
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 952,
+        "passage_range_citations_checked": 288,
+        "retrieval_records": 45,
+        "unique_citation_ids": 935,
+        "blocked_records": 11,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "additional_native_locations_checked": 0,
+      "selected_checks": []
+    },
+    {
+      "source": "who_solar_calculator",
+      "source_sha256": "17bef3eba1a0eed4354adf1e3eb26b37cd98db78fcc5d17ce193c70f7955be0f",
+      "format": ".xls",
+      "status": "expected_unsupported",
+      "error": "ValueError: UNSUPPORTED_FORMAT: Upload PDF, DOC, DOCX, XLSX, XLSM, a scan image, DWG, DXF or ZIP. Legacy XLS needs an XLSX/PDF export; other CAD formats need an approved export."
+    }
+  ],
+  "export_verification": "Latest source-box and export checks reassembled the retained fresh parser predictions for the printed-label report and two archive PDFs. No model inference was repeated for those checks; other fresh results were re-exported unchanged."
+}

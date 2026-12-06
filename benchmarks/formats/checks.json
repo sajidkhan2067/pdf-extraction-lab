@@ -1,0 +1,17 @@
+{
+  "notice": "Selected facts visually transcribed from the specified public PDF page. These do not cover every glyph, table cell or page. Paired workbook comparisons are separate preservation evidence.",
+  "checks": [
+    {"source":"fda_k080204","page":1,"text":"23 January, 2008"},
+    {"source":"fda_k080204","page":1,"text":"Gary Baker, MS RAC"},
+    {"source":"fda_k080204","page":1,"text":"K981996"},
+    {"source":"fda_k080204","page":1,"text":"K023546"},
+    {"source":"fda_k080204","page":1,"text":"K042757"},
+    {"source":"fda_k080204","page":1,"text":"single-use device intended for use with bone cement"},
+    {"source":"jj_acclarent_print","page":1,"text":"10705031135659","row_key":"CYE002"},
+    {"source":"jj_acclarent_print","page":1,"text":"10705031135666","row_key":"CYE002R"},
+    {"source":"jj_acclarent_print","page":1,"text":"10705031200258","row_key":"BC0516RU"},
+    {"source":"jj_acclarent_print","page":1,"text":"10705031200272","row_key":"BC0616RU"},
+    {"source":"jj_acclarent_print","page":1,"text":"20705031465586","row_key":"PVT0616LZ"},
+    {"source":"jj_acclarent_print","page":1,"text":"20705031464220","row_key":"TDP0705Z"}
+  ]
+}

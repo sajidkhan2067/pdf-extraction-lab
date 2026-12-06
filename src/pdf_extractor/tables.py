@@ -3,6 +3,8 @@
 import re
 from copy import deepcopy
 
+from .gtin import continuation as gtin_continuation
+from .gtin import key_column as gtin_key_column
 from .layout import bounds, canonical
 from .models import Finding, LogicalTable
 
@@ -219,9 +221,16 @@ def _boundary(a, b, blocks, pages):
         ]
 
     before, after = body(a.page), body(b.page)
-    if not before or not after or before[-1].id != a.id or after[0].id != b.id:
+    if (
+        not before
+        or not after
+        or max(before, key=lambda item: bounds(item)[3]).id != a.id
+        or min(after, key=lambda item: bounds(item)[1]).id != b.id
+    ):
         return False
     pattern = re.compile(r"^(.*?)(\d+)(?:\((\d+)\))?$")
+    if gtin_key_column(a.headers) is not None:
+        return gtin_continuation(a, b)
     x, y = pattern.fullmatch(a.rows[-1][0].strip()), pattern.fullmatch(b.rows[0][0].strip())
     return bool(
         x and y and x[1] == y[1] and (int(x[2]), int(x[3] or 0)) < (int(y[2]), int(y[3] or 0))
@@ -257,7 +266,7 @@ def assemble(fragments, blocks, pages):
                 findings.append(
                     Finding(
                         code="TABLE_CONTINUATION_INFERRED",
-                        message="Aligned boundary fragments and increasing row keys support a tentative continuation. The boundary-chain identity is inferred, not printed.",
+                        message="Aligned boundary fragments with increasing row keys or distinct valid GTINs support a tentative continuation. The boundary-chain identity is inferred, not printed.",
                         element_ids=[prior.id, fragment.id],
                     )
                 )

@@ -14,7 +14,7 @@ from . import chunking, pagination
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.5.1a3"
+EXPORTER_VERSION = "0.5.2a1"
 
 
 @dataclass(frozen=True)
@@ -77,6 +77,7 @@ def generation(result):
             "exporter_version": EXPORTER_VERSION,
             "source": result.sha256,
             "source_derivation": result.source_derivation,
+            "container_provenance": result.container_provenance,
             "title": result.title,
             "native_documents": [d.model_dump(mode="json") for d in result.native_documents],
             "pages": [(p.page, p.status, p.label, p.numbering.model_dump()) for p in result.pages],
@@ -105,10 +106,12 @@ def generation(result):
     )[:32]
 
 
-def row_windows(headers, values, budget, overlap):
+def row_windows(headers, values, budget, overlap, selected_columns=None):
     """Pack named fields, repeating the field label when a cell is split."""
     windows, text, columns, partial_columns = [], [], [], set()
     for col, value in enumerate(values):
+        if selected_columns is not None and col not in selected_columns:
+            continue
         label = headers[col] + ": "
         portions = list(split_text(value, max(64, budget - len(label)), overlap)) or [""]
         if len(portions) > 1:
@@ -311,7 +314,27 @@ def build(result, config=None):
             )
             if not source.bbox and source.page:
                 ref["resolution"] = "page"
-            if result.source_derivation:
+            if result.container_provenance:
+                ref["container_provenance"] = result.container_provenance
+            block = block_index.get(element_id)
+            if block and block.attributes.get("worksheet") is not None:
+                cell = block.attributes.get("worksheet_cell", {})
+                ref.update(
+                    worksheet=block.attributes["worksheet"],
+                    worksheet_cell=cell.get("address"),
+                    display=f"Worksheet {block.attributes['worksheet']}"
+                    + (f", cell {cell['address']}" if cell else ""),
+                )
+                if cell and not config.metadata_only:
+                    ref["quote_kind"] = "native_cell_inventory_unverified"
+            if result.source_derivation.get("kind") == "scan_image_pdf_wrapper":
+                ref.update(
+                    page_reference_kind="image_frame_pdf_wrapper",
+                    rendition_sha256=result.source_derivation["rendition_sha256"],
+                    image_frame=source.page,
+                    display=f"Image frame {source.page} (PDF wrapper page {source.page})",
+                )
+            if result.source_derivation.get("kind") == "cad_annotation_text_rendition":
                 block = block_index.get(element_id)
                 ref.update(
                     page_reference_kind=result.source_derivation["page_reference_kind"],
@@ -388,6 +411,7 @@ def build(result, config=None):
             )[:40],
             "document_id": result.document_id,
             "document_sha256": result.sha256,
+            "container_provenance": result.container_provenance,
             "source_derivation": {
                 k: v
                 for k, v in result.source_derivation.items()
@@ -452,6 +476,17 @@ def build(result, config=None):
                 }
                 for b in cad_items
             ]
+        if not config.metadata_only:
+            worksheet_items = [
+                block_index[e]
+                for e in elements
+                if e in block_index and block_index[e].attributes.get("worksheet_cell")
+            ]
+            if worksheet_items:
+                record["payload"]["worksheet_cells"] = [
+                    {"worksheet": b.attributes["worksheet"], **b.attributes["worksheet_cell"]}
+                    for b in worksheet_items
+                ]
         records.append(record)
 
     buffer = []
@@ -525,7 +560,7 @@ def build(result, config=None):
         )
 
     def emit_table(table):
-        if not table.rows:
+        if not table.rows or not any(value.strip() for row in table.rows for value in row):
             empty_table(
                 table, [fragment_index[f] for f in table.fragment_ids if f in fragment_index]
             )
@@ -576,6 +611,8 @@ def build(result, config=None):
         for row_index, (values, references) in enumerate(
             zip(table.rows, table.row_cell_ids, strict=True)
         ):
+            if not any(value.strip() for value in values):
+                continue
             evidence_by_col, elements = (
                 {},
                 [table.id, *table.fragment_ids, *[b.id for b in associated.values()]],
@@ -624,7 +661,11 @@ def build(result, config=None):
                 f"Row: {row_key}\n" if row_key else f"Logical row position: {row_index + 1}\n"
             )
             portions, partial_columns = row_windows(
-                table.headers, values, max(64, budget - len(anchor)), overlap
+                table.headers,
+                values,
+                max(64, budget - len(anchor)),
+                overlap,
+                selected_columns=_office_form_columns(table, fragment_index, values, references),
             )
             retain_values = len(json.dumps(values, ensure_ascii=False)) <= config.max_chars * 2
             for part, (portion, columns) in enumerate(portions):
@@ -715,6 +756,9 @@ def build(result, config=None):
                 or block.attributes.get("processing_mode", "content")
                 != prior.attributes.get("processing_mode", "content")
                 or _group_path(block) != _group_path(prior)
+                or block.attributes.get("worksheet") != prior.attributes.get("worksheet")
+                or bool(risk_index.get(block.id, {}).get("blocked"))
+                != bool(risk_index.get(prior.id, {}).get("blocked"))
             ):
                 flush()
         for start, end in split_spans(block.raw_text, budget, overlap):
@@ -733,6 +777,22 @@ def _group_path(block):
         for a in native.get("ancestors", [])
         if a["ref"].startswith("#/groups/")
     )
+
+
+def _office_form_columns(table, fragments, values, references):
+    """Merged Word form origins appear once; canonical grids retain every span."""
+    if not all(
+        fragments[f].geometry_method == "native_office_ast" and not fragments[f].header_depth
+        for f in table.fragment_ids
+    ):
+        return None
+    seen, columns = set(), set()
+    for col, (value, refs) in enumerate(zip(values, references, strict=True)):
+        key = tuple(refs)
+        if value.strip() and (not key or key not in seen):
+            columns.add(col)
+            seen.add(key)
+    return columns
 
 
 def manifest(result, records):

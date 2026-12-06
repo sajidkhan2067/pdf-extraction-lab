@@ -270,6 +270,14 @@ def parse(path: Path, output: Path):
     for finding in package_findings:
         finding.element_ids = [b.id for b in blocks]
     findings.extend(package_findings)
+    if path.suffix.lower() == ".doc":
+        findings.append(
+            Finding(
+                code="LEGACY_DOC_VISIBLE_CONTENT_UNVERIFIED",
+                severity="error",
+                message="The binary DOC adapter retains body text and tables but may omit headers, footers and floating text. Public testing found a missing form title. Export the original to DOCX or a published PDF for a fuller pass; this native DOC result is blocked from automatic Q/A.",
+            )
+        )
     blocks.extend(supplemental)
     for asset in data.get("assets", []):
         # Decode only images to a safe, local PNG; other payloads remain opaque.

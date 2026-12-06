@@ -257,3 +257,22 @@ a live AWS collection. Records and configuration examples are in
 - [AWS vector collections, including Classic and NextGen](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-vector-search.html)
 - [AWS Serverless client guidance](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-clients.html)
 - [OpenSearch object fields and disabled parsing](https://docs.opensearch.org/latest/mappings/supported-field-types/object/)
+# Multi-format update in 0.5.2a1
+
+The strict mapping adds `container_provenance` as a retained, non-indexed object.
+Update an existing index mapping before ingesting these records. Archive
+members remain separate documents and retain both their own hash and the parent
+archive/member identity in records and citations. A ZIP is not one merged chunk.
+
+Worksheet citations use `worksheet`, `worksheet_cell` and `native_ref`, with no
+invented physical page. Raw cell strings, formats, formulas and unverified caches
+are under `payload.worksheet_cells`. Scan wrappers use
+`page_reference_kind="image_frame_pdf_wrapper"` and a source image frame number.
+Check `source_derivation.kind` explicitly; a nonempty derivation is no longer
+necessarily CAD. The existing citation resolver returns the correct display.
+
+Re-extract and re-embed upgraded files. Formula/hidden/uncertain display cells,
+known Word omissions, scan disagreements and unresolved grid conflicts can be
+blocked. Document-level errors block both chunks and retrieval records. Citation
+validity and record eligibility do not certify content or answer entailment.
+See [measured format coverage and limits](MULTI_FORMAT_VALIDATION.md).

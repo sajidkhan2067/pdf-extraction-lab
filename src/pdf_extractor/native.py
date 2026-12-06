@@ -77,5 +77,5 @@ def manifest(result, root):
         "document_sha256": result.sha256,
         "source_derivation": result.source_derivation,
         "documents": entries,
-        "notice": "Native parser documents are immutable evidence. Derived corrections and section/table links remain separate and unverified. For CAD, page maps refer to generated annotation PDF pages described by source_derivation; otherwise they use original physical PDF positions.",
+        "notice": "Native parser documents are immutable evidence. Derived corrections and section/table links remain separate and unverified. CAD maps refer to generated annotation pages, scan wrappers to source image frames, and direct PDFs to original physical pages. Inspect source_derivation; native Office locations do not imply pagination.",
     }

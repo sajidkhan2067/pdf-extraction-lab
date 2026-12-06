@@ -16,6 +16,7 @@ BLOCKING_CODES = frozenset(
         "TABLE_NATIVE_SUBROWS_RECOVERED",
         "CALLOUT_SECTION_SCOPE_UNVERIFIED",
         "EXTRACTED_CHARACTER_UNCERTAIN",
+        "TABLE_VECTOR_TEXT_DISAGREEMENT",
     }
 )
 
@@ -83,8 +84,13 @@ def build(result, limit):
                 block.attributes.get("processing_mode", "content"),
             )
     for table in result.tables:
+        emitted_cells = set()
         for row, ids in zip(table.rows, table.row_cell_ids, strict=True):
             for col, value in enumerate(row):
+                key = tuple(ids[col])
+                if not value.strip() or (key and key in emitted_cells):
+                    continue
+                emitted_cells.add(key)
                 cells = [owner[x] for x in ids[col] if x in owner]
                 sources = list({s.model_dump_json(): s for c in cells for s in c.sources}.values())
                 text = f"Document: {result.title}\nSection: {' > '.join(table.section_path)}\nTable: {table.caption}\nRow: {row[0]}\nColumn: {table.headers[col]}\nRaw value: {value}"
@@ -103,10 +109,14 @@ def build(result, limit):
                 )
     page_risks, element_risks = defaultdict(set), defaultdict(set)
     blocked_pages, blocked_elements = set(), set()
+    document_risks, document_blocked = set(), False
     for finding in result.findings:
         for element in finding.element_ids:
             element_risks[element].add(finding.code)
         severe = finding.severity == "error" or finding.code in BLOCKING_CODES
+        if not finding.element_ids and not any(source.page for source in finding.sources):
+            document_risks.add(finding.code)
+            document_blocked |= severe
         if severe:
             blocked_elements.update(finding.element_ids)
         for source in finding.sources:
@@ -118,10 +128,12 @@ def build(result, limit):
         pages = {s.page for s in chunk.sources if s.page}
         chunk.page_references = [citation(p) for p in result.pages if p.page in pages]
         risks = set().union(*(element_risks[e] for e in chunk.element_ids))
+        risks.update(document_risks)
         for page in pages:
             risks.update(page_risks[page])
         chunk.blocked_for_qa = bool(
-            pages & blocked_pages
+            document_blocked
+            or pages & blocked_pages
             or set(chunk.element_ids) & blocked_elements
             or chunk.processing_mode != "content"
         )
