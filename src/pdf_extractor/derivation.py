@@ -17,20 +17,32 @@ def assemble(result, working, options, is_pdf=True):
     status_marks.collect(result)
     result.findings.extend(roles.repair(result.blocks, result.table_fragments))
     result.findings.extend(
-        layout.restore_native(result.blocks, result.table_fragments, result.pages)
+        layout.restore_native(
+            result.blocks,
+            [t for t in result.table_fragments if not t.geometry_method.startswith("cad_")],
+            result.pages,
+        )
     )
     if is_pdf:
         result.findings.extend(
             source_grid.reconcile(
                 working,
-                [t for t in result.table_fragments if not t.geometry_method.startswith("paddle")],
+                [
+                    t
+                    for t in result.table_fragments
+                    if not t.geometry_method.startswith(("paddle", "cad_"))
+                ],
                 result.pages,
             )
         )
         result.findings.extend(
             source_subrows.reconcile(
                 working,
-                [t for t in result.table_fragments if not t.geometry_method.startswith("paddle")],
+                [
+                    t
+                    for t in result.table_fragments
+                    if not t.geometry_method.startswith(("paddle", "cad_"))
+                ],
                 result.pages,
             )
         )

@@ -1,0 +1,2735 @@
+{
+  "application_version": "0.5.1a3",
+  "scope": "19 manufacturer DWGs from one medical gas equipment portfolio. Selected external facts from five published PDFs; 15 same-product reference PDFs acquired. Native snapshot text census, supported rectangular viewport membership and complete line-grid checks. No complete transcription, original sheet plot, universal CAD semantics or production accuracy claim.",
+  "accuracy_claim": false,
+  "reference_pdf_count": 15,
+  "runs": [
+    {
+      "source": "acp_dr_alarm_valve_combo",
+      "source_sha256": "24b13d4e02df959ec887a2556e185b37b6b5836438c4983db66fb45302285ca3",
+      "source_url": "https://docs.amico.com/acp_dr_alarm_valve_combo.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 48,
+      "visible_annotations": 48,
+      "native_annotations": 30,
+      "viewport_instances": 18,
+      "viewport_states": {
+        "partial": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 49,
+      "fraction_annotations": 28,
+      "serialized_fraction_tokens": 30,
+      "records": 50,
+      "blocked_records": 30,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_PARTIAL_TEXT": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 10,
+        "passage_range_citations_checked": 51,
+        "retrieval_records": 50,
+        "unique_citation_ids": 51,
+        "blocked_records": 30,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "24b13d4e02df959ec887a2556e185b37b6b5836438c4983db66fb45302285ca3",
+        "rendition_sha256": "50b0286b63b654b846fb71acbd384fcd11d75c72033d1899557f0a98d1b4eb96",
+        "dxf_sha256": "9f3795d04661bc60ccdb4a641c7aee6f66fd753eba4d58e5a8dca5c1b6ad64e3",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Layout2",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "1c704a851d8b91ce8af03657fcedce5c023a2f05225ca67373199d060185175f",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 30,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1279,
+            "layers_checked": 11,
+            "layouts_checked": 3,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 20,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 10.739
+    },
+    {
+      "source": "acp_dr_chem_cons_outlt",
+      "source_sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+      "source_url": "https://docs.amico.com/acp_dr_chem_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 72,
+      "visible_annotations": 72,
+      "native_annotations": 39,
+      "viewport_instances": 33,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 73,
+      "fraction_annotations": 14,
+      "serialized_fraction_tokens": 14,
+      "records": 74,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3D8C:001",
+          "expected": "CONSOLE OUTLET QUICK DISCONNECT CHEMETRON COMPATIBLE",
+          "observed": "CONSOLE OUTLET QUICK DISCONNECT CHEMETRON COMPATIBLE",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3DDD:002",
+          "expected": "8 7/8 [225]",
+          "observed": "8 7/8 [225]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3DC3:003",
+          "expected": "3 9/32 [83]",
+          "observed": "3 9/32 [83]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3DF1:004",
+          "expected": "3 9/16 [91]",
+          "observed": "3 9/16 [91]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3DFD:005",
+          "expected": "3 3/4 [95]",
+          "observed": "3 3/4 [95]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3E17:006",
+          "expected": "2 7/16 [62]",
+          "observed": "2 7/16 [62]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3E32:007",
+          "expected": "2 7/16 [62]",
+          "observed": "2 7/16 [62]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3FC7:008",
+          "expected": "1 13/16 [46]",
+          "observed": "1 13/16 [46]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:4076:009",
+          "expected": "O-CHCON-L-XXX",
+          "observed": "O-CHCON-L-XXX",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:4078:010",
+          "expected": "MODEL NUMBERS:",
+          "observed": "MODEL NUMBERS:",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:4075:011",
+          "expected": "English NFPA - Chemetron compatible, Oxygen = O-CHCON-U-OXY",
+          "observed": "The L defines the Language: U = English (NFPA) Oxy, Air, Vac and WAG only. S = Spanish (NFPA) Oxy, Air, Vac and WAG only. Example: English NFPA - Chemetron compatible, Oxygen = O-CHCON-U-OXY",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_chem_cons_outlt:3FFC:012",
+          "expected": "1/2\"O.D.(12.7mm) (3/8\"nominal) size",
+          "observed": "1/2\"O.D.(12.7mm) (3/8\"nominal) size type\"K\" copper pipe, rotates 360 deg. for entry from any angle",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-console-outlet-chemetron-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        }
+      ],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 53,
+        "passage_range_citations_checked": 75,
+        "retrieval_records": 74,
+        "unique_citation_ids": 75,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "79cde4a6ef5cdd7049b110bac11af5be09f767ec86e5dfe1a4c8261e456ed554",
+        "rendition_sha256": "2b9b4f1f400b867f10e6591fa7ec30747d1af971852141cb8473f461614afdcf",
+        "dxf_sha256": "3c2232deb67fd67a77e158ec4875cc4909d46bfcbd2c09da5dbf9eab588a162b",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "424a8aa232184f50b8e87ea8a7272ba0674743a6e28f6ccd506b5f432b84ad50",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 50,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1160,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.663
+    },
+    {
+      "source": "acp_dr_chem_wall_outlt",
+      "source_sha256": "046378fea54c422a4b426151cc565bf445565253062aba91800c329802631879",
+      "source_url": "https://docs.amico.com/acp_dr_chem_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 76,
+      "visible_annotations": 76,
+      "native_annotations": 41,
+      "viewport_instances": 35,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 77,
+      "fraction_annotations": 12,
+      "serialized_fraction_tokens": 12,
+      "records": 78,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 49,
+        "passage_range_citations_checked": 79,
+        "retrieval_records": 78,
+        "unique_citation_ids": 79,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "046378fea54c422a4b426151cc565bf445565253062aba91800c329802631879",
+        "rendition_sha256": "bf389c0b0b86b438bb14f991f527f05df4259388dcd56378fa50569676470092",
+        "dxf_sha256": "8a5ae003ce9a559c7289b8812727a89d231327dccdbcdcb037d0bfe909ea7e14",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "97d30422d7d1fce499d41c87ff39e032970cf9a04f9f28e6eb503831d1c696e1",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 54,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1082,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 33,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 6.073
+    },
+    {
+      "source": "acp_dr_combo_alarm_compact_master",
+      "source_sha256": "6ae219e030a30aaaf099370d9509272c17d440cfab00c227dd0f8bf778bf2e05",
+      "source_url": "https://docs.amico.com/acp_dr_combo_alarm_compact_master.dwg",
+      "status": "completed",
+      "pages": 5,
+      "annotations": 115,
+      "visible_annotations": 115,
+      "native_annotations": 60,
+      "viewport_instances": 55,
+      "viewport_states": {
+        "partial": 2
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 115,
+      "fraction_annotations": 19,
+      "serialized_fraction_tokens": 19,
+      "records": 118,
+      "blocked_records": 68,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_PARTIAL_TEXT": 2,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 5
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 16,
+        "passage_range_citations_checked": 118,
+        "retrieval_records": 118,
+        "unique_citation_ids": 118,
+        "blocked_records": 68,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "6ae219e030a30aaaf099370d9509272c17d440cfab00c227dd0f8bf778bf2e05",
+        "rendition_sha256": "f0861457f4efa775c5aaa2ed6364cc085be38a3ebc08caafddc0246bc2011ba4",
+        "dxf_sha256": "b6075a79d06ccdbaa7445ecf0e9b110693b9e755cc25a22083b3d7b46483085c",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Layout2",
+            "pages": [
+              3
+            ],
+            "display_label": "Layout: Layout2"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              4,
+              5
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "3a678b3a1a7e6351849eb5d87d67567ce2a70bec7ee0d3179f0152457e9e35d3",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 91,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1491,
+            "layers_checked": 7,
+            "layouts_checked": 3,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 55,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 8.12
+    },
+    {
+      "source": "acp_dr_diss_ceil_col_outlt",
+      "source_sha256": "e08617043bde3c8242a7043f255dcc38f2ce8b4a229330ec0037a3b12fffb22c",
+      "source_url": "https://docs.amico.com/acp_dr_diss_ceil_col_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 62,
+      "visible_annotations": 62,
+      "native_annotations": 34,
+      "viewport_instances": 28,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 63,
+      "fraction_annotations": 14,
+      "serialized_fraction_tokens": 14,
+      "records": 64,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 61,
+        "passage_range_citations_checked": 65,
+        "retrieval_records": 64,
+        "unique_citation_ids": 65,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "e08617043bde3c8242a7043f255dcc38f2ce8b4a229330ec0037a3b12fffb22c",
+        "rendition_sha256": "4637960d28a0a194f71417ce8e0cb084c50f3098fd1648ce0f1971422bf4fb46",
+        "dxf_sha256": "54c40304170dfe3181e3c03413ef41f9bb5c307a7f972f88f54ccfbd7854fded",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "c72db513f4243f228c6145944ef01c95c3a4fdd6d01b3324bddb12853d27bc86",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 48,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1179,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 34,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.552
+    },
+    {
+      "source": "acp_dr_diss_ceil_outlt",
+      "source_sha256": "915ec625848fd9d72095770678ff3eac1a0058c5e79769f7bee251217469a7b3",
+      "source_url": "https://docs.amico.com/acp_dr_diss_ceil_outlt.dwg",
+      "status": "completed",
+      "pages": 5,
+      "annotations": 72,
+      "visible_annotations": 72,
+      "native_annotations": 39,
+      "viewport_instances": 33,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 73,
+      "fraction_annotations": 12,
+      "serialized_fraction_tokens": 12,
+      "records": 74,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 5
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 108,
+        "passage_range_citations_checked": 75,
+        "retrieval_records": 74,
+        "unique_citation_ids": 75,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "915ec625848fd9d72095770678ff3eac1a0058c5e79769f7bee251217469a7b3",
+        "rendition_sha256": "c2fcbf686defe18fd869f16a4c7cd30256465be1cbd8987888e6af7f66b6882e",
+        "dxf_sha256": "d04f9c7bf4eb35976d8f9e0f6bea5c28bb51365ee3c655643d81c1ff5ca1a6ef",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2,
+              3
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              4,
+              5
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "7a0648bcff25ebc62e8f7864c524225570ac1914630c395849da532a0771c328",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 52,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1179,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 33,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 7.218
+    },
+    {
+      "source": "acp_dr_diss_cons_outlt",
+      "source_sha256": "c49e1365e83de355543a445cc9e75aaf47d1ae5512854c4a9dff61c92075a505",
+      "source_url": "https://docs.amico.com/acp_dr_diss_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 60,
+      "visible_annotations": 60,
+      "native_annotations": 33,
+      "viewport_instances": 27,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 61,
+      "fraction_annotations": 14,
+      "serialized_fraction_tokens": 14,
+      "records": 62,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 83,
+        "passage_range_citations_checked": 63,
+        "retrieval_records": 62,
+        "unique_citation_ids": 63,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "c49e1365e83de355543a445cc9e75aaf47d1ae5512854c4a9dff61c92075a505",
+        "rendition_sha256": "b617a95264f5b9395aaa630a416136bbb09017b56fa9b89271eace02d08a45d2",
+        "dxf_sha256": "9d75b25ba20216878cc90341fb81ca2e461a52902eb06160c780d4694ac7efb9",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "fbe09c5269c307d48b0eca5016a5478c0176c7abbd46e37433c1b0cf268e0ff4",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 49,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1188,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.495
+    },
+    {
+      "source": "acp_dr_diss_wall_outlt",
+      "source_sha256": "cd14750847a3c9f64408472740b58732c7af22c3f65a7a6d032e75692d5a6dce",
+      "source_url": "https://docs.amico.com/acp_dr_diss_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 72,
+      "visible_annotations": 72,
+      "native_annotations": 39,
+      "viewport_instances": 33,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 73,
+      "fraction_annotations": 12,
+      "serialized_fraction_tokens": 12,
+      "records": 74,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 94,
+        "passage_range_citations_checked": 75,
+        "retrieval_records": 74,
+        "unique_citation_ids": 75,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "cd14750847a3c9f64408472740b58732c7af22c3f65a7a6d032e75692d5a6dce",
+        "rendition_sha256": "d73c8d871ec27222166f93dbb00abac7d3703c42f3fe405f25fba9aee5d64bf5",
+        "dxf_sha256": "2e11f476cfe772e4587206ace61be2355e8f77624ac7aa37e86b7a8a311a9b7b",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "9d8156c1ccb310152d8bfcd787cce5d52208b342ce85f0d0d6861138a7e7f4fe",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 52,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1180,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 33,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.6
+    },
+    {
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "source_sha256": "259ebb3fa2f62ace4c44243d7e4a20993c6fe85df66831fcccab292fe79387c6",
+      "source_url": "https://docs.amico.com/acp_dr_gas_cntrl_panl_gcp.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 93,
+      "visible_annotations": 93,
+      "native_annotations": 50,
+      "viewport_instances": 43,
+      "viewport_states": {
+        "mapped": 1,
+        "partial": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 94,
+      "fraction_annotations": 10,
+      "serialized_fraction_tokens": 10,
+      "records": 95,
+      "blocked_records": 50,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_VIEWPORT_PARTIAL_TEXT": 1,
+        "CAD_VIEWPORT_OVERLAP_UNRESOLVED": 1,
+        "CAD_NUMBERED_NOTES_ORDERED": 2,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "READING_ORDER_REPAIRED": 2,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:1346:013",
+          "expected": "11 [279]",
+          "observed": "11 [279]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:13EA:014",
+          "expected": "3 5/16 [84]",
+          "observed": "3 5/16 [84]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:13FC:015",
+          "expected": "3/4 [19]",
+          "observed": "3/4 [19]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:140A:016",
+          "expected": "6 1/8 [156]",
+          "observed": "6 1/8 [156]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:1418:017",
+          "expected": "9 [229]",
+          "observed": "9 [229]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:1434:018",
+          "expected": "3/4 [19]",
+          "observed": "3/4 [19]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:1466:019",
+          "expected": "4 [102]",
+          "observed": "4 [102]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:145C:020",
+          "expected": "2 1/2 [64]",
+          "observed": "2 1/2 [64]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:1472:021",
+          "expected": "16 [406]",
+          "observed": "16 [406]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:157C:022",
+          "expected": "GAS CONTROL PANEL",
+          "observed": "GAS CONTROL PANEL",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:158F:023",
+          "expected": "N-X-CON-ADA-B25",
+          "observed": "N-X-CON-ADA-B25 = High pressure adapter with 1/4\" Hose barb. (supplied with HP Gas Control Panel)",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:158F:024",
+          "expected": "1/4\" Hose barb.",
+          "observed": "N-X-CON-ADA-B25 = High pressure adapter with 1/4\" Hose barb. (supplied with HP Gas Control Panel)",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_gas_cntrl_panl_gcp:1128:025",
+          "expected": "1. OPEN THE SIPPLY VALVE AND VERIFY THE SUPPLY PRESSURE.",
+          "observed": "1. OPEN THE SIPPLY VALVE AND VERIFY THE SUPPLY PRESSURE.",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        }
+      ],
+      "order_checks": [
+        {
+          "check_id": "gas_control_panel_numbered_instructions",
+          "passed": true,
+          "expected_handles": [
+            [
+              "1128"
+            ],
+            [
+              "1129"
+            ],
+            [
+              "112B"
+            ],
+            [
+              "112A"
+            ],
+            [
+              "112F"
+            ],
+            [
+              "112E"
+            ],
+            [
+              "112C"
+            ]
+          ],
+          "observed_handles": [
+            [
+              "1128"
+            ],
+            [
+              "1129"
+            ],
+            [
+              "112B"
+            ],
+            [
+              "112A"
+            ],
+            [
+              "112F"
+            ],
+            [
+              "112E"
+            ],
+            [
+              "112C"
+            ]
+          ],
+          "reference_pdf": "amico-acp-gas-control-panel-drawing.pdf",
+          "reference_page": 1
+        }
+      ],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 24,
+        "passage_range_citations_checked": 96,
+        "retrieval_records": 95,
+        "unique_citation_ids": 96,
+        "blocked_records": 50,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "259ebb3fa2f62ace4c44243d7e4a20993c6fe85df66831fcccab292fe79387c6",
+        "rendition_sha256": "00f6cd3e223590d5bac52961c22e3bfd210f335dd5db3dd2872d8019e27a3330",
+        "dxf_sha256": "fa52248f18987cebb17398af66aed5bd59b02b2aecc05948fbe6555cdcf25d89",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "7bce2b643a10587f028b4eda76c8f8afa80831db76818cdfa8bd18ceb5d8c472",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 61,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 664,
+            "layers_checked": 15,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 34,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.37
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "source_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_url": "https://docs.amico.com/acp_dr_isovlv_bvlv_ext_dual_purg_prt.dwg",
+      "status": "completed",
+      "pages": 12,
+      "annotations": 233,
+      "visible_annotations": 233,
+      "native_annotations": 120,
+      "viewport_instances": 113,
+      "viewport_states": {
+        "partial": 1
+      },
+      "native_grids": 1,
+      "generated_grid_contexts": 2,
+      "native_grid_cells_checked": 220,
+      "logical_table_rows": 18,
+      "exact_native_text_pieces_checked": 236,
+      "fraction_annotations": 0,
+      "serialized_fraction_tokens": 0,
+      "records": 53,
+      "blocked_records": 29,
+      "findings": {
+        "CAD_NATIVE_GRID_RECONSTRUCTED": 2,
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_PARTIAL_TEXT": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "READING_ORDER_REPAIRED": 12,
+        "NATIVE_TEXT_GAP": 12
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 2,
+        "native_item_references_checked": 351,
+        "passage_range_citations_checked": 35,
+        "retrieval_records": 53,
+        "unique_citation_ids": 258,
+        "blocked_records": 29,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+        "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+        "dxf_sha256": "93459399c742b62eba7a29e3fd0a06410d3e8daa1f26e1ae5762f2cf8b888a23",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "425cda6681cfc95c42cb35219ce4eaf50832233ed425435a6e0ec6fe12914966",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 131,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 719,
+            "layers_checked": 18,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 13.95
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4",
+      "source_sha256": "8b4763cfa5f558fd81b657ed878c319c71dca3f8b695f840e4f64a89ab52517d",
+      "source_url": "https://docs.amico.com/acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4.dwg",
+      "status": "completed",
+      "pages": 1,
+      "annotations": 13,
+      "visible_annotations": 13,
+      "native_annotations": 13,
+      "viewport_instances": 0,
+      "viewport_states": {},
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 13,
+      "fraction_annotations": 0,
+      "serialized_fraction_tokens": 0,
+      "records": 14,
+      "blocked_records": 14,
+      "findings": {
+        "CAD_DXF_AUDIT_CHANGES": 1,
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_DWG_CONVERSION_DIAGNOSTICS": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 1
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 3,
+        "passage_range_citations_checked": 14,
+        "retrieval_records": 14,
+        "unique_citation_ids": 14,
+        "blocked_records": 14,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "8b4763cfa5f558fd81b657ed878c319c71dca3f8b695f840e4f64a89ab52517d",
+        "rendition_sha256": "d48690dadf8ca890cebefe93f002520eb5066ba69e1d1839792173e9068a8e54",
+        "dxf_sha256": "c0c3e50ba9dbfa4daa4818372ea5b435dff8ad7757da0720d4ef8afa1c9a53cc",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": []
+          },
+          {
+            "name": "Model",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "580ebf269b7c970e4fef1dd92caca4f5c3a1f298ae1f4832e7811fd6370c5e00",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 13,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 490,
+            "layers_checked": 7,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 8498,
+            "unresolved": 30
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 2.105
+    },
+    {
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "source_sha256": "c1a355701e3e124fd6a8fe412b29c5d33873ac91791b520cba534b21368a9a39",
+      "source_url": "https://docs.amico.com/acp_dr_isovlv_gaug_vlvbx_isovlv.dwg",
+      "status": "completed",
+      "pages": 2,
+      "annotations": 24,
+      "visible_annotations": 24,
+      "native_annotations": 15,
+      "viewport_instances": 9,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 24,
+      "fraction_annotations": 0,
+      "serialized_fraction_tokens": 0,
+      "records": 26,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 2
+      },
+      "selected_checks": [
+        {
+          "check_id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13B2:026",
+          "expected": "2.00\"",
+          "observed": "2.00\"",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            2
+          ]
+        },
+        {
+          "check_id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13BC:027",
+          "expected": "1.10\"",
+          "observed": "1.10\"",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            2
+          ]
+        },
+        {
+          "check_id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13C6:028",
+          "expected": "1.85\"",
+          "observed": "1.85\"",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            2
+          ]
+        },
+        {
+          "check_id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13DA:029",
+          "expected": "Vacuum(0-30\"Hg) =V-X-GAUGE-VAC",
+          "observed": "MODEL NUMBERS: Vacuum(0-30\"Hg) =V-X-GAUGE-VAC Gas(0-100 psi) =V-X-GAUGE-100 Nitrogen(0-300 psi) =V-X-GAUGE-300",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            2
+          ]
+        },
+        {
+          "check_id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13DA:030",
+          "expected": "Gas(0-100 psi) =V-X-GAUGE-100",
+          "observed": "MODEL NUMBERS: Vacuum(0-30\"Hg) =V-X-GAUGE-VAC Gas(0-100 psi) =V-X-GAUGE-100 Nitrogen(0-300 psi) =V-X-GAUGE-300",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            2
+          ]
+        },
+        {
+          "check_id": "acp_dr_isovlv_gaug_vlvbx_isovlv:13DA:031",
+          "expected": "Nitrogen(0-300 psi) =V-X-GAUGE-300",
+          "observed": "MODEL NUMBERS: Vacuum(0-30\"Hg) =V-X-GAUGE-VAC Gas(0-100 psi) =V-X-GAUGE-100 Nitrogen(0-300 psi) =V-X-GAUGE-300",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-gauges-for-zone-indicator-panel-and-isolation-valves-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            2
+          ]
+        }
+      ],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 7,
+        "passage_range_citations_checked": 26,
+        "retrieval_records": 26,
+        "unique_citation_ids": 26,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "c1a355701e3e124fd6a8fe412b29c5d33873ac91791b520cba534b21368a9a39",
+        "rendition_sha256": "469b238163211c974bb62519f4beee49821607bf9415387548a4d2add8e0dd44",
+        "dxf_sha256": "144a9463d89e61ba3615ac1ca2c299ee3ab457b8b579658942b72c623c84626d",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              2
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "c340f617147d8d530e2e957a80b814c694ff1f8eb7e08e5acc7c2365bb760551",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 45,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 602,
+            "layers_checked": 14,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 3.191
+    },
+    {
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "source_sha256": "5d270f7971fda9980a53c539eecbe7051f3f88ed95eff35d9beb4b5e7fba4875",
+      "source_url": "https://docs.amico.com/acp_dr_man_dual_line_reg_stns_nfpa.dwg",
+      "status": "completed",
+      "pages": 3,
+      "annotations": 42,
+      "visible_annotations": 42,
+      "native_annotations": 24,
+      "viewport_instances": 18,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 42,
+      "fraction_annotations": 0,
+      "serialized_fraction_tokens": 0,
+      "records": 44,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 3
+      },
+      "selected_checks": [
+        {
+          "check_id": "acp_dr_man_dual_line_reg_stns_nfpa:1899:049",
+          "expected": "DUAL LINE REGULATING STATION 1/2\" NFPA VERSION",
+          "observed": "DUAL LINE REGULATING STATION 1/2\" NFPA VERSION",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_dual_line_reg_stns_nfpa:1892:050",
+          "expected": "M-DLRS-NFPA-05",
+          "observed": "MODEL NUMBER: M-DLRS-NFPA-05",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_dual_line_reg_stns_nfpa:189A:051",
+          "expected": "3. L 700 Regulator 0-300psi range",
+          "observed": "LEGEND: 1. 1/2\" NPT Threads 2. 1/2\"Isolation Valves 3. L 700 Regulator 0-300psi range 4. Bleed valve 5. 1/2\" Union 6. Pressure Gauge 0-300 psi 7. Union(by others) Notes: 1.Dimensions are approximate. 2.Nitrougen requires a 300 psi Pressure Gauge and all other gases require a 100psi.",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_dual_line_reg_stns_nfpa:189A:052",
+          "expected": "6. Pressure Gauge 0-300 psi",
+          "observed": "LEGEND: 1. 1/2\" NPT Threads 2. 1/2\"Isolation Valves 3. L 700 Regulator 0-300psi range 4. Bleed valve 5. 1/2\" Union 6. Pressure Gauge 0-300 psi 7. Union(by others) Notes: 1.Dimensions are approximate. 2.Nitrougen requires a 300 psi Pressure Gauge and all other gases require a 100psi.",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-dual-line-regulating-station-nfpa-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        }
+      ],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 66,
+        "passage_range_citations_checked": 44,
+        "retrieval_records": 44,
+        "unique_citation_ids": 44,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "5d270f7971fda9980a53c539eecbe7051f3f88ed95eff35d9beb4b5e7fba4875",
+        "rendition_sha256": "f2d9952fbceefcc303a26442baa4c763508cbc509a4dbe542f9d915edb2bd7bd",
+        "dxf_sha256": "b9ea99959031aaa072741bd878f903224170d8369ee68835360b4c44eb29157a",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "08ac8a26594eb0b67e0e7d7e6e6d85fbbbc7454561267a8b91e2a7f3ecc8f966",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 36,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1002,
+            "layers_checked": 15,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 76.985
+    },
+    {
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "source_sha256": "7a7b35fe709d659c37057766ac6054f28c3e88951eff36db5fedbc0fd9cb94f7",
+      "source_url": "https://docs.amico.com/acp_dr_man_pip_simplx_rsrv.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 48,
+      "visible_annotations": 48,
+      "native_annotations": 27,
+      "viewport_instances": 21,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 49,
+      "fraction_annotations": 0,
+      "serialized_fraction_tokens": 0,
+      "records": 50,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:148E:032",
+          "expected": "56 [1422]",
+          "observed": "56 [1422]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:16BD:033",
+          "expected": "12 [305]",
+          "observed": "12 [305]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:16C4:034",
+          "expected": "24 [610]",
+          "observed": "24 [610]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:16D6:035",
+          "expected": "11 [279]",
+          "observed": "11 [279]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            4
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14F7:036",
+          "expected": "SIMPLEX MANIFOLD",
+          "observed": "SIMPLEX MANIFOLD",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14CD:037",
+          "expected": "M-SIMP-E-XX-GAS",
+          "observed": "MODEL NUMBERS Simplex reserve manifold M-SIMP-E-XX-GAS Replace XX with the total amount of cylinders. Replace GAS with the appropriate gas. For example:10 Cylinder Medical Air= M-SIMP-E-10-AIR",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:038",
+          "expected": "2 26[660]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:039",
+          "expected": "4 39[991]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:040",
+          "expected": "6 52[1321]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:041",
+          "expected": "8 65[1651]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:042",
+          "expected": "10 78[1981]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:043",
+          "expected": "12 91[2311]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:044",
+          "expected": "14 104[2642]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:045",
+          "expected": "16 117[2972]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:046",
+          "expected": "18 130[3302]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14DC:047",
+          "expected": "20 143[3632]",
+          "observed": "Overall Manifold Lenght: No. of Cylinders Overall Manifold Lenght 2 26[660] 4 39[991] 6 52[1321] 8 65[1651] 10 78[1981] 12 91[2311] 14 104[2642] 16 117[2972] 18 130[3302] 20 143[3632]",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        },
+        {
+          "check_id": "acp_dr_man_pip_simplx_rsrv:14EE:048",
+          "expected": "Pressure Switch set@1,100psi dcreasing pressure.",
+          "observed": "Pressure Switch set@1,100psi dcreasing pressure. M-PRSW-RES",
+          "value_passed": true,
+          "canonical_and_citation_passed": true,
+          "reference_pdf": "amico-acp-simplex-reserve-manifold-drawing.pdf",
+          "reference_page": 1,
+          "generated_pages": [
+            3
+          ]
+        }
+      ],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 47,
+        "passage_range_citations_checked": 51,
+        "retrieval_records": 50,
+        "unique_citation_ids": 51,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "7a7b35fe709d659c37057766ac6054f28c3e88951eff36db5fedbc0fd9cb94f7",
+        "rendition_sha256": "a73b1e37cbeff13a391ef5380047424f4ab92801ab32c5a0bfc5410ae22eb3c7",
+        "dxf_sha256": "17cf926114c78af75c543370e5a480aa2d4be1958f84cd1edacec93d8dd2e255",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "5ac414c8972920cee644d8f505c14d60057a0db8be0915d6aaa3c4b5d566b4ac",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 40,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 550,
+            "layers_checked": 15,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 34,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.054
+    },
+    {
+      "source": "acp_dr_mast_alrm",
+      "source_sha256": "45d0951348267fcb4b6c31950be97c400e0901a2c78693262db691e6cc22e64a",
+      "source_url": "https://docs.amico.com/acp_dr_mast_alrm.dwg",
+      "status": "completed",
+      "pages": 21,
+      "annotations": 550,
+      "visible_annotations": 550,
+      "native_annotations": 278,
+      "viewport_instances": 272,
+      "viewport_states": {
+        "mapped": 2,
+        "off": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 550,
+      "fraction_annotations": 6,
+      "serialized_fraction_tokens": 6,
+      "records": 553,
+      "blocked_records": 24,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_NATIVE_GRID_AMBIGUOUS": 2,
+        "CAD_VIEWPORT_TEXT_MAPPED": 2,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 21
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 3,
+        "native_item_references_checked": 64,
+        "passage_range_citations_checked": 553,
+        "retrieval_records": 553,
+        "unique_citation_ids": 553,
+        "blocked_records": 24,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "45d0951348267fcb4b6c31950be97c400e0901a2c78693262db691e6cc22e64a",
+        "rendition_sha256": "28b2e48b0038e85067a8d248c7031c12f66ebc3733194a7440c6b625d4eedee1",
+        "dxf_sha256": "d4cddc744317f8d19f8df9f0b9292374eaf19458637c6ff1d9eb278212d76f08",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Dimensions",
+            "pages": [
+              1,
+              2,
+              3
+            ],
+            "display_label": "Layout: Dimensions"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "display_label": "Layout: Model"
+          },
+          {
+            "name": "MODEL NUMBERS",
+            "pages": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "display_label": "Layout: MODEL NUMBERS"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "103066b805be1ab7389d326242c476be5fc9a1dceb4d41a6b48089cd975f0253",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 137,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1095,
+            "layers_checked": 15,
+            "layouts_checked": 3,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 22.843
+    },
+    {
+      "source": "acp_dr_ohm_cons_outlt",
+      "source_sha256": "6f4f1ec1fedb3d01969b9f7a50ba2d40aafc39f9bbed982442adf6279437a60a",
+      "source_url": "https://docs.amico.com/acp_dr_ohm_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 60,
+      "visible_annotations": 60,
+      "native_annotations": 33,
+      "viewport_instances": 27,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 62,
+      "fraction_annotations": 14,
+      "serialized_fraction_tokens": 14,
+      "records": 62,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 28,
+        "passage_range_citations_checked": 64,
+        "retrieval_records": 62,
+        "unique_citation_ids": 64,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "6f4f1ec1fedb3d01969b9f7a50ba2d40aafc39f9bbed982442adf6279437a60a",
+        "rendition_sha256": "e324013281167ff39389e4dc57847acc7d153b76fe9787447b2bec475a9c25a2",
+        "dxf_sha256": "f062f278c2408c5d0d87c5d6084230a372d4959bcf013b5788366e0480bd64ba",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "2cfc3761e92ecce157e3adbbe62154cfda3efdce54a5b5690f65b437e91bc23a",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 49,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1083,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.43
+    },
+    {
+      "source": "acp_dr_ohm_wall_outlt",
+      "source_sha256": "1a0a424e7eeed577daa8878109f1f83ebe6f14353741ee5ebd865704fc08f3aa",
+      "source_url": "https://docs.amico.com/acp_dr_ohm_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 4,
+      "annotations": 74,
+      "visible_annotations": 74,
+      "native_annotations": 40,
+      "viewport_instances": 34,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 75,
+      "fraction_annotations": 12,
+      "serialized_fraction_tokens": 12,
+      "records": 76,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 4
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 44,
+        "passage_range_citations_checked": 77,
+        "retrieval_records": 76,
+        "unique_citation_ids": 77,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "1a0a424e7eeed577daa8878109f1f83ebe6f14353741ee5ebd865704fc08f3aa",
+        "rendition_sha256": "6cddc396ec6feb46536caa5486a071d5e08e2a0b0a0575c68f92d24c4906a4bc",
+        "dxf_sha256": "a5611a20b5638b84ab808417e8670d42cc8345258b6689c234a57ae36b1a2c05",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              3,
+              4
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "83bcf1e91dd70e7d16b9e02e393af1eb09976c4465e9c3ead372d5fa1a23c658",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 53,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1044,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 33,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 5.155
+    },
+    {
+      "source": "acp_dr_pb_cons_outlt",
+      "source_sha256": "9bbfec17159215fef853b5fad70568d25a4f33e5954623d9e57e9aa76695f66e",
+      "source_url": "https://docs.amico.com/acp_dr_pb_cons_outlt.dwg",
+      "status": "completed",
+      "pages": 6,
+      "annotations": 116,
+      "visible_annotations": 116,
+      "native_annotations": 61,
+      "viewport_instances": 55,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 118,
+      "fraction_annotations": 14,
+      "serialized_fraction_tokens": 14,
+      "records": 118,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 6
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 30,
+        "passage_range_citations_checked": 120,
+        "retrieval_records": 118,
+        "unique_citation_ids": 120,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "9bbfec17159215fef853b5fad70568d25a4f33e5954623d9e57e9aa76695f66e",
+        "rendition_sha256": "cc76b20e47a3cfd0573bda4df09405f338079ddb45cd69a0f07138b527fe68a1",
+        "dxf_sha256": "eaa868a15800eb2f797f03e63c90f54c561c381e18fe2da3fd1e870a7c1d1ba4",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2,
+              3
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              4,
+              5,
+              6
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "76b3db440f94b32335aeee63e8697c223911e6ec3d6cc89489de22a024f467b7",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 77,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1111,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 29,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 7.675
+    },
+    {
+      "source": "acp_dr_pb_wall_outlt",
+      "source_sha256": "1c234bc093bc3f529be6dcfc3fcb396cfc9ea2c9b2db0aa4bd25589853401bd3",
+      "source_url": "https://docs.amico.com/acp_dr_pb_wall_outlt.dwg",
+      "status": "completed",
+      "pages": 8,
+      "annotations": 158,
+      "visible_annotations": 158,
+      "native_annotations": 82,
+      "viewport_instances": 76,
+      "viewport_states": {
+        "mapped": 1
+      },
+      "native_grids": 0,
+      "generated_grid_contexts": 0,
+      "native_grid_cells_checked": 0,
+      "logical_table_rows": 0,
+      "exact_native_text_pieces_checked": 161,
+      "fraction_annotations": 12,
+      "serialized_fraction_tokens": 12,
+      "records": 160,
+      "blocked_records": 0,
+      "findings": {
+        "CAD_BRIDGE_DRAWING_FEATURES_OMITTED": 1,
+        "CAD_VIEWPORT_TEXT_MAPPED": 1,
+        "CAD_HIERARCHY_UNVERIFIED": 1,
+        "CAD_TEXT_RENDITION": 1,
+        "NATIVE_TEXT_GAP": 8
+      },
+      "selected_checks": [],
+      "order_checks": [],
+      "citation_contract": {
+        "native_documents": 1,
+        "native_item_references_checked": 58,
+        "passage_range_citations_checked": 163,
+        "retrieval_records": 160,
+        "unique_citation_ids": 163,
+        "blocked_records": 0,
+        "native_artifacts_and_identity_verified": true,
+        "invented_id_rejected": true,
+        "failures": []
+      },
+      "source_derivation": {
+        "schema_version": "cad-text-3",
+        "kind": "cad_annotation_text_rendition",
+        "source_format": "dwg",
+        "source_sha256": "1c234bc093bc3f529be6dcfc3fcb396cfc9ea2c9b2db0aa4bd25589853401bd3",
+        "rendition_sha256": "763b0a64c218b67a1a6dc39217e47f23b44410a84fd93a067efda5be8f4229e6",
+        "dxf_sha256": "d5c94a9870ffc6f4d504925275903ae8adcd90edcd70378c0cf8074b08180224",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "manifest": "cad/manifest.json",
+        "pdf": "source.pdf",
+        "layouts": [
+          {
+            "name": "Layout1",
+            "pages": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "display_label": "Layout: Layout1"
+          },
+          {
+            "name": "Model",
+            "pages": [
+              5,
+              6,
+              7,
+              8
+            ],
+            "display_label": "Layout: Model"
+          }
+        ],
+        "converter": {
+          "name": "ACadSharp native annotation bridge",
+          "version": "pdf-lab-cad-bridge-2 ACadSharp/3.8.67",
+          "binary_sha256": "48418681a50e3c6188acca4fb3a28409027a098d6ca168649caf47e8386c3bad",
+          "reader_evidence": "cad/reader_evidence.json",
+          "reader_evidence_sha256": "b46ce70c0e6e11554280e62b687790e1199ffb988354d2c23c9aee88983b2c16",
+          "log": "cad/dwg_conversion.log",
+          "failsafe": false,
+          "assembly_sha256": {
+            "CadTextBridge.dll": "15ce4061faed160efb2cce29cc97a369b36d820a5cb90bc2142c30b775e1719e",
+            "ACadSharp.dll": "35dd60d4f18ac6eedf5caf70e279ec572b34548993aaf2b50c8a2bdeaa4ef1f5"
+          },
+          "runtime": ".NET 10.0.15",
+          "native_text_census": {
+            "checked": 95,
+            "mismatched_handles": []
+          },
+          "native_context_census": {
+            "entities_checked": 1086,
+            "layers_checked": 17,
+            "layouts_checked": 2,
+            "mismatches": [],
+            "mismatch_count": 0
+          },
+          "notification_counts": {
+            "outside_native_annotation_scope": 33,
+            "unresolved": 0
+          },
+          "ezdxf": "1.4.5",
+          "reportlab": "4.5.1"
+        },
+        "page_reference_kind": "generated_cad_text_rendition"
+      },
+      "wall_seconds": 9.034
+    }
+  ]
+}

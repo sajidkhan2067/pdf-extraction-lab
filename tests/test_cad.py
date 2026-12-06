@@ -199,7 +199,8 @@ def test_damaged_rendition_value_is_blocked_while_native_cad_value_is_retained(c
     assert any(f.code == "CAD_RENDITION_TEXT_DISAGREEMENT" for f in result.findings)
     layout.restore_native(result.blocks, [], result.pages)
     assert next(b for b in result.blocks if b.id == "cad:a:part:0").raw_text == "Dose 0.05 mL"
-    assert all(r["blocked_for_qa"] for r in retrieval.build(result))
+    records = [r for r in retrieval.build(result) if r["payload"].get("cad_annotations")]
+    assert records and all(r["blocked_for_qa"] for r in records)
 
 
 def test_citations_bind_original_cad_and_generated_pdf_as_distinct_artifacts():

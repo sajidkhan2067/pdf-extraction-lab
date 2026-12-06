@@ -110,7 +110,7 @@ def build(result, limit):
         if severe:
             blocked_elements.update(finding.element_ids)
         for source in finding.sources:
-            if source.page:
+            if source.page and finding.evidence.get("scope") != "cad_annotation":
                 page_risks[source.page].add(finding.code)
                 if severe:
                     blocked_pages.add(source.page)

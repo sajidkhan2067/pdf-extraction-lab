@@ -1,0 +1,158 @@
+{
+  "reader": "LibreCAD/libdxfrw",
+  "source_commit": "d68fb1ed937ad2a74a54f6208277ec10a1b031b0",
+  "public_dwg_files": 19,
+  "failed_exports": 17,
+  "successful_exports": 2,
+  "decision": "rejected",
+  "reason": "Only two exports succeeded; both lost native dimension text compared with the previously retained annotation inventory. This is a preservation check, not a source accuracy measurement.",
+  "per_document": [
+    {
+      "source": "acp_dr_alarm_valve_combo",
+      "code": 0,
+      "seconds": 0.06427203800012649,
+      "annotations": 16,
+      "issues": {},
+      "audit_errors": 0,
+      "audit_fixes": 15,
+      "missing": [
+        "\\A1;19{\\H1.000000x;\\S1/2;}\\P [495]",
+        "\\A1;3{\\H1.000000x;\\S7/8;}\\P [98]",
+        "\\A1;2{\\H1.000000x;\\S1/4;}\\P [57]",
+        "\\A1;4{\\H1.000000x;\\S1/2;}\\P [114]",
+        "\\A1;4{\\H1.000000x;\\S1/2;}\\P [114]",
+        "\\A1;4{\\H1.000000x;\\S1/2;}\\P [114]",
+        "\\A1;21{\\H1.000000x;\\S3/16;}\\P [538]",
+        "\\A1;13{\\H1.000000x;\\S11/16;}\\P [348]",
+        "\\A1;12\\P [305]",
+        "\\A1;{\\H1.000000x;\\S3/4;}\\P [19]",
+        "\\A1;4{\\H1.000000x;\\S5/8;}\\P [117]",
+        "\\A1;1{\\H1.000000x;\\S3/4;}\\P [44]",
+        "\\A1;2{\\H1.000000x;\\S1/8;}\\P [54]",
+        "\\A1;24{\\H1.000000x;\\S1/8;}\\P [613]"
+      ],
+      "extra": [],
+      "layouts": [
+        "Model",
+        "Layout1"
+      ]
+    },
+    {
+      "source": "acp_dr_chem_cons_outlt",
+      "code": 1,
+      "seconds": 0.032172823001019424
+    },
+    {
+      "source": "acp_dr_chem_wall_outlt",
+      "code": 1,
+      "seconds": 0.031972315000530216
+    },
+    {
+      "source": "acp_dr_combo_alarm_compact_master",
+      "code": 0,
+      "seconds": 0.11444414499965205,
+      "annotations": 44,
+      "issues": {},
+      "audit_errors": 0,
+      "audit_fixes": 41,
+      "missing": [
+        "\\A1;7{\\H1.000000x;\\S1/4;}\\P [183.52]",
+        "\\A1;{\\H1.000000x;\\S3/4;}\\P [19.05]",
+        "\\A1;16{\\H1.000000x;\\S3/4;}\\P [424.82]",
+        "\\A1;1{\\H1.000000x;\\S5/8;}\\P [41.91]",
+        "\\A1;1{\\H1.000000x;\\S5/8;}\\P [41.91]",
+        "\\A1;1{\\H1.000000x;\\S5/8;}\\P [41.91]",
+        "\\A1;{\\H1.000000x;\\S7/8;}\\P [22.23]",
+        "\\A1;10\\P [254.00]",
+        "\\A1;9\\P [228.60]",
+        "\\A1;4\\P [101.60]",
+        "\\A1;{\\H1.000000x;\\S5/8;}\\P [16.00]",
+        "\\A1;1{\\H1.000000x;\\S1/4;}\\P [31.75]",
+        "\\A1;14\\P [355.60]",
+        "\\A1;15\\P [381.00]",
+        "\\A1;4{\\H1.000000x;\\S5/8;}\\P [117.60]",
+        "\\A1;5{\\H1.000000x;\\S3/8;}\\P [135.89]"
+      ],
+      "extra": [],
+      "layouts": [
+        "Model",
+        "Layout1"
+      ]
+    },
+    {
+      "source": "acp_dr_diss_ceil_col_outlt",
+      "code": 1,
+      "seconds": 0.032080946999485604
+    },
+    {
+      "source": "acp_dr_diss_ceil_outlt",
+      "code": 1,
+      "seconds": 0.06552514800023346
+    },
+    {
+      "source": "acp_dr_diss_cons_outlt",
+      "code": 1,
+      "seconds": 0.03195942099955573
+    },
+    {
+      "source": "acp_dr_diss_wall_outlt",
+      "code": 1,
+      "seconds": 0.06436855100037064
+    },
+    {
+      "source": "acp_dr_gas_cntrl_panl_gcp",
+      "code": 1,
+      "seconds": 0.032016621000366285
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "code": 1,
+      "seconds": 0.03202614499969059
+    },
+    {
+      "source": "acp_dr_isovlv_bvlv_ext_dual_purg_prt_3_4",
+      "code": 1,
+      "seconds": 0.007723460999841336
+    },
+    {
+      "source": "acp_dr_isovlv_gaug_vlvbx_isovlv",
+      "code": 1,
+      "seconds": 0.03189364400168415
+    },
+    {
+      "source": "acp_dr_man_dual_line_reg_stns_nfpa",
+      "code": 1,
+      "seconds": 0.031970854000974214
+    },
+    {
+      "source": "acp_dr_man_pip_simplx_rsrv",
+      "code": 1,
+      "seconds": 0.03221246199973393
+    },
+    {
+      "source": "acp_dr_mast_alrm",
+      "code": 1,
+      "seconds": 0.03201755300142395
+    },
+    {
+      "source": "acp_dr_ohm_cons_outlt",
+      "code": 1,
+      "seconds": 0.032118863999130554
+    },
+    {
+      "source": "acp_dr_ohm_wall_outlt",
+      "code": 1,
+      "seconds": 0.03212686400001985
+    },
+    {
+      "source": "acp_dr_pb_cons_outlt",
+      "code": 1,
+      "seconds": 0.03193327699955262
+    },
+    {
+      "source": "acp_dr_pb_wall_outlt",
+      "code": 1,
+      "seconds": 0.03194439400067495
+    }
+  ]
+}

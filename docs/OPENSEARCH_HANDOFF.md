@@ -48,6 +48,20 @@ codes remain in the CAD manifest. Re-extract CAD files and regenerate records,
 PDF artifacts, citations and embeddings: the corrected text and order can change
 page placement and citation IDs. Do not mix the previous generation with this one.
 
+Exporter `0.5.1a3` uses `cad-text-3`. Re-extract CAD uploads and regenerate the
+PDF, records, citation IDs and embeddings. The approved reader, assembly hashes,
+native text/geometry census and retained notification evidence are part of
+`source_derivation.converter`. Supported viewport instances retain native Model
+origin in `payload.cad_annotations[].viewport`. Complete native grids export
+normal table rows with `grid_id`, `grid_position`, raw values and cell/header
+citations. The same source grid can appear under Model and a sheet context;
+these are distinct presentation contexts, not separate independent tables.
+
+CAD risks with `evidence.scope="cad_annotation"` apply to their named elements.
+Unknown conversion errors still block the document. A table row also inherits
+risks from its cited header cells. Continue filtering `blocked_for_qa` before
+retrieval and citation resolution. Unblocked records are not certified as true.
+
 | Output | Purpose |
 | --- | --- |
 | `document.json` | Canonical blocks, hierarchy, original cells/spans, source geometry, raw values and findings |

@@ -37,7 +37,7 @@ Docling legacy-Word path.
 | Visual alternatives | `vision`, `vision_worker`, `visual_review` | Offline child processes, raw candidates and reversible whole-page selection |
 | Inspection | `preflight` | Physical pages, native lines, fonts, geometry, form and layer hints |
 | Parser interface | `parsing` | Replaceable `Parser` protocol returning typed blocks and table fragments |
-| CAD input | `cad.contracts`, `cad.worker`, `cad.inventory`, `cad.text`, `cad.ordering`, `cad.rendition`, `cad.projection` | Bounded DWG/DXF native annotation inventory, token-aware fraction serialization, constrained numbered-note ordering, generated text PDF, exact-string preservation overlay and explicit source derivation |
+| CAD input | `cad.contracts`, `cad.worker`, `cad.bridge`, `cad.inventory`, `cad.text`, `cad.ordering`, `cad.viewports`, `cad.grids`, `cad.grid_projection`, `cad.rendition`, `cad.projection` | Bounded native reader/export checks, annotation inventory, token-aware fractions, supported viewport instances, complete explicit grids, generated text PDF, preserved values and source derivation |
 | Relationship reconstruction | `layout`, `roles`, `tables` | Explicit parser order, geometric fallback, heading paths, visual roles and logical tables |
 | Source comparison | `source_grid`, `source_subrows`, `ocr`, `quality` | Evidence, conservative repairs and explicit findings |
 | Partial form recovery | `xfa` | XML-backed text with XPath references rather than invented page coordinates |

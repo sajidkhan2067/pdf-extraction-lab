@@ -1,0 +1,1794 @@
+{
+  "schema_version": "retrieval-1.1",
+  "exporter_version": "0.5.1a3",
+  "chunk_id": "chunk:c90c0aa97145507ffa96fc1daec1211f1c597139",
+  "document_id": "66157342c459fcd77ce96c49",
+  "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+  "source_derivation": {
+    "schema_version": "cad-text-3",
+    "kind": "cad_annotation_text_rendition",
+    "source_format": "dwg",
+    "source_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+    "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+    "dxf_sha256": "93459399c742b62eba7a29e3fd0a06410d3e8daa1f26e1ae5762f2cf8b888a23",
+    "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "manifest": "cad/manifest.json",
+    "pdf": "source.pdf",
+    "page_reference_kind": "generated_cad_text_rendition"
+  },
+  "extraction_id": "6373f2a964603e21a12a5abf471e03e5",
+  "retrieval_generation": "d88994178ddf31a7f215e967df6eee56",
+  "sequence": 42,
+  "record_type": "table_row",
+  "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+  "title_source": "fallback",
+  "original_filename": "acp_dr_isovlv_bvlv_ext_dual_purg_prt.dwg",
+  "section_id": "section:cad:layout:7",
+  "section_title": "Layout: Model",
+  "section_path": [
+    "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+    "Layout: Model"
+  ],
+  "table_id": "logical:cad:grid:0000",
+  "table_row_id": "66157342c459fcd77ce96c49:logical:cad:grid:0000:row:0",
+  "table_caption": "CAD native grid (Model)",
+  "row_index": 0,
+  "part_index": 0,
+  "text": "Row: VV-ISO-G2-05 \nModel #: VV-ISO-G2-05 \nSize: 1/2\n[13]\nA: 2-1/16\n[52]\nB: 1-13/16\n[46]\nC: 1/2\n[13]\nD: 2-1/32\n[52]\nE: 3-29/32\n[99]\nF: 1-1/16\n[27]\nG: 7-1/4\n[184]\nH: 11-3/4\n[299]\nBolts: 4",
+  "embedding_text": "Document: acp_dr_isovlv_bvlv_ext_dual_purg_prt\nSection: acp_dr_isovlv_bvlv_ext_dual_purg_prt > Layout: Model\nTable: CAD native grid (Model)\n\nRow: VV-ISO-G2-05 \nModel #: VV-ISO-G2-05 \nSize: 1/2\n[13]\nA: 2-1/16\n[52]\nB: 1-13/16\n[46]\nC: 1/2\n[13]\nD: 2-1/32\n[52]\nE: 3-29/32\n[99]\nF: 1-1/16\n[27]\nG: 7-1/4\n[184]\nH: 11-3/4\n[299]\nBolts: 4",
+  "embedding_text_sha256": "18ee4f9485e359b92d5e47a8f42ea80952036555b911e6b89370633c4cd1b096",
+  "embedding_char_count": 326,
+  "embedding_ready": true,
+  "physical_pages": [
+    7,
+    8
+  ],
+  "pdf_labels": [],
+  "printed_labels": [],
+  "citations": [
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:0",
+      "bbox": [
+        40.0,
+        424.89,
+        111.689453125,
+        439.39
+      ],
+      "native_ref": "cad:annotation:000019",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 0,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "VV-ISO-G2-05 ",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1670"
+      ],
+      "citation_id": "cite:9c8a14a5e20c5fbaaeb557f1"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:0",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 0,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "Model #",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:ebbc9b496256c01877ff7f99"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:1",
+      "bbox": [
+        40.0,
+        447.89,
+        60.52734375,
+        477.39
+      ],
+      "native_ref": "cad:annotation:000020",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 1,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "1/2\n[13]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1671"
+      ],
+      "citation_id": "cite:6d3d4b8010e6424e377311e0"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:1",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 1,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "Size",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:dc4d013cb6824b80ce2c01c9"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:2",
+      "bbox": [
+        40.0,
+        485.89,
+        72.4267578125,
+        515.39
+      ],
+      "native_ref": "cad:annotation:000021",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 2,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "2-1/16\n[52]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1672"
+      ],
+      "citation_id": "cite:c69510783e453c1464dc30f8"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:2",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 2,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "A",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:41128ef60c4af3cee860e4d7"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:3",
+      "bbox": [
+        40.0,
+        523.89,
+        78.7890625,
+        553.39
+      ],
+      "native_ref": "cad:annotation:000022",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 3,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "1-13/16\n[46]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1673"
+      ],
+      "citation_id": "cite:d1368b8e9bd7a885fce3e15e"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:3",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 3,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "B",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:e197e3b0fd42cc915eeb762f"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:4",
+      "bbox": [
+        40.0,
+        561.89,
+        60.52734375,
+        591.39
+      ],
+      "native_ref": "cad:annotation:000023",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 4,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "1/2\n[13]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1674"
+      ],
+      "citation_id": "cite:75a4192da216cb42a559d700"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:4",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 4,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "C",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:e8341a05cd5a0cbd6361f4cd"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:5",
+      "bbox": [
+        40.0,
+        599.89,
+        72.4267578125,
+        629.39
+      ],
+      "native_ref": "cad:annotation:000024",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 5,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "2-1/32\n[52]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1675"
+      ],
+      "citation_id": "cite:597ac59cc944d5b2811013fc"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:5",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 5,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "D",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:8901dc3d85cb956e4ae97a84"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:6",
+      "bbox": [
+        40.0,
+        637.89,
+        78.7890625,
+        667.39
+      ],
+      "native_ref": "cad:annotation:000025",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 6,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "3-29/32\n[99]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1676"
+      ],
+      "citation_id": "cite:82255db2ad3ba575fa6580fb"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:6",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 6,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "E",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:52ae851cb3797ff4e157cdc8"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:7",
+      "bbox": [
+        40.0,
+        675.89,
+        72.4267578125,
+        705.39
+      ],
+      "native_ref": "cad:annotation:000026",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 7,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "1-1/16\n[27]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1677"
+      ],
+      "citation_id": "cite:d9d5a8ed683e9808456f1766"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:7",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 7,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "F",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:742636e119b96fd2f8d0c65c"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:8",
+      "bbox": [
+        40.0,
+        713.89,
+        66.8896484375,
+        743.39
+      ],
+      "native_ref": "cad:annotation:000027",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 8,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "7-1/4\n[184]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1678"
+      ],
+      "citation_id": "cite:4450b393315980d095cc06d7"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:8",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 8,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "G",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:6a610a2445a39413e5211642"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:9",
+      "bbox": [
+        40.0,
+        751.89,
+        72.4267578125,
+        766.39
+      ],
+      "native_ref": "cad:annotation:000028",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 9,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "11-3/4\n[299]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1679"
+      ],
+      "citation_id": "cite:aebc82a459d744f0fd6d0330"
+    },
+    {
+      "physical_page": 8,
+      "physical_index": 7,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 8",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:9",
+      "bbox": [
+        40.0,
+        65.88999999999999,
+        66.8896484375,
+        80.38999999999999
+      ],
+      "native_ref": "cad:annotation:000028",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 9,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "11-3/4\n[299]",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "1679"
+      ],
+      "citation_id": "cite:b5e3f56bba36d4322e7d20ec"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:9",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 9,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "H",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:f0de52e84044dc376ab7405c"
+    },
+    {
+      "physical_page": 8,
+      "physical_index": 7,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 8",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:1:10",
+      "bbox": [
+        40.0,
+        88.88999999999999,
+        46.3623046875,
+        103.38999999999999
+      ],
+      "native_ref": "cad:annotation:000029",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "value",
+      "resolution": "cell",
+      "column_index": 10,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "4",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "167A"
+      ],
+      "citation_id": "cite:f37c3dda6ac173bd9ba653e6"
+    },
+    {
+      "physical_page": 7,
+      "physical_index": 6,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Generated CAD text PDF page 7",
+      "document_title": "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+      "section_path": [
+        "acp_dr_isovlv_bvlv_ext_dual_purg_prt",
+        "Layout: Model"
+      ],
+      "table_caption": "CAD native grid (Model)",
+      "element_id": "cad:grid:0000:cell:0:10",
+      "bbox": [
+        40.0,
+        386.89,
+        443.3740234375,
+        401.39
+      ],
+      "native_ref": "cad:annotation:000018",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "display_page_points_top_left",
+      "role": "header",
+      "resolution": "cell",
+      "column_index": 10,
+      "text_span": null,
+      "source_text_span": null,
+      "source_quote": "Bolts",
+      "quote_truncated": false,
+      "quote_kind": "extracted_text_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "cell",
+      "embedding_text_span": null,
+      "page_reference_kind": "generated_cad_text_rendition",
+      "rendition_sha256": "75a7c84cb773474442342b0910d2c091fbd07a6715716ca4d53440ff3cee2d4b",
+      "cad_layout": "Model",
+      "cad_entity_handles": [
+        "165F"
+      ],
+      "citation_id": "cite:f5f5c5c95e0b0b04dba37127"
+    }
+  ],
+  "element_ids": [
+    "logical:cad:grid:0000",
+    "cad:grid:0000",
+    "cad:grid:0000:cell:1:0",
+    "cad:grid:0000:cell:1:1",
+    "cad:grid:0000:cell:1:2",
+    "cad:grid:0000:cell:1:3",
+    "cad:grid:0000:cell:1:4",
+    "cad:grid:0000:cell:1:5",
+    "cad:grid:0000:cell:1:6",
+    "cad:grid:0000:cell:1:7",
+    "cad:grid:0000:cell:1:8",
+    "cad:grid:0000:cell:1:9",
+    "cad:grid:0000:cell:1:10",
+    "cad:grid:0000:cell:0:0",
+    "cad:grid:0000:cell:0:1",
+    "cad:grid:0000:cell:0:2",
+    "cad:grid:0000:cell:0:3",
+    "cad:grid:0000:cell:0:4",
+    "cad:grid:0000:cell:0:5",
+    "cad:grid:0000:cell:0:6",
+    "cad:grid:0000:cell:0:7",
+    "cad:grid:0000:cell:0:8",
+    "cad:grid:0000:cell:0:9",
+    "cad:grid:0000:cell:0:10"
+  ],
+  "payload": {
+    "headers": [
+      "Model #",
+      "Size",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "Bolts"
+    ],
+    "raw_values": [
+      "VV-ISO-G2-05 ",
+      "1/2\n[13]",
+      "2-1/16\n[52]",
+      "1-13/16\n[46]",
+      "1/2\n[13]",
+      "2-1/32\n[52]",
+      "3-29/32\n[99]",
+      "1-1/16\n[27]",
+      "7-1/4\n[184]",
+      "11-3/4\n[299]",
+      "4"
+    ],
+    "raw_values_in_canonical": false,
+    "canonical_row": {
+      "document_sha256": "66157342c459fcd77ce96c49972b66c30b3568d54bd85c109cdf52012cbcc7ad",
+      "table_id": "logical:cad:grid:0000",
+      "row_index": 0
+    },
+    "cell_ids": [
+      [
+        "cad:grid:0000:cell:1:0"
+      ],
+      [
+        "cad:grid:0000:cell:1:1"
+      ],
+      [
+        "cad:grid:0000:cell:1:2"
+      ],
+      [
+        "cad:grid:0000:cell:1:3"
+      ],
+      [
+        "cad:grid:0000:cell:1:4"
+      ],
+      [
+        "cad:grid:0000:cell:1:5"
+      ],
+      [
+        "cad:grid:0000:cell:1:6"
+      ],
+      [
+        "cad:grid:0000:cell:1:7"
+      ],
+      [
+        "cad:grid:0000:cell:1:8"
+      ],
+      [
+        "cad:grid:0000:cell:1:9"
+      ],
+      [
+        "cad:grid:0000:cell:1:10"
+      ]
+    ],
+    "row_group_id": "logical:cad:grid:0000:row:0",
+    "window_is_partial_row": false,
+    "part_count": 1,
+    "columns_in_window": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "partial_columns": [],
+    "associated_items": [],
+    "section_scope_evidence": {
+      "method": "inferred_from_heading_order",
+      "verified": false
+    },
+    "unprojected_footnote_refs": [],
+    "context_sources": [
+      {
+        "element_id": "cad:layout:7",
+        "text": "Layout: Model",
+        "sources": [
+          {
+            "page": 7,
+            "bbox": [
+              40.0,
+              43.0,
+              555.0,
+              68.0
+            ],
+            "native_ref": "cad:layout:Model",
+            "native_document_id": null,
+            "native_charspan": null,
+            "coordinate_space": "display_page_points_top_left"
+          }
+        ]
+      }
+    ],
+    "cad_annotations": [
+      {
+        "element_id": "cad:grid:0000:cell:1:0",
+        "annotation_id": "cad:annotation:000019",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          13
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1670"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          0
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:1",
+        "annotation_id": "cad:annotation:000020",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          8
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1671"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          1
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:2",
+        "annotation_id": "cad:annotation:000021",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          11
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1672"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          2
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:3",
+        "annotation_id": "cad:annotation:000022",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          12
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1673"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          3
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:4",
+        "annotation_id": "cad:annotation:000023",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          8
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1674"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          4
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:5",
+        "annotation_id": "cad:annotation:000024",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          11
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1675"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          5
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:6",
+        "annotation_id": "cad:annotation:000025",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          12
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1676"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          6
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:7",
+        "annotation_id": "cad:annotation:000026",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          11
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1677"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          7
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:8",
+        "annotation_id": "cad:annotation:000027",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          11
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1678"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          8
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:9",
+        "annotation_id": "cad:annotation:000028",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          12
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "1679"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          9
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:1:10",
+        "annotation_id": "cad:annotation:000029",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          1
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "167A"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          1,
+          10
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:0",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          0,
+          7
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          0
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:1",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          15,
+          19
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          1
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:2",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          27,
+          28
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          2
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:3",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          36,
+          37
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          3
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:4",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          45,
+          46
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          4
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:5",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          54,
+          55
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          5
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:6",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          64,
+          65
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          6
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:7",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          73,
+          74
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          7
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:8",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          82,
+          83
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          8
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:9",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          91,
+          92
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          9
+        ]
+      },
+      {
+        "element_id": "cad:grid:0000:cell:0:10",
+        "annotation_id": "cad:annotation:000018",
+        "attribute_tag": "",
+        "annotation_text_span": [
+          99,
+          104
+        ],
+        "layout": "Model",
+        "entity_handles": [
+          "165F"
+        ],
+        "text_derivation": {},
+        "order_derivation": {},
+        "viewport": {},
+        "grid_id": "cad:grid:0000",
+        "grid_position": [
+          0,
+          10
+        ]
+      }
+    ]
+  },
+  "review_state": "unverified",
+  "blocked_for_qa": false,
+  "extraction_risks": [
+    "CAD_BRIDGE_DRAWING_FEATURES_OMITTED",
+    "CAD_HIERARCHY_UNVERIFIED",
+    "CAD_NATIVE_GRID_RECONSTRUCTED",
+    "CAD_TEXT_RENDITION",
+    "NATIVE_TEXT_GAP",
+    "READING_ORDER_REPAIRED"
+  ],
+  "observed_status_marks": [],
+  "source_uri": null,
+  "source_version_id": null,
+  "coverage_scope": "full_document"
+}

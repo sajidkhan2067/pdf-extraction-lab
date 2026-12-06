@@ -39,6 +39,10 @@ def identify(path):
 
 
 def convert_dwg(source, folder):
+    if os.environ.get("PDF_LAB_CAD_BRIDGE"):
+        from .bridge import convert
+
+        return convert(source, folder)
     configured = os.environ.get("PDF_LAB_DWG2DXF", "")
     executable = Path(configured)
     if not configured or not executable.is_absolute() or not executable.is_file():
@@ -76,23 +80,34 @@ def main():
     parser.add_argument("--layouts", default="null")
     args = parser.parse_args()
     try:
+        kind = identify(args.source)
         if os.name == "posix":
             import resource
 
             resource.setrlimit(resource.RLIMIT_CPU, (180, 180))
-            resource.setrlimit(resource.RLIMIT_AS, (4 * 1024**3, 4 * 1024**3))
-            resource.setrlimit(resource.RLIMIT_FSIZE, (256 * 1024**2, 256 * 1024**2))
+            # CoreCLR reserves virtual address space beyond its managed heap.
+            # The approved bridge separately caps that heap at 256 MiB.
+            address_limit = (
+                16 if kind == "dwg" and os.environ.get("PDF_LAB_CAD_BRIDGE") else 4
+            ) * 1024**3
+            resource.setrlimit(resource.RLIMIT_AS, (address_limit, address_limit))
+            if not (kind == "dwg" and os.environ.get("PDF_LAB_CAD_BRIDGE")):
+                resource.setrlimit(resource.RLIMIT_FSIZE, (256 * 1024**2, 256 * 1024**2))
         import ezdxf
 
         from .inventory import collect
         from .rendition import render
 
         args.output.mkdir(parents=True, exist_ok=True)
-        kind = identify(args.source)
         manifest = Manifest(source_sha256=digest(args.source), source_format=kind)
         dxf = args.source
         if kind == "dwg":
             dxf, manifest.converter = convert_dwg(args.source, args.output)
+            if os.name == "posix":
+                # The bridge bounds durable outputs with LimitedWriteStream.
+                # A global FSIZE limit also affects CoreCLR's anonymous JIT
+                # mappings; restore the PDF worker's file cap after it exits.
+                resource.setrlimit(resource.RLIMIT_FSIZE, (256 * 1024**2, 256 * 1024**2))
             log = (args.output / "dwg_conversion.log").read_text(errors="replace")
             if re.search(r"warning|error|unsupported|skip|unknown", log, re.I):
                 manifest.issues.append(
@@ -111,6 +126,12 @@ def main():
                     code="CAD_DXF_AUDIT_CHANGES",
                     message=f"DXF audit reports {len(audit.errors)} errors and {len(audit.fixes)} fixes; source completeness is not established.",
                 )
+            )
+        if manifest.converter.get("reader_evidence"):
+            from .bridge import audit as audit_bridge
+
+            audit_bridge(
+                doc, json.loads((args.output / "reader_evidence.json").read_text()), manifest
             )
         collect(doc, manifest, json.loads(args.layouts))
         manifest.converter.update(

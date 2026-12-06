@@ -28,6 +28,13 @@ OPAQUE_TYPES = {
 
 
 def collect(doc, manifest, selected=None):
+    from ezdxf import bbox
+    from ezdxf.addons.drawing import Frontend, RenderContext
+    from ezdxf.addons.drawing.recorder import Recorder
+
+    drawing_context, recorder = RenderContext(doc), Recorder()
+    frontend = Frontend(drawing_context, recorder)
+
     available = [layout.name for layout in doc.layouts]
     if selected == []:
         raise CadError("CAD_LAYOUT_SELECTION: an explicit layout selection must not be empty")
@@ -118,13 +125,21 @@ def collect(doc, manifest, selected=None):
                             list(handles),
                         )
                 continue
-            if kind == "VIEWPORT" and entity.dxf.get("id", 1) > 1:
-                issue(
-                    "CAD_VIEWPORT_NOT_EXPANDED",
-                    "Model text is inventoried under Model; viewport clipping and sheet visibility are not reconstructed.",
-                    layout,
-                    list(handles),
-                )
+            if shown and kind == "LINE":
+                start, end = list(entity.dxf.start), list(entity.dxf.end)
+                if all(math.isfinite(v) for v in [*start, *end]) and (
+                    abs(start[2]) < 1e-8
+                    and abs(end[2]) < 1e-8
+                    and (abs(start[0] - end[0]) < 1e-8 or abs(start[1] - end[1]) < 1e-8)
+                ):
+                    manifest.grid_rules.append(
+                        {
+                            "layout": layout,
+                            "handles": list(handles),
+                            "start": start[:2],
+                            "end": end[:2],
+                        }
+                    )
             if kind in OPAQUE_TYPES or "PROXY" in kind:
                 issue(
                     "CAD_OPAQUE_CONTENT",
@@ -207,6 +222,26 @@ def collect(doc, manifest, selected=None):
             ):
                 raise CadError("CAD_TEXT_LIMIT: annotation inventory exceeds the content budget")
             counters["hidden_annotations"] += int(not shown)
+            text_bounds = []
+            try:
+                extent = bbox.extents([entity], fast=True)
+                if extent.has_data:
+                    text_bounds = [
+                        extent.extmin.x,
+                        extent.extmin.y,
+                        extent.extmax.x,
+                        extent.extmax.y,
+                    ]
+                    if rich:
+                        recorder.records.clear()
+                        frontend.draw_entity(entity, drawing_context.resolve_all(entity))
+                        ink = recorder.player().bbox()
+                        if ink.has_data:
+                            text_bounds = [ink.extmin.x, ink.extmin.y, ink.extmax.x, ink.extmax.y]
+                    if not all(math.isfinite(v) for v in text_bounds):
+                        text_bounds = []
+            except (ValueError, ArithmeticError, AttributeError):
+                pass  # Missing bounds leave viewport membership explicitly unresolved.
             manifest.annotations.append(
                 Annotation(
                     id=f"cad:annotation:{len(manifest.annotations):06}",
@@ -220,6 +255,7 @@ def collect(doc, manifest, selected=None):
                     tag=entity.dxf.get("tag", "") if kind in {"ATTRIB", "ATTDEF"} else "",
                     insert=insert,
                     extrusion=extrusion,
+                    bounds=text_bounds,
                     height=height,
                     rotation=rotation,
                     visible=bool(shown),
@@ -229,6 +265,13 @@ def collect(doc, manifest, selected=None):
     for name in chosen:
         manifest.layouts.append({"name": name, "pages": []})
         visit(doc.layouts.get(name), name)
+    if "Model" not in chosen and any(doc.layouts.get(n).query("VIEWPORT") for n in chosen):
+        visit(doc.modelspace(), "Model")
+    from .grids import recover
+    from .viewports import expand
+
+    recover(manifest)
+    expand(doc, manifest)
     manifest.counters = counters
     if not any(a.visible for a in manifest.annotations):
         raise CadError(

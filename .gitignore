@@ -30,3 +30,5 @@ results/native_structure_validation/
 results/cad_validation/
 results/medtech_cad/
 tmp/
+tools/CadTextBridge/bin/
+tools/CadTextBridge/obj/

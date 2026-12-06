@@ -1,5 +1,9 @@
 # Manufacturer MedTech DWG checks
 
+This page records the historical `0.5.1a2` run. The later
+[reader, viewport and native-grid update](../../docs/CAD_READER_GRID_UPDATE.md)
+and its [measured summary](measured/a3/summary.json) record `0.5.1a3` separately.
+
 Measured on 2026-12-05 on `refactor/docling-citations-v050`, exporter `0.5.1a2`,
 against baseline commit `686b423ef782e5fe76eabdc7888467292d18bdfb` (`0.5.1a1`).
 

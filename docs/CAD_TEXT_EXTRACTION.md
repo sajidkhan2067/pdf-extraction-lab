@@ -1,5 +1,10 @@
 # CAD annotation extraction on the Docling branch
 
+Version `0.5.1a3` adds an optional validated local reader, supported viewport
+instances and complete native line grids. See the
+[reader/grid update and setup](CAD_READER_GRID_UPDATE.md) for current validation,
+reader configuration and resource-limit differences from the legacy path.
+
 This optional route accepts DWG and DXF drawings and creates a searchable PDF
 containing their native text annotations. It then runs the configured Docling
 pipeline on that PDF and projects the native CAD strings into the canonical
@@ -16,7 +21,7 @@ This matches a text-only ingestion use case; it is not a CAD plotting service.
 | Input | Behavior |
 | --- | --- |
 | DXF, ASCII or binary | Read native data with ezdxf; no external converter |
-| DWG | Configured local LibreDWG `dwg2dxf`, followed by the DXF path |
+| DWG | Configured ACadSharp bridge when present, otherwise configured LibreDWG `dwg2dxf`; followed by the DXF path |
 | DWS / DWT | Accepted when the bytes identify a supported DWG/DXF container |
 | DSW | Accepted only if the bytes actually identify CAD data; a Microsoft workspace is explicitly rejected |
 | SLDDrw, EDRW, IDW, DGN, DWF, STEP and other native formats | Require a suitable source-application export; not implemented by this adapter |
@@ -88,9 +93,12 @@ The adapter keeps these operations separate:
 | --- | --- |
 | `cad.contracts` | Typed annotations, diagnostics, quotas and versioned manifest |
 | `cad.worker` | Byte identification, resource limits, DWG subprocess, audit and artifact hashes |
+| `cad.bridge` / `tools/CadTextBridge` | Optional strict reader, immutable native snapshot, text/context export checks and scoped notifications |
 | `cad.inventory` | Native TEXT/MTEXT/ATTRIB/constant ATTDEF, nested blocks, arrays and available cached dimension/leader annotations |
 | `cad.text` | Native stack-token serialization with fraction boundaries and explicit unsupported-stack evidence |
 | `cad.ordering` | Local numbered-note ordering when numbering, orientation and aligned native geometry agree |
+| `cad.viewports` | Supported rectangular orthographic text instances; explicit exclusions and unresolved clipping/overlap |
+| `cad.grids`, `cad.grid_projection` | Complete explicit native line-grid recovery, source spans, canonical cells and row citations |
 | `cad.rendition` | Unicode PDF, word wrapping, page allocation and exact source string spans |
 | `cad.projection` | Native strings as canonical text, retained inactive Docling predictions, provenance and known-risk findings |
 
@@ -206,7 +214,8 @@ corner case has been tested:
 | Numbered note storage order | Narrow planar geometry/numbering agreement repairs local lists; ambiguous groups remain unchanged |
 | Unicode/codepages | Native decoding and font coverage checked; unresolved escapes are gated |
 | Hidden/frozen layers and invisible attributes | Inventory retains hidden text; visible output excludes it |
-| Paper layouts and viewports | Layouts mapped; viewport sheet content/visibility is unresolved and gated |
+| Paper layouts and viewports | Supported rectangular orthographic text instances; partial/unsupported/overlapping views remain gated |
+| Explicit native line grids | Complete rectangular grids with unique cells and a compatible header; ambiguous relationships withheld |
 | XCLIP and annotative contexts | Context detection emits blocking diagnostics; clipping is not applied |
 | XREF/missing blocks | Reported; external data is not fetched |
 | ACAD_TABLE, images, OLE and underlays | Opaque content is flagged; a file without native text is rejected |
@@ -231,5 +240,7 @@ adds 19 real DWGs and selected independent facts from five public drawing PDFs.
 Its source files cover one medical gas equipment portfolio. Same-product DWG
 and PDF downloads can describe different revisions; the later valve table is
 explicitly excluded as a whole-table ground truth for its older DWG. Original
-sheet reconstruction and spatial relationships between separate table-cell
-entities remain unresolved. The evaluation keeps converter errors blocking.
+sheet reconstruction remains outside the text rendition. `0.5.1a3` recovers a
+restricted complete explicit grid and supported viewport text contexts; other
+spatial relationships remain unresolved. Unknown conversion errors remain
+blocking. See the new report for the qualified reader profile.

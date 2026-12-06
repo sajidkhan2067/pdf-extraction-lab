@@ -68,6 +68,13 @@ def preservation(manifest, result):
             assert block.attributes["cad_text_derivation"] == annotation.text_derivation
             assert block.attributes["cad_order_derivation"] == annotation.order_derivation
             checked += 1
+    cells = {c.id: c for table in result.table_fragments for c in table.cells}
+    for grid in manifest.grids:
+        for cell in grid["cells"]:
+            identifier = f"{grid['id']}:cell:{cell['row']}:{cell['col']}"
+            if identifier not in cells:
+                continue
+            assert cells[identifier].raw_text == cell["raw_text"], "Native CAD cell text changed"
     return checked
 
 

@@ -66,6 +66,7 @@ def apply(result, manifest):
                         message="Native CAD text and the generated PDF text layer disagree. Native values are retained, with this region blocked for Q/A.",
                         element_ids=[identifier],
                         sources=[source],
+                        evidence={"scope": "cad_annotation"},
                     )
                 )
             predictions = [
@@ -105,6 +106,7 @@ def apply(result, manifest):
                     "cad_source_text_span": [a, b],
                     "cad_text_derivation": annotation.text_derivation,
                     "cad_order_derivation": annotation.order_derivation,
+                    "cad_viewport": annotation.viewport,
                     "role_evidence": evidence,
                     "role_verified": False,
                     "docling_prediction_ids": [p.id for p in predictions],
@@ -112,7 +114,32 @@ def apply(result, manifest):
             )
             blocks.append(block)
     result.blocks.extend(blocks)
+    from .grid_projection import apply as project_grids
+
+    project_grids(result, manifest)
     for issue in manifest.issues:
+        if issue.annotation_ids:
+            targets = [
+                b
+                for b in result.blocks
+                if b.active and b.attributes.get("cad_annotation_id") in issue.annotation_ids
+            ]
+            if targets:
+                result.findings.append(
+                    Finding(
+                        code=issue.code,
+                        severity=issue.severity,
+                        message=issue.message,
+                        element_ids=[b.id for b in targets],
+                        sources=[s for b in targets for s in b.sources],
+                        evidence={
+                            "scope": "cad_annotation",
+                            "layout": issue.layout,
+                            "entity_handles": issue.handles,
+                        },
+                    )
+                )
+            continue
         affected = [
             p
             for layout in manifest.layouts

@@ -27,7 +27,7 @@ def main():
         verified_path(source)
     report = {
         "application_version": retrieval.EXPORTER_VERSION,
-        "scope": "19 manufacturer DWGs from one medical gas equipment portfolio. Selected external facts from five published PDFs; 15 same-product reference PDFs acquired. No complete transcription, original sheet plot, spatial CAD table reconstruction, or production accuracy claim.",
+        "scope": "19 manufacturer DWGs from one medical gas equipment portfolio. Selected external facts from five published PDFs; 15 same-product reference PDFs acquired. Native snapshot text census, supported rectangular viewport membership and complete line-grid checks. No complete transcription, original sheet plot, universal CAD semantics or production accuracy claim.",
         "accuracy_claim": False,
         "reference_pdf_count": len(sources["reference_pdfs"]),
         "runs": [],
@@ -65,6 +65,13 @@ def main():
                 pages=len(result.pages),
                 annotations=len(manifest.annotations),
                 visible_annotations=sum(a.visible for a in manifest.annotations),
+                native_annotations=sum(not a.viewport for a in manifest.annotations),
+                viewport_instances=sum(bool(a.viewport) for a in manifest.annotations),
+                viewport_states=dict(Counter(v["status"] for v in manifest.viewports)),
+                native_grids=sum(not g.get("viewport_handle") for g in manifest.grids),
+                generated_grid_contexts=len(manifest.grids),
+                native_grid_cells_checked=sum(len(t.cells) for t in result.table_fragments),
+                logical_table_rows=sum(len(t.rows) for t in result.tables),
                 exact_native_text_pieces_checked=preserved,
                 fraction_annotations=sum(bool(a.text_derivation) for a in manifest.annotations),
                 serialized_fraction_tokens=sum(

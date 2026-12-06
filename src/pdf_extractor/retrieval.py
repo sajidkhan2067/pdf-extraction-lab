@@ -14,7 +14,7 @@ from . import chunking, pagination
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.5.1a2"
+EXPORTER_VERSION = "0.5.1a3"
 
 
 @dataclass(frozen=True)
@@ -169,7 +169,7 @@ def build(result, config=None):
             entry["blocked"] |= severe
             entry["risks"].add(finding.code)
         for source in finding.sources:
-            if source.page:
+            if source.page and finding.evidence.get("scope") != "cad_annotation":
                 entry = page_risks.setdefault(source.page, {"blocked": False, "risks": set()})
                 entry["blocked"] |= severe
                 entry["risks"].add(finding.code)
@@ -229,6 +229,9 @@ def build(result, config=None):
         part=0,
     ):
         path = [title, *path[1:]] if path and path[0] == result.title else path
+        if result.source_derivation.get("kind") == "cad_annotation_text_rendition":
+            # A row depends on its cited headers as well as its value cells.
+            elements = list(dict.fromkeys([*elements, *(entry[0] for entry in evidence)]))
         cad_items = [
             block_index[e]
             for e in dict.fromkeys(elements)
@@ -443,6 +446,9 @@ def build(result, config=None):
                     "entity_handles": b.attributes.get("cad_entity_handles"),
                     "text_derivation": b.attributes.get("cad_text_derivation", {}),
                     "order_derivation": b.attributes.get("cad_order_derivation", {}),
+                    "viewport": b.attributes.get("cad_viewport", {}),
+                    "grid_id": b.attributes.get("cad_grid_id"),
+                    "grid_position": b.attributes.get("cad_grid_position"),
                 }
                 for b in cad_items
             ]

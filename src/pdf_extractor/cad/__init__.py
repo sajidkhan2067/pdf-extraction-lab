@@ -13,11 +13,12 @@ from .contracts import VERSION, CadError, Manifest
 
 
 def capability():
-    executable = Path(os.environ.get("PDF_LAB_DWG2DXF", ""))
+    executable = Path(os.environ.get("PDF_LAB_CAD_BRIDGE") or os.environ.get("PDF_LAB_DWG2DXF", ""))
     libraries = all(importlib.util.find_spec(name) for name in ["ezdxf", "reportlab"])
     return {
         "dxf_available": bool(libraries),
         "dwg_available": bool(libraries and executable.is_absolute() and executable.is_file()),
+        "dwg_reader": "acadsharp_bridge" if os.environ.get("PDF_LAB_CAD_BRIDGE") else "libredwg",
         "rendition_kind": "cad_annotation_text_rendition",
         "notice": "Native CAD text only. PDF pages are generated text pages mapped to CAD layouts; drawing geometry is not plotted.",
     }
@@ -41,7 +42,13 @@ def prepare(path, output, options):
         "extraction.zip",
     ]:
         (output / name).unlink(missing_ok=True)
-    for name in ["manifest.json", "failure.json", "rendition.pdf"]:
+    for name in [
+        "manifest.json",
+        "failure.json",
+        "rendition.pdf",
+        "reader_evidence.json",
+        "converted.dxf",
+    ]:
         (folder / name).unlink(missing_ok=True)
     if options.vision_fallback:
         raise CadError(
