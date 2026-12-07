@@ -1,5 +1,10 @@
 # PDF Extraction Lab
 
+This is the separate `feature/cad-extraction` branch. It keeps native CAD
+conversion and its validation. ZIP batch ingestion and current XLSX/DOC/DOCX
+work are in [the ZIP and Office branch](https://github.com/sajidkhan2067/pdf-extraction-lab/tree/feature/zip-ingestion).
+See [branch scope](docs/BRANCH_SCOPE.md); the original combined branch is preserved.
+
 The Docling citation branch (`0.5.1a3`) adds optional **DWG/DXF native annotation
 extraction through a searchable text PDF**, with CAD layout/entity references.
 Drawing geometry is omitted. See [CAD setup, provenance and limitations](docs/CAD_TEXT_EXTRACTION.md)
