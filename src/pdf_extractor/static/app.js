@@ -116,7 +116,11 @@ async function pollJob() {
       const result = await api(`/api/jobs/${id}/result`);
       if (request !== state.request || state.job.id !== id) return;
       state.result = result;
-      $("source-heading-label").textContent = result.source_derivation?.kind ? "Generated CAD text PDF" : "Original source";
+      $("source-heading-label").textContent = result.source_derivation?.kind === "inventor_project_metadata"
+        ? "Inventor project XML metadata"
+        : result.source_derivation?.kind === "visio_pdf_conversion"
+        ? "Converted Visio PDF"
+        : result.source_derivation?.kind ? "Generated CAD text PDF" : "Original source";
       renderResult();
       refreshJobs();
     } else if (["running", "queued"].includes(job.status)) {
@@ -481,9 +485,16 @@ function renderImages() {
 }
 function renderExports() {
   const exports = [
-    ...(state.result.source_derivation?.kind ? [
+    ...(state.result.source_derivation?.kind === "cad_annotation_text_rendition" ? [
       ["source.pdf", "CAD annotation PDF", "Generated text pages. Layout and entity references identify the CAD source."],
       ["cad_manifest.json", "CAD source manifest", "Native annotations, original strings, layouts, entity handles, conversion diagnostics and artifact hashes."],
+    ] : []),
+    ...(state.result.source_derivation?.kind === "visio_pdf_conversion" ? [
+      ["source.pdf", "Converted Visio PDF", "Converted diagram pages, not certified original Visio page or shape identities."],
+      ["visio_manifest.json", "Visio conversion manifest", "Original and converted artifact hashes, converter version and explicit conversion limits."],
+    ] : []),
+    ...(state.result.source_derivation?.kind === "inventor_project_metadata" ? [
+      ["ipj_manifest.json", "Inventor project metadata", "Original XML identity and retained project settings. References are not resolved or treated as drawing content."],
     ] : []),
     ["retrieval.jsonl", "Embedding and citation records", "Section passages and complete table rows with document titles, page citations, raw values and review gates."],
     ["retrieval_manifest.json", "Retrieval generation manifest", "Source digest, record counts and generation IDs for your indexing pipeline."],

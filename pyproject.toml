@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pdf-extraction-lab"
-version = "0.5.1a3"
+version = "0.5.1a4"
 description = "Local, source-linked document extraction and public MedTech validation"
 requires-python = ">=3.11,<3.14"
 dependencies = [
@@ -24,6 +24,7 @@ dependencies = [
 
 [project.optional-dependencies]
 cad = ["ezdxf==1.4.5", "reportlab==4.5.1", "fonttools==4.69.1"]
+visio = ["olefile==0.47"]
 dev = ["pytest>=8,<10", "httpx>=0.28,<1", "ruff>=0.9,<1", "beautifulsoup4>=4.12,<5"]
 
 [project.scripts]

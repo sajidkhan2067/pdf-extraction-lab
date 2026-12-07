@@ -29,6 +29,8 @@ results/research_papers/
 results/native_structure_validation/
 results/cad_validation/
 results/medtech_cad/
+results/visio/
+results/ipj/
 tmp/
 tools/CadTextBridge/bin/
 tools/CadTextBridge/obj/

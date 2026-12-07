@@ -33,8 +33,18 @@ def csv_text(table):
 
 
 def write(result, output):
-    if result.source_derivation:
+    if result.source_derivation.get("kind") == "cad_annotation_text_rendition":
         atomic(output / "cad_manifest.json", (output / "cad/manifest.json").read_text())
+    elif result.source_derivation.get("kind") == "visio_pdf_conversion":
+        from . import visio
+
+        visio.verify(result, output)
+        atomic(output / "visio_manifest.json", (output / "visio/manifest.json").read_text())
+    elif result.source_derivation.get("kind") == "inventor_project_metadata":
+        from . import ipj
+
+        ipj.verify(result, output)
+        atomic(output / "ipj_manifest.json", (output / "ipj/manifest.json").read_text())
     from . import citations, native, retrieval
     from .pagination import citation
 
@@ -225,10 +235,20 @@ def write(result, output):
         }
         retained.update(c.raw_file for c in result.visual_candidates)
         retained.update(d.artifact for d in result.native_documents)
-        if result.source_derivation:
+        if result.source_derivation.get("kind") == "cad_annotation_text_rendition":
             retained.update({"source.pdf", "cad_manifest.json"})
             retained.update(
                 str(p.relative_to(output)) for p in (output / "cad").iterdir() if p.is_file()
+            )
+        elif result.source_derivation.get("kind") == "visio_pdf_conversion":
+            retained.update({"source.pdf", "visio_manifest.json"})
+            retained.update(
+                str(p.relative_to(output)) for p in (output / "visio").iterdir() if p.is_file()
+            )
+        elif result.source_derivation.get("kind") == "inventor_project_metadata":
+            retained.add("ipj_manifest.json")
+            retained.update(
+                str(p.relative_to(output)) for p in (output / "ipj").iterdir() if p.is_file()
             )
         retained.update(
             str(p.relative_to(output)) for p in (output / "raw" / "assets").glob("*.bin")

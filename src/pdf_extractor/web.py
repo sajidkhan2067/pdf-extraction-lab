@@ -12,7 +12,7 @@ from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import cad, pdf_backend, vision, visual_review
+from . import cad, pdf_backend, visio, vision, visual_review
 from .exports import atomic, write
 from .models import Options, Result
 from .pagination import resolve
@@ -88,6 +88,7 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "pdf_backend": "pdfium",
             "office_backend": "anydoc",
             "cad": cad.capability(),
+            "visio": visio.capability(),
             "vision": vision.capability(),
         }
 
@@ -101,9 +102,22 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
     ):
         filename = Path((file.filename or "document.pdf").replace("\\", "/")).name
         suffix = Path(filename).suffix.lower()
-        if suffix not in {".pdf", ".docx", ".doc", ".dwg", ".dxf", ".dws", ".dwt", ".dsw"}:
+        if suffix not in {
+            ".pdf",
+            ".docx",
+            ".doc",
+            ".dwg",
+            ".dxf",
+            ".dws",
+            ".dwt",
+            ".dsw",
+            ".vsd",
+            ".vsdx",
+            ".ipj",
+        }:
             raise HTTPException(
-                400, "Upload PDF, DOCX, DOC, DWG or DXF. Other CAD formats need an approved export."
+                400,
+                "Upload PDF, DOCX, DOC, DWG, DXF, VSD, VSDX or IPJ. Other drawing formats need an approved export.",
             )
         try:
             settings = Options.model_validate_json(options)
@@ -266,6 +280,8 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "native_manifest.json",
             "source.pdf",
             "cad_manifest.json",
+            "visio_manifest.json",
+            "ipj_manifest.json",
         }:
             raise HTTPException(404, "Unknown export")
         path = directory(identifier) / name

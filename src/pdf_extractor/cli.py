@@ -20,6 +20,7 @@ def main():
         "--cad-layout", action="append", help="CAD layout name; repeat to select multiple layouts"
     )
     extraction.add_argument("--cad-timeout", type=float, default=180)
+    extraction.add_argument("--visio-timeout", type=float, default=180)
     extraction.add_argument("--vision-fallback", action="store_true")
     extraction.add_argument(
         "--formula-enrichment",
@@ -63,6 +64,7 @@ def main():
             office_engine=args.office_engine,
             cad_layouts=args.cad_layout,
             cad_timeout_seconds=args.cad_timeout,
+            visio_timeout_seconds=args.visio_timeout,
             vision_fallback=args.vision_fallback,
             formula_enrichment=args.formula_enrichment,
             vision_max_pages=args.vision_max_pages,

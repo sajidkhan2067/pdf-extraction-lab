@@ -1,0 +1,31 @@
+{
+  "application_version": "0.5.1a4",
+  "accuracy_claim": false,
+  "branch": "feature/cad-extraction",
+  "visio": {
+    "original_public_files": 10,
+    "converted_pdf_pages": 12,
+    "records": 8,
+    "blocked_records": 8,
+    "citation_locations_checked": 154,
+    "native_text_free_originals": [
+      "bitmaps2.vsd",
+      "testfile1.vsdx"
+    ],
+    "converter_version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "complete_conversion_accuracy": false,
+    "original_page_shape_mapping_verified": false
+  },
+  "ipj": {
+    "original_public_files": 2,
+    "related_project_variants": true,
+    "xml_nodes_checked": 120,
+    "native_locations_checked": 120,
+    "project_paths_retained": 4,
+    "records": 6,
+    "all_records_metadata_only_and_blocked": true,
+    "referenced_files_opened": false
+  },
+  "failures": [],
+  "scope": "Public format and metadata examples, not MedTech templates or independent full rendering truth. Native PDF conversion and XML preservation/citation checks only; no learned model inference or full historical PDF/DWG corpus rerun. ZIP ingestion remains on its separate branch."
+}

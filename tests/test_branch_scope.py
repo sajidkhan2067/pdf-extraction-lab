@@ -7,7 +7,8 @@ import sys
 import pytest
 from fastapi.testclient import TestClient
 
-from pdf_extractor.models import Options
+from pdf_extractor.models import Options, Result
+from pdf_extractor.retrieval import build
 from pdf_extractor.service import extract
 from pdf_extractor.web import create_app
 
@@ -35,3 +36,16 @@ def test_zip_upload_rejected_without_processing_archive_members(tmp_path):
         response = client.post("/api/jobs", files={"file": (source.name, source.read_bytes())})
         assert response.status_code == 400
         assert "cad" in client.get("/api/health").json()
+
+
+def test_derivations_owned_by_the_zip_branch_cannot_be_mislabelled_as_original_pages():
+    result = Result(
+        document_id="d",
+        filename="scan.tiff",
+        title="Scan",
+        sha256="a" * 64,
+        options={},
+        source_derivation={"kind": "scan_image_pdf_wrapper"},
+    )
+    with pytest.raises(ValueError, match="UNSUPPORTED_SOURCE_DERIVATION"):
+        build(result)

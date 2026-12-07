@@ -14,7 +14,7 @@ from . import chunking, pagination
 from .citations import source_problem
 
 SCHEMA = "retrieval-1.1"
-EXPORTER_VERSION = "0.5.1a3"
+EXPORTER_VERSION = "0.5.1a4"
 
 
 @dataclass(frozen=True)
@@ -126,6 +126,15 @@ def row_windows(headers, values, budget, overlap):
 
 
 def build(result, config=None):
+    if result.source_derivation.get("kind") not in {
+        None,
+        "cad_annotation_text_rendition",
+        "visio_pdf_conversion",
+        "inventor_project_metadata",
+    }:
+        raise ValueError(
+            "UNSUPPORTED_SOURCE_DERIVATION: use the branch that created this derived document"
+        )
     config = config or Config(max_chars=result.options.get("chunk_chars", 3000))
     overlap = (
         min(180, config.max_chars // 4) if config.overlap_chars is None else config.overlap_chars
@@ -311,7 +320,7 @@ def build(result, config=None):
             )
             if not source.bbox and source.page:
                 ref["resolution"] = "page"
-            if result.source_derivation:
+            if result.source_derivation.get("kind") == "cad_annotation_text_rendition":
                 block = block_index.get(element_id)
                 ref.update(
                     page_reference_kind=result.source_derivation["page_reference_kind"],
@@ -323,6 +332,27 @@ def build(result, config=None):
                     printed_label=None,
                     printed_status="unavailable",
                     display=f"Generated CAD text PDF page {source.page}",
+                )
+            elif result.source_derivation.get("kind") == "visio_pdf_conversion":
+                ref.update(
+                    page_reference_kind="converted_visio_pdf",
+                    rendition_sha256=result.source_derivation["rendition_sha256"],
+                    original_visio_page=None,
+                    original_visio_shape_id=None,
+                    printed_label=None,
+                    printed_status="unavailable",
+                    display=f"Converted Visio PDF page {source.page}"
+                    if source.page
+                    else "Converted Visio content",
+                )
+            elif result.source_derivation.get("kind") == "inventor_project_metadata":
+                block = block_index.get(element_id)
+                ref.update(
+                    page_reference_kind="native_inventor_project",
+                    display="Inventor project XML: " + (source.native_ref or "native location"),
+                    native_namespaces=block.attributes.get("xml_entry", {}).get("namespaces", {})
+                    if block
+                    else {},
                 )
             ref["citation_id"] = "cite:" + digest([result.sha256, extraction_id, ref])[:24]
             citations.append(ref)

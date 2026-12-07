@@ -5,6 +5,11 @@ conversion and its validation. ZIP batch ingestion and current XLSX/DOC/DOCX
 work are in [the ZIP and Office branch](https://github.com/sajidkhan2067/pdf-extraction-lab/tree/feature/zip-ingestion).
 See [branch scope](docs/BRANCH_SCOPE.md); the original combined branch is preserved.
 
+Version `0.5.1a4` adds [local VSD/VSDX conversion](docs/VISIO_SUPPORT.md) and
+[native IPJ project metadata](docs/INVENTOR_PROJECTS.md) here. Visio citations
+refer to converted PDF pages; IPJ uses XML references without PDF pagination.
+Their unverified text/configuration is retained with explicit Q/A gates.
+
 The Docling citation branch (`0.5.1a3`) adds optional **DWG/DXF native annotation
 extraction through a searchable text PDF**, with CAD layout/entity references.
 Drawing geometry is omitted. See [CAD setup, provenance and limitations](docs/CAD_TEXT_EXTRACTION.md)
@@ -19,7 +24,7 @@ an optional local ACadSharp bridge, native export checks, supported sheet text
 instances and explicit CAD table grids. Configure the bridge on the server to
 use that reader; legacy LibreDWG configuration remains available with its risks.
 
-Version 0.5.0. A modular Python extraction and review application. Upload a PDF, inspect text,
+The core introduced in version 0.5.0 is a modular Python extraction and review application. Upload a PDF, inspect text,
 sections, table cells and source pages, record review decisions, then export
 JSON, Markdown, CSV and contextual retrieval chunks.
 

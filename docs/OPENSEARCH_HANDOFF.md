@@ -1,5 +1,13 @@
 # Extraction text and citations for OpenSearch Serverless
 
+The CAD branch's `0.5.1a4` update adds two typed source kinds. Visio uses
+`source_derivation.kind=visio_pdf_conversion` and citations with
+`page_reference_kind=converted_visio_pdf`; original Visio page/shape IDs remain
+null. IPJ uses `inventor_project_metadata` and `native_inventor_project` with
+XML references and no PDF pages. Conversion/configuration records remain blocked
+for automatic document-body Q/A. Keep those gates when indexing. See
+[Visio handling](VISIO_SUPPORT.md) and [IPJ metadata](INVENTOR_PROJECTS.md).
+
 Version 0.5 adds the `retrieval-1.1` contract, exact extracted-text ranges,
 native evidence namespaces and a citation-ID validator. See
 [the implemented citation update](CITATION_EXTRACTION_V050.md) for the current

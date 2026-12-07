@@ -1,0 +1,35 @@
+{
+  "application_version": "0.5.1a4",
+  "branch": "feature/cad-extraction",
+  "parent_commit": "1878fcde48e60bdfb26a189a5fe5a98dae381353",
+  "checks": {
+    "pytest": {
+      "passed": 311,
+      "skipped": 134,
+      "failed": 0
+    },
+    "ruff": "passed",
+    "ruff_format": "passed",
+    "javascript_syntax": "passed",
+    "git_whitespace": "passed",
+    "local_document_links": "passed",
+    "native_dwg_dxf_modules_unchanged": true
+  },
+  "skips": [
+    "SKIPPED [1] tests/test_api.py:35: Download the public MedTech corpus first",
+    "SKIPPED [3] tests/test_dynamic_documents.py:23: Fetch the original public corpus manifest first",
+    "SKIPPED [8] tests/test_local_engines.py:30: Fetch the public source manifest first",
+    "SKIPPED [4] tests/test_local_engines.py:101: Fetch results/office_sources.json with the Office downloader",
+    "SKIPPED [11] tests/test_pagination_public.py:23: Fetch and evaluate the original public corpus first",
+    "SKIPPED [1] tests/test_pagination_public.py:51: Fetch the public source manifest first",
+    "SKIPPED [100] tests/test_public_medtech.py:32: Download the manifest's public corpus first",
+    "SKIPPED [4] tests/test_public_medtech.py:24: Run the public corpus evaluation first",
+    "SKIPPED [1] tests/test_public_medtech.py:83: Download a public eSTAR form first",
+    "SKIPPED [1] tests/test_visual_api.py:23: Fetch the original public source manifest first"
+  ],
+  "public_evidence": {
+    "visio": "benchmarks/visio/measured/execution.json",
+    "ipj": "benchmarks/ipj/measured/execution.json"
+  },
+  "scope": "Ten original public Visio examples and two related original public Inventor project variants. Controlled input/worker/API tests are separate from public document checks. Visio uses native PDF extraction of actual LibreOffice conversions; IPJ uses XML metadata projections. No independent full Microsoft Visio fidelity validation, Inventor model loading, learned model inference or full historical PDF/DWG rerun. ZIP branch unchanged."
+}

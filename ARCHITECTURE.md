@@ -38,6 +38,8 @@ Docling legacy-Word path.
 | Inspection | `preflight` | Physical pages, native lines, fonts, geometry, form and layer hints |
 | Parser interface | `parsing` | Replaceable `Parser` protocol returning typed blocks and table fragments |
 | CAD input | `cad.contracts`, `cad.worker`, `cad.bridge`, `cad.inventory`, `cad.text`, `cad.ordering`, `cad.viewports`, `cad.grids`, `cad.grid_projection`, `cad.rendition`, `cad.projection` | Bounded native reader/export checks, annotation inventory, token-aware fractions, supported viewport instances, complete explicit grids, generated text PDF, preserved values and source derivation |
+| Visio input | `visio.inputs`, `visio.worker`, `visio.contracts`, `visio` | Local bounded LibreOffice conversion, immutable original/PDF identity, converted-page citations and an explicit unverified-conversion Q/A gate |
+| Inventor project | `ipj` | Bounded native XML metadata, complete node/XPath projection, original-byte retention and unresolved path settings; no drawing loading or invented PDF pages |
 | Relationship reconstruction | `layout`, `roles`, `tables` | Explicit parser order, geometric fallback, heading paths, visual roles and logical tables |
 | Source comparison | `source_grid`, `source_subrows`, `ocr`, `quality` | Evidence, conservative repairs and explicit findings |
 | Partial form recovery | `xfa` | XML-backed text with XPath references rather than invented page coordinates |

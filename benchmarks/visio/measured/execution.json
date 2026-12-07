@@ -1,0 +1,243 @@
+{
+  "application_version": "0.5.1a4",
+  "accuracy_claim": false,
+  "scope": "Original LibreOffice/libvisio regression files and an Aspose.Diagram multi-page example. These are public format examples, not MedTech documents. Native PDF extraction of actual conversions, without learned model inference. Checks establish artifact/citation integrity and blocked Q/A status, not conversion fidelity to Microsoft Visio.",
+  "runs": [
+    {
+      "source": "Visio5TextFieldsWithUnits.vsd",
+      "source_sha256": "26eaa8b44299333820a9ab980c37084251eb8a931ba98d89d68262e48288a29e",
+      "source_format": "vsd",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 1,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 1,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1
+      },
+      "native_pdf_text_characters": 20,
+      "failures": []
+    },
+    {
+      "source": "Visio6TextFieldsWithUnits.vsd",
+      "source_sha256": "0245e65872e1af88e2f2ebfcb4b3f661d68b9b0cf05bd4207625a61db8f4bc88",
+      "source_format": "vsd",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 12,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 12,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1
+      },
+      "native_pdf_text_characters": 298,
+      "failures": []
+    },
+    {
+      "source": "Visio11TextFieldsWithUnits.vsd",
+      "source_sha256": "2f1692250ac982228e9d40af5da38705f2834e37af9a3f84e09cf794d0d3aaa1",
+      "source_format": "vsd",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 39,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 39,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1,
+        "READING_ORDER_REPAIRED": 1
+      },
+      "native_pdf_text_characters": 790,
+      "failures": []
+    },
+    {
+      "source": "Visio11TextFieldsWithCurrency.vsd",
+      "source_sha256": "ec64d8d15f4f157c3830a30e4fe4e4575cf3a2c384d5b7706d965e9512b6762d",
+      "source_format": "vsd",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 7,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 7,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1,
+        "READING_ORDER_REPAIRED": 1
+      },
+      "native_pdf_text_characters": 122,
+      "failures": []
+    },
+    {
+      "source": "Visio11TextFieldsWithAngle.vsd",
+      "source_sha256": "05cf1d24a3a02b12fb26385911bc6ffa14a2709a9e7e958edb6042de9fc619c7",
+      "source_format": "vsd",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 3,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 3,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1
+      },
+      "native_pdf_text_characters": 116,
+      "failures": []
+    },
+    {
+      "source": "fdo86729-utf8.vsd",
+      "source_sha256": "f46e8b7050d10e7e95e20109066a1d74e9f3475391c84d754bc3b7d99830ef58",
+      "source_format": "vsd",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 1,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 1,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1
+      },
+      "native_pdf_text_characters": 3,
+      "failures": []
+    },
+    {
+      "source": "bitmaps2.vsd",
+      "source_sha256": "9ad0d161043f2ddc65848a08ccd76bea9cc317ab542834f9a46910edafe8cd2d",
+      "source_format": "vsd",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 0,
+      "records": 0,
+      "blocked_records": 0,
+      "citations_checked": 0,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1,
+        "EMPTY_EXTRACTION": 1
+      },
+      "native_pdf_text_characters": 0,
+      "failures": []
+    },
+    {
+      "source": "testfile1.vsdx",
+      "source_sha256": "2ebcf3e9ce4a599c749e5dc7d31030ef4d7d8b69dfbd2565b59b854133cdeec8",
+      "source_format": "vsdx",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 0,
+      "records": 0,
+      "blocked_records": 0,
+      "citations_checked": 0,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1,
+        "EMPTY_EXTRACTION": 1
+      },
+      "native_pdf_text_characters": 0,
+      "failures": []
+    },
+    {
+      "source": "tdf154379-QuickStyleFillMatrix.vsdx",
+      "source_sha256": "4a2c8a08567f9c6e59d4784affea1ecf024d6890dd8c2c9020e0c71d64d37783",
+      "source_format": "vsdx",
+      "converted_pages": 1,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 2,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 2,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1
+      },
+      "native_pdf_text_characters": 24,
+      "failures": []
+    },
+    {
+      "source": "aspose_pages.vsdx",
+      "source_sha256": "92de34a1bca58d4bc1e5b7530a53584efe8344a45e7afd7ba947d8780929ae1c",
+      "source_format": "vsdx",
+      "converted_pages": 3,
+      "converter": {
+        "name": "LibreOffice Draw",
+        "input_filter": "Visio Document",
+        "output_filter": "draw_pdf_Export",
+        "executable_sha256": "35c5a2736f68e6370a7b9fe5082e66bc438c1a8de11261d6c4bc847073ced45b",
+        "version": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+      },
+      "blocks": 89,
+      "records": 1,
+      "blocked_records": 1,
+      "citations_checked": 89,
+      "findings": {
+        "NATIVE_ENGINE_LIMITED": 1,
+        "VISIO_CONVERSION_UNVERIFIED": 1,
+        "READING_ORDER_REPAIRED": 2,
+        "EMPTY_EXTRACTION": 1
+      },
+      "native_pdf_text_characters": 1340,
+      "failures": []
+    }
+  ]
+}

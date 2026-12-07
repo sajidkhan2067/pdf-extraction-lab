@@ -27,6 +27,7 @@ def processing_risk(mode):
         "figure_text_unverified": "FIGURE_TEXT_UNVERIFIED",
         "formula_unverified": "FORMULA_TRANSCRIPTION_UNVERIFIED",
         "supplemental_unverified": "SUPPLEMENTAL_LAYOUT_UNVERIFIED",
+        "project_metadata": "INVENTOR_PROJECT_METADATA_ONLY",
     }.get(mode, "UNVERIFIED_PROCESSING_MODE")
 
 

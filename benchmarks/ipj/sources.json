@@ -1,0 +1,24 @@
+[
+  {
+    "key": "projet_rt",
+    "path": "corpus/ipj_public/projet_rt.ipj",
+    "filename": "Dumber 2015.ipj",
+    "url": "https://git.etud.insa-toulouse.fr/touchais/Projet_RT/raw/commit/8536d288ce0e9a004c4de8e1e9412a1ea3baf670/hardware/Dumber%202015.ipj",
+    "upstream_revision": "8536d288ce0e9a004c4de8e1e9412a1ea3baf670",
+    "sha256": "bd6d24d525fc7d08b0f4678a3e4c9cabe6d3016fa520214819bad9221c56df1c",
+    "bytes": 8660,
+    "public_original": true,
+    "medtech_document": false
+  },
+  {
+    "key": "real_time",
+    "path": "corpus/ipj_public/real_time.ipj",
+    "filename": "Dumber 2015-2.ipj",
+    "url": "https://git.etud.insa-toulouse.fr/vitrat/real_time/raw/commit/3476b91f5e3cc1f55bf679fc57e259a485466aa1/hardware/Dumber%202015-2.ipj",
+    "upstream_revision": "3476b91f5e3cc1f55bf679fc57e259a485466aa1",
+    "sha256": "0af5e3d5ec9e37ff5b9a08161ce22a835b3d8cf870b707928904d8c3985cf828",
+    "bytes": 7462,
+    "public_original": true,
+    "medtech_document": false
+  }
+]

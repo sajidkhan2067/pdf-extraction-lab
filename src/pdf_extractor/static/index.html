@@ -27,11 +27,13 @@
         <h2>Your documents</h2>
         <p class="muted">PDF, DOCX, DOC, DWG and DXF</p>
         <p class="muted">CAD uploads create a text rendition PDF. Drawing graphics are excluded; generated pages retain CAD layout references.</p>
+        <p class="muted">VSD/VSDX use local LibreOffice Draw conversion. The preview retains diagram graphics; extracted text cites converted PDF pages. Conversion and diagram relationships remain unverified for Q/A.</p>
+        <p class="muted">IPJ uploads retain Inventor project XML settings as metadata. Referenced drawings and models are not opened; citations use XML locations.</p>
         <form id="upload-form">
           <label class="dropzone" for="file"
             ><strong>Choose a document</strong
             ><span id="file-label">Browse files up to 100 MB</span
-            ><input id="file" type="file" accept=".pdf,.docx,.doc,.dwg,.dxf,.dws,.dwt,.dsw" required
+            ><input id="file" type="file" accept=".pdf,.docx,.doc,.dwg,.dxf,.dws,.dwt,.dsw,.vsd,.vsdx,.ipj" required
           /></label>
           <details>
             <summary>Extraction options</summary>
