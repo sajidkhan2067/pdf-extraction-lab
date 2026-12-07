@@ -2,6 +2,7 @@
 
 import pdfplumber
 
+from .gtin import restore_barcode_labels
 from .layout import canonical, tokens
 from .models import Cell, Finding, Source
 from .pdf_backend import display_box
@@ -66,6 +67,30 @@ def reconcile(path, tables, pages):
                     )
                     continue
                 values = grid.extract()
+                changed = restore_barcode_labels(t, values)
+                if changed:
+                    for cell in t.cells:
+                        if cell.id in changed:
+                            box = grid.rows[cell.row].cells[cell.col]
+                            cell.sources = [
+                                Source(
+                                    page=t.page,
+                                    bbox=mapped(box),
+                                    native_ref=f"pdfplumber:printed-barcode-label:r{cell.row}c{cell.col}",
+                                )
+                            ]
+                    findings.append(
+                        Finding(
+                            code="BARCODE_READABLE_TEXT_RESTORED",
+                            severity="info",
+                            message="Native printed GS1 labels and the same valid adjacent GTIN replace OCR bar artifacts. No barcode image is decoded and no identifier digit is synthesized. Original parser cells remain available.",
+                            element_ids=changed,
+                            evidence={
+                                "method": "matching_native_grid_printed_label_and_gtin",
+                                "verified": False,
+                            },
+                        )
+                    )
                 old, new = (
                     tokens(" ".join(c.raw_text for c in t.cells)),
                     tokens(" ".join(x for row in values for x in row if x)),
@@ -110,7 +135,13 @@ def reconcile(path, tables, pages):
                                 row_span=er - r,
                                 col_span=ec - c,
                                 raw_text=canonical(values[r][c] or ""),
-                                parser_text=original.raw_text if original else None,
+                                parser_text=(
+                                    original.parser_text
+                                    if original.parser_text is not None
+                                    else original.raw_text
+                                )
+                                if original
+                                else None,
                                 column_header=r < depth,
                                 row_header=original.row_header if original else False,
                                 sources=[
@@ -130,7 +161,8 @@ def reconcile(path, tables, pages):
 
                 if signature(cells) == signature(t.cells):
                     continue
-                t.parser_cells = [c.model_copy(deep=True) for c in t.cells]
+                if not t.parser_cells:
+                    t.parser_cells = [c.model_copy(deep=True) for c in t.cells]
                 t.cells, t.geometry_method = cells, "native_ruled_grid_text_agreement"
                 findings.append(
                     Finding(

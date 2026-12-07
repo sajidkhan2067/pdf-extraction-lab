@@ -1,11 +1,12 @@
 Metadata-Version: 2.4
 Name: pdf-extraction-lab
-Version: 0.3.0
+Version: 0.5.2a2
 Summary: Local, source-linked document extraction and public MedTech validation
 Requires-Python: <3.14,>=3.11
 License-File: LICENSE
 Requires-Dist: docling==2.151.1
-Requires-Dist: pymupdf<1.27,>=1.26.6
+Requires-Dist: pypdfium2<6,>=5.15.2
+Requires-Dist: firecrawl-anydoc==0.2.5
 Requires-Dist: pypdf<8,>=6.21.4
 Requires-Dist: pdfplumber<0.12,>=0.11.9
 Requires-Dist: fastapi<1,>=0.115
@@ -15,9 +16,12 @@ Requires-Dist: pydantic<3,>=2.10
 Requires-Dist: Pillow<14,>=11
 Requires-Dist: lxml<7,>=5
 Requires-Dist: numpy<3,>=1.26
+Requires-Dist: openpyxl==3.1.5
+Requires-Dist: img2pdf==0.6.3
 Provides-Extra: dev
 Requires-Dist: pytest<10,>=8; extra == "dev"
 Requires-Dist: httpx<1,>=0.28; extra == "dev"
 Requires-Dist: ruff<1,>=0.9; extra == "dev"
 Requires-Dist: beautifulsoup4<5,>=4.12; extra == "dev"
+Requires-Dist: python-docx<2,>=1.2; extra == "dev"
 Dynamic: license-file

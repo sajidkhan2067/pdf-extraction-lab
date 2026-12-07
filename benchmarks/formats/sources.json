@@ -1,0 +1,191 @@
+[
+  {
+    "key": "spreadsheet_0",
+    "url": "https://rtmify.io/RTMify_Hazard_Log_Template.xlsx",
+    "source_page": "https://rtmify.io/free-templates/hazard-log",
+    "label": "Download Hazard Log Template (.xlsx)",
+    "suffix": ".xlsx",
+    "path": "corpus/formats_public/spreadsheet_0.xlsx",
+    "sha256": "dcf6f63d0a855d56f90cd14728dcfdf8bf0d4e01ad92f5668a34c52f59b7c817",
+    "bytes": 23285,
+    "status": "acquired"
+  },
+  {
+    "key": "spreadsheet_2",
+    "url": "https://rtmify.io/RTMify_FMEA_Template.xlsx",
+    "source_page": "https://rtmify.io/free-templates/fmea",
+    "label": "Download FMEA Template (.xlsx)",
+    "suffix": ".xlsx",
+    "path": "corpus/formats_public/spreadsheet_2.xlsx",
+    "sha256": "e8e35df0f0cdfb9d764a1ad9f3818bb88e897c41c240083f5994124cb56bf17f",
+    "bytes": 39239,
+    "status": "acquired"
+  },
+  {
+    "key": "spreadsheet_4",
+    "url": "https://www.plymouthhospitals.nhs.uk/download/audit-checklist-template-v10-mar2024xlsx.xlsx?ver=28524&doc=docm93jijm4n18549.xlsx",
+    "source_page": "https://www.plymouthhospitals.nhs.uk/research-templates/",
+    "label": "Audit Checklist Template.xlsx [xlsx] 13KB",
+    "suffix": ".xlsx",
+    "path": "corpus/formats_public/spreadsheet_4.xlsx",
+    "sha256": "5fe31fd7aeb5c5b12e148173eeec301cd6e57de36b8424753e1a8a84a06d2171",
+    "bytes": 13096,
+    "status": "acquired"
+  },
+  {
+    "key": "spreadsheet_5",
+    "url": "https://www.plymouthhospitals.nhs.uk/download/risk-assessment-proforma-v1xlsx.xlsx?ver=28530&doc=docm93jijm4n18555.xlsx",
+    "source_page": "https://www.plymouthhospitals.nhs.uk/research-templates/",
+    "label": "Risk Assessment Proforma.xlsx [xlsx] 184KB",
+    "suffix": ".xlsx",
+    "path": "corpus/formats_public/spreadsheet_5.xlsx",
+    "sha256": "16b487223332ed466fddda364584051445ddf9ef658f91af7295f78e97b87793",
+    "bytes": 188865,
+    "status": "acquired"
+  },
+  {
+    "key": "spreadsheet_6",
+    "url": "https://www.plymouthhospitals.nhs.uk/download/computer-systems-validation-csv-risk-assessment-template.xlsx?ver=28984&doc=docm93jijm4n18727.xlsx",
+    "source_page": "https://www.plymouthhospitals.nhs.uk/research-templates/",
+    "label": "Computer Systems Validation (CSV) Risk Assessment Template [xlsx] 22KB",
+    "suffix": ".xlsx",
+    "path": "corpus/formats_public/spreadsheet_6.xlsx",
+    "sha256": "a7b9ca07a9e5104058e3213bd2e871cf2a58763d995ec3ab39dc7cd6431568ef",
+    "bytes": 23016,
+    "status": "acquired"
+  },
+  {
+    "key": "mhra_attributes",
+    "url": "https://assets.publishing.service.gov.uk/media/69d9142dd3e08b8871b665c4/Manufacturer_and_Device_and_Product_and_Importer_Attributes_April_2026_Final.xlsx",
+    "label": "MHRA device registration attributes",
+    "suffix": ".xlsx",
+    "path": "corpus/formats_public/mhra_attributes.xlsx",
+    "sha256": "a62b3adfeac4bb955d475dcffd2f97b3d6b7e987e80ef4edb6a1dca2326e7e41",
+    "bytes": 41902,
+    "status": "acquired"
+  },
+  {
+    "key": "mir_schema_zip",
+    "url": "https://health.ec.europa.eu/document/download/12d3a3db-b089-482d-b0d1-44e7cd2324da_en?filename=md_new-reg_mir-xsd-xsl-v7.3.1_en.zip",
+    "label": "EC MIR XSD and XSL files",
+    "suffix": ".zip",
+    "path": "corpus/formats_public/mir_schema_zip.zip",
+    "sha256": "7f230641de8df5dae7af64dcd780e081ee7ccfe86a37a11cbcf59dacdc80c839",
+    "bytes": 49788,
+    "status": "acquired"
+  },
+  {
+    "key": "hc_ita",
+    "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/medical-devices/application-information/forms/new-ITA-form_EN_Sept28.docx",
+    "label": "hc_ita.docx",
+    "suffix": ".docx",
+    "path": "corpus/formats_public/hc_ita.docx",
+    "sha256": "fc47de7b3ed6d263f55f1c1bc678b853d576cd1a41f826f521e033c3f1cff0af",
+    "bytes": 144677,
+    "status": "acquired"
+  },
+  {
+    "key": "serious_breach",
+    "url": "https://www.cuh.nhs.uk/documents/431/RD_FRM002_Serious_Breach_Assessment_Form_0.doc",
+    "label": "serious_breach.doc",
+    "suffix": ".doc",
+    "path": "corpus/formats_public/serious_breach.doc",
+    "sha256": "b685af503e01bfdefa37fba6c1cdcc4e36828837a233d8ab90d74da2128f1985",
+    "bytes": 79872,
+    "status": "acquired"
+  },
+  {
+    "key": "device_reporting",
+    "url": "https://www.cuh.nhs.uk/documents/429/RD_FRM004_Medical_Device_Reporting_Form_0.docx",
+    "label": "device_reporting.docx",
+    "suffix": ".docx",
+    "path": "corpus/formats_public/device_reporting.docx",
+    "sha256": "afbec4f8e94a6cfccd45ab5dd482dfa6aa808c3152f680f1de500ce733b0792d",
+    "bytes": 26127,
+    "status": "acquired"
+  },
+  {
+    "key": "nhs_letter_templates",
+    "url": "https://www.england.nhs.uk/london/wp-content/uploads/sites/8/2024/10/WordLetterTemplates_2024_SystmOne-2.zip",
+    "suffix": ".zip",
+    "path": "corpus/formats_public/nhs_letter_templates.zip",
+    "sha256": "3f566654424dfe46d3622ee1ae2bce173fb9e793f39b1cf05a17bde596e49ac7",
+    "bytes": 681789,
+    "status": "acquired"
+  },
+  {
+    "key": "tesseract_phototest",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/test/main/testing/phototest.tif",
+    "suffix": ".tif",
+    "path": "corpus/formats_public/tesseract_phototest.tif",
+    "sha256": "d2241a1eb6d6cd2eb6544b8e228c2862c852b7467d16ed636caa32179b780692",
+    "bytes": 38668,
+    "status": "acquired"
+  },
+  {
+    "key": "tesseract_ground_truth",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/test/main/testing/phototest.txt",
+    "suffix": ".txt",
+    "path": "corpus/formats_public/tesseract_ground_truth.txt",
+    "sha256": "76ef157baeb6ab275b7d90f310477a8060d5822aea2b2e05d480f459b016a6ed",
+    "bytes": 286,
+    "status": "acquired"
+  },
+  {
+    "key": "fda_k080204",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf8/K080204.pdf",
+    "suffix": ".pdf",
+    "path": "corpus/formats_public/fda_k080204.pdf",
+    "sha256": "2e707e9a175e780d3d8f4ed7181fb20546a7e1842651582be781a5b5beb94c8e",
+    "bytes": 139086,
+    "status": "acquired"
+  },
+  {
+    "key": "jj_acclarent_excel",
+    "url": "https://www.meddevudi.com/sites/default/files/UDI_GTIN_EXCEL_DATA/DS_GTIN_Acclarent.xlsx",
+    "suffix": ".xlsx",
+    "path": "corpus/formats_public/jj_acclarent_excel.xlsx",
+    "sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+    "bytes": 23155,
+    "status": "acquired"
+  },
+  {
+    "key": "jj_acclarent_print",
+    "url": "https://www.meddevudi.com/sites/default/files/PDF_Download/Acclarent.pdf",
+    "suffix": ".pdf",
+    "path": "corpus/formats_public/jj_acclarent_print.pdf",
+    "sha256": "088b75828004cdf98616033ef76f3c4a7a4aadb5bdbefefba50bc427713e0fc1",
+    "bytes": 164853,
+    "status": "acquired"
+  },
+  {
+    "key": "jj_cmf_archive",
+    "url": "https://www.meddevudi.com/sites/default/files/PDF_Download/CMF.zip",
+    "suffix": ".zip",
+    "path": "corpus/formats_public/jj_cmf_archive.zip",
+    "sha256": "9847b9d032946b3e4317cb72438ab9cf94817d8e38f2c2dbaa33bec0ee871c6b",
+    "bytes": 3998328,
+    "status": "acquired"
+  },
+  {
+    "key": "nhs_excel_risk_print",
+    "url": "https://www.whittington.nhs.uk/document.ashx?id=3196",
+    "path": "corpus/formats_public/nhs_excel_risk_print.pdf",
+    "suffix": ".pdf",
+    "sha256": "d6bf4ff34174d38cbe783dd262d0465267bb8a0974968231897605bbca67428a",
+    "bytes": 102544,
+    "status": "acquired",
+    "label": "NHS corporate risk register publicly exported from Excel"
+  },
+  {
+    "key": "who_solar_calculator",
+    "url": "https://extranet.who.int/prequal/sites/default/files/document_files/PV01.Autonomy_Tool.01_0.xls",
+    "path": "corpus/formats_public/who_solar_calculator.xls",
+    "suffix": ".xls",
+    "sha256": "17bef3eba1a0eed4354adf1e3eb26b37cd98db78fcc5d17ce193c70f7955be0f",
+    "bytes": 3721728,
+    "status": "acquired",
+    "expected_status": "unsupported",
+    "label": "WHO immunization refrigerator solar autonomy calculator, legacy XLS"
+  }
+]

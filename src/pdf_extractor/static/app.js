@@ -77,6 +77,7 @@ async function openJob(id) {
   $("welcome").classList.add("hidden");
   $("job-view").classList.remove("hidden");
   $("result-view").classList.add("hidden");
+  $("archive-view").classList.add("hidden");
   try {
     const job = await api(`/api/jobs/${id}`);
     if (request !== state.request) return;
@@ -113,9 +114,26 @@ async function pollJob() {
     state.job = job;
     renderJob();
     if (job.status === "complete") {
+      if (job.kind === "archive") {
+        const archive = await api(`/api/jobs/${id}/archive`);
+        if (request !== state.request || state.job.id !== id) return;
+        $("archive-view").classList.remove("hidden");
+        $("archive-view").replaceChildren(
+          node("p", { text: archive.notice }),
+          node("a", { href: `/api/jobs/${id}/download/archive_manifest.json`, text: "Download archive inventory" }),
+          ...archive.members.map((member) => node("article", { className: "notice" }, [
+            node("strong", { text: member.name }),
+            node("p", { text: member.status + (member.error ? ": " + member.error : "") }),
+            ...(member.job_id ? [node("button", { text: "Open document", onclick: () => openJob(member.job_id) })] : []),
+          ])),
+        );
+        refreshJobs();
+        return;
+      }
       const result = await api(`/api/jobs/${id}/result`);
       if (request !== state.request || state.job.id !== id) return;
       state.result = result;
+      $("source-heading-label").textContent = result.source_derivation?.kind === "scan_image_pdf_wrapper" ? "Source image frames" : "Original source";
       renderResult();
       refreshJobs();
     } else if (["running", "queued"].includes(job.status)) {
@@ -480,6 +498,9 @@ function renderImages() {
 }
 function renderExports() {
   const exports = [
+    ...(state.result.source_derivation?.kind === "scan_image_pdf_wrapper" ? [
+      ["source.pdf", "Scan frame PDF", "Lossless image wrapper. Each PDF page refers to the corresponding source image frame; the ZIP retains the original image and frame manifest."],
+    ] : []),
     ["retrieval.jsonl", "Embedding and citation records", "Section passages and complete table rows with document titles, page citations, raw values and review gates."],
     ["retrieval_manifest.json", "Retrieval generation manifest", "Source digest, record counts and generation IDs for your indexing pipeline."],
     ["citations.jsonl", "Citation registry", "Exact extracted text ranges, original pages, headings and source references for validating answer citation IDs."],

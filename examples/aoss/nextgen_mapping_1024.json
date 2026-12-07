@@ -173,6 +173,10 @@
         "type": "object",
         "enabled": false
       },
+      "source_derivation": {
+        "type": "object",
+        "enabled": false
+      },
       "embedding": {
         "type": "knn_vector",
         "dimension": 1024,

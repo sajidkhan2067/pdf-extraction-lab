@@ -1,0 +1,31 @@
+{
+  "application_version": "0.5.2a2",
+  "accuracy_claim": false,
+  "public_originals": 10,
+  "formats": {
+    "xlsx": 7,
+    "docx": 2,
+    "doc": 1
+  },
+  "source_version_matches": 9,
+  "publisher_version_changes": 1,
+  "workbook_populated_cells_checked": 3734,
+  "formula_cells_retained": 687,
+  "merged_ranges_retained": 405,
+  "workbook_decoder_mismatches": 0,
+  "retrieval_records": 456,
+  "blocked_records": 212,
+  "passage_ranges_checked": 3774,
+  "native_office_locations_checked": 3978,
+  "supplemental_xml_locations_checked": 0,
+  "zip_member_comparisons": 10,
+  "zip_identical_normalized_content_and_citations": 10,
+  "failures": [],
+  "scope": "Ten original public Office documents. Native preservation and citation checks, not independent full visual transcription or universal accuracy. The ZIP is an integration container assembled from those same original bytes, not an additional public document. No PDF/CAD model inference is rerun here.",
+  "known_limits": [
+    "Binary DOC and the public text-box DOCX remain blocked, not repaired or certified.",
+    "Native Office citations have no physical PDF pages.",
+    "Formula caches and Excel display/visibility semantics remain unverified.",
+    "The assembled ZIP is integration evidence, not another independent public source."
+  ]
+}

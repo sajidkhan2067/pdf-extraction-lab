@@ -164,6 +164,7 @@ def test_explicit_aoss_mapping_covers_every_exported_field(profile):
     assert set(record) <= set(props)
     assert data["mappings"]["dynamic"] == "strict"
     assert props["citations"] == {"type": "object", "enabled": False}
+    assert props["source_derivation"] == {"type": "object", "enabled": False}
     assert props["embedding"]["dimension"] == 1024
     assert ("method" in props["embedding"]) == (profile == "classic")
 

@@ -27,18 +27,25 @@ fallback. Embedded XFA XML is a separate partial recovery path. DOCX uses a nati
 document adapter; legacy DOC uses local Anydoc as well. LibreOffice belongs only to the optional
 Docling legacy-Word path.
 
+The upload boundary also routes XLSX/XLSM to a native cell inventory, raster
+images to a lossless frame-to-page wrapper, and ZIP to separate member jobs.
+Native workbook/Word references do not claim PDF pagination. Scan wrappers have explicitly typed source derivations. Drawing conversion is maintained in a separate feature branch.
+
 ## Boundaries and contracts
 
 | Layer | Modules | Contract |
 | --- | --- | --- |
 | Entry points | `web`, `cli` | File, options, job directory and progress callback |
 | PDF boundary | `pdf_backend` | Serialized PDFium glyph/render calls and pypdf page/object access |
-| Office | `office`, `office_worker` | Local AST, explicit spans and native references without invented pages |
+| Office | `office`, `office_worker`, `office_text` | Local AST, explicit spans, preserved run boundaries, gated notes/comments and native references without invented pages |
+| Workbook | `spreadsheets` | Exact stored cell strings, formulas/caches, visibility and worksheet addresses; no calculation or semantic header inference |
+| Container intake | `formats`, `packages`, `archives` | Declared formats, bounded package reads, independent member identities and an explicit skipped/failed inventory |
+| Scan input | `scans` | Lossless image embedding, one TIFF frame per page, original-image retention and a typed page map |
 | Visual alternatives | `vision`, `vision_worker`, `visual_review` | Offline child processes, raw candidates and reversible whole-page selection |
 | Inspection | `preflight` | Physical pages, native lines, fonts, geometry, form and layer hints |
 | Parser interface | `parsing` | Replaceable `Parser` protocol returning typed blocks and table fragments |
 | Relationship reconstruction | `layout`, `roles`, `tables` | Explicit parser order, geometric fallback, heading paths, visual roles and logical tables |
-| Source comparison | `source_grid`, `source_subrows`, `ocr`, `quality` | Evidence, conservative repairs and explicit findings |
+| Source comparison | `source_grid`, `source_subrows`, `gtin`, `ocr`, `quality` | Evidence, conservative repairs, native printed-label checks and explicit findings |
 | Partial form recovery | `xfa` | XML-backed text with XPath references rather than invented page coordinates |
 | Page identity | `page_labels`, `pagination` | Explicit PDF metadata, printed-number observations, typed citation lookup and conflicts |
 | Retrieval records | `chunking` | Raw values, contextual metadata, source references and known-risk gate |

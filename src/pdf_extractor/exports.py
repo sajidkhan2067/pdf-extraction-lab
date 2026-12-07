@@ -58,6 +58,7 @@ def write(result, output):
                 "physical_index_base": 0,
                 "pages": page_map,
                 "segments": result.pagination_segments,
+                "source_derivation": result.source_derivation,
                 "notice": "Observed printed labels are unverified. Missing labels are not inferred. Physical pages remain the source key.",
             },
             indent=2,
@@ -222,6 +223,13 @@ def write(result, output):
         }
         retained.update(c.raw_file for c in result.visual_candidates)
         retained.update(d.artifact for d in result.native_documents)
+        if result.source_derivation.get("kind") == "scan_image_pdf_wrapper":
+            retained.add("source.pdf")
+            retained.update(
+                str(p.relative_to(output)) for p in (output / "scan").iterdir() if p.is_file()
+            )
+        retained.add("raw/workbook.json")
+        retained.update(str(p.relative_to(output)) for p in (output / "raw").glob("original.*"))
         retained.update(
             str(p.relative_to(output)) for p in (output / "raw" / "assets").glob("*.bin")
         )

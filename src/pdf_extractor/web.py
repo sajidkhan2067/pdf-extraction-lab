@@ -2,6 +2,7 @@
 
 import json
 import re
+import shutil
 import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -12,8 +13,9 @@ from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import pdf_backend, vision, visual_review
+from . import archives, pdf_backend, vision, visual_review
 from .exports import atomic, write
+from .formats import FORMAT_NOTICE, UPLOAD_SUFFIXES
 from .models import Options, Result
 from .pagination import resolve
 from .service import extract
@@ -60,8 +62,16 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             store.update(identifier, message=message, done=done, total=total)
 
         try:
+            if path.suffix.lower() == ".zip":
+                process_archive(identifier, path, options)
+                return
             result = extract(
-                path, store.directory(identifier), options, progress, filename=job["filename"]
+                path,
+                store.directory(identifier),
+                options,
+                progress,
+                filename=job["filename"],
+                container=job.get("container_provenance"),
             )
             store.update(
                 identifier,
@@ -79,6 +89,63 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
                 message="Extraction failed; the reason is shown below.",
             )
 
+    def process_archive(identifier, path, options):
+        folder = store.directory(identifier)
+        manifest_path = folder / "archive_manifest.json"
+        manifest = (
+            archives.resume_manifest(path, folder)
+            if manifest_path.exists()
+            else archives.prepare(path, folder)
+        )
+        store.update(identifier, kind="archive", message="Processing archive members separately")
+        selected = [
+            m
+            for m in manifest["members"]
+            if m["status"] in {"ready", "complete", "failed"} and m.get("file")
+        ]
+        for i, member in enumerate(selected):
+            child_id = member.get("job_id")
+            if child_id and store.read(child_id)["status"] == "complete":
+                continue
+            if not child_id:
+                child = store.create(member["name"], options.model_dump(mode="json"))
+                child_id = member["job_id"] = child["id"]
+                suffix = Path(member["name"]).suffix.lower()
+                shutil.copyfile(
+                    folder / member["file"], store.directory(child_id) / ("upload" + suffix)
+                )
+                store.update(
+                    child_id,
+                    parent_job_id=identifier,
+                    container_provenance={
+                        "archive_sha256": manifest["archive_sha256"],
+                        "archive_filename": store.read(identifier)["filename"],
+                        "member": member["name"],
+                        "member_sha256": member["sha256"],
+                    },
+                )
+                atomic(manifest_path, json.dumps(manifest, indent=2, ensure_ascii=False))
+            child_path = next(store.directory(child_id).glob("upload.*"))
+            process(child_id, child_path, options)
+            member["status"] = store.read(child_id)["status"]
+            atomic(manifest_path, json.dumps(manifest, indent=2, ensure_ascii=False))
+            store.update(
+                identifier,
+                done=i + 1,
+                total=len(selected),
+                message=f"Processed {i + 1} of {len(selected)} supported members",
+            )
+        failed = sum(m["status"] == "failed" for m in manifest["members"])
+        skipped = sum(m["status"] != "complete" for m in manifest["members"]) - failed
+        store.update(
+            identifier,
+            status="complete",
+            kind="archive",
+            done=1,
+            total=1,
+            message=f"Archive inventory complete: {len(selected) - failed} documents extracted, {failed} failed, {skipped} not processed. Open each document for its findings and citations.",
+        )
+
     @app.get("/api/health")
     def health():
         return {
@@ -87,6 +154,7 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "scope": "single_user",
             "pdf_backend": "pdfium",
             "office_backend": "anydoc",
+            "supported_upload_suffixes": sorted(UPLOAD_SUFFIXES),
             "vision": vision.capability(),
         }
 
@@ -100,14 +168,16 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
     ):
         filename = Path((file.filename or "document.pdf").replace("\\", "/")).name
         suffix = Path(filename).suffix.lower()
-        if suffix not in {".pdf", ".docx", ".doc"}:
-            raise HTTPException(400, "Upload a PDF, DOCX or DOC file")
+        if suffix not in UPLOAD_SUFFIXES:
+            raise HTTPException(400, FORMAT_NOTICE)
         try:
             settings = Options.model_validate_json(options)
             settings.password = password or None
         except Exception as exc:
             raise HTTPException(400, "Invalid extraction options") from exc
         job = store.create(filename, settings.model_dump(mode="json"))
+        if suffix == ".zip":
+            job = store.update(job["id"], kind="archive")
         path = store.directory(job["id"]) / ("upload" + suffix)
         size = 0
         with path.open("wb") as stream:
@@ -128,6 +198,18 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
     def job_detail(identifier: str):
         directory(identifier)
         return store.read(identifier)
+
+    @app.get("/api/jobs/{identifier}/archive")
+    def archive_detail(identifier: str):
+        path = directory(identifier) / "archive_manifest.json"
+        if not path.exists():
+            raise HTTPException(409, "Archive inventory is not ready")
+        manifest = json.loads(path.read_text())
+        for member in manifest["members"]:
+            if member.get("job_id"):
+                child = store.read(member["job_id"])
+                member.update(status=child["status"], error=child.get("error"))
+        return manifest
 
     @app.post("/api/jobs/{identifier}/resume", status_code=202)
     def resume(identifier: str, password: str = Form("")):
@@ -261,6 +343,8 @@ def create_app(data_dir=Path("data"), max_upload_mb=100):
             "retrieval_manifest.json",
             "citations.jsonl",
             "native_manifest.json",
+            "source.pdf",
+            "archive_manifest.json",
         }:
             raise HTTPException(404, "Unknown export")
         path = directory(identifier) / name

@@ -19,10 +19,14 @@ from . import (
     pdf_backend,
     preflight,
     quality,
+    scans,
+    spreadsheets,
     vision,
     xfa,
 )
+from .formats import DOCUMENT_SUFFIXES, FORMAT_NOTICE, IMAGE_SUFFIXES, SHEET_SUFFIXES
 from .models import Block, Finding, Options, Result, Source
+from .packages import Package
 from .parsing import DoclingParser, adapt, native_blocks
 
 
@@ -50,8 +54,22 @@ def _figures(result, path, output):
             )
 
 
-def extract(path: Path, output: Path, options: Options | None = None, progress=None, filename=None):
+def extract(
+    path: Path,
+    output: Path,
+    options: Options | None = None,
+    progress=None,
+    filename=None,
+    container=None,
+):
     options = options or Options()
+    if path.suffix.lower() not in DOCUMENT_SUFFIXES:
+        raise ValueError("UNSUPPORTED_FORMAT: " + FORMAT_NOTICE)
+    if path.stat().st_size > 100 * 1024 * 1024:
+        raise ValueError("DOCUMENT_INPUT_LIMIT: document exceeds 100 MiB")
+    if path.suffix.lower() == ".docx":
+        with Package(path) as package:
+            package.xml("word/document.xml")
     notify = progress or (lambda message, done, total: None)
     start = time.perf_counter()
     output.mkdir(parents=True, exist_ok=True)
@@ -64,8 +82,12 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
         title=Path(filename or path.name).stem,
         sha256=digest,
         options=options.model_dump(mode="json"),
+        container_provenance=container or {},
     )
     parser = DoclingParser(options)
+    if path.suffix.lower() in IMAGE_SUFFIXES:
+        notify("Wrapping scan frames in a lossless PDF", 0, 1)
+        path, result.source_derivation = scans.prepare(path, output)
     is_pdf = path.suffix.lower() == ".pdf"
     notify("Inspecting native source pages", 0, 1)
     if is_pdf:
@@ -121,6 +143,7 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                 else:
                     fingerprint = {
                         "sha256": digest,
+                        "source_derivation": result.source_derivation,
                         "pages": numbers,
                         "force": force,
                         # A timeout affects interruption, not successful parser output.
@@ -236,8 +259,23 @@ def extract(path: Path, output: Path, options: Options | None = None, progress=N
                     )
                 )
         result.findings.extend(quality.recover_native_gaps(result))
+    elif path.suffix.lower() in SHEET_SUFFIXES:
+        working = path
+        if options.pages:
+            raise ValueError(
+                "WORKSHEET_HAS_NO_PDF_PAGES: select cells after extraction or upload a published PDF"
+            )
+        notify("Reading native worksheet cells, formulas and visibility", 0, 1)
+        result.blocks, result.table_fragments, ff = spreadsheets.parse(path, output)
+        result.findings.extend(ff)
+        shutil.copyfile(path, raw / ("original" + path.suffix.lower()))
     else:
         working = path
+        shutil.copyfile(path, raw / ("original" + path.suffix.lower()))
+        if options.pages:
+            raise ValueError(
+                "OFFICE_HAS_NO_PDF_PAGES: native Word citations do not claim print pagination"
+            )
         if options.office_engine == "anydoc":
             result.blocks, result.table_fragments, ff = office.parse(path, output)
             result.findings.extend(ff)

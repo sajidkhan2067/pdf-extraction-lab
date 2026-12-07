@@ -11,6 +11,7 @@ from PIL import Image
 
 from . import workers
 from .models import Block, Cell, Finding, Source, Table
+from .office_text import paragraph_text
 
 
 def inline_text(items):
@@ -155,6 +156,7 @@ def adapt(data):
                         findings.append(
                             Finding(
                                 code="NESTED_OFFICE_TABLE",
+                                severity="error",
                                 message="A nested table remains in the raw AST and parent cell text; nested grid semantics require review.",
                                 element_ids=[identifier],
                             )
@@ -170,12 +172,34 @@ def adapt(data):
                 )
 
     walk(data["blocks"])
-    for note in data.get("notes", []):
+    body_blocks = blocks.copy()
+    for note_index, note in enumerate(data.get("notes", [])):
+        before = len(blocks)
         walk(
             note["blocks"],
-            f"notes/{note['id']}/blocks",
-            {"note_id": note["id"], "note_kind": note["kind"]},
+            f"notes/{note_index}/blocks",
+            {
+                "note_id": note["id"],
+                "note_kind": note["kind"],
+                "processing_mode": "supplemental_unverified",
+            },
         )
+        marker = f"[note:{note['id']}]"
+        owners = [
+            b.id
+            for b in body_blocks
+            if marker in b.raw_text
+            or any(marker in c.raw_text for t in fragments if t.id == b.id for c in t.cells)
+        ]
+        if owners or blocks[before:]:
+            findings.append(
+                Finding(
+                    code="OFFICE_NOTE_SCOPE_UNVERIFIED",
+                    severity="error",
+                    message="The native note and its references are retained, but note-to-section scope is not certified. Note content and dependent passages remain blocked for automatic Q/A.",
+                    element_ids=[*owners, *(b.id for b in blocks[before:])],
+                )
+            )
     findings.append(
         Finding(
             code="OFFICE_NATIVE_PROVENANCE",
@@ -227,7 +251,7 @@ def parse(path: Path, output: Path):
                             )
                     else:
                         for i, paragraph in enumerate(xml.xpath('//*[local-name()="p"]')):
-                            text = "".join(paragraph.xpath('.//*[local-name()="t"]/text()'))
+                            text = paragraph_text(paragraph)
                             if text.strip():
                                 kind = (
                                     "page_header"
@@ -248,8 +272,25 @@ def parse(path: Path, output: Path):
                                                 coordinate_space="native_document",
                                             )
                                         ],
+                                        attributes={
+                                            "office_part": name,
+                                            **(
+                                                {"processing_mode": "supplemental_unverified"}
+                                                if kind == "annotation"
+                                                else {}
+                                            ),
+                                        },
                                     )
                                 )
+                                if kind == "annotation":
+                                    package_findings.append(
+                                        Finding(
+                                            code="OFFICE_COMMENT_UNVERIFIED",
+                                            message="Reviewer comments are retained as supplemental material, not approved document body text. Their content is blocked for automatic Q/A.",
+                                            element_ids=[supplemental[-1].id],
+                                            sources=supplemental[-1].sources,
+                                        )
+                                    )
         except zipfile.BadZipFile as exc:
             raise ValueError("INVALID_DOCX: not a valid Word package") from exc
     raw = output / "raw" / "anydoc.json"
@@ -267,9 +308,28 @@ def parse(path: Path, output: Path):
     )
     data = json.loads(raw.read_text())
     blocks, fragments, findings = adapt(data)
+    if not any(b.raw_text.strip() for b in blocks) and not any(
+        c.raw_text.strip() for t in fragments for c in t.cells
+    ):
+        findings.append(
+            Finding(
+                code="OFFICE_BODY_EMPTY",
+                severity="error",
+                message="No body text or table values were recovered. Headers or images do not establish complete body extraction; retain the source and use an approved PDF export when needed.",
+            )
+        )
     for finding in package_findings:
-        finding.element_ids = [b.id for b in blocks]
+        if not finding.element_ids:
+            finding.element_ids = [b.id for b in blocks]
     findings.extend(package_findings)
+    if path.suffix.lower() == ".doc":
+        findings.append(
+            Finding(
+                code="LEGACY_DOC_VISIBLE_CONTENT_UNVERIFIED",
+                severity="error",
+                message="The binary DOC adapter retains body text and tables but may omit headers, footers and floating text. Public testing found a missing form title. Export the original to DOCX or a published PDF for a fuller pass; this native DOC result is blocked from automatic Q/A.",
+            )
+        )
     blocks.extend(supplemental)
     for asset in data.get("assets", []):
         # Decode only images to a safe, local PNG; other payloads remain opaque.

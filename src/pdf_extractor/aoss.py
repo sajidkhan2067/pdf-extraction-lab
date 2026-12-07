@@ -71,6 +71,8 @@ def mapping(dimension, profile, space_type="cosinesimil"):
             "embedding_text": {"type": "text", "index": False},
             "citations": {"type": "object", "enabled": False},
             "payload": {"type": "object", "enabled": False},
+            "source_derivation": {"type": "object", "enabled": False},
+            "container_provenance": {"type": "object", "enabled": False},
             "embedding": vector,
         }
     )

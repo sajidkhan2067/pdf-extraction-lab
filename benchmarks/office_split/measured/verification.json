@@ -1,0 +1,56 @@
+{
+  "application_version": "0.5.2a2",
+  "branch": "feature/zip-ingestion",
+  "parent_base": "2b32006a3a4bd890a20ab559a612677068b48990",
+  "software_checks": {
+    "pytest": {
+      "passed": 215,
+      "skipped": 134,
+      "failed": 0
+    },
+    "ruff": "passed",
+    "ruff_format": "passed",
+    "node_syntax": "passed",
+    "git_diff_check": "passed"
+  },
+  "skips": [
+    "SKIPPED [1] tests/test_api.py:35: Download the public MedTech corpus first",
+    "SKIPPED [3] tests/test_dynamic_documents.py:23: Fetch the original public corpus manifest first",
+    "SKIPPED [8] tests/test_local_engines.py:30: Fetch the public source manifest first",
+    "SKIPPED [4] tests/test_local_engines.py:101: Fetch results/office_sources.json with the Office downloader",
+    "SKIPPED [11] tests/test_pagination_public.py:23: Fetch and evaluate the original public corpus first",
+    "SKIPPED [1] tests/test_pagination_public.py:51: Fetch the public source manifest first",
+    "SKIPPED [100] tests/test_public_medtech.py:32: Download the manifest's public corpus first",
+    "SKIPPED [4] tests/test_public_medtech.py:24: Run the public corpus evaluation first",
+    "SKIPPED [1] tests/test_public_medtech.py:83: Download a public eSTAR form first",
+    "SKIPPED [1] tests/test_visual_api.py:23: Fetch the original public source manifest first"
+  ],
+  "cad_branch": {
+    "branch": "feature/cad-extraction",
+    "runtime_base": "a7072c60dfcac9e37566627c022d8307c1b9e40f",
+    "runtime_changed": false,
+    "pytest": {
+      "passed": 279,
+      "skipped": 134,
+      "failed": 0
+    },
+    "ruff": "passed",
+    "ruff_format": "passed",
+    "node_syntax": "passed",
+    "git_diff_check": "passed",
+    "skips": [
+      "SKIPPED [1] tests/test_api.py:35: Download the public MedTech corpus first",
+      "SKIPPED [3] tests/test_dynamic_documents.py:23: Fetch the original public corpus manifest first",
+      "SKIPPED [8] tests/test_local_engines.py:30: Fetch the public source manifest first",
+      "SKIPPED [4] tests/test_local_engines.py:101: Fetch results/office_sources.json with the Office downloader",
+      "SKIPPED [11] tests/test_pagination_public.py:23: Fetch and evaluate the original public corpus first",
+      "SKIPPED [1] tests/test_pagination_public.py:51: Fetch the public source manifest first",
+      "SKIPPED [100] tests/test_public_medtech.py:32: Download the manifest's public corpus first",
+      "SKIPPED [4] tests/test_public_medtech.py:24: Run the public corpus evaluation first",
+      "SKIPPED [1] tests/test_public_medtech.py:83: Download a public eSTAR form first",
+      "SKIPPED [1] tests/test_visual_api.py:23: Fetch the original public source manifest first"
+    ]
+  },
+  "public_evaluation": "benchmarks/office_split/measured/execution.json",
+  "scope": "Fresh native Office and branch-isolation checks. Original combined, main and Granite branches are preserved. Historical full PDF/CAD corpus reports are not a fresh full inference run. Controlled Office fixtures are not counted as public documents. Native Office tests need installed packages but no learned parser/OCR model downloads."
+}

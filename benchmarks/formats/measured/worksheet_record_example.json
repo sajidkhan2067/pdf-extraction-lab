@@ -1,0 +1,1364 @@
+{
+  "schema_version": "retrieval-1.1",
+  "exporter_version": "0.5.2a1",
+  "chunk_id": "chunk:d572b5744345cc03eec17afc6adb5ebcbfaf4efe",
+  "document_id": "03d436ed1bcbc8139182cedf",
+  "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+  "container_provenance": {},
+  "source_derivation": {},
+  "extraction_id": "8ff9ce763f14b0c33f721a9b6ce034d2",
+  "retrieval_generation": "e61b750978c30cd1fadc16e6c7400119",
+  "sequence": 1,
+  "record_type": "section_passage",
+  "document_title": "jj_acclarent_excel",
+  "title_source": "fallback",
+  "original_filename": "jj_acclarent_excel.xlsx",
+  "section_id": "section:xlsx:sheet:0",
+  "section_title": "Worksheet",
+  "section_path": [
+    "jj_acclarent_excel",
+    "Worksheet"
+  ],
+  "table_id": null,
+  "table_row_id": null,
+  "table_caption": null,
+  "row_index": null,
+  "part_index": 0,
+  "text": "A8: Unique Device Identification\n\nA9: GTIN Report\n\nA12: Date: 12/06/2026\n\nA14: Product #\n\nB14: GTIN\n\nC14: Product Desc\n\nD14: Operating Company\n\nE14: Unit of Measure\n\nA15: CYE002\n\nB15: 10705031135659 [stored n; Excel format: 0]\n\nC15: ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE\n\nD15: Acclarent\n\nE15: EA\n\nA16: CYE002R\n\nB16: 10705031135666 [stored n; Excel format: 0]\n\nC16: ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE - REFURBISHED\n\nD16: Acclarent",
+  "embedding_text": "Document: jj_acclarent_excel\nSection: jj_acclarent_excel > Worksheet\n\nA8: Unique Device Identification\n\nA9: GTIN Report\n\nA12: Date: 12/06/2026\n\nA14: Product #\n\nB14: GTIN\n\nC14: Product Desc\n\nD14: Operating Company\n\nE14: Unit of Measure\n\nA15: CYE002\n\nB15: 10705031135659 [stored n; Excel format: 0]\n\nC15: ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE\n\nD15: Acclarent\n\nE15: EA\n\nA16: CYE002R\n\nB16: 10705031135666 [stored n; Excel format: 0]\n\nC16: ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE - REFURBISHED\n\nD16: Acclarent",
+  "embedding_text_sha256": "05b22df062130db61d25a6f67173c9d196354d9c54c323734245e63e15590f67",
+  "embedding_char_count": 506,
+  "embedding_ready": true,
+  "physical_pages": [],
+  "pdf_labels": [],
+  "printed_labels": [],
+  "citations": [
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell A8",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:A8",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!A8",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        0,
+        32
+      ],
+      "source_text_span": [
+        0,
+        32
+      ],
+      "source_quote": "A8: Unique Device Identification",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        70,
+        102
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "A8",
+      "citation_id": "cite:cc551e45c76cab5d58b33ca5"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell A9",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:A9",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!A9",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        34,
+        49
+      ],
+      "source_text_span": [
+        0,
+        15
+      ],
+      "source_quote": "A9: GTIN Report",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        104,
+        119
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "A9",
+      "citation_id": "cite:481d45a8f0aff7cdf29274ea"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell A12",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:A12",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!A12",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        51,
+        72
+      ],
+      "source_text_span": [
+        0,
+        21
+      ],
+      "source_quote": "A12: Date: 12/06/2026",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        121,
+        142
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "A12",
+      "citation_id": "cite:24c4391004be5eb8a973b33f"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell A14",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:A14",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!A14",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        74,
+        88
+      ],
+      "source_text_span": [
+        0,
+        14
+      ],
+      "source_quote": "A14: Product #",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        144,
+        158
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "A14",
+      "citation_id": "cite:5bb4875d6ec1a99d4a73dcb7"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell B14",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:B14",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!B14",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        90,
+        99
+      ],
+      "source_text_span": [
+        0,
+        9
+      ],
+      "source_quote": "B14: GTIN",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        160,
+        169
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "B14",
+      "citation_id": "cite:55d01845e39c2faf077f91b7"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell C14",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:C14",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!C14",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        101,
+        118
+      ],
+      "source_text_span": [
+        0,
+        17
+      ],
+      "source_quote": "C14: Product Desc",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        171,
+        188
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "C14",
+      "citation_id": "cite:90511593579b92b73a3cc531"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell D14",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:D14",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!D14",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        120,
+        142
+      ],
+      "source_text_span": [
+        0,
+        22
+      ],
+      "source_quote": "D14: Operating Company",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        190,
+        212
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "D14",
+      "citation_id": "cite:14b140d0f0a024ec22db970a"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell E14",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:E14",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!E14",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        144,
+        164
+      ],
+      "source_text_span": [
+        0,
+        20
+      ],
+      "source_quote": "E14: Unit of Measure",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        214,
+        234
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "E14",
+      "citation_id": "cite:57323082be95bba76cd4dc38"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell A15",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:A15",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!A15",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        166,
+        177
+      ],
+      "source_text_span": [
+        0,
+        11
+      ],
+      "source_quote": "A15: CYE002",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        236,
+        247
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "A15",
+      "citation_id": "cite:7ce575e5c3282644c94e9d82"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell B15",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:B15",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!B15",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        179,
+        226
+      ],
+      "source_text_span": [
+        0,
+        47
+      ],
+      "source_quote": "B15: 10705031135659 [stored n; Excel format: 0]",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        249,
+        296
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "B15",
+      "citation_id": "cite:d7dff8100c78f6f0e0c13e2e"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell C15",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:C15",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!C15",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        228,
+        272
+      ],
+      "source_text_span": [
+        0,
+        44
+      ],
+      "source_quote": "C15: ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        298,
+        342
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "C15",
+      "citation_id": "cite:4eb7b4b4e1c1c03b307b3420"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell D15",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:D15",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!D15",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        274,
+        288
+      ],
+      "source_text_span": [
+        0,
+        14
+      ],
+      "source_quote": "D15: Acclarent",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        344,
+        358
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "D15",
+      "citation_id": "cite:5157ee885988b81c1f382df2"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell E15",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:E15",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!E15",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        290,
+        297
+      ],
+      "source_text_span": [
+        0,
+        7
+      ],
+      "source_quote": "E15: EA",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        360,
+        367
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "E15",
+      "citation_id": "cite:662d05e352b3a253bd0ab271"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell A16",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:A16",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!A16",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        299,
+        311
+      ],
+      "source_text_span": [
+        0,
+        12
+      ],
+      "source_quote": "A16: CYE002R",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        369,
+        381
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "A16",
+      "citation_id": "cite:764e60e64fea63b283e4c4a8"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell B16",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:B16",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!B16",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        313,
+        360
+      ],
+      "source_text_span": [
+        0,
+        47
+      ],
+      "source_quote": "B16: 10705031135666 [stored n; Excel format: 0]",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        383,
+        430
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "B16",
+      "citation_id": "cite:1870d2f551a253d846d42576"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell C16",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:C16",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!C16",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        362,
+        420
+      ],
+      "source_text_span": [
+        0,
+        58
+      ],
+      "source_quote": "C16: ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE - REFURBISHED",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        432,
+        490
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "C16",
+      "citation_id": "cite:2e1f314fb34d109e5301ee15"
+    },
+    {
+      "physical_page": null,
+      "physical_index": null,
+      "pdf_label": null,
+      "printed_label": null,
+      "printed_status": "unavailable",
+      "printed_confidence": "none",
+      "display": "Worksheet Worksheet, cell D16",
+      "document_title": "jj_acclarent_excel",
+      "section_path": [
+        "jj_acclarent_excel",
+        "Worksheet"
+      ],
+      "table_caption": null,
+      "element_id": "xlsx:sheet:0:cell:D16",
+      "bbox": null,
+      "native_ref": "xlsx:'Worksheet'!D16",
+      "native_document_id": null,
+      "native_charspan": null,
+      "native_charspan_space": "native_parser_item",
+      "document_sha256": "03d436ed1bcbc8139182cedf603065e8e24d89b5acd5551e8e37e5c858f0a8bc",
+      "source_uri": null,
+      "source_version_id": null,
+      "coordinate_space": "worksheet_cells",
+      "role": "content",
+      "resolution": "block",
+      "column_index": null,
+      "text_span": [
+        422,
+        436
+      ],
+      "source_text_span": [
+        0,
+        14
+      ],
+      "source_quote": "D16: Acclarent",
+      "quote_truncated": false,
+      "quote_kind": "native_cell_inventory_unverified",
+      "span_unit": "unicode_codepoints",
+      "span_end": "exclusive",
+      "source_alignment": "block",
+      "embedding_text_span": [
+        492,
+        506
+      ],
+      "worksheet": "Worksheet",
+      "worksheet_cell": "D16",
+      "citation_id": "cite:2efd0c075beff732b6a4c68d"
+    }
+  ],
+  "element_ids": [
+    "xlsx:sheet:0:cell:A8",
+    "xlsx:sheet:0:cell:A9",
+    "xlsx:sheet:0:cell:A12",
+    "xlsx:sheet:0:cell:A14",
+    "xlsx:sheet:0:cell:B14",
+    "xlsx:sheet:0:cell:C14",
+    "xlsx:sheet:0:cell:D14",
+    "xlsx:sheet:0:cell:E14",
+    "xlsx:sheet:0:cell:A15",
+    "xlsx:sheet:0:cell:B15",
+    "xlsx:sheet:0:cell:C15",
+    "xlsx:sheet:0:cell:D15",
+    "xlsx:sheet:0:cell:E15",
+    "xlsx:sheet:0:cell:A16",
+    "xlsx:sheet:0:cell:B16",
+    "xlsx:sheet:0:cell:C16",
+    "xlsx:sheet:0:cell:D16"
+  ],
+  "payload": {
+    "block_ids": [
+      "xlsx:sheet:0:cell:A8",
+      "xlsx:sheet:0:cell:A9",
+      "xlsx:sheet:0:cell:A12",
+      "xlsx:sheet:0:cell:A14",
+      "xlsx:sheet:0:cell:B14",
+      "xlsx:sheet:0:cell:C14",
+      "xlsx:sheet:0:cell:D14",
+      "xlsx:sheet:0:cell:E14",
+      "xlsx:sheet:0:cell:A15",
+      "xlsx:sheet:0:cell:B15",
+      "xlsx:sheet:0:cell:C15",
+      "xlsx:sheet:0:cell:D15",
+      "xlsx:sheet:0:cell:E15",
+      "xlsx:sheet:0:cell:A16",
+      "xlsx:sheet:0:cell:B16",
+      "xlsx:sheet:0:cell:C16",
+      "xlsx:sheet:0:cell:D16"
+    ],
+    "segments": [
+      {
+        "element_id": "xlsx:sheet:0:cell:A8",
+        "text_span": [
+          0,
+          32
+        ],
+        "source_text_span": [
+          0,
+          32
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:A9",
+        "text_span": [
+          34,
+          49
+        ],
+        "source_text_span": [
+          0,
+          15
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:A12",
+        "text_span": [
+          51,
+          72
+        ],
+        "source_text_span": [
+          0,
+          21
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:A14",
+        "text_span": [
+          74,
+          88
+        ],
+        "source_text_span": [
+          0,
+          14
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:B14",
+        "text_span": [
+          90,
+          99
+        ],
+        "source_text_span": [
+          0,
+          9
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:C14",
+        "text_span": [
+          101,
+          118
+        ],
+        "source_text_span": [
+          0,
+          17
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:D14",
+        "text_span": [
+          120,
+          142
+        ],
+        "source_text_span": [
+          0,
+          22
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:E14",
+        "text_span": [
+          144,
+          164
+        ],
+        "source_text_span": [
+          0,
+          20
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:A15",
+        "text_span": [
+          166,
+          177
+        ],
+        "source_text_span": [
+          0,
+          11
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:B15",
+        "text_span": [
+          179,
+          226
+        ],
+        "source_text_span": [
+          0,
+          47
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:C15",
+        "text_span": [
+          228,
+          272
+        ],
+        "source_text_span": [
+          0,
+          44
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:D15",
+        "text_span": [
+          274,
+          288
+        ],
+        "source_text_span": [
+          0,
+          14
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:E15",
+        "text_span": [
+          290,
+          297
+        ],
+        "source_text_span": [
+          0,
+          7
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:A16",
+        "text_span": [
+          299,
+          311
+        ],
+        "source_text_span": [
+          0,
+          12
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:B16",
+        "text_span": [
+          313,
+          360
+        ],
+        "source_text_span": [
+          0,
+          47
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:C16",
+        "text_span": [
+          362,
+          420
+        ],
+        "source_text_span": [
+          0,
+          58
+        ]
+      },
+      {
+        "element_id": "xlsx:sheet:0:cell:D16",
+        "text_span": [
+          422,
+          436
+        ],
+        "source_text_span": [
+          0,
+          14
+        ]
+      }
+    ],
+    "context_sources": [
+      {
+        "element_id": "xlsx:sheet:0",
+        "text": "Worksheet",
+        "sources": [
+          {
+            "page": null,
+            "bbox": null,
+            "native_ref": "xlsx:'Worksheet'!",
+            "native_document_id": null,
+            "native_charspan": null,
+            "coordinate_space": "worksheet_cells"
+          }
+        ]
+      }
+    ],
+    "worksheet_cells": [
+      {
+        "worksheet": "Worksheet",
+        "address": "A8",
+        "row": 8,
+        "column": 1,
+        "type": "s",
+        "stored_value": "234",
+        "text": "Unique Device Identification",
+        "number_format": "@",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "A9",
+        "row": 9,
+        "column": 1,
+        "type": "s",
+        "stored_value": "235",
+        "text": "GTIN Report",
+        "number_format": "@",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "A12",
+        "row": 12,
+        "column": 1,
+        "type": "s",
+        "stored_value": "236",
+        "text": "Date: 12/06/2026",
+        "number_format": "@",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "A14",
+        "row": 14,
+        "column": 1,
+        "type": "s",
+        "stored_value": "233",
+        "text": "Product #",
+        "number_format": "@",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "B14",
+        "row": 14,
+        "column": 2,
+        "type": "s",
+        "stored_value": "232",
+        "text": "GTIN",
+        "number_format": "0",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "C14",
+        "row": 14,
+        "column": 3,
+        "type": "s",
+        "stored_value": "231",
+        "text": "Product Desc",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "D14",
+        "row": 14,
+        "column": 4,
+        "type": "s",
+        "stored_value": "230",
+        "text": "Operating Company",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "E14",
+        "row": 14,
+        "column": 5,
+        "type": "s",
+        "stored_value": "229",
+        "text": "Unit of Measure",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "A15",
+        "row": 15,
+        "column": 1,
+        "type": "s",
+        "stored_value": "228",
+        "text": "CYE002",
+        "number_format": "@",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "B15",
+        "row": 15,
+        "column": 2,
+        "type": "n",
+        "stored_value": "10705031135659",
+        "text": "10705031135659",
+        "number_format": "0",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "C15",
+        "row": 15,
+        "column": 3,
+        "type": "s",
+        "stored_value": "227",
+        "text": "ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "D15",
+        "row": 15,
+        "column": 4,
+        "type": "s",
+        "stored_value": "1",
+        "text": "Acclarent",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "E15",
+        "row": 15,
+        "column": 5,
+        "type": "s",
+        "stored_value": "0",
+        "text": "EA",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "A16",
+        "row": 16,
+        "column": 1,
+        "type": "s",
+        "stored_value": "226",
+        "text": "CYE002R",
+        "number_format": "@",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "B16",
+        "row": 16,
+        "column": 2,
+        "type": "n",
+        "stored_value": "10705031135666",
+        "text": "10705031135666",
+        "number_format": "0",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "C16",
+        "row": 16,
+        "column": 3,
+        "type": "s",
+        "stored_value": "225",
+        "text": "ACCLARENT CYCLOPS MULTI-ANGLE ENDOSCOPE - REFURBISHED",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      },
+      {
+        "worksheet": "Worksheet",
+        "address": "D16",
+        "row": 16,
+        "column": 4,
+        "type": "s",
+        "stored_value": "1",
+        "text": "Acclarent",
+        "number_format": "General",
+        "formula": null,
+        "has_formula": false,
+        "formula_attributes": {},
+        "hidden": false
+      }
+    ]
+  },
+  "review_state": "unverified",
+  "blocked_for_qa": false,
+  "extraction_risks": [
+    "WORKSHEET_NATIVE_PROVENANCE"
+  ],
+  "observed_status_marks": [],
+  "source_uri": null,
+  "source_version_id": null,
+  "coverage_scope": "native_document"
+}
